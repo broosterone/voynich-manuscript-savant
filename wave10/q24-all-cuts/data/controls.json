@@ -1,0 +1,53 @@
+{
+  "craft": [
+    "kedy",
+    "okary",
+    "qokeey",
+    "shar"
+  ],
+  "positive": {
+    "upper": "kary okeey qokar",
+    "lower": "kedy okary qokeey shar",
+    "direction": "L",
+    "R1strict": {
+      "n": 1,
+      "minslack": 0
+    },
+    "R1": {
+      "n": 1,
+      "minslack": 0
+    },
+    "R2": {
+      "n": 1,
+      "minslack": 5
+    },
+    "opposite_R": {
+      "R1": {
+        "n": 0
+      },
+      "R2": {
+        "n": 0
+      }
+    },
+    "pass": true
+  },
+  "audit": {
+    "cases": 2000,
+    "comparisons": 8000,
+    "pass": true
+  },
+  "mirror": {
+    "upper": "kary okeey qokar",
+    "lower": "kchary keey okar qoky",
+    "direction": "R",
+    "R1strict": {
+      "n": 1,
+      "minslack": 0
+    },
+    "R2": {
+      "n": 1,
+      "minslack": 4
+    },
+    "pass": true
+  }
+}

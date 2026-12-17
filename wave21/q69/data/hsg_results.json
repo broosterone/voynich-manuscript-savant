@@ -1,0 +1,547 @@
+{
+ "block": 50,
+ "cohort": 10,
+ "k_top": 12,
+ "seed": 20261217,
+ "corpora": {
+  "LATIN": {
+   "n_lines": 2152,
+   "n_A": 1100,
+   "n_B": 1052,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.041942910085116955,
+     "block_mean": 0.041569123297432946,
+     "se": 0.0036850911988451896,
+     "n_blocks": 22,
+     "n_test_tokens": 10072,
+     "n_train_tokens": 10475,
+     "K": 13,
+     "tcrit": 2.042
+    },
+    "B_to_A": {
+     "delta": 0.031468277427614814,
+     "block_mean": 0.031891437152713,
+     "se": 0.004354207228951015,
+     "n_blocks": 22,
+     "n_test_tokens": 10475,
+     "n_train_tokens": 10072,
+     "K": 13,
+     "tcrit": 2.042
+    }
+   },
+   "pooled": {
+    "delta": 0.03673028022507297,
+    "se": 0.0029137767727929437,
+    "n_blocks": 44,
+    "tcrit": 2.0
+   },
+   "passage_coherence": {
+    "n": 215,
+    "n_positive": 173,
+    "fraction_positive": 0.8046511627906977,
+    "wilson95": [
+     0.7465025604081108,
+     0.8521039202610126
+    ],
+    "median_delta": 0.03609004103787155
+   },
+   "stability": {
+    "tv_observed": 0.07743348946845045,
+    "boot_sd_A": 0.009608700011052384,
+    "boot_sd_B": 0.009214419400694182,
+    "bound_2sd": 0.01921740002210477,
+    "stable": false
+   },
+   "mdl_penalty": 0.09902137281929196
+  },
+  "ITALIAN": {
+   "n_lines": 21968,
+   "n_A": 11000,
+   "n_B": 10968,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.0354107127354388,
+     "block_mean": 0.03523256160139407,
+     "se": 0.0010147805145624394,
+     "n_blocks": 220,
+     "n_test_tokens": 120134,
+     "n_train_tokens": 119170,
+     "K": 13,
+     "tcrit": 1.96
+    },
+    "B_to_A": {
+     "delta": 0.03497568080181484,
+     "block_mean": 0.03489824250705068,
+     "se": 0.0010973829868058617,
+     "n_blocks": 220,
+     "n_test_tokens": 119170,
+     "n_train_tokens": 120134,
+     "K": 13,
+     "tcrit": 1.96
+    }
+   },
+   "pooled": {
+    "delta": 0.03506540205422237,
+    "se": 0.0007465243813854707,
+    "n_blocks": 440,
+    "tcrit": 1.96
+   },
+   "passage_coherence": {
+    "n": 2194,
+    "n_positive": 1872,
+    "fraction_positive": 0.853236098450319,
+    "wilson95": [
+     0.8378112385077965,
+     0.8674261179968761
+    ],
+    "median_delta": 0.034325638717703603
+   },
+   "stability": {
+    "tv_observed": 0.02508616072810426,
+    "boot_sd_A": 0.0014713352686721174,
+    "boot_sd_B": 0.0014859746262807624,
+    "bound_2sd": 0.002971949252561525,
+    "stable": false
+   },
+   "mdl_penalty": 0.011044677597481688
+  },
+  "NAIBBE": {
+   "n_lines": 305,
+   "n_A": 155,
+   "n_B": 150,
+   "directions": {
+    "A_to_B": {
+     "delta": -0.011322284584862686,
+     "block_mean": -0.011306388052951687,
+     "se": 0.006173656836547172,
+     "n_blocks": 3,
+     "n_test_tokens": 5666,
+     "n_train_tokens": 5888,
+     "K": 13,
+     "tcrit": 4.303
+    },
+    "B_to_A": {
+     "delta": -0.0269165052772423,
+     "block_mean": -0.01896976962320724,
+     "se": 0.010363644681047595,
+     "n_blocks": 4,
+     "n_test_tokens": 5888,
+     "n_train_tokens": 5666,
+     "K": 13,
+     "tcrit": 3.182
+    }
+   },
+   "pooled": {
+    "delta": -0.01568546323595486,
+    "se": 0.006207179747351943,
+    "n_blocks": 7,
+    "tcrit": 2.447
+   },
+   "passage_coherence": {
+    "n": 31,
+    "n_positive": 4,
+    "fraction_positive": 0.12903225806451613,
+    "wilson95": [
+     0.05134201164644764,
+     0.28852756954385356
+    ],
+    "median_delta": -0.01522408540819038
+   },
+   "stability": {
+    "tv_observed": 0.10716011662116137,
+    "boot_sd_A": 0.03958847216139599,
+    "boot_sd_B": 0.030589979907006234,
+    "bound_2sd": 0.07917694432279199,
+    "stable": false
+   },
+   "mdl_penalty": 0.16516864149753593
+  },
+  "TIMM": {
+   "n_lines": 5282,
+   "n_A": 2650,
+   "n_B": 2632,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.1480280989589353,
+     "block_mean": 0.14720394623050112,
+     "se": 0.007498060429882533,
+     "n_blocks": 53,
+     "n_test_tokens": 18853,
+     "n_train_tokens": 19147,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.13575364908127066,
+     "block_mean": 0.13493085955279174,
+     "se": 0.0057057118992888635,
+     "n_blocks": 53,
+     "n_test_tokens": 19147,
+     "n_train_tokens": 18853,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.14106740289164646,
+    "se": 0.004726656610406978,
+    "n_blocks": 106,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 493,
+    "n_positive": 455,
+    "fraction_positive": 0.922920892494929,
+    "wilson95": [
+     0.8959710166070269,
+     0.9433306843777538
+    ],
+    "median_delta": 0.13249084576448478
+   },
+   "stability": {
+    "tv_observed": 0.06738330081028313,
+    "boot_sd_A": 0.0069569860380685996,
+    "boot_sd_B": 0.006195838160241342,
+    "bound_2sd": 0.013913972076137199,
+    "stable": false
+   },
+   "mdl_penalty": 0.057857393133657474
+  },
+  "SHUF_V": {
+   "n_lines": 4130,
+   "n_A": 2080,
+   "n_B": 2050,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.013715061321208593,
+     "block_mean": 0.01498085943575667,
+     "se": 0.003229123770831541,
+     "n_blocks": 41,
+     "n_test_tokens": 17284,
+     "n_train_tokens": 17579,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.008191299566744354,
+     "block_mean": 0.010150082580374213,
+     "se": 0.0034666304210543113,
+     "n_blocks": 42,
+     "n_test_tokens": 17579,
+     "n_train_tokens": 17284,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.012536369942671571,
+    "se": 0.0023715615672439184,
+    "n_blocks": 83,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 413,
+    "n_positive": 259,
+    "fraction_positive": 0.6271186440677966,
+    "wilson95": [
+     0.5795096062352783,
+     0.6723846384850183
+    ],
+    "median_delta": 0.011034539799629942
+   },
+   "stability": {
+    "tv_observed": 0.0696550975456255,
+    "boot_sd_A": 0.00888254170148406,
+    "boot_sd_B": 0.008552485194620391,
+    "bound_2sd": 0.01776508340296812,
+    "stable": false
+   },
+   "mdl_penalty": 0.06246189556948628
+  },
+  "ZL": {
+   "n_lines": 4130,
+   "n_A": 2080,
+   "n_B": 2050,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.03744603342746083,
+     "block_mean": 0.03948406959486722,
+     "se": 0.005468994958859307,
+     "n_blocks": 41,
+     "n_test_tokens": 17284,
+     "n_train_tokens": 17579,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.03837339098121843,
+     "block_mean": 0.03941089806198894,
+     "se": 0.004761299755499085,
+     "n_blocks": 42,
+     "n_test_tokens": 17579,
+     "n_train_tokens": 17284,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.03944704303606135,
+    "se": 0.0035976380378109182,
+    "n_blocks": 83,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 413,
+    "n_positive": 318,
+    "fraction_positive": 0.7699757869249395,
+    "wilson95": [
+     0.7270098088962619,
+     0.8079655870335111
+    ],
+    "median_delta": 0.03560355372789101
+   },
+   "stability": {
+    "tv_observed": 0.0779829129374731,
+    "boot_sd_A": 0.009578420523470264,
+    "boot_sd_B": 0.008474043645583653,
+    "bound_2sd": 0.01915684104694053,
+    "stable": false
+   },
+   "mdl_penalty": 0.06246189556948628
+  },
+  "IT": {
+   "n_lines": 4117,
+   "n_A": 2067,
+   "n_B": 2050,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.031146925804887576,
+     "block_mean": 0.03274100211005401,
+     "se": 0.0053486849304175774,
+     "n_blocks": 41,
+     "n_test_tokens": 17091,
+     "n_train_tokens": 17320,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.03707304354147525,
+     "block_mean": 0.03838194699013061,
+     "se": 0.004860586561047506,
+     "n_blocks": 42,
+     "n_test_tokens": 17320,
+     "n_train_tokens": 17091,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.03559545614575542,
+    "se": 0.0036011224065254682,
+    "n_blocks": 83,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 412,
+    "n_positive": 312,
+    "fraction_positive": 0.7572815533980582,
+    "wilson95": [
+     0.7136291501580025,
+     0.7961803542302068
+    ],
+    "median_delta": 0.027597744181978856
+   },
+   "stability": {
+    "tv_observed": 0.07739160551604175,
+    "boot_sd_A": 0.0097513101932772,
+    "boot_sd_B": 0.009050106030988466,
+    "bound_2sd": 0.0195026203865544,
+    "stable": false
+   },
+   "mdl_penalty": 0.06332298134781532
+  }
+ },
+ "prefix_sensitivity": {
+  "ZL": {
+   "n_lines": 4130,
+   "n_A": 2080,
+   "n_B": 2050,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.04629842828120423,
+     "block_mean": 0.04351067424184628,
+     "se": 0.0045698926798102895,
+     "n_blocks": 41,
+     "n_test_tokens": 17284,
+     "n_train_tokens": 17579,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.03786927292936006,
+     "block_mean": 0.035016355687180964,
+     "se": 0.006606667787592115,
+     "n_blocks": 42,
+     "n_test_tokens": 17579,
+     "n_train_tokens": 17284,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.03921234437081082,
+    "se": 0.004036793607206529,
+    "n_blocks": 83,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 413,
+    "n_positive": 304,
+    "fraction_positive": 0.7360774818401937,
+    "wilson95": [
+     0.6915332196910625,
+     0.7762703776466312
+    ],
+    "median_delta": 0.03493665995008994
+   },
+   "stability": null,
+   "mdl_penalty": 0.06246189556948628
+  },
+  "LATIN": {
+   "n_lines": 2152,
+   "n_A": 1100,
+   "n_B": 1052,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.0006060397188119459,
+     "block_mean": -0.00024144948449054393,
+     "se": 0.002308761786212589,
+     "n_blocks": 22,
+     "n_test_tokens": 10072,
+     "n_train_tokens": 10475,
+     "K": 13,
+     "tcrit": 2.042
+    },
+    "B_to_A": {
+     "delta": 0.007001252569048837,
+     "block_mean": 0.006962191336119124,
+     "se": 0.0028892163484928787,
+     "n_blocks": 22,
+     "n_test_tokens": 10475,
+     "n_train_tokens": 10072,
+     "K": 13,
+     "tcrit": 2.042
+    }
+   },
+   "pooled": {
+    "delta": 0.0033603709258142895,
+    "se": 0.0019083147761759082,
+    "n_blocks": 44,
+    "tcrit": 2.0
+   },
+   "passage_coherence": {
+    "n": 215,
+    "n_positive": 123,
+    "fraction_positive": 0.5720930232558139,
+    "wilson95": [
+     0.5052612782405713,
+     0.6363936904673891
+    ],
+    "median_delta": 0.0038840956912493813
+   },
+   "stability": null,
+   "mdl_penalty": 0.09902137281929196
+  },
+  "TIMM": {
+   "n_lines": 5282,
+   "n_A": 2650,
+   "n_B": 2632,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.11753481139063712,
+     "block_mean": 0.11689774162603796,
+     "se": 0.006711344645376763,
+     "n_blocks": 53,
+     "n_test_tokens": 18853,
+     "n_train_tokens": 19147,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.10440007317612722,
+     "block_mean": 0.10463223071191487,
+     "se": 0.007151205542743368,
+     "n_blocks": 53,
+     "n_test_tokens": 19147,
+     "n_train_tokens": 18853,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.11076498616897641,
+    "se": 0.004916773786161079,
+    "n_blocks": 106,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 493,
+    "n_positive": 438,
+    "fraction_positive": 0.8884381338742393,
+    "wilson95": [
+     0.8575889214891196,
+     0.9132805065136885
+    ],
+    "median_delta": 0.09308555958366052
+   },
+   "stability": null,
+   "mdl_penalty": 0.057857393133657474
+  },
+  "SHUF_V": {
+   "n_lines": 4130,
+   "n_A": 2080,
+   "n_B": 2050,
+   "directions": {
+    "A_to_B": {
+     "delta": 0.0041954653278209065,
+     "block_mean": 0.004808841103782051,
+     "se": 0.0020485304406934568,
+     "n_blocks": 41,
+     "n_test_tokens": 17284,
+     "n_train_tokens": 17579,
+     "K": 13,
+     "tcrit": 2.0
+    },
+    "B_to_A": {
+     "delta": 0.00240338779507455,
+     "block_mean": 0.0025100431830779473,
+     "se": 0.0022121719625828144,
+     "n_blocks": 42,
+     "n_test_tokens": 17579,
+     "n_train_tokens": 17284,
+     "K": 13,
+     "tcrit": 2.0
+    }
+   },
+   "pooled": {
+    "delta": 0.0036455939631847936,
+    "se": 0.0015051492941832868,
+    "n_blocks": 83,
+    "tcrit": 1.98
+   },
+   "passage_coherence": {
+    "n": 413,
+    "n_positive": 234,
+    "fraction_positive": 0.5665859564164649,
+    "wilson95": [
+     0.518395958176614,
+     0.6135486462006843
+    ],
+    "median_delta": 0.0031644069974226777
+   },
+   "stability": null,
+   "mdl_penalty": 0.06246189556948628
+  }
+ }
+}

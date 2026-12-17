@@ -1,0 +1,2 @@
+temoin {"test_bits": 5.69183, "train_bits": 4.89462, "symboles": 1162, "gardes": 299, "fenetres_test": 2049, "lettres_train": 22434, "mots_exacts_parmi_lus": 0.5099, "part_lue": 0.793, "extrait": "u m ?e ?e i pu ri a s u s n de r a l ?i s r? p u s u u su"}
+saved /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave15/q54/src/../data/solver_trois_1000_shuf1.json

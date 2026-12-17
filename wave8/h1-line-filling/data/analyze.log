@@ -1,0 +1,22 @@
+[18:28:07] ZL: loading
+[18:28:12] ZL: observed V=0.1127 NMI=0.0117 Sdep=0.1862 h2=2.2047
+[18:28:12] IT: loading
+[18:28:16] IT: observed V=0.1214 NMI=0.0134 Sdep=0.1698 h2=2.2152
+[18:28:16] running 14 generator tasks with 8 workers
+[18:31:40] done gen:ZL:cut
+[18:32:01] done gen:ZL:over
+[18:32:01] done gen:ZL:len
+[18:32:04] done gen:ZL:uni
+[18:32:04] done gen:IT:cut
+[18:32:04] done gen:IT:over
+[18:32:04] done gen:IT:len
+[18:32:04] done gen:IT:uni
+[18:33:56] done rob:ZL:cut_glyph_width
+[18:34:10] done rob:ZL:cut_iid_widths
+[18:34:16] done rob:ZL:cut_register_no_end
+[18:34:16] done rob:IT:cut_glyph_width
+[18:34:16] done rob:IT:cut_iid_widths
+[18:34:19] done rob:IT:cut_register_no_end
+[18:34:21] ZL: validation TV(1M)=0.0236 SYN-LINK Sdep=0.8937
+[18:34:23] IT: validation TV(1M)=0.0236 SYN-LINK Sdep=0.8993
+[18:34:23] results written in 375.5s

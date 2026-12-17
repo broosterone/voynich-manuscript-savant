@@ -1,0 +1,55 @@
+{
+ "cut": "force3",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1
+ ],
+ "balayages": 50,
+ "shuffle": null,
+ "transcription": "ZL",
+ "temoin": {
+  "test_bits": 4.42808,
+  "train_bits": 4.24027,
+  "symboles": 859,
+  "gardes": 232,
+  "fenetres_test": 7994,
+  "lettres_train": 53309,
+  "graines": [
+   [
+    1,
+    4.24027,
+    4.42808
+   ],
+   [
+    6,
+    4.35674,
+    4.52983
+   ],
+   [
+    3,
+    4.42139,
+    4.56464
+   ],
+   [
+    5,
+    4.44017,
+    4.54022
+   ],
+   [
+    2,
+    4.46888,
+    4.65921
+   ],
+   [
+    4,
+    4.52169,
+    4.70656
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.0061,
+  "part_lue": 0.836,
+  "extrait": "uer des per tis uis uer ter uer uen t?n te? uan tas tas ?is uis fos ten ias uos i tan ter tin dan"
+ },
+ "secondes": 61.7
+}

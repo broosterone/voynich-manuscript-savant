@@ -1,0 +1,530 @@
+<!-- filename: short-2-head  --> 
+<html> 
+<head> 
+<!-- filename: meta-tags --> 
+ 
+<META NAME="viewport" CONTENT="user-scalable=yes"> 
+<META NAME="format-detection" CONTENT="telephone=no"> 
+<META HTTP-EQUIV="Cache-Control" CONTENT="no-cache"> 
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache"> 
+<META HTTP-EQUIV="Expires" CONTENT="Sun, 06 Nov 1994 08:49:37 GMT"> 
+<META HTTP-EQUIV="Refresh" CONTENT="600; URL=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02672?func=logout"> 
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8"> 
+<META HTTP-EQUIV="Content-Script-Type" CONTENT="text/javascript"> 
+ 
+<link rel="stylesheet" href="https://aleph.nkp.cz/aleph.css" TYPE="text/css"> 
+<!--link rel="stylesheet" media="only screen and (min-width: 1500px)" href="https://aleph.nkp.cz/aleph-max.css" TYPE="text/css"--> 
+ 
+<script type="text/javascript"> 
+<!-- 
+var lang = "cze"; 
+ 
+var bas = "NKC".substring(0,3); 
+if ( document.cookie.match(/_type=mobil/i) || 
+   ( document.cookie.match(/_type=stand/i) == null && navigator.userAgent.match(/Android|Bada|BlackBerry|iP(hone|ad|od)|Mobile|Phone|Palm|webOS/i) )) { 
+  query = this.location.search.replace(/[&?]local_base=[^&]*/gi,"").replace(/[&?]CON_LNG=[^&]*/gi,'').replace(/#.*/,''); 
+ 
+  if ( query.match(/func=(find-[a-c]|direct)|file_name=find-[a-c]|file_name=forgot-password/i) && bas.match(/^(NKC|SLK|KKL|STT|SKC|ADR|ANL|AUT|KTD|SCK)/i) ) 
+    this.location.replace('https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02673' + '?' + query.replace(/^[&?]/,'') + '&local_base=MOBIL-' + bas); 
+  else if ( query.match(/func=bor-(info|hold|loan)/i) ) 
+    this.location.replace('https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02674' + '?' + query.replace(/^[&?]/,'') + '&CON_LNG=mcz'); 
+  else 
+    this.location.replace('https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02675?func=file&file_name=base-list&local_base=MOBIL-NKC'); } 
+// --> 
+</script> 
+ 
+ 
+<title>NKC - Výsledky vyhledávání</title> 
+ 
+<script language="Javascript"> 
+<!-- 
+var mode = 0; 
+function set_mode() { 
+  if ( this.innerHTML.match("service_type=TAG") || this.innerHTML.match("service-sfx") ) mode = 1; else mode = 0 } 
+ 
+function open_window(loc) { 
+  self.name="main"; 
+  if ( mode == 1 ) 
+    var w = window.open(loc,"win1","height=500,width=500,scrollbars,resizable"); 
+  else 
+    var w = window.open(loc); 
+  w.focus(); 
+} 
+function open_window2(loc) { 
+  self.name="main"; 
+  var w = window.open(loc,"win1","height=100,width=500,scrollbars,resizable"); 
+  w.focus(); 
+} 
+function open_window3(loc) { 
+  self.name="main"; 
+  var w = window.open(loc,"win1","height=400,width=450,scrollbars,resizable,top=200"); 
+  w.focus(); 
+} 
+function open_window4(loc) { 
+  self.name="main"; 
+  var w = window.open(loc,"win1","height=150,width=450,scrollbars,resizable,top=200"); 
+  w.focus(); 
+} 
+function open_window_ext(loc) { 
+  self.name="main"; 
+  var w = window.open(loc,"win2","height=500,width=500,scrollbars,resizable"); 
+  w.focus(); 
+} 
+function set_iframe_location(url,id) { 
+  eval('document.all.' + id).src = url; 
+} 
+function open_window_confirm(loc,frame) { 
+  self.name=frame; 
+  var w = window.open(loc,"win1","height=220,width=450,scrollbars,resizable"); 
+  w.focus(); 
+} 
+function delete_win1() { 
+  var w = window.open("","win1","height=220,width=450,scrollbars,resizable"); 
+  w.close(); 
+} 
+function open_window_ill(loc) { 
+  var w = window.open(loc,"win1","height=500,width=500,scrollbars,resizable"); 
+  w.focus(); 
+} 
+// --> 
+</script> 
+ 
+<script language=Javascript> 
+<!-- 
+function select_record(theForm) { 
+  var imd = new Image(); 
+  if (theForm.ckbox.checked) 
+    var loc = "https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02676?func=short-select-single&" + theForm.name + "=on"; 
+  else 
+    var loc = "https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02677?func=short-deselect-one&" + theForm.name + "=off"; 
+  imd.src = loc; 
+} 
+// --> 
+</script> 
+ 
+<script src="https://aleph.nkp.cz/short-set-nkc.js"></script> 
+ 
+<script type="text/javascript"> 
+<!-- 
+var sid = "IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8"; 
+var keywords = 'Slova-Autoři/Korp.= Marci Jan Marek'.replace(/( and | or | not ).*/i,'').replace(/^[^=]*= */,''); 
+ 
+var feedback = ''; 
+ 
+if ( window.location.href.match(/target=myshelf/i) ) 
+  if ( ! ''.match("maximálního počtu") ) 
+    window.location.replace("https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02678?func=myshelf-short"); 
+// --> 
+</script> 
+</head> 
+ 
+<body topmargin="0" 
+      onload="set_page(); window.focus();"> 
+ 
+<!-- filename: head-1-nobor  --> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center"> 
+  <tr class="topbar"> 
+    <td valign="middle" rowspan="3" width="60"> 
+      <a href="http://www.nkp.cz" target=new title="NK ČR"> 
+      <img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/nk-logo-b.gif" border="0" align="center" width="50" alt="NK ČR"></a></td> 
+    <td class="topbar" valign="middle" align="left" colspan="7"> 
+      &nbsp; Databáze Národní knihovny ČR 
+    </td> 
+    <td class="topbar" valign="middle" align="right" colspan="8"> 
+      Aktuální báze: &nbsp;NKC &nbsp; 
+    </td> 
+  </tr> 
+ 
+  <tr class="middlebar"> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02679?func=file&file_name=logout" class="blue" title="Ukončení stávající relace"> 
+
+      Konec</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02680?func=bor-info" title="Zobrazení informací o vašem účtu v knihovně" class="blue"> 
+      Přihlášení</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02681?func=file&file_name=base-list" class="blue" title="Volba databáze pro vyhledávání"> 
+      Databáze</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02682?func=file&file_name=logbase" class="blue" title="Volba dílčí báze"> 
+      Dílčí báze</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02683?func=option-show&func_param=DISPLAY-OPTION" class="blue" title="Nastavení vašich voleb pro zobrazení"> 
+      Nastavení</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02684?func=file&file_name=feedback" class="blue" title="Zaslání připomínek k bázím a systému"> 
+      Otázky</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02685?func=new-ill-request-l" class="blue" title="Požadavek na meziknihovní výpůjčku z jiné knihovny"> 
+      MVS</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02686?func=file&file_name=help-1" class="blue" title="Nápověda k používání tohoto systému" target="new"> 
+      Nápověda</a> 
+    </td> 
+  </tr> 
+ 
+  <tr class="bottombar"> 
+    <td class="bottombar" valign="middle" height="20" align="center" colspan="3" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02687?func=file&file_name=find-b" class="blue" title="Vyhledávání záznamů pomocí kombinace slov a prohlížením rejstříků"> 
+      Vyhledávání / Rejstříky</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02688?func=short" class="blue" title="Zobrazení seznamu vyhledaných záznamů"> 
+      Výsledky dotazu</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02689?func=history" class="blue" title="Použití výsledků předchozích vyhledávání"> 
+      Předchozí dotazy</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02690?func=myshelf-short" class="blue" title="Zobrazení záznamů, které jste uložili do své schránky"> 
+      Schránka</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02691?func=save-history-short" class="blue" 
+      title="Zobrazení dotazů, které jste uložili do historie"> Historie</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" colspan="3" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02692?func=file&file_name=find-b&CON_LNG=ENG" title="English" 
+         onclick="this.href = window.location.href.replace(/#.*/,'').replace(/&CON_LNG=.*/i,'') + '&CON_LNG=ENG'"> 
+      <img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/eng.gif" border="1" align="absmiddle"></a> 
+    </td> 
+  </tr> 
+  <tr> 
+    <td class="feedbackbar" id="feedback" valign="middle" height="20" align="center" colspan="16"> 
+      &nbsp; 
+    </td> 
+  </tr> 
+  <tr> 
+    <td valign="middle" height="15" background="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-spacer.jpg" colspan="16"> </td> 
+  </tr> 
+</table> 
+ 
+<!-- short-include-buttons --> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr valign="baseline"> 
+  <td class="bar" width="15%" align="center" nowrap> 
+    &nbsp; 
+  </td> 
+  <!--td class="bar" id="small" align="right" nowrap> 
+    Vybrané záznamy: &nbsp; 
+  </td--> 
+  <td class="bar" align="center" nowrap> 
+
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02693?func=full-set-selected" 
+         title="Zobrazit vybrané záznamy" class="blue"> Zobrazit vybrané </a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02694?func=short-mail-0" 
+         title="Uložit / odeslat" class="blue"> Uložit / odeslat</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02695?func=short-sub" 
+         title="Vytvořit podmnožinu" class="blue"> Vytvořit podmnožinu</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02696?func=myshelf-add-sel-1" 
+               title="Přidat do schránky" class="blue"> 
+               Přidat do schránky</a> 
+  </td> 
+  <!--td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02697?func=save-server-1" 
+         title="Uložit na server" class="blue"> Uložit na server</a> 
+  </td--> 
+  <td class="bar" width="15%" align="center" nowrap> 
+    &nbsp; 
+  </td> 
+ </tr> 
+ <tr height="25" valign="baseline"> 
+  <td class="bar" width="15%" align="center" nowrap> 
+    &nbsp; 
+  </td> 
+  <!--td class="bar" id="small" align="right" nowrap> 
+    Celý soubor: &nbsp; 
+  </td--> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02698?func=short-select-all" 
+         title="Vybrat vše" class="blue"> Vybrat vše</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02699?func=short-deselect-all" 
+         title="Zrušit výběr" class="blue"> Zrušit výběr</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02700?func=short-refine" 
+         title="Zpřesnit" class="blue"> Zpřesnit</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02701?func=short-filter" 
+         title="Filtr" class="blue"> Filtrovat</a> 
+  </td> 
+  <!--td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02702?func=short-rank" 
+         title="Hodnocení (vážení)" class="blue"> Ohodnotit</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02703?func=short-sdi" 
+         title="SDI" class="blue"> 
+         Požadavek SDI</a> 
+  </td--> 
+  <td class="bar" width="15%" align="center" nowrap> 
+    &nbsp; 
+  </td> 
+ </tr> 
+</table> 
+ 
+<!-- short-include-2    --> 
+<table style="margin-top:20px" cellpadding="0" cellspacing="0"> 
+ <tr class="title" valign=top> 
+  <td width="1%" nowrap> 
+    NKC -&nbsp; 
+  </td> 
+  <td id="title"> 
+    Výsledky dotazu: &nbsp;Slova-Autoři/Korp.= Marci Jan Marek <!--; &nbsp;řazeno podle:&nbsp; Název - Rok vyd.--> 
+  <script type="text/javascript"> 
+    if ( 'řazeno podle:&nbsp; Název - Rok vyd.'.indexOf('RANK') > 0 ) { 
+      sorted_by = "RANK"; 
+      document.write(' &nbsp;<span>(řazeno podle ohodnocení)</span>'); } 
+  </script> 
+  <div id="sort_options" style="display:none"><img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-small-dot.gif border=0 alt=''> <I>Název/Rok(s)</I><img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-small-dot.gif border=0 alt=''><a HREF="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02704?func=short-sort&amp;set_number=350021&amp;sort_option=01---D03---A">Rok(s)/Název</a><img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-small-dot.gif border=0 alt=''><a HREF="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02705?func=short-sort&amp;set_number=350021&amp;sort_option=02---A03---A">Autor/Název</a><img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-small-dot.gif border=0 alt=''><a HREF="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02706?func=short-sort&amp;set_number=350021&amp;sort_option=02---A01---D">Autor/Rok(s)</a><img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-small-dot.gif border=0 alt=''><a HREF="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02707?func=short-sort&amp;set_number=350021&amp;sort_option=04---A01---D">Nakl./Rok(s)</a></div> 
+  </td> 
+</table> 
+ 
+<div style="margin-top:5; font-style:italic" class=text1> 
+(Limit pro setřídění a zobrazení je <b>     2500</b> záznamů) </div> 
+ 
+<table style="margin-top:15px" cellpadding="0" cellspacing="0"> 
+ <tr valign=top> 
+  <td class=title id=bold width="25%" nowrap> 
+      Záznamy         1 -         4 z         4 
+  </td> 
+  <td align=center nowrap> 
+     <img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-sort.gif" alt="Setřídit záznamy" border=0> 
+   <select name="sort" onchange="window.location.href='https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02708?func=short-sort&set_number=' + set_no + '&sort_option=' + this.value"> 
+          <option value=""></option> 
+          <option value="01---D03---A">Rok vyd. (sest.) - Název</option> 
+          <option value="01---A03---A">Rok vyd. (vzest.) - Název</option> 
+          <option value="01---D02---A">Rok vyd. (sest.) - Autor</option> 
+          <option value="01---A02---A">Rok vyd. (vzest.) - Autor</option> 
+          <option value="02---A01---A">Autor (vzest.) - Rok vyd.</option> 
+          <option value="02---D01---A">Autor (sest.) - Rok vyd.</option> 
+
+          <option value="02---A03---A">Autor (vzest.) - Název</option> 
+          <option value="02---D03---A">Autor (sest.) - Název</option> 
+          <option value="03---A02---A">Název (vzest.) - Autor</option> 
+          <option value="03---D02---A">Název (sest.) - Autor</option> 
+   </select> 
+     &nbsp;&nbsp; 
+  </td> 
+  <td width="20%" align=right nowrap> 
+       <form method=get 
+             name=form_jumpText 
+             style="margin-bottom:5pt" 
+             action="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02709"> 
+         <input type="hidden" name="func" value="short-jump-text"> 
+         <input type=image name=action_short_jump_text 
+               src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-find-text.gif" 
+               alt="Přejděte na položku rejstříku, začínající zadaným textem" 
+               border=0> 
+         <input type=text 
+                size=5 maxlength=5 name="jump_text" value=""> &nbsp;&nbsp;&nbsp; 
+       </form> 
+  </td> 
+  <td width="5%" align=left nowrap> 
+       <form method=get 
+             name=form_jumpRecord 
+             style="margin-bottom:5pt" 
+             action="https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02710"> 
+         <input type="hidden" name="func" value="short-jump"> 
+         <input type=image name=action_short_jump 
+                src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-jump-to.gif" 
+                alt="Přechod na označený záznam v seznamu" 
+                border=0> 
+         <input type=text 
+                size=5 maxlength=5 name="jump" value=""> &nbsp;&nbsp; 
+       </form> 
+  </td> 
+  <!--td align=right nowrap> <img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-prev-page-dim.gif border=0 alt='No Previous Page'> <img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-next-page-dim.gif border=0 alt='No Next Page'> </td--> 
+ </tr> 
+</table> 
+ 
+
+<!-- filename: short-a-head --> 
+<table id="short_table" cellspacing=2 border=0 width=100%> 
+ <tr class=tr1> 
+  <th class=text3>&#35;</th> 
+  <th class=text3><br></th> 
+  <th class=text3>Název</th> 
+  <th class=text3><a href=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02711?func=short-sort&set_number=350021&sort_option=02---A03---A>Autor</a></th> 
+  <th class=text3>Nakladatel</th> 
+  <th class=text3 nowrap><a href=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02712?func=short-sort&set_number=350021&sort_option=01---D03---A>Rok vyd.</a></th> 
+  <th class=text3>Exempláře</th> 
+  <!--th class=text3>---</th> 
+  <th class=text3>---</th> 
+  <th class=text3></th> 
+  <th class=text3></th --> 
+ </tr> 
+
+<!-- filename: short-a-body--> 
+ <tr valign="top"> 
+  <td class=td1 id=centered width="1%"><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02713?func=full-set-set&set_number=350021&set_entry=000001&format=999>1</A> </td> 
+  <td class=td1 id=centered width="1%"><form name=XXX000001 method=GET><label for="select_row000001" class=hidden></label><input type=checkbox id="select_row000001" name=ckbox onClick="javascript:select_record(this.form);" onKeyPressed="javascript:select_record(this.form);"></form> </td> 
+  <td class=td1  width="38%">Gesundheitsbüchlein :&nbsp;ärztliche Ratschläge zur Bewahrung der Gesundheit ... /&nbsp;Johannes Marcus Marci von Kronland ; deutsch herausgegeben ... von Emil Lehmann </td> 
+  <td class=td1  width="20%">Marek z Kronlandu, Marci Jan,&nbsp;1595-1667 </td> 
+  <td class=td1  width="20%">Landskron :&nbsp;J. Szerny, </td> 
+  <td class=td1  id="centered" width="10%">1928 </td> 
+  <td class=td1 ><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02714?&func=item-global&doc_library=NKC01&doc_number=000604313&year=&volume=&sub_library= ><img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/item.gif" border="0" alt="Zobrazení exemplářů s možností jejich objednání"></A><br> </td> 
+  <td class=td1 style="display:none" >NBN:cnb000604313 </td> 
+  <!--td class=td1 ><br> </td> 
+  <td class=td1 > </td> 
+  <td class=td1 > </td--> 
+ </tr> 
+
+<!-- filename: short-a-body--> 
+ <tr valign="top"> 
+  <td class=td1 id=centered width="1%"><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02715?func=full-set-set&set_number=350021&set_entry=000002&format=999>2</A> </td> 
+  <td class=td1 id=centered width="1%"><form name=XXX000002 method=GET><label for="select_row000002" class=hidden></label><input type=checkbox id="select_row000002" name=ckbox onClick="javascript:select_record(this.form);" onKeyPressed="javascript:select_record(this.form);"></form> </td> 
+  <td class=td1  width="38%">Jan Marek Marci z Kronlandu :&nbsp;zapomenutý zakladatel novověké fyziologie a medicíny /&nbsp;Zdeněk Servít </td> 
+  <td class=td1  width="20%">Servít, Zdeněk,&nbsp;1913-1986 </td> 
+  <td class=td1  width="20%">Bratislava :&nbsp;Veda, vydavateľstvo Slovenskej akadémie vied ;&nbsp;Praha :&nbsp;Academia, nakladatelství Československé akademie věd, </td> 
+  <td class=td1  id="centered" width="10%">1989 </td> 
+  <td class=td1 ><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02716?&func=item-global&doc_library=NKC01&doc_number=001518780&year=&volume=&sub_library= ><img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/item.gif" border="0" alt="Zobrazení exemplářů s možností jejich objednání"></A><br> </td> 
+  <td class=td1 style="display:none" >ISBN:80-224-0032-7 </td> 
+  <!--td class=td1 ><br> </td> 
+  <td class=td1 > </td> 
+  <td class=td1 > </td--> 
+ </tr> 
+
+<!-- filename: short-a-body--> 
+ <tr valign="top"> 
+  <td class=td1 id=centered width="1%"><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02717?func=full-set-set&set_number=350021&set_entry=000003&format=999>3</A> </td> 
+  <td class=td1 id=centered width="1%"><form name=XXX000003 method=GET><label for="select_row000003" class=hidden></label><input type=checkbox id="select_row000003" name=ckbox onClick="javascript:select_record(this.form);" onKeyPressed="javascript:select_record(this.form);"></form> </td> 
+  <td class=td1  width="38%">Korespondence Jana Marka Marciho z Kronlandu /&nbsp;Kateřina Šolcová, Magda Králová, Zdeněk Žalud (eds.) </td> 
+  <td class=td1  width="20%">Marek z Kronlandu, Marci Jan,&nbsp;1595-1667 </td> 
+  <td class=td1  width="20%">Praha :&nbsp;Filosofia, </td> 
+  <td class=td1  id="centered" width="10%">2024 </td> 
+  <td class=td1 ><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02718?&func=item-global&doc_library=NKC01&doc_number=003627356&year=&volume=&sub_library= ><img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/item.gif" border="0" alt="Zobrazení exemplářů s možností jejich objednání"></A><br> </td> 
+  <td class=td1 style="display:none" >ISBN:978-80-7007-766-5 </td> 
+  <!--td class=td1 ><br> </td> 
+  <td class=td1 > </td> 
+  <td class=td1 > </td--> 
+ </tr> 
+
+<!-- filename: short-a-body--> 
+ <tr valign="top"> 
+  <td class=td1 id=centered width="1%"><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02719?func=full-set-set&set_number=350021&set_entry=000004&format=999>4</A> </td> 
+  <td class=td1 id=centered width="1%"><form name=XXX000004 method=GET><label for="select_row000004" class=hidden></label><input type=checkbox id="select_row000004" name=ckbox onClick="javascript:select_record(this.form);" onKeyPressed="javascript:select_record(this.form);"></form> </td> 
+  <td class=td1  width="38%">Thaumantias :&nbsp;liber de arcu coelesti deque colorum apparentium natura, ortu et causis in quo pellucidi Opticae fontes a sua seaturigine, ab his vero colorigeni rivi derivantur ducibus Geometria et Physica Hermetoperipatetica /&nbsp;Ioanne Marco Marci ; edidit Jiří Marek </td> 
+  <td class=td1  width="20%">Marek z Kronlandu, Marci Jan,&nbsp;1595-1667 </td> 
+  <td class=td1  width="20%">Pragae :&nbsp;Bibliotheca Rei publicae socialisticae Bohemoslovacae, </td> 
+  <td class=td1  id="centered" width="10%">1968 </td> 
+  <td class=td1 ><A HREF=https://aleph.nkp.cz/F/IENRHNJEVNYVMMQG7P1XIQKLHSDLCX5CKJDM6CRL4ISBA31GR8-02720?&func=item-global&doc_library=NKC01&doc_number=000427810&year=&volume=&sub_library= ><img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/item.gif" border="0" alt="Zobrazení exemplářů s možností jejich objednání"></A><br> </td> 
+  <td class=td1 style="display:none" >NBN:cnb000427810 </td> 
+  <!--td class=td1 ><br> </td> 
+  <td class=td1 > </td> 
+  <td class=td1 > </td--> 
+ </tr> 
+
+<!-- filename: short-a-tail --> 
+</table> 
+
+<!-- filename: short-tail --> 
+</form> 
+<p align=right> <img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-prev-page-dim.gif border=0 alt='No Previous Page'> <img src=https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-next-page-dim.gif border=0 alt='No Next Page'> 
+ 
+<script language="JavaScript" type="text/javascript"> 
+<!-- 
+function get_counter() { 
+var counter = document.createElement("img"); 
+var doc_ref = document.referrer.replace(/\/F\/[0-9A-Z-]+/,"/F/"); 
+counter.setAttribute("src","https://toplist.cz/count.asp?id=364644&http=" + escape(doc_ref) + "&wi="+escape(window.screen.width) + "&he="+escape(window.screen.height) + "&t="+escape(document.title)); 
+counter.setAttribute("width","1"); counter.setAttribute("height","1"); 
+counter.setAttribute("border","0"); 
+document.body.insertBefore(counter,document.getElementById("copyright")); 
+} 
+//--> 
+</script> 
+<noscript> 
+<img src="https://www.toplist.cz/dot.asp?id=364644" alt="TOPlist" border="0" width="1" height="1"/> 
+</noscript> 
+</a> 
+ 
+<!-- filename: copyrights --> 
+<br> 
+<div id="copyright" class="copyright"> &copy; 2015 Ex Libris<br> 
+Národní knihovna ČR zpřístupňuje své databáze jako <a href="https://www.nkp.cz/o-knihovne/odborne-cinnosti/otevrena-data" target="_blank">otevřená data pod licencí CC0</a></div> 
+<br> 
+</body> 
+</html> 
+
+ 

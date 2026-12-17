@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 14,
+  "id": "Q05",
+  "question": "Can a new ring-order rule discriminate on independent information and reject same-connections decoys?",
+  "metric": "decoys rejected by best second-order rule",
+  "value": "bigram edge rule orients 36/37/31/31 rings but is fooled 341/347/314 of 1,000 (expected 450-550); distance-2 rule fooled 1,000/1,000",
+  "control": "S159 scores reproduced 32/38/36/36; first-order rules invariant on 3,280/3,280 decoys",
+  "gain": "NEGATIVE for this family",
+  "source": "wave14/q05-ring-order/REPORT.md"
+ },
+ {
+  "wave": 14,
+  "id": "Q28",
+  "question": "Could earlier anticipation explain the ee→e shortening, and does it imply a reading value?",
+  "metric": "ee-deficit effect at ≥3 fields from any boundary",
+  "value": "−15 to −18 points, Holm p ≤ 0.001, no decay with distance",
+  "control": "S135 reproduced (941 strata, 21 rows); known-answer controls E 0.98, P 0.26, M 0.48",
+  "gain": "deficit fillable within 3 fields (ZL) / 4 (IT), but association persists",
+  "source": "wave14/q28-anticipation/REPORT.md"
+ },
+ {
+  "wave": 14,
+  "id": "Q29",
+  "question": "Do descender controls need independent manual landmarks and orientation?",
+  "metric": "ink-gate coverage / accuracy over all labels",
+  "value": "34/51 = 66.7% (needs ≥75%); 29/51 = 56.9% accuracy over all (85.3% conditional)",
+  "control": "synthetic ink 500/500; French 82.5%, Spanish 90.0%, Italian 92.2%; injected 100/100, null 5/100",
+  "gain": "50/51 right-edge diffs exactly 0 px → localization not independent",
+  "source": "wave14/q29-descender-controls/REPORT.md"
+ },
+ {
+  "wave": 14,
+  "id": "Q32",
+  "question": "Does EVA-free glyph spotting have a true absence control and independent boundary annotation?",
+  "metric": "views without duplicates / boundary disagreement",
+  "value": "43/46 matched views have exact duplicates; only f65r exempt; ZL/IT boundaries differ on 27% of 2,226 lines",
+  "control": "Omniglot replication 20 alphabets × 3 conditions; AUC 0.70",
+  "gain": "no true absence control exists among the 50 views",
+  "source": "wave14/q32/REPORT.md"
+ },
+ {
+  "wave": 14,
+  "id": "Q48",
+  "question": "Do two compatible tables give different lengths for one f68r1 inscription?",
+  "metric": "admissible minimal prefix-free tables",
+  "value": "6,048; octhey takes six cuts of lengths 3-5; exactly one of ct/cth per table; 11/43 groups have a unique cut",
+  "control": "exhaustive enumeration; full editions ZL 1,662 / IT 1,512 tables",
+  "gain": "70,572,902,400 is the family minimum (median 355,687,428,096,000)",
+  "source": "wave14/q48/REPORT.md"
+ },
+ {
+  "wave": 14,
+  "id": "Q51",
+  "question": "Is the junction test sensitive, and does the multi-stem inventory separate complete series from post-hoc stops?",
+  "metric": "junction calibration hits",
+  "value": "0/500 at null; 16/500 at 10%; 441/500 at 50%; 15,197/114,000 attested at 100%",
+  "control": "500 replicates, seed 4821189; 20/20 inventory checks exact; 2,713/1,779 ordinary-space controls",
+  "gain": "D1 positive control FAILED as pre-registered",
+  "source": "wave14/q51/REPORT.md"
+ }
+]

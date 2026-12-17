@@ -1,0 +1,99 @@
+{
+ "ZL": {
+  "n_tokens": 10000,
+  "F1": 0.7757,
+  "F1_shuffled_mean": 0.2338,
+  "F1_shuffled_sd": 0.0051,
+  "F1_oracle_lexicon": 0.9605,
+  "vocab_train": 1717,
+  "oov_token_rate": 0.2896
+ },
+ "ZL_20k": {
+  "n_tokens": 20000,
+  "F1": 0.8307,
+  "F1_shuffled_mean": 0.2171,
+  "F1_shuffled_sd": 0.003,
+  "F1_oracle_lexicon": 0.9574,
+  "vocab_train": 2897,
+  "oov_token_rate": 0.2211
+ },
+ "IT": {
+  "n_tokens": 10000,
+  "F1": 0.7516,
+  "F1_shuffled_mean": 0.2377,
+  "F1_shuffled_sd": 0.0057,
+  "F1_oracle_lexicon": 0.964,
+  "vocab_train": 1774,
+  "oov_token_rate": 0.2922
+ },
+ "IT_20k": {
+  "n_tokens": 20000,
+  "F1": 0.816,
+  "F1_shuffled_mean": 0.2213,
+  "F1_shuffled_sd": 0.004,
+  "F1_oracle_lexicon": 0.9629,
+  "vocab_train": 2968,
+  "oov_token_rate": 0.2323
+ },
+ "LATIN": {
+  "n_tokens": 10000,
+  "F1": 0.6516,
+  "F1_shuffled_mean": 0.2176,
+  "F1_shuffled_sd": 0.0044,
+  "F1_oracle_lexicon": 0.9966,
+  "vocab_train": 2110,
+  "oov_token_rate": 0.3104
+ },
+ "LATIN_20k": {
+  "n_tokens": 20000,
+  "F1": 0.677,
+  "F1_shuffled_mean": 0.2121,
+  "F1_shuffled_sd": 0.0036,
+  "F1_oracle_lexicon": 0.9974,
+  "vocab_train": 3410,
+  "oov_token_rate": 0.2864
+ },
+ "ITALIAN": {
+  "n_tokens": 10000,
+  "F1": 0.6458,
+  "F1_shuffled_mean": 0.2751,
+  "F1_shuffled_sd": 0.0042,
+  "F1_oracle_lexicon": 0.9845,
+  "vocab_train": 2134,
+  "oov_token_rate": 0.338
+ },
+ "ITALIAN_20k": {
+  "n_tokens": 20000,
+  "F1": 0.6732,
+  "F1_shuffled_mean": 0.2685,
+  "F1_shuffled_sd": 0.0031,
+  "F1_oracle_lexicon": 0.9855,
+  "vocab_train": 3521,
+  "oov_token_rate": 0.3283
+ },
+ "ITALIAN_subsample_F1": [
+  0.6996,
+  0.7065,
+  0.6896,
+  0.7092,
+  0.7064
+ ],
+ "ZL_digraphs": {
+  "n_tokens": 10000,
+  "F1": 0.7821,
+  "F1_shuffled_mean": 0.2609,
+  "F1_shuffled_sd": 0.0046,
+  "F1_oracle_lexicon": 0.9548,
+  "vocab_train": 1626,
+  "oov_token_rate": 0.2748
+ },
+ "IT_digraphs": {
+  "n_tokens": 10000,
+  "F1": 0.768,
+  "F1_shuffled_mean": 0.2612,
+  "F1_shuffled_sd": 0.006,
+  "F1_oracle_lexicon": 0.9564,
+  "vocab_train": 1690,
+  "oov_token_rate": 0.2696
+ }
+}

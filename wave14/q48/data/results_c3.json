@@ -1,0 +1,12 @@
+{
+ "n": 200,
+ "feasible": 5,
+ "capped": 0,
+ "min_solutions": 96,
+ "median_solutions": 160,
+ "max_solutions": 624,
+ "octhey_analogue_length_sets": {
+  "(6,)": 4,
+  "(4, 5)": 1
+ }
+}

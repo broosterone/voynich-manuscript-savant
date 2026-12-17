@@ -1,0 +1,35 @@
+{
+  "ZL": {
+    "source_file": "ZL3b-n.txt",
+    "pages": 227,
+    "pages_with_text": 227,
+    "numbered_loci": 5385,
+    "source_numbered_loci": 5385,
+    "duplicate_loci": 0,
+    "text_lines": 5385,
+    "tokens": 39026,
+    "mean_tokens_per_text_line": 7.247
+  },
+  "IT": {
+    "source_file": "IT2a-n.txt",
+    "pages": 225,
+    "pages_with_text": 225,
+    "numbered_loci": 5215,
+    "source_numbered_loci": 5215,
+    "duplicate_loci": 0,
+    "text_lines": 5215,
+    "tokens": 37919,
+    "mean_tokens_per_text_line": 7.271
+  },
+  "GC": {
+    "source_file": "GC2a-n.txt",
+    "pages": 226,
+    "pages_with_text": 226,
+    "numbered_loci": 5367,
+    "source_numbered_loci": 5367,
+    "duplicate_loci": 0,
+    "text_lines": 5367,
+    "tokens": 40701,
+    "mean_tokens_per_text_line": 7.584
+  }
+}

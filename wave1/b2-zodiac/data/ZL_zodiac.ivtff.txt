@@ -1,0 +1,522 @@
+<f70v2>    <! $Q=J $P=G $F=z $B=1 $I=Z $H=4 $X=M>
+# page 135
+# Pisces
+#
+# General description of page:
+# Three concentric rings of text. In the centre are two fish (the astrological
+# symbol for Pisces), two stars, a ``word'' of Voynich text and the word Mars
+# in the Roman alphabet. Mars is French for March, Pisces is February 20th to
+# March 20th.
+#
+# Between the inner ring and the middle ring are ten female(?) figures, each
+# beside a barrel and holding a star. Between the middle and the outer ring
+# are 19 (NOT 20) female figures, each standing in a barrel and holding a star
+# Each of the figures in the 29 figures is labelled with a "word" or phrase
+# of Voynich text.
+#
+<f70v2.1,@Cc>     <!10:30>okcheo.dar.otey.ykeey.tchy.otsheo.oteotey.she[y:o].shecth.opcheoldair.dateey.sal.ody.choteey.choeteedy.oteoteotsho.yteos.alain.sheodaly.{c@162;h}o.aiin.cholkal.chokear.oteody.cholaiin.oteeoal.al.sheeos.okey.chol,dy.otees.cho.s.ola[r:n].otoaiin.oteeody.sos.todaiin.chokain.otalal.oteeam
+# Nymph labels, outer ring:
+<f70v2.2,@Lz>     <!09:00>otalalg
+<f70v2.3,&Lz>     <!10:00>ykary
+<f70v2.4,&Lz>     <!10:30>otar?
+<f70v2.5,&Lz>     <!11:00>oty
+<f70v2.6,&Lz>     <!11:30>oky.ody
+<f70v2.7,&Lz>     <!00:00>oty.ar
+<f70v2.8,&Lz>     <!00:30>okala
+<f70v2.9,&Lz>     <!01:00>otody
+<f70v2.10,&Lz>    <!01:30>otald
+<f70v2.11,&Lz>    <!02:00>otaldar
+<f70v2.12,&Lz>    <!02:45>okody
+<f70v2.13,&Lz>    <!03:15>opysam
+<f70v2.14,&Lz>    <!04:00>ch{ckhh}y
+<f70v2.15,&Lz>    <!04:30>otaly
+<f70v2.16,&Lz>    <!05:30>otal.arar
+<f70v2.17,&Lz>    <!06:30>otaldy
+<f70v2.18,&Lz>    <!07:00>okeoly
+<f70v2.19,&Lz>    <!08:00>okydy
+<f70v2.20,&Lz>    <!08:30>okee[s:r]
+<f70v2.21,@Cc>    <!09:00>daii@197;amdy.otar.am.aral.otair,chedaiin.oteey.dair.shchey.daiin.chalaly.oteody.chotol.chedy.oteotey.oteeeor,ar.alody.daiir.oteedar.oteey.teey.dalal.cheoltey.oteedy.sheeteey.?okeeol.ykeeos.shey.ykair.arar.alos
+#
+# Nymph labels. Clock position is that of nymph (approx).
+# Ordering cf. ThP.
+# Inner ring:
+<f70v2.22,@Lz>    <!10:00>otar.am
+<f70v2.23,&Lz>    <!11:00>otar,al
+<f70v2.24,&Lz>    <!00:00>otalar
+<f70v2.25,&Lz>    <!01:30>otalam
+<f70v2.26,&Lz>    <!03:00>dolaram
+<f70v2.27,&Lz>    <!04:00>okaram
+<f70v2.28,&Lz>    <!05:00>oteosal
+<f70v2.29,&Lz>    <!06:30>salols
+<f70v2.30,&Lz>    <!08:00>okaldal
+<f70v2.31,&Lz>    <!09:00>ykolaiin
+<f70v2.32,@Cc>    <!09:00>otal.daly.oteoal.dal,aildy.otaiin.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeo,cthey.oteeos.oteos.aiin.daim
+# Central star:
+<f70v2.33,@Lz>    otolal
+#
+#
+<f70v1>    <! $Q=J $P=H $F=z $B=1 $I=Z $H=4 $X=M>
+# page 136
+# Aries (dark)
+# Gathering mark 10
+# Two concentric circles of text. In the centre is the astrological
+# symbol for Aries (dark) eating a plant, word "Abril" in the Roman
+# alphabet. Abril is Spanish for April, Aries is March 20th to April 20th.
+#
+<f70v1.1,@Cc>     <!11:00>dalalody.oteoshey.okoksheo.shokey.raiin.otor.ochy.s.a[ir:is].cheody.cheey.oteo,[ch:ee]y.daiir.chcthy.dlal.oteodaiin.ykeody.oteody.sheo.daiin.oteedy.chetalchs.zar.shoteeody.okeeo,dal.cheody.okchoteees.oteeody.cheokeo.otaiin.shes.to,ar.oly.daly.sheal
+# Nymph labels, outer ring:
+<f70v1.2,@Lz>     <!10:30>otalchy.tar.am.dy
+<f70v1.3,&Lz>     <!00:00>opchey.sal
+<f70v1.4,&Lz>     <!01:00>otakaizan
+<f70v1.5,&Lz>     <!02:30>okalal
+<f70v1.6,&Lz>     <!03:30>otaly
+<f70v1.7,&Lz>     <!04:30>oalcheg
+<f70v1.8,&Lz>     <!06:00>otchodals
+<f70v1.9,&Lz>     <!07:00>okolshy
+<f70v1.10,&Lz>    <!08:00>otshshdy
+<f70v1.11,&Lz>    <!09:00>otal.ypsharal
+<f70v1.12,@Cc>    <!11:00>daiin.okey.otodal.cheokeeo.okeodal.shol.olaiin.saiin.sheo.qokeeol.otchykey.chekeal.oteosaiin.chekey.okeolol.chees.o?eey.opotey.dal,al,s.otecheo.dal
+#
+# Nymph labels. It is assumed that the text to the right of the nymph belongs
+# with it but on this page (especially inner circle) it is not entirely clear.
+# Clock position is that of nymph (approx). Ordering cf. ThP.
+# Inner ring:
+<f70v1.13,@Lz>    <!10:30>okoly
+<f70v1.14,&Lz>    <!00:00>otalaiin
+<f70v1.15,&Lz>    <!02:00>oteo.alals.araly
+<f70v1.16,&Lz>    <!05:00>oteoeey.otal.okealar
+<f70v1.17,&Lz>    <!08:00>otear.araydy
+#
+#
+<f71r>     <! $Q=K $P=A $F=a $B=1 $I=Z $H=4 $X=M>
+# page 137
+# Aries (light)
+#
+# Three rings of circular text, locus indications C1 to C3 (outer
+# to inner) and fifteen labled nymphs. Two outer rings have clear
+# start markers.
+#
+<f71r.1,@Cc>      <!10:00>olkeeody.okody.okeeedy.oky,chy.okeodar.okeoky.oteody.oto.otol.oteeyar.yko,oar.aiin.oekeeey.okeo,keo,keody.okeodar,chy.s.aiin.otokeoar.or.ar.al.otol.al.shckhy.oteeeodar.oteody.otol,aiin.shoekey.solalald.cheeokeeo.[ch:?]oe[k:t]y.choly
+# Nymph labels, outer ring
+<f71r.2,@Lz>      <!10:00>oteos.arar
+<f71r.3,&Lz>      <!11:00>okldam
+<f71r.4,&Lz>      <!00:00>oteoaldy
+<f71r.5,&Lz>      <!01:00>oteolar
+<f71r.6,&Lz>      <!02:00>okeoaly
+<f71r.7,&Lz>      <!03:00>otaleky
+<f71r.8,&Lz>      <!04:30>otalsar
+<f71r.9,&Lz>      <!05:30>cheary
+<f71r.10,&Lz>     <!07:00>oteotey.rary
+<f71r.11,&Lz>     <!08:30>otalaly
+<f71r.12,@Cc>     <!10:00>oteody.oteos.o{ckhh}y.oteeschey.lsheotey.okalody.shs.shey.oteey.otechar.chek[a:?]l.okody.eeedy.oteodal.eeokol.lkchol.daiin.okeeees.ykees.al.ok[ee:a]y.otey.oteo,shaly.o
+# Nymph labels, inner ring
+<f71r.13,@Lz>     <!11:00>otolchdy
+<f71r.14,&Lz>     <!00:30>otoloaram
+<f71r.15,&Lz>     <!03:30>oteeol
+<f71r.16,&Lz>     <!05:30>otolchd
+<f71r.17,&Lz>     <!08:00>otaldar
+<f71r.18,@Cc>     <!10:00>oteeol.otal,chs.char.cheky.chotshy.okeeody.oteey.chekea'.okeol
+#
+#
+<f71v>     <! $Q=K $P=B $F=a $B=1 $I=Z $H=4 $X=M>
+# page 138
+# Taurus (light)
+#
+# General description of page:
+# Three concentric rings of text, locus indications C1 to C3 (outer
+# to inner). In the centre is a Taurus feeding from a manger. Below
+# the bull is the word ``May'' in the Roman alphabet. Between the
+# inner ring of text and the middle ring are five
+# human figures, each in a barrel, holding a star, and labelled with a word
+# of Voynich text. One is naked, four are clothed. Between the middle ring
+# and the outer ring are 10 human figures, each in a barrel, holding a star,
+# and labeled with a word of Voynich text. Two are naked, eight are clothed.
+#
+# Newbold calls this folio 79 and he reads the date of the comet 1273.
+# The photograph in Newbold is cropped, so part of ring C1 isn't visible.
+# There is a gap at 10:00 which could be the start instead of ThP's choice
+#
+# Added text from v101: ?chey.otche
+<f71v.1,@Cc>      <!10:30>osheo.parar.oteeodaiin.she.ateey.daiin.oteokeey.dal.al.oteey.teey,dy.otchy.keey.sheeo.ochey.?chey.otcheodal.sheealody.cheol.otar.okam.oteodar.chpchy.{cp}ar.al.aiin.oteoshar.okeodaly.oteey.teeey.oteey.keor.or.arol.cheols.okaikaly
+# Nymph labels, outer ring:
+<f71v.2,@Lz>      <!10:00>char.arom
+<f71v.3,&Lz>      <!11:00>chfaly
+<f71v.4,&Lz>      <!00:00>okolar
+<f71v.5,&Lz>      <!01:00>otchody
+<f71v.6,&Lz>      <!02:00>alcphy
+<f71v.7,&Lz>      <!03:00>otaiin
+<f71v.8,&Lz>      <!04:30>okaraiin
+<f71v.9,&Lz>      <!05:30>otar.ar,aly
+<f71v.10,&Lz>     <!07:00>opalar.am.dan
+<f71v.11,&Lz>     <!09:00>opalor.ar
+<f71v.12,@Cc>     <!11:00>chal.oteeos.al.sheky.okalar,ar,okeo,dar.oty.oto,kaiin.chey.tal.otchr.chtos.cheor.shepchol.otor.sheo.shopcho.ar.aly.okeo.cheey.otal.al.shldy.otaly.okol.sheeor
+# Nymph labels, inner ring:
+<f71v.13,@Lz>     <!10:00>ofa{if}om
+<f71v.14,&Lz>     <!00:00>otalody
+<f71v.15,&Lz>     <!03:00>otalaiin
+<f71v.16,&Lz>     <!05:30>otar.sh[a:o]r
+<f71v.17,&Lz>     <!08:30>sholshdy
+<f71v.18,@Cc>     <!11:30>okeey.okeosar.otaiin.chkeeal.okal.cheekaiin.okaiin.okchor.dar.oteey.kal
+#
+#
+<f72r1>    <! $Q=K $P=D $F=z $B=1 $I=Z $H=4 $X=M>
+# page 139
+# Taurus (dark)
+# Three rings of circular text, locus indications C1 to C3 (outer
+# to inner) and fifteen labled nymphs. Inner ring has nymphs in
+# barrels, outer ring has standing nymphs, without barrels.
+#
+<f72r1.1,@Cc>     <!11:00>oteeo.cthey.chlol.cheol.olcheor.al.oteey.chedal.oteedy.okeodaly.chol.chokeol.cheo?ky.okaiir.okeedy.sheoltey.cheor.aiin.ydal.okochey.sho.okalshey.shol.chalaiin.chekeol.kol.otos.ar.aiin.otam.otam.chotam.sal.okeo.dar.ar.a[d:j]al.dar.okeeas.aiin.oteey.okaiin
+# Nymph labels, outer ring
+<f72r1.2,@Lz>     <!09:30>oshod[a:o]dy
+<f72r1.3,&Lz>     <!10:30>chdaiirdainy
+<f72r1.4,&Lz>     <!00:00>oaiin,ar,ary
+<f72r1.5,&Lz>     <!01:00>okalam
+<f72r1.6,&Lz>     <!02:00>ytalshdy
+<f72r1.7,&Lz>     <!03:00>char.alif
+<f72r1.8,&Lz>     <!03:30>otaraldy
+<f72r1.9,&Lz>     <!05:00>otaiin.otain
+<f72r1.10,&Lz>    <!07:00>otalef,ys.ainam
+<f72r1.11,&Lz>    <!08:30>ochol,sharam
+<f72r1.12,@Cc>    <!09:00>oteodar.ytey.otey.shetey.chokshor.okalal.otaiin.sheolaiin.otaiin.chetey.cheolor.oteo,teeody.otar.chokaiin.okaiin.al.alo.cheedy.otear,ar.cheky.chokal.otar.al,o,qokar
+# Nymph labels, inner ring
+<f72r1.13,@Lz>    <!09:00>ofaralar
+<f72r1.14,&Lz>    <!00:00>otchoshy
+<f72r1.15,&Lz>    <!02:00>otchdal
+<f72r1.16,&Lz>    <!04:00>okeey.ary
+<f72r1.17,&Lz>    <!07:00>otainy
+<f72r1.18,@Cc>    <!11:30>okeeols.aroly.okees.alaiin.okeor.chol.o.oteos.aiin.chal.otaiin.[a:o]tchor.chckhy
+#
+#
+<f72r2>    <! $Q=K $P=E $F=z $B=1 $I=Z $H=4 $X=M>
+# page 140
+# Gemini
+# Three rings of circular text, locus indications C1 to C3 (outer
+# to inner) and thirty labled nymphs. Inside inner ring the
+# emblem of Gemini: two persons holding each other's hands.
+# Inside two rings: full circles with labeled nymphs. Five more
+# of them are found on top of the outer ring.
+# Three nymphs (outer complete ring) are standing on top of
+# barrels similar to those of the previous pages.
+#
+# Top row of nymphs
+<f72r2.1,@Lz>     <!10:30>ofchdamy
+<f72r2.2,&Lz>     <!11:00>oklairdy
+<f72r2.3,&Lz>     <!00:00>okaram
+<f72r2.4,&Lz>     <!00:30>okairy
+<f72r2.5,&Lz>     <!01:00>okealar
+<f72r2.6,@Cc>     <!10:00>oteos.aiin.okeo,daiin.okeey.cheo.keodal.chol.okeol.ol{ckhh}y.oteeykeey.tey.okalaiin.okalchal,chey.al.<!long gap>o.keey.daiin.otar.al.chotaiin.otchey.qoeeeo,s.[ckh:?]al.chekaiin.otaiin.chy.d.r.aiin.al.y.{chh}o.chekaiin.okedal.qokeodal.saiin.otois.otees
+# Nymph labels, second ring:
+<f72r2.7,@Lz>     <!10:00>otaraldy
+<f72r2.8,&Lz>     <!11:00>okalar
+<f72r2.9,&Lz>     <!11:45>okal
+<f72r2.10,&Lz>    <!00:15>okaly
+<f72r2.11,&Lz>    <!01:00>okal
+<f72r2.12,&Lz>    <!02:00>okeey.ary
+<f72r2.13,&Lz>    <!03:00>oteeary
+<f72r2.14,&Lz>    <!04:00>otair,dy
+<f72r2.15,&Lz>    <!05:00>okaircham
+<f72r2.16,&Lz>    <!06:00>okeal
+<f72r2.17,&Lz>    <!06:30>otar{cr}
+<f72r2.18,&Lz>    <!07:30>okaly
+<f72r2.19,&Lz>    <!08:00>orary
+# There is a nymph without a name here. Consequently, the
+# label numbers are now one less than Petersen's nymph numbers
+<f72r2.20,&Lz>    <!09:00>okyd
+<f72r2.21,&Lz>    <!09:30>otolam
+<f72r2.22,@Cc>    <!10:00>oteey.tey.teodal.chokaly.ol.cheol.ol.aiin.oteo,daiin.shokal.otey.otaiin.otaly,dal.okaly.dalchdy.{ch'}eteeey.okal.shey.qoteeody.sheycthy.chotal,chas.otoees.aiin
+# Nymph labels, inner ring:
+<f72r2.23,@Lz>    <!10:30>otal
+<f72r2.24,&Lz>    <!11:30>ralal
+<f72r2.25,&Lz>    <!00:30>okam
+<f72r2.26,&Lz>    <!02:00>otalshy
+<f72r2.27,&Lz>    <!03:30>okaldy
+<f72r2.28,&Lz>    <!05:00>chosar
+<f72r2.29,&Lz>    <!06:30>otam
+<f72r2.30,&Lz>    <!08:00>ainaly
+<f72r2.31,&Lz>    <!09:00>okarcham
+<f72r2.32,@Cc>    <!09:30>otoar.air,aloy.oka[iin:ii?].otees.chs.chchs,ar.aly.taly.dar.otchey.okaiin.olaiin.@211;y
+#
+#
+<f72r3>    <! $Q=K $P=F $F=z $B=1 $I=Z $H=4 $X=M>
+# page 141
+# Cancer
+# Four circular bands, locus indications C1 to C4 (outer
+# to inner). Three rings of labelled nymphs, 30 in total
+# counting inner to outer (cf. Petersen). Clock position
+# for labels is that of nymph.
+# Part of the start of C1 could be missing
+<f72r3.1,@Cc>     <!10:00 after wide gap>okeey.chekoy.oteo.ykeey.chedaiin.okeeol.cheeor.chocthar.ar.oteody.oteedy.okeolaiin.oteey.okarar.???.???teo.sheol.al.alaiiin.okeos.alaiin.okor.o,keodar.okee.s,ar,aiin.chekackhy.chokees.oteedy.chekar.okar,choly.ches,os.oiin.okeeey.cheey.ches.okeody.chealdy.shocthy.choteey.sheoly.{oh}eol.sheey.chorain
+# Outer band of labels
+<f72r3.2,@Lz>     <!10:30>olkalaiin
+<f72r3.3,&Lz>     <!11:00>olalsy
+<f72r3.4,&Lz>     <!00:00>oraiinam
+<f72r3.5,&Lz>     <!01:00>osarsheeeo
+<f72r3.6,&Lz>     <!02:00>oto@192;aiin
+<f72r3.7,&Lz>     <!02:30>opoiiin[o:?]in.al,[ch:a]es
+<f72r3.8,&Lz>     <!04:00>ypaiin.alaly
+<f72r3.9,&Lz>     <!05:00>oteey,daiin
+<f72r3.10,&Lz>    <!06:30>oeeodaiin
+<f72r3.11,&Lz>    <!07:00>ofsholdy
+<f72r3.12,&Lz>    <!07:00>opoeey.okaiin
+<f72r3.13,&Lz>    <!10:00>ykolairol
+<f72r3.14,@Cc>    <!09:00>otochedy.otey.o,koey.sheedy.oteodar.ykeolol.y,air.oteos.cheo,l,aiin.ykeeoly.otaiin.shear.oiiin.oral.o,tealy.cheokeor.oteody.o{ck}es.otees,chteos,doteey.sosor.oteol.shol.cheeg.okeody.{ch'}eol.shey.sheysy.shoteey.cheor.yoeteey.okeeol.chy.okeeo.ykoly
+# Middle band of labels
+<f72r3.15,@Lz>    <!11:00>oralkam
+<f72r3.16,&Lz>    <!00:00>ytairal
+<f72r3.17,&Lz>    <!01:00>oeee[s:r]aiin
+<f72r3.18,&Lz>    <!01:30>ory
+<f72r3.19,&Lz>    <!02:30>ochey,fydy
+<f72r3.20,&Lz>    <!03:30>of???.o.eeesaly
+<f72r3.21,&Lz>    <!05:00>ykaraiin.airal
+<f72r3.22,&Lz>    <!06:30>okalar
+<f72r3.23,&Lz>    <!08:00>orara
+<f72r3.24,&Lz>    <!09:00>olaiin.ola{ikh}y
+<f72r3.25,&Lz>    <!10:00>olfsheoral
+<f72r3.26,@Cc>    <!09:00>oteey.[a:?]rary.eee[r:s],che@212;shees.opcholalaiin.oteeor.am.sheal.o[k:t]aipchy.oteees,ar.am.olaiin.otedar.olol.choty.oteol.sheshdy.chedy.chedy.dy.shes.eedy.sheol.shy,ckhol
+# Inner band of labels
+<f72r3.27,@Lz>    <!10:30>opalal
+<f72r3.28,&Lz>    <!00:00>yfary
+<f72r3.29,&Lz>    <!01:30>oraiiral
+<f72r3.30,&Lz>    <!03:00>ytoar.shar
+<f72r3.31,&Lz>    <!06:00>octho
+<f72r3.32,&Lz>    <!07:30>aral
+<f72r3.33,&Lz>    <!09:00>oletal
+<f72r3.34,@Cc>    <!09:00>okeos.aiin,olaiin.oraiin.octheolarl.okeeody.oteos.aiin,koly
+#
+#
+<f72v3>    <! $Q=K $P=H $F=z $B=1 $I=Z $H=4 $X=M>
+# page 142
+# Leo
+# Three circular bands, locus indications C1 to C3 (outer
+# to inner). Two rings of labelled nymphs, 30 in total
+# counting inner to outer (cf. Petersen). Clock position
+# for labels is that of nymph.
+#
+<f72v3.1,@Cc>     <!09:00>soees,otchs.otedar.oteody.oteodal.oteos.oteokchd?.oteody.sheokeey.sheody.shedykeal.ckhodys.okoleeolar.okeey.shedy.otey,sho.shol.teody.okolshey.ykeed?y.y.okechdy.olaiin.shokeedy.chol.choepchey.teey,teody.ches.okechedy.otechol.cheor.cheey.daiin.oyteeedar.???.shecthy.otycheedy.oteeoly.chokary
+# Outer band of labels
+<f72v3.2,@Lz>     <!10:00>ocham
+<f72v3.3,&Lz>     <!11:00>orchey
+<f72v3.4,&Lz>     <!11:30>okam
+<f72v3.5,&Lz>     <!00:00>okey
+<f72v3.6,&Lz>     <!00:30>otcheody
+<f72v3.7,&Lz>     <!01:00>okyeeshy
+<f72v3.8,&Lz>     <!01:30>[{c'y}:??]ofaiin
+<f72v3.9,&Lz>     <!02:00>okaly
+<f72v3.10,&Lz>    <!02:45>ot[o:a]ly
+<f72v3.11,&Lz>    <!03:30>ofalals
+<f72v3.12,&Lz>    <!04:00>sheeos.o{cfhh}y
+<f72v3.13,&Lz>    <!05:00>daiin,chepy
+<f72v3.14,&Lz>    <!06:00>oteey.deeal
+<f72v3.15,&Lz>    <!07:00>chealpy
+<f72v3.16,&Lz>    <!07:30>okeeol
+<f72v3.17,&Lz>    <!08:30>okaly
+<f72v3.18,&Lz>    <!09:00>okaldy
+<f72v3.19,&Lz>    <!09:30>okeolyd
+# in the following locus, add six characters (STA) from v101: .chlyiintee
+<f72v3.20,@Cc>    <!09:00>ototeey.r.chlyiintee.or.oteey.oteeody.cheokey.okeoekol.oteor.aiin.yoleeedy.okeos,alyshy.okeey.okeeey.okeedaly.cholainy.okedy.chees,y.okeeol.chey.otey.oldy.chdy,del.okeeoloky.oty.aiin.chas.oteey.okea???
+# Inner band of labels
+<f72v3.21,@Lz>    <!10:30>choleey
+<f72v3.22,&Lz>    <!11:30>oky
+<f72v3.23,&Lz>    <!00:30>ch{cthh}y
+<f72v3.24,&Lz>    <!01:00>laly
+<f72v3.25,&Lz>    <!02:00>oeedy
+<f72v3.26,&Lz>    <!03:00>odairan
+<f72v3.27,&Lz>    <!04:00>okary
+<f72v3.28,&Lz>    <!05:00>oeesaiin
+<f72v3.29,&Lz>    <!06:30>oteesed
+<f72v3.30,&Lz>    <!07:30>opal
+<f72v3.31,&Lz>    <!08:30>otaly
+<f72v3.32,&Lz>    <!09:30>otaly,yty
+<f72v3.33,@Cc>    <!08:45>okesee[s:r],ar,chkeeol.okeolaiin.chalal.ykeeodarar.oleeody,shedy.solar.aldy.oteor.cheor
+#
+#
+<f72v2>    <! $Q=K $P=I $F=z $B=1 $I=Z $H=4 $X=M>
+# page 143
+# Virgo
+# Three circular bands, locus indications C1 to C3 (outer
+# to inner). Two rings of labelled nymphs, 30 in total
+# counting inner to outer (cf. Petersen). Clock position
+# for labels is that of nymph.
+#
+# Added from v101: y.o becomes y.che??.o after ar?k?aly
+<f72v2.1,@Cc>     <!09:30>otos,chs.oty.oteos.oty.chotey.dchy.chopchy.otychal.ctheo,l,shey.tchol,s.choraiin.cheka{iph}y.oteeos,aly.okeedy.cheockhy.ar?k?aly.che??.okedl.okedy.sheos.okeeor.cheey.okeey.teey.cheeey.okeolol.sheeoeky.oekeeo,r,aiin.olalka[in:ir].okolsaiin
+# Outer band of labels
+<f72v2.2,@Lz>     <!10:00>oeedey
+<f72v2.3,&Lz>     <!11:00>oeeodaiin
+<f72v2.4,&Lz>     <!11:45>okeoram
+<f72v2.5,&Lz>     <!00:30>air,aim
+<f72v2.6,&Lz>     <!01:00>oshesy
+<f72v2.7,&Lz>     <!02:00>oke[a:o]ry
+<f72v2.8,&Lz>     <!02:30>cheoetey
+<f72v2.9,&Lz>     <!03:00>cheol[d:?]y
+<f72v2.10,&Lz>    <!04:00>sheoeky
+<f72v2.11,&Lz>    <!04:30>oteodar
+<f72v2.12,&Lz>    <!05:30>ofchdysd
+<f72v2.13,&Lz>    <!06:00>oteoyd
+<f72v2.14,&Lz>    <!06:30>yteody
+<f72v2.15,&Lz>    <!07:00>okeody
+<f72v2.16,&Lz>    <!08:00>okeoldy
+<f72v2.17,&Lz>    <!08:30>ykeeor
+<f72v2.18,&Lz>    <!09:00>opaiina[m:r]
+<f72v2.19,&Lz>    <!09:30>cheoldy
+<f72v2.20,@Cc>    <!10:00>oteesody.otey.oteeos.sheoty.yteeg.dchsaiin.shol.okeees.air,am,shey.qokeodal.oteotey.oteoldy.oteal,chedy.chotalal.okal,cheol.sar,aiin.cheokealy.sardy.otol.chekar.alteol.oltar,ar
+# Inner band of labels
+<f72v2.21,@Lz>    <!10:30>okaiin[:y]
+<f72v2.22,&Lz>    <!11:30>ockhol
+<f72v2.23,&Lz>    <!00:30>oeedy
+<f72v2.24,&Lz>    <!01:00>opalg<!nymph has no star>
+<f72v2.25,&Lz>    <!02:00>okeeom
+<f72v2.26,&Lz>    <!03:00>olkar
+<f72v2.27,&Lz>    <!04:00>oeedaly<!nymph stands on barrel>
+<f72v2.28,&Lz>    <!05:00>cheosy
+<f72v2.29,&Lz>    <!06:30>ofcheay
+<f72v2.30,&Lz>    <!07:30>yteedy
+<f72v2.31,&Lz>    <!08:30>o[n:r]aiin
+<f72v2.32,&Lz>    <!09:30>okeorar
+<f72v2.33,@Cc>    <!09:00>otaiin.otshedy.chokeedy.otes,al,al,ar.chetolain.sheodaly.sheokey.okealy.rary
+#
+#
+<f72v1>    <! $Q=K $P=J $F=z $B=1 $I=Z $H=4 $X=M>
+# page 144
+# Libra
+# Three circular bands, locus indications C1 to C3 (outer
+# to inner). C2 start point suggested by ThP ignored and vertical
+# stripe used instead.
+# Two rings of labelled nymphs, 30 in total
+# counting inner to outer (cf. Petersen). Clock position
+# for labels is that of nymph.
+# Has gathering mark 11.
+#
+<f72v1.1,@Cc>     <!09:30>oteos.alar.otar.air.chpaly.oteody.okchesal.otear.alshey.oleealy.sh?tey.oteos.alal.dals,alchol.ytolaiin.ydaiin.chotar.y,tal.oto.shoty.otey.okchedaly.chdar,y.s,ar,otedy.otorar.shedy.opsheytey.opairaly.choshydy.otar.cheedy.otaraiin.cheeky.okolar.ychey.otechety
+# Outer band of labels
+<f72v1.2,@Lz>     <!08:45>oeeoty
+<f72v1.3,&Lz>     <!09:30>octhy
+<f72v1.4,&Lz>     <!10:00>oteoly
+<f72v1.5,&Lz>     <!10:30>okeoly
+<f72v1.6,&Lz>     <!11:00>oeees
+<f72v1.7,&Lz>     <!11:30>o{cfh'h}y
+<f72v1.8,&Lz>     <!01:45>oees
+<f72v1.9,&Lz>     <!01:00>okeeoly
+<f72v1.10,&Lz>    <!01:30>odal
+<f72v1.11,&Lz>    <!02:00>aiinod
+<f72v1.12,&Lz>    <!02:45>od[?:ch]dy
+<f72v1.13,&Lz>    <!03:15>oteod
+<f72v1.14,&Lz>    <!03:45>yteod
+<f72v1.15,&Lz>    <!04:30>ok[?:ch]ody
+<f72v1.16,&Lz>    <!05:00>okal
+<f72v1.17,&Lz>    <!05:30>ytaly
+<f72v1.18,&Lz>    <!06:00>oeeeos
+<f72v1.19,&Lz>    <!06:30>oteofy
+<f72v1.20,&Lz>    <!07:30>cheoepy
+<f72v1.21,&Lz>    <!08:00>ykeedy
+<f72v1.22,@Cc>    <!08:30>otar,ar.otol,topar.oteolaiin.ofa[r:s]al.otshedy.ofalar.alshdy.chpar,aiin.okaly.oka?<!hole>.yaly.opcheolfy.opar.cheo{ck}ey.otolopaiin.shaldy.chepchy.otey.tea[n:r]
+# Inner band of labels
+<f72v1.23,@Lz>    <!08:45>oeeoly
+<f72v1.24,&Lz>    <!10:00>okydy
+<f72v1.25,&Lz>    <!11:30>okeey
+<f72v1.26,&Lz>    <!00:00>oiiny
+<f72v1.27,&Lz>    <!01:00>oeey
+<f72v1.28,&Lz>    <!03:00>okedy
+<f72v1.29,&Lz>    <!04:30>ypaim
+<f72v1.30,&Lz>    <!05:30>okalair
+<f72v1.31,&Lz>    <!06:30>oeeody
+<f72v1.32,&Lz>    <!07:30>okeol
+<f72v1.33,@Cc>    <!09:30>otalal.dalal.ykeols.oteo,r,aiin.yotoam.oteey.saiin.oteeos,am
+#
+#
+<f73r>     <! $Q=L $P=A $F=a $B=1 $I=Z $H=4 $X=M>
+# page 145
+# Scorpius
+# Three circular bands, locus indications C1 to C3 (outer
+# to inner). Two full rings of labelled nymphs and one short
+# third section, 30 in total counting inner to outer (cf.
+# Petersen). Clock position for labels is that of nymph.
+#
+# Top four nymphs with labels
+<f73r.1,@Lz>      <!11:15>otaly
+<f73r.2,&Lz>      <!11:45>chockhy
+<f73r.3,&Lz>      <!00:30>otedy
+<f73r.4,&Lz>      <!01:00>yteeody
+<f73r.5,@Cc>      <!11:00>ypolcheey.salchedal.chepchey.daraly.oteos,air,ar.oteosdal.chot[oe:ee]y.soteees,alshey.[{oh}:ch]es.al,chees.che[o:a]ly.jeiii?.choteey.cheteey.cheteeeos,aiin.chetchody.chedar.ar.cheteey.ote{co}s,ar.airalor.shetee.yteey.cheody.ykeydam.oteos.alar.alcheky
+# Outer full circle of labels
+<f73r.6,@Lz>      <!11:00>otaly
+<f73r.7,&Lz>      <!11:30>okeody
+<f73r.8,&Lz>      <!00:00>oteedyl
+<f73r.9,&Lz>      <!00:30>[y:o]keedy
+<f73r.10,&Lz>     <!01:00>okeey
+<f73r.11,&Lz>     <!02:00>okeedy
+<f73r.12,&Lz>     <!02:30>ykeeory
+<f73r.13,&Lz>     <!03:30>oteeosy
+<f73r.14,&Lz>     <!04:30>shekal
+<f73r.15,&Lz>     <!05:30>oteedyy
+<f73r.16,&Lz>     <!06:30>oked[a:o]l
+<f73r.17,&Lz>     <!07:00>chdy
+<f73r.18,&Lz>     <!08:00>dalshey
+<f73r.19,&Lz>     <!08:45>opaiin
+<f73r.20,&Lz>     <!09:30>okeos
+<f73r.21,&Lz>     <!10:00>otey
+<f73r.22,@Cc>     <!10:30>oteey.dar.al.opaiin.olalaiin.s.air,am.chopchedy.chdar.oram.otareees.olteey.okees.otar,chey.oteas,ochor.oparchey.daiin.qocheey.s,cheey.dal.cheesy
+# Inner full circle of labels
+<f73r.23,@Lz>     <!11:30>okary
+<f73r.24,&Lz>     <!01:00>okeeody
+<f73r.25,&Lz>     <!02:00>oyteedy
+<f73r.26,&Lz>     <!03:00>oky
+<f73r.27,&Lz>     <!04:30>chefy
+<f73r.28,&Lz>     <!06:00>otal
+<f73r.29,&Lz>     <!07:00>chek
+<f73r.30,&Lz>     <!08:30>ar
+<f73r.31,&Lz>     <!09:30>kar
+<f73r.32,&Lz>     <!10:30>okeeos
+<f73r.33,@Cc>     <!10:00>osaiin.chedain.oteey.chedaly.okechs.chepcheesaly.oteodal
+#
+#
+<f73v>     <! $Q=L $P=B $F=a $B=1 $I=Z $H=4 $X=M>
+# page 146
+# Sagittarius
+# Three circular bands, locus indications C1 to C3 (outer
+# to inner). Two full rings of labelled nymphs and one short
+# third section, 30 in total counting inner to outer (cf.
+# Petersen). Clock position for labels is that of nymph.
+# Note: Layout same as for Scorpius.
+#
+# Top four nymphs with labels
+<f73v.1,@Lz>      <!11:00>okol
+<f73v.2,&Lz>      <!11:45>oteody
+<f73v.3,&Lz>      <!00:30>oteedy
+<f73v.4,&Lz>      <!01:00>eeeody
+<f73v.5,@Cc>      <!09:30>otoar.ykeody.okodeey.qopchey.opaiin.qoteedy.dpy.otedy,shedy.qokeody.cheor,al.okegal.oteody.shedy.otesalod.air,chy.ykeesaly.y.keoly,dys.opchey.dy.toly.chfaikchy.ytedar.eeey.qokeey.oty.yteedy.choldy.qokalaiin.ykaipy.orary
+# Outer full circle of labels
+<f73v.6,@Lz>      <!10:00>okeody
+<f73v.7,&Lz>      <!10:30>sheol
+<f73v.8,&Lz>      <!11:30>odees
+<f73v.9,&Lz>      <!00:00>ee[r:n]y
+<f73v.10,&Lz>     <!01:00>okeor
+<f73v.11,&Lz>     <!01:30>ofals
+<f73v.12,&Lz>     <!02:00>ykeody
+<f73v.13,&Lz>     <!03:00>oteody
+<f73v.14,&Lz>     <!03:30>ypaiin
+<f73v.15,&Lz>     <!04:00>yfaiin,y
+<f73v.16,&Lz>     <!05:00>ofcheesy
+<f73v.17,&Lz>     <!06:00>oraiiny
+<f73v.18,&Lz>     <!07:00>ykeeody
+<f73v.19,&Lz>     <!07:30>okeos
+<f73v.20,&Lz>     <!08:30>ykeear
+<f73v.21,&Lz>     <!09:00>qokeoly
+<f73v.22,@Cc>     <!10:00>oteoto[s:r].alshy.oteolain.chokeedam.otody.qoty.shedy.chdy.tchol.oteody.cheytey.choty.o[k:t]ey,dy.okecholy.otey.chodaiin.chey.okeedy.saly.ar.daly
+# Inner full circle of labels
+<f73v.23,@Lz>     <!09:30>otedy
+<f73v.24,&Lz>     <!11:00>eeed
+<f73v.25,&Lz>     <!01:00>oky
+<f73v.26,&Lz>     <!02:00>oia?
+<f73v.27,&Lz>     <!02:30>okal
+<f73v.28,&Lz>     <!03:30>ykey
+<f73v.29,&Lz>     <!05:00>ykeee
+<f73v.30,&Lz>     <!06:00>okeod
+<f73v.31,&Lz>     <!07:30>ykey
+<f73v.32,&Lz>     <!08:30>ypal
+<f73v.33,@Cc>     <!09:30>otedchor.alar.olkcho.otolam.o,kees,char,y.ytaly.alaly.otaram
+#
+# folio 74 missing
+#
+#

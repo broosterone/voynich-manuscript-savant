@@ -1,0 +1,6 @@
+# The four written lines of f116v exactly as they appear in ZL3b-n.txt.
+# L0-L2 are comment lines; L3 is the complete <f116v.1,@Lx> text line.
+L0 [comment line 8504]: # p*clabc* nomon nucor*v
+L1 [comment line 8506]: # + nuchicon oladab<yd> + multo<d> + tc + c<h>vc + porta<d> + n +
+L2 [comment line 8507]: # fix + marix + mocix + vix + ahra + maria +
+L3 [text line 8508]: <f116v.1,@Lx>     oror.sheey<!valsch vbren so nim gaf mich o>

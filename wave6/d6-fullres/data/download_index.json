@@ -1,0 +1,98 @@
+{
+ "006_3r.jpg": {
+  "canvas_index": 6,
+  "label": "3r",
+  "service": "https://collections.library.yale.edu/iiif/2/1006080",
+  "native_width": 2691,
+  "native_height": 3770,
+  "bytes": 2201720
+ },
+ "079_40v.jpg": {
+  "canvas_index": 79,
+  "label": "40v",
+  "service": "https://collections.library.yale.edu/iiif/2/1006153",
+  "native_width": 2882,
+  "native_height": 3769,
+  "bytes": 2500919
+ },
+ "120_67r.jpg": {
+  "canvas_index": 120,
+  "label": "67r",
+  "service": "https://collections.library.yale.edu/iiif/2/1006194",
+  "native_width": 4972,
+  "native_height": 3738,
+  "bytes": 4023408
+ },
+ "122_68r.jpg": {
+  "canvas_index": 122,
+  "label": "68r",
+  "service": "https://collections.library.yale.edu/iiif/2/1006196",
+  "native_width": 7993,
+  "native_height": 3828,
+  "bytes": 7286292
+ },
+ "128_71r.jpg": {
+  "canvas_index": 128,
+  "label": "71r",
+  "service": "https://collections.library.yale.edu/iiif/2/1006202",
+  "native_width": 2793,
+  "native_height": 3762,
+  "bytes": 2497713
+ },
+ "133_73v.jpg": {
+  "canvas_index": 133,
+  "label": "73v",
+  "service": "https://collections.library.yale.edu/iiif/2/1006207",
+  "native_width": 2979,
+  "native_height": 3724,
+  "bytes": 2509279
+ },
+ "135_75v.jpg": {
+  "canvas_index": 135,
+  "label": "75v",
+  "service": "https://collections.library.yale.edu/iiif/2/1006209",
+  "native_width": 2868,
+  "native_height": 3735,
+  "bytes": 2379752
+ },
+ "149_82v.jpg": {
+  "canvas_index": 149,
+  "label": "82v",
+  "service": "https://collections.library.yale.edu/iiif/2/1006223",
+  "native_width": 2821,
+  "native_height": 3709,
+  "bytes": 2476549
+ },
+ "167_93v.jpg": {
+  "canvas_index": 167,
+  "label": "93v",
+  "service": "https://collections.library.yale.edu/iiif/2/1006239",
+  "native_width": 2838,
+  "native_height": 3697,
+  "bytes": 2346206
+ },
+ "171_95v.jpg": {
+  "canvas_index": 171,
+  "label": "95v",
+  "service": "https://collections.library.yale.edu/iiif/2/1006243",
+  "native_width": 2838,
+  "native_height": 3697,
+  "bytes": 2409920
+ },
+ "184_104r.jpg": {
+  "canvas_index": 184,
+  "label": "104r",
+  "service": "https://collections.library.yale.edu/iiif/2/1006256",
+  "native_width": 2677,
+  "native_height": 3811,
+  "bytes": 2488386
+ },
+ "204_116r.jpg": {
+  "canvas_index": 204,
+  "label": "116r",
+  "service": "https://collections.library.yale.edu/iiif/2/1006276",
+  "native_width": 2559,
+  "native_height": 3787,
+  "bytes": 2132637
+ }
+}

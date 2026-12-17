@@ -1,0 +1,285 @@
+<!DOCTYPE HTML>
+<HTML LANG="en">
+
+<HEAD>
+  <META NAME="keywords" CONTENT="Voynich, manuscript">
+  <TITLE>Voynich MS - Text Analysis</TITLE>
+  <META charset=utf-8>
+  <LINK REL=stylesheet TYPE="text/css" HREF="vmsnv.css">
+</HEAD>
+
+<BODY>
+
+<TABLE CLASS="btn">
+
+  <TR>
+    <TD><A HREF="toc.html"><IMG SRC="img/btn/TOC.jpg" ALT="TOC"></A></TD>
+    <TD><A HREF="index.html"><IMG SRC="img/btn/start.jpg" ALT="Home"></A></TD>
+    <TD><A HREF="intro.html"><IMG SRC="img/btn/top.jpg" ALT="Top"></A></TD>
+    <TD><A HREF="transcr.html"><IMG SRC="img/btn/prev.jpg" ALT="Prev"></A></TD>
+    <TD><A HREF="myviews.html"><IMG SRC="img/btn/next.jpg" ALT="Next"></A></TD>
+  </TR>
+
+  <TR>
+    <TD><A HREF="roadmap.html"><IMG SRC="img/btn/map.jpg" ALT="Map"></A></TD>
+    <TD><A HREF="refs.html"><IMG SRC="img/btn/refs.jpg" ALT="Refs"></A></TD>
+    <TD><A HREF="gallery.html"><IMG SRC="img/btn/pics.jpg" ALT="Pics"></A></TD>
+    <TD><A HREF="gloss.html"><IMG SRC="img/btn/gloss.jpg" ALT="Gloss"></A></TD>
+    <TD><A HREF="folios.html"><IMG SRC="img/btn/folios.jpg" ALT="Pages"></A></TD>
+  </TR>
+
+</TABLE>
+
+<H1>Text Analysis</H1>
+
+<H2>Introduction</H2>
+
+<P>
+The main mystery of the Voynich MS is clearly its unknown writing. 
+This topic is addressed from three different aspects, on three (sets of) pages: 
+</P>
+
+<UL>
+  <LI>A look at the writing system, describing its main properties, and similarities and differences 
+      with other known writing systems;</LI>
+  <LI>Transliteration of the text;</LI>
+  <LI>Statistical analysis of the text of the MS (further subdivided into five areas).</LI>
+</UL>
+
+<P>
+This page addresses the third part, the statistical analysis of the text. A great number of such statistical 
+analyses has been made over the last 100+ years. Different techniques have been employed, either in order 
+to decipher the text, or just to better understand its properties. The purpose of this part of the site is 
+to present these analyses. While the great majority of these have been made by other people, I also include my own.
+</P>
+
+<P>
+Much of the material summarised here includes hypotheses about the MS text or tentative conclusions. 
+Hypotheses and tentative conclusions will not be the main focus of this part of the site. 
+The aim is to collect as much information as possible. Conclusions can only be drawn after taking into account 
+all of the available statistics.
+</P>
+
+<P>
+This topic is addressed in five different areas, and the present page is the entry point into these areas, as follows: 
+</P>
+
+<DIV>
+<OL>
+
+  <LI><A HREF="a1_intro.html">Introductory information</A></LI>
+  
+  <LI><A HREF="a2_char.html">Character statistics</A></LI>
+ 
+  <LI><A HREF="a3_para.html">Word structure</A></LI>
+
+  <LI><A HREF="a4_word.html">Word statistics</A></LI>
+
+  <LI><A HREF="a5_synt.html">Sentences, paragraphs, sections</A></LI>
+
+</OL>
+</DIV>
+
+<P>
+Before this, two disclaimers: 
+</P>
+
+<OL>
+ <LI>It is not possible for me to read everything that has been written on this topic, and for this reason 
+     this section cannot be complete. 
+     I will be grateful for information about additional work and/or publications.
+ </LI>
+
+ <LI>It is difficult to present the multitude of analyses that have been performed in an orderly fashion. 
+     Beside the five general areas indicated above, there are a number of studies that cannot be classified easily.
+ </LI>
+
+</OL>
+
+<P>
+In the following, the five areas are briefly summarised.
+</P>
+
+<H2>1: Introductory information</H2>
+
+<P>
+This part 
+<A HREF="a1_intro.html">(link)</A>
+introduces the most common concepts used in the analysis section: Currier/RZ languages, entropy, Zipf law, etc. 
+The reader is reminded that the analysis of the script of the MS is investigated on a 
+<A HREF="writing.html">separate page</A>. 
+There is 
+<A HREF="transcr.html">another page dedicated to transliteration of the MS text</A>. 
+</P>
+
+<H4>Some additional words about transliteration</H4>
+
+<P>
+The transliteration alphabet used throughout the site is the Eva alphabet, of which a detailed description is
+<A HREF="transcr.html#Eva">given here</A>. 
+In a few exceptional places I am using small graphic files for the Voynich characters. In most cases, including
+the present analysis section, the Voynich characters are rendered using the "Voynich EVA Hand 1" True Type font 
+created by Gabriel Landini. This is demonstrated below, using the first paragraph of text on folio 1r of 
+the manuscript:
+</P>
+
+<P>
+The following figure was created by Gabriel using the Eva True Type font. 
+The Eva text representing this section is given below it. 
+It is then repeated, but using the Eva built-in font of this web site.
+</P>
+
+<P>
+<IMG SRC="img/eva/folio1.gif" ALT="Text in Eva font" WIDTH=628 HEIGHT=175>
+
+</P>
+
+<P>
+fachys ykal ar ataiin Shol Shory cThres y kor Sholdy
+<BR>
+sory cThar or y kair chtaiin Shar are cThar cThar dan
+<BR>
+syaiir Sheky or ykaiin Shod cThoary cThes daraiin sa
+<BR>
+o'oiin oteey oteor roloty cTh*ar daiin otaiin or okan
+<BR>
+sair y chear cThaiin cPhar cFhaiin    ydaraiShy
+</P>
+
+<P CLASS=Eva>
+&#xE066;&#xE061;&#xE063;&#xE068;&#xE079;&#xE073; &#xE079;&#xE06B;&#xE061;&#xE06C; 
+&#xE061;&#xE072; &#xE061;&#xE074;&#xE061;&#xE069;&#xE069;&#xE06E;
+&#xE053;&#xE068;&#xE06F;&#xE06C; &#xE053;&#xE068;&#xE06F;&#xE072;&#xE079; 
+&#xE063;&#xE054;&#xE068;&#xE072;&#xE065;&#xE073; &#xE079; 
+&#xE06B;&#xE06F;&#xE072; &#xE053;&#xE068;&#xE06F;&#xE06C;&#xE064;&#xE079;
+<BR>
+&#xE073;&#xE06F;&#xE072;&#xE079; &#xE063;&#xE054;&#xE068;&#xE061;&#xE072; 
+&#xE06F;&#xE072; &#xE079; &#xE06B;&#xE061;&#xE069;&#xE072; 
+&#xE063;&#xE068;&#xE074;&#xE061;&#xE069;&#xE069;&#xE06E; &#xE053;&#xE068;&#xE061;&#xE072; 
+&#xE061;&#xE072;&#xE065; &#xE063;&#xE054;&#xE068;&#xE061;&#xE072; 
+&#xE063;&#xE054;&#xE068;&#xE061;&#xE072; &#xE064;&#xE061;&#xE06E;
+<BR>
+&#xE073;&#xE079;&#xE061;&#xE069;&#xE069;&#xE072; &#xE053;&#xE068;&#xE065;&#xE06B;&#xE079; 
+&#xE06F;&#xE072; &#xE079;&#xE06B;&#xE061;&#xE069;&#xE069;&#xE06E; 
+&#xE053;&#xE068;&#xE06F;&#xE064; &#xE063;&#xE054;&#xE068;&#xE06F;&#xE061;&#xE072;&#xE079; 
+&#xE063;&#xE054;&#xE068;&#xE065;&#xE073; &#xE064;&#xE061;&#xE072;&#xE061;&#xE069;&#xE069;&#xE06E; &#xE073;&#xE061;
+<BR>
+&#xE06F;&#xE027;&#xE06F;&#xE069;&#xE069;&#xE06E; &#xE06F;&#xE074;&#xE065;&#xE065;&#xE079; 
+&#xE06F;&#xE074;&#xE065;&#xE06F;&#xE072; &#xE072;&#xE06F;&#xE06C;&#xE06F;&#xE074;&#xE079; 
+&#xE063;&#xE054;&#xE068;&#xE03F;&#xE061;&#xE072; &#xE064;&#xE061;&#xE069;&#xE069;&#xE06E; 
+&#xE06F;&#xE074;&#xE061;&#xE069;&#xE069;&#xE06E; &#xE06F;&#xE072; &#xE06F;&#xE06B;&#xE061;&#xE06E;
+<BR>
+&#xE073;&#xE061;&#xE069;&#xE072; &#xE079; &#xE063;&#xE068;&#xE065;&#xE061;&#xE072; 
+&#xE063;&#xE054;&#xE068;&#xE061;&#xE069;&#xE069;&#xE06E; &#xE063;&#xE050;&#xE068;&#xE061;&#xE072; 
+&#xE063;&#xE046;&#xE068;&#xE061;&#xE069;&#xE069;&#xE06E; &nbsp; &nbsp;
+&#xE079;&#xE064;&#xE061;&#xE072;&#xE061;&#xE069;&#xE053;&#xE068;&#xE079;
+</P>
+
+<P>
+If the third part does not look like the Voynich script in the first picture, 
+<A HREF="roadmap.html#fonts">please see here</A>.
+</P>
+
+<P>
+The choice of the transliteration alphabet will have an impact on numerical analysis done on the Voynich MS text. 
+This is particularly important for the calculation of the word length distribution, since the number of 
+characters to represent one 'glyph' of the Voynich MS text is different for each alphabet. 
+It does play a role in other statistics as well. In general, the <SPAN CLASS="hilite">Eva</SPAN> alphabet is not 
+the most suitable for performing statistics.
+</P>
+
+<H2>2: Character statistics</H2>
+
+<P>
+This part
+<A HREF="a2_char.html">(link)</A>
+includes, among others:
+</P>
+
+<UL>
+  <LI>qualitative observations of the properties of some characters</LI>
+  <LI>frequency distribution of single characters</LI>
+  <LI>properties of combinations of two or three characters (entropy)</LI>
+  <LI>vowel / consonant analysis</LI>
+</UL>
+
+<H2>3 and 4: Word statistics</H2>
+
+<P>
+When people talk about a 'word' in the Voynich MS, they refer to a string of characters separated 
+from each other by a space in the writing. Whether these strings of characters actually represent 
+words as we understand it, is not certain.
+</P>
+
+<P>
+The analysis of the apparent words in the Voynich MS is discussed in two parts. 
+The first part
+<A HREF="a3_para.html">(link)</A>
+treats the word struture, a unique property of the Voynich MS text.
+</P>
+
+<P>
+The second part
+<A HREF="a4_word.html">(link)</A> 
+includes:
+</P>
+
+<UL>
+  <LI>some qualitative observations of  the properties of some words</LI>
+  <LI>the question whether spaces in the MS are 'word separators'</LI>
+  <LI>frequency distribution of words</LI>
+  <LI>application of Zipf's laws</LI>
+</UL>
+
+<H2>5: Sentences, paragraphs, sections</H2>
+
+<P>
+This part
+<A HREF="a5_synt.html">(link)</A>
+includes topics like:
+</P>
+
+<UL>
+  <LI>The search for common word combinations. (The apparent lack of common phrases is one of the main 
+      anomalies of the Voynich MS text).</LI>
+  <LI>Currier's 'line as a functional unit'</LI>
+  <LI>Page cluster analysis based on word statistics</LI>
+  <LI>Long-range character and word correlations</LI>
+  <LI>Any other work that is mixed or difficult to classify</LI>
+</UL>
+
+<P>
+&nbsp;
+</P>
+
+<TABLE CLASS="btn">
+
+  <TR>
+    <TD><A HREF="toc.html"><IMG SRC="img/btn/TOC.jpg" ALT="TOC"></A></TD>
+    <TD><A HREF="index.html"><IMG SRC="img/btn/start.jpg" ALT="Home"></A></TD>
+    <TD><A HREF="intro.html"><IMG SRC="img/btn/top.jpg" ALT="Top"></A></TD>
+    <TD><A HREF="transcr.html"><IMG SRC="img/btn/prev.jpg" ALT="Prev"></A></TD>
+    <TD><A HREF="myviews.html"><IMG SRC="img/btn/next.jpg" ALT="Next"></A></TD>
+  </TR>
+
+  <TR>
+    <TD><A HREF="roadmap.html"><IMG SRC="img/btn/map.jpg" ALT="Map"></A></TD>
+    <TD><A HREF="refs.html"><IMG SRC="img/btn/refs.jpg" ALT="Refs"></A></TD>
+    <TD><A HREF="gallery.html"><IMG SRC="img/btn/pics.jpg" ALT="Pics"></A></TD>
+    <TD><A HREF="gloss.html"><IMG SRC="img/btn/gloss.jpg" ALT="Gloss"></A></TD>
+    <TD><A HREF="folios.html"><IMG SRC="img/btn/folios.jpg" ALT="Pages"></A></TD>
+  </TR>
+
+</TABLE>
+
+<ADDRESS>
+  <A HREF="roadmap.html#cop">Copyright</A> Ren&eacute; Zandbergen, 2025
+  <BR>
+  Comments, questions, suggestions?  Your feedback is welcome.
+  <BR>
+  Latest update: 25/05/2025
+</ADDRESS>
+
+</BODY>
+
+</HTML>

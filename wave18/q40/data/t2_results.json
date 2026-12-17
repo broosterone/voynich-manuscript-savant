@@ -1,0 +1,124 @@
+{
+ "ZL": {
+  "label": "ZL",
+  "tokens": 33976,
+  "interior_words": 24214,
+  "interior_signs": 106798,
+  "I0": [
+   "b",
+   "h",
+   "u"
+  ],
+  "n_I0": 3,
+  "family": {
+   "marks": [
+    "b",
+    "h"
+   ],
+   "bases": [
+    "ckh",
+    "cph",
+    "cth",
+    "e",
+    "i",
+    "k",
+    "o",
+    "p",
+    "t"
+   ],
+   "n_mark_sets_tied": 2,
+   "explained": 130,
+   "share": 0.00121725125938688,
+   "share_ci95": [
+    0.0010326751732348842,
+    0.0014308070096400649
+   ]
+  },
+  "I0_interior_only": [
+   "b",
+   "h",
+   "n",
+   "u",
+   "z"
+  ],
+  "family_interior_only": {
+   "marks": [
+    "b",
+    "h",
+    "n"
+   ],
+   "bases": [
+    "a",
+    "ckh",
+    "cph",
+    "cth",
+    "e",
+    "i",
+    "k",
+    "p",
+    "t"
+   ],
+   "n_mark_sets_tied": 3,
+   "explained": 3988,
+   "share": 0.037341523249499055
+  }
+ },
+ "IT": {
+  "label": "IT",
+  "tokens": 33455,
+  "interior_words": 23615,
+  "interior_signs": 106590,
+  "I0": [],
+  "n_I0": 0,
+  "family": null,
+  "I0_interior_only": [
+   "h",
+   "m",
+   "n",
+   "z"
+  ],
+  "family_interior_only": {
+   "marks": [
+    "h",
+    "m",
+    "n"
+   ],
+   "bases": [
+    "a",
+    "ckh",
+    "cph",
+    "cth",
+    "e",
+    "i",
+    "k",
+    "o",
+    "t"
+   ],
+   "n_mark_sets_tied": 2,
+   "explained": 4127,
+   "share": 0.038718453888732525
+  }
+ },
+ "positive_latin": {
+  "success_exact_unique": 1.0,
+  "tied": 0.0,
+  "mean_share": 0.27227897862668415,
+  "planted_marks": [
+   "\u00a7",
+   "\u00b6",
+   "\u2020",
+   "\u2021"
+  ],
+  "planted_bases": [
+   "e",
+   "i",
+   "t",
+   "u",
+   "s",
+   "a",
+   "r",
+   "n",
+   "o"
+  ]
+ }
+}

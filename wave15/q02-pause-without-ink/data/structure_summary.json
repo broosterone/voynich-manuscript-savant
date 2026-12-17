@@ -1,0 +1,12 @@
+{
+  "P1_pass": true,
+  "P2_pass": true,
+  "P3_pass": true,
+  "P3_port_37.007_ok": true,
+  "P3_crossing_range_mm": [
+    23.506259971587717,
+    55.83563753010031
+  ],
+  "P3_spread_mm": 32.32937755851259,
+  "P3_tolerance_mm": 0.02
+}

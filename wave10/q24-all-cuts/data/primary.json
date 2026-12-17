@@ -1,0 +1,198 @@
+{
+  "edition": "IT",
+  "upper": [
+    "chor",
+    "chy",
+    "chy"
+  ],
+  "lower": [
+    "kor",
+    "chy",
+    "chykey",
+    "choty"
+  ],
+  "models": {
+    "R": {
+      "R1": {
+        "n": 0,
+        "witness": null
+      },
+      "R2": {
+        "n": 1,
+        "minslack": 7,
+        "witness": "k|or + ch|y  ;  ch|y + ch|ykey  ;  chyke|y + ch|oty"
+      },
+      "R2e": {
+        "n": 0,
+        "witness": null
+      },
+      "R4": {
+        "n": 0,
+        "witness": null
+      },
+      "R2s": {
+        "n": 1,
+        "minslack": 7,
+        "witness": "k|or + ch|y  ;  ch|y + ch|ykey  ;  chyke|y + ch|oty"
+      }
+    },
+    "L": {
+      "R1": {
+        "n": 0,
+        "witness": null
+      },
+      "R2": {
+        "n": 0,
+        "witness": null
+      },
+      "R2e": {
+        "n": 0,
+        "witness": null
+      },
+      "R4": {
+        "n": 0,
+        "witness": null
+      },
+      "R2s": {
+        "n": 0,
+        "witness": null
+      }
+    }
+  },
+  "strict": {
+    "R": {
+      "R1": {
+        "n": 0
+      },
+      "R2": {
+        "n": 0
+      },
+      "R2e": {
+        "n": 0
+      },
+      "R4": {
+        "n": 0
+      },
+      "R2s": {
+        "n": 0
+      }
+    },
+    "L": {
+      "R1": {
+        "n": 0
+      },
+      "R2": {
+        "n": 0
+      },
+      "R2e": {
+        "n": 0
+      },
+      "R4": {
+        "n": 0
+      },
+      "R2s": {
+        "n": 0
+      }
+    }
+  },
+  "null": {
+    "permutations": 9999,
+    "seed": 20261216,
+    "rates": {
+      "R1": {
+        "lower": {
+          "count": 0,
+          "p": 0.0001
+        },
+        "upper": {
+          "count": 0,
+          "p": 0.0001
+        }
+      },
+      "R2": {
+        "lower": {
+          "count": 2506,
+          "p": 0.2507
+        },
+        "upper": {
+          "count": 3338,
+          "p": 0.3339
+        }
+      },
+      "R2e": {
+        "lower": {
+          "count": 0,
+          "p": 0.0001
+        },
+        "upper": {
+          "count": 0,
+          "p": 0.0001
+        }
+      },
+      "R4": {
+        "lower": {
+          "count": 0,
+          "p": 0.0001
+        },
+        "upper": {
+          "count": 0,
+          "p": 0.0001
+        }
+      }
+    }
+  },
+  "exactNull": {
+    "distinctLower": 24,
+    "distinctUpper": 3,
+    "rates": {
+      "R1": {
+        "lower": {
+          "count": 0,
+          "of": 24,
+          "rate": 0
+        },
+        "upper": {
+          "count": 0,
+          "of": 3,
+          "rate": 0
+        }
+      },
+      "R2": {
+        "lower": {
+          "count": 6,
+          "of": 24,
+          "rate": 0.25
+        },
+        "upper": {
+          "count": 1,
+          "of": 3,
+          "rate": 0.3333333333333333
+        }
+      },
+      "R2e": {
+        "lower": {
+          "count": 0,
+          "of": 24,
+          "rate": 0
+        },
+        "upper": {
+          "count": 0,
+          "of": 3,
+          "rate": 0
+        }
+      },
+      "R4": {
+        "lower": {
+          "count": 0,
+          "of": 24,
+          "rate": 0
+        },
+        "upper": {
+          "count": 0,
+          "of": 3,
+          "rate": 0
+        }
+      }
+    }
+  }
+}

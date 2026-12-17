@@ -1,0 +1,5 @@
+ZL {'n_pairs': 29538, 'cells': 5, 'cmi': 0.23275, 'cell_null_mean': 0.03158, 'delta_cmi': 0.20117, 'delta_dep': 0.18733, 'share': 1.0739, 'p': 0.001, 'gain_bits_per_pair': 0.17002, 'n_test': 29538}
+IT {'n_pairs': 29196, 'cells': 5, 'cmi': 0.21574, 'cell_null_mean': 0.03026, 'delta_cmi': 0.18547, 'delta_dep': 0.17216, 'share': 1.07735, 'p': 0.001, 'gain_bits_per_pair': 0.15678, 'n_test': 29196}
+LATIN {'n_pairs': 18294, 'cells': 5, 'cmi': 0.10209, 'cell_null_mean': 0.06163, 'delta_cmi': 0.04046, 'delta_dep': 0.03157, 'share': 1.28146, 'p': 0.001, 'gain_bits_per_pair': -0.00992, 'n_test': 18294}
+SYN_POS {'n_pairs': 29538, 'cells': 5, 'cmi': 0.02953, 'cell_null_mean': 0.03075, 'delta_cmi': -0.00123, 'delta_dep': -0.00148, 'share': 0.83032, 'p': 0.862, 'gain_bits_per_pair': -0.02867, 'n_test': 29538}
+DECISION {'ZL': {'position_verdict': 'NOT', 'model_gain': 'material'}, 'IT': {'position_verdict': 'NOT', 'model_gain': 'material'}, 'LATIN': {'position_verdict': 'NOT', 'model_gain': 'negligible'}, 'SYN_POS': {'position_verdict': 'NOT', 'model_gain': 'negligible'}}

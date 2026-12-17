@@ -1,0 +1,1708 @@
+{
+ "arxiv": [
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2612.21159v1",
+   "title": "Unsupervised Copy-Transform Rule Mining for the Voynich Manuscript: Quantitative Comparison with Natural-Language Baselines",
+   "published": "2026-12-13T21:12:04Z",
+   "updated": "2026-12-13T21:12:04Z",
+   "authors": [
+    "Petr Chunaev"
+   ],
+   "summary": "We introduce an unsupervised method for mining copy-transform rules in the Voynich manuscript. It scores exact and edited copies of nearby words against a character Markov background. Three synthetic controls yielded 95.6-99.0% frequency-weighted rule recall. In a 20-corpus study, unrestricted bigram fits to the EVA and v101 transcriptions retained 84 and 69 rules, including exact copying. The rules reproduced medial filler edits and prefix changes. Families described by Timm, Stolfi and others carried 56% and 49% of edit weight. Edited copies received 34.7% and 24.5% of held-out weight, versus 1.5-8.9% in eleven natural-language texts. Word-internal edits carried 49.6% and 48.1% of edit weight, versus at most 14.0%. Both contrasts persisted with trigrams and stroke-based encoding. The Naibbe cipher of Latin shared both patterns. Across three surrogate models, 35-128 of 199 draws per model matched or exceeded its bigram score gain, versus none for either unrestricted transcription or Timm's generator. Holm-adjusted block bootstrap tests linked the dynamic copy-transform profile to scribal hand and illustration topic (p<0.05), in line with work by Davis and by Sterneck, Polish and Bowern. Copy weight was higher at folio ends than at starts. Its decline at line edges accords with Currier's view of lines as functional units. Copy simulations exaggerated spatial keyword clustering. These results constrain copying and cipher hypotheses.",
+   "comment": "100 pages, 25 figures, 70 tables, including appendices",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.IR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2612.17262v1",
+   "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+   "published": "2026-12-10T18:34:50Z",
+   "updated": "2026-12-10T18:34:50Z",
+   "authors": [
+    "Per E. Kummervold"
+   ],
+   "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because word-frequency scaling and character entropies resemble natural language whereas decipherments fail. Here, an analysis of a locked single-codex partition leaving 125 of 226 indexed pages (55.3%) unopened shows that the script reduces to eleven functional sign classes governed by a shared two-dimensional transition graph, yet its scribes systematically overwrite the remaining word-distinguishing slots to satisfy physical page layout. Unsupervised distributional clustering retains 91.9% of within-word spelling predictability at eleven classes (88.1% blind test), and a 24-link planar topology accounts for 98.3% of recurring vocabulary on unseen validation pages (97.8% blind test), unifying all five scribes along one routing gradient (P = 2.2 x 10^-9). Across page-top headroom, wrapped right margins (38.5-fold enrichment versus 0.97-fold across 108,836 medieval Latin manuscript words), vertically alternating left margins and pre-drawn illustration outlines, scribes alter or truncate load-bearing word positions without contextual recoverability, and word-boundary memory resets across every line break in all five hands. These findings indicate rule-governed visual composition rather than conservation of an encoded linguistic text.",
+   "comment": "40 pages (28-page main article including 6 figures, 1 table, Methods, and 10 Extended Data items; plus 12-page Supplementary Information with 5 supplementary figures and 5 tables)",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2610.34499v2",
+   "title": "Can Statistics Tell Whether an Undeciphered Text Is Language? Calibrated Tests on the Voynich Manuscript",
+   "published": "2026-10-25T18:55:32Z",
+   "updated": "2026-11-04T19:19:18Z",
+   "authors": [
+    "Xin Zhang",
+    "Victor S. Sheng"
+   ],
+   "summary": "Statistics are often the only evidence of whether a text in an unread script records a language, but meaningless text shares many of them. A test means little until it is run on texts whose answer is known. We build such tests and apply them to the Voynich manuscript, whose text may be meaningless copying or a language hidden by a cipher. We write both accounts as programs, fit them with the same search budget and check them on held-out statistics. The copying process of Timm and Schinner predicts these statistics better than any cipher with one key, but ciphers with two keys, or that encode only the word classes of a real text, do equally well. A trace of language that needs no decipherment says more. In 28 texts in 16 natural languages the same word pairs keep sharing a line, and the manuscript shows this at half the strength of the weakest. Word codes fall to this level only with heavy miscopying or a plaintext whose word pairs recur weakly, such as abbreviated Latin. Solvers that read enciphered controls find nothing readable in the manuscript under letter ciphers, word codes or codes with one word per letter or syllable. One cipher remains, a nomenclator with two keys, which writes frequent words whole and spells the rest, and whose scribe miscopies more than half of the words. Our tests exclude it in all languages but Arabic and Hebrew. Planted messages show that a short message could still hide.",
+   "comment": "",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL",
+    "cs.CR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2610.08861v1",
+   "title": "Reconstruction of Geometric and Structural Aspects of Undeciphered Messages by Information-theoretic Methods",
+   "published": "2026-10-05T18:45:26Z",
+   "updated": "2026-10-05T18:45:26Z",
+   "authors": [
+    "Hector Zenil",
+    "Abicumaran Uthamacumaran"
+   ],
+   "summary": "In previous work, we established sufficient conditions for recovering geometry and topology from non-random information, demonstrating reconstruction with the Arecibo message. Undeciphered historical records present a related problem: one-way communication without access to their makers' intentions or encoding conventions. Here we extend this framework to the Phaistos Disc, Andean khipu, Rongorongo, Indus inscriptions and the Voynich manuscript, using Egyptian layouts and Arecibo as controls. Algorithmic information dynamics (AID) guides structural perturbations, combining classical information measures, predictive coding, compression and algorithmic-probability-based estimates. Phaistos retains 0.714 bits of excess adjacent-sign mutual information after positional controls; its authentic segmentation lies within a broad information basin, and cross-face boundary prediction achieves AUCs of 0.76 and 0.86. Repetition explains its principal recurrence, while the tested spiral embeddings provide no evidence of additional cross-winding structure. Across several corpora, comparative transfer persists beyond exact shared local pairs. Khipu knot forms distinguish authentic attachments after controlling for degree, depth, fibre and twist (adjusted $p=0.009$); constrained assignment recovers 8.75\\% of concealed parents against 7.87\\% expected by chance. Row-alignment tests yield no comparable evidence after correction. Calibrated BDM recovers Arecibo's 23-column width (search-corrected $p=0.005$), while executable controls detect spatial dependence and eliminate it through interventions on the generator. These findings connect information-based structural reconstruction with interventional reasoning, distinguishing recoverable organisation from semantic decipherment.",
+   "comment": "56 pages",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.IT"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2608.17096v1",
+   "title": "A Glyph Is Not a Letter, a Token Is Not a Word, a Space Is Not a Space: What the Units of Voynichese Are Not",
+   "published": "2026-08-17T20:05:12Z",
+   "updated": "2026-08-17T20:05:12Z",
+   "authors": [
+    "Liudmila Rozanova",
+    "Alexander Temerev"
+   ],
+   "summary": "The Voynich manuscript (Beinecke MS 408) is usually analysed on three unstated assumptions: that its glyphs are letters, that the strings between blanks are words, and that every blank is a word space. We test all three against the Zandbergen-Landini transliteration with matched prose, cipher, and pseudo-text controls and quire-level resampling. None holds, and the failures share a shape: the order in Voynichese sits at the edges of tokens and at graded boundaries between them, not in the succession of tokens themselves. Glyph regularity is too strong for one-to-one substitution of any tested plaintext (conditional entropy 2.7 bits against about 3.5 for Latin, Italian, and English) and resolves instead onto a quire-stable scale of recurrent multi-symbol units. Tokens form a plausible vocabulary, yet the identity of one token predicts the next by under 1% of token entropy, below every matched control (2-10%), while the glyphs at token edges share 0.2 bits of mutual information, more than in any prose control. Blanks fall into two regimes: the separators transcribers marked uncertain behave like word-internal junctures, are physically narrower on the page (AUC 0.905 from independent image coordinates, with the same sign in a small blind ink audit), and are crossed by learned units even when every space is erased before learning. This profile is also what discriminates. A published Voynich-imitating cipher and a self-citation text generator both reproduce the low entropy, the unit scale, the weak token order, and the null result of a calibrated substitution attack; neither reproduces the edge-glyph coupling or the open, hapax-rich vocabulary (70% singleton types against 41% and 59-60%). Any account of the manuscript must therefore earn, rather than assume, the step from glyphs, tokens, and separators to letters, words, and word spaces, and these are the measurements on which to do so.",
+   "comment": "33 pages, 7 figures, 3 appendices. Analysis code and data are included as ancillary files and mirrored at https://github.com/lrozanova/voynich-units",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2609.20835v1",
+   "title": "A Generative Grammar Underlying the Voynich Manuscript, the Pastiche Hypothesis: Evidence from Large Language Models",
+   "published": "2026-07-28T16:51:57Z",
+   "updated": "2026-07-28T16:51:57Z",
+   "authors": [
+    "Nicolas Turenne"
+   ],
+   "summary": "Background: The Voynich Manuscript is a fifteenth-century codex written in an unknown script whose content remains undeciphered. Previous studies suggest that its statistical properties resemble those of natural languages, while its illustrations - primarily plants - recall medieval herbals. Methods: We present a multidisciplinary analysis combining probabilistic modeling, phonetic decomposition, rare-event detection, and multimodal image analysis, based on a newly transliterated corpus. Word- and letter-level distributions are modeled using position-dependent probabilistic grammars, while phonetic patterns are compared across Indo-European, Semitic, and Asian languages. Image-text alignment methods based on large language models are applied to identify potential botanical correspondences. Results: The results indicate that Voynich symbols behave as letters rather than syllabic units, while word-length distributions resemble syllabic structures. Phonetic analyses show closer alignment with consonant-heavy languages such as Hebrew or Arabic than with Indo-European languages. Probabilistic modeling reproduces Zipf-like distributions and reveals extremely low probabilities for repeated initial-letter sequences, indicating a structured imitation of natural language. Image analysis suggests strong correspondences between Voynich plant illustrations and those found in Pseudo-Apuleius herbals from the Mediterranean tradition, consistent with an imitation of medieval medicinal books. Perspectives: These findings support the hypothesis that the Voynich Manuscript follows a structured generative system combining linguistic regularities and herbal knowledge, and demonstrate the value of integrating probabilistic and AI-assisted approaches in the analysis of historical manuscripts.",
+   "comment": "",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2604.25979v2",
+   "title": "A Quantitative Confirmation of the Currier Language Distinction",
+   "published": "2026-04-28T14:18:38Z",
+   "updated": "2026-05-05T15:54:58Z",
+   "authors": [
+    "Christophe Parisel"
+   ],
+   "summary": "We present a unified quantitative analysis of the Currier A/B language distinction in the Voynich Manuscript, proceeding in two stages. First, we confirm that the distinction is genuine: a Beta-Binomial mixture model applied to character-pair substitution ratios across 185 folios, without access to Currier's labels, selects 2 by BIC and predicts held-out folio labels at 89% accuracy. Second, we show that the A/B contrast is not primitive but is a low-resolution projection of a higher-dimensional generative system. Its dominant component is a discrete boolean \"switch\" set once per folio, governing the vowel following the digraphs ch and sh. A two-state binomial mixture achieves Delta\\ AIC = 2,549 over a single-state model and assigns 195 of 197 folios unambiguously. This switch does not operate uniformly: word templates divide into fixed contexts and switchable contexts, with template identity accounting for 92% of variance.",
+   "comment": "",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CR",
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2604.19762v2",
+   "title": "Evidence of Layered Positional and Directional Constraints in the Voynich Manuscript: Implications for Cipher-Like Structure",
+   "published": "2026-03-26T14:01:19Z",
+   "updated": "2026-06-16T14:18:30Z",
+   "authors": [
+    "Christophe Parisel"
+   ],
+   "summary": "The Voynich Manuscript (VMS) exhibits a script of uncertain origin whose grapheme sequences have resisted linguistic analysis. We present a systematic analysis of its grapheme sequences, revealing two complementary structural layers: a character-level right-to-left optimization in word-internal sequences and a left-to-right dependency at word boundaries, a directional dissociation not observed in any of our four comparison languages (English, French, Hebrew, Arabic). We further evaluate two classes of structured generator against a four-signature joint criterion: a parametric slot-based generator and a Cardan grille implementing Rugg's (2004) gibberish hypothesis. Across their full tested parameter spaces, neither class reproduces all four signatures simultaneously. While these results do not rule out generator classes we have not tested, they provide the first quantitative benchmarks against which any future generative or cryptanalytic model of the VMS can be evaluated, and they suggest that the VMS exhibits cipher-like structural constraints that are difficult to reproduce from simple positional or frequency-based mechanisms alone.",
+   "comment": "",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2509.10573v4",
+   "title": "Directionality of the Voynich Script",
+   "published": "2025-09-11T15:05:52Z",
+   "updated": "2025-09-24T15:35:24Z",
+   "authors": [
+    "Christophe Parisel"
+   ],
+   "summary": "While the Voynich Manuscript was almost certainly written left-to-right (LTR), the question whether the underlying script or cipher reads LTR or right-to-left (RTL) has received little quantitative attention. We introduce a statistical method that leverages n-gram perplexity asymmetry to determine directional bias in character sequences.",
+   "comment": "",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2505.02261v1",
+   "title": "The Voynich Codex Decoded: Statistical Symbolism and Scroll-Wide Logic",
+   "published": "2025-04-14T08:41:30Z",
+   "updated": "2025-04-14T08:41:30Z",
+   "authors": [
+    "Suhaib A. Jama"
+   ],
+   "summary": "This paper introduces a structured decoding framework for the Voynich Manuscript, based on mathematical rhythm, symbolic transformation, and glyph-level recursion. Rather than interpret symbols phonetically, this method decodes them by structural roles and spatial pacing. Using scroll-wide sequencing, the system tracks prime number grouping, Fibonacci clustering, and golden ratio alignment. These symbolic structures are validated using a ten-part chi-squared test suite and Boolean logic. The method is falsifiable and reproducible. Scroll sections like f57v, f88v, and f91r are used to demonstrate glyph flow, breath-segment patterns, and tri-dot alignment. This decoding strategy challenges assumptions about pre-phonetic manuscripts and proposes a new lens for interpreting symbolic logic.",
+   "comment": "29 pages; includes glyph mapping, golden ratio alignment, and boolean-chi-squared validation protocols",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.SC",
+    "cs.CR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2404.13069v1",
+   "title": "Subtle Signs of Scribal Intent in the Voynich Manuscript",
+   "published": "2024-04-14T14:54:01Z",
+   "updated": "2024-04-14T14:54:01Z",
+   "authors": [
+    "Andrew Steckley",
+    "Noah Steckley"
+   ],
+   "summary": "This study explores the cryptic Voynich Manuscript, by looking for subtle signs of scribal intent hidden in overlooked features of the \"Voynichese\" script. The findings indicate that distributions of tokens within paragraphs vary significantly based on positions defined not only by elements intrinsic to the script such as paragraph and line boundaries but also by extrinsic elements, namely the hand-drawn illustrations of plants.",
+   "comment": "Submitted to Histocrypt 2024",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2107.05381v1",
+   "title": "Can Evolutionary Computation Help us to Crib the Voynich Manuscript ?",
+   "published": "2021-07-07T23:39:59Z",
+   "updated": "2021-07-07T23:39:59Z",
+   "authors": [
+    "Daniel Devatman Hromada"
+   ],
+   "summary": "Departing from the postulate that Voynich Manuscript is not a hoax but rather encodes authentic contents, our article presents an evolutionary algorithm which aims to find the most optimal mapping between voynichian glyphs and candidate phonemic values. Core component of the decoding algorithm is a process of maximization of a fitness function which aims to find most optimal set of substitution rules allowing to transcribe the part of the manuscript -- which we call the Calendar -- into lists of feminine names. This leads to sets of character subsitution rules which allow us to consistently transcribe dozens among three hundred calendar tokens into feminine names: a result far surpassing both ``popular'' as well as \"state of the art\" tentatives to crack the manuscript. What's more, by using name lists stemming from different languages as potential cribs, our ``adaptive'' method can also be useful in identification of the language in which the manuscript is written. As far as we can currently tell, results of our experiments indicate that the Calendar part of the manuscript contains names from baltoslavic, balkanic or hebrew language strata. Two further indications are also given: primo, highest fitness values were obtained when the crib list contains names with specific infixes at token's penultimate position as is the case, for example, for slavic \\textbf{feminine diminutives} (i.e. names ending with -ka and not -a). In the most successful scenario, 240 characters contained in 35 distinct Voynichese tokens were successfully transcribed. Secundo, in case of crib stemming from Hebrew language, whole adaptation process converges to significantly better fitness values when transcribing voynichian tokens whose order of individual characters have been reversed, and when lists feminine and not masculine names are used as the crib.",
+   "comment": "16 pages, 3 figures, 2 source code snippets",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL",
+    "cs.IR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2107.02858v1",
+   "title": "Topic Modeling in the Voynich Manuscript",
+   "published": "2021-07-06T19:50:03Z",
+   "updated": "2021-07-06T19:50:03Z",
+   "authors": [
+    "Rachel Sterneck",
+    "Annie Polish",
+    "Claire Bowern"
+   ],
+   "summary": "This article presents the results of investigations using topic modeling of the Voynich Manuscript (Beinecke MS408). Topic modeling is a set of computational methods which are used to identify clusters of subjects within text. We use latent dirichlet allocation, latent semantic analysis, and nonnegative matrix factorization to cluster Voynich pages into `topics'. We then compare the topics derived from the computational models to clusters derived from the Voynich illustrations and from paleographic analysis. We find that computationally derived clusters match closely to a conjunction of scribe and subject matter (as per the illustrations), providing further evidence that the Voynich Manuscript contains meaningful text.",
+   "comment": "See https://lingbuzz.net/lingbuzz/006068 for a version that has the Voynich font (and better figure placement), since arxiv does not allow xelatex compilation",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2104.12548v1",
+   "title": "The Cardan grille approach to the Voynich MS taken to the next level",
+   "published": "2021-04-11T06:32:15Z",
+   "updated": "2021-04-11T06:32:15Z",
+   "authors": [
+    "René Zandbergen"
+   ],
+   "summary": "The Voynich MS is an illustrated 15th century manuscript, whose text is written in an unknown alphabet, which has not been translated until today. In 2004 Gordon Rugg published a paper in which he proposed that this text is likely to be meaningless, and could have been composed by an alternative application of a so-called Cardan Grille, namely by moving a piece of cardboard with holes over a large table of word fragments, and writing down the words that thus appear. This paper caused considerable discussion in the circles of people interested in the Voynich MS text, but it has not found many followers, even until today. The present paper takes a closer look at the mechanics of this method. Based on this, a more generic method is proposed, which is considerably simpler, both to set up and to execute. It is shown that the unusual word length distribution of the Voynich MS, which is very close to binomial, could be a consequence of the application of such a method. Furthermore, it is argued that this method could not only be used to create meaningless text, but also to encode meaningful text. A first high-level analysis looks at whether such a method could indeed have been applied to create the Voynich MS text, but this is certainly far from conclusive. The main aim of this paper is to inspire further research of the Voynich MS text into a new direction that has not yet been explored in great detail.",
+   "comment": "17 pages, 7 figures, 9 tables",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CY",
+    "cs.DL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/2010.14697v2",
+   "title": "Character Entropy in Modern and Historical Texts: Comparison Metrics for an Undeciphered Manuscript",
+   "published": "2020-10-28T01:53:59Z",
+   "updated": "2021-05-18T23:33:40Z",
+   "authors": [
+    "Luke Lindemann",
+    "Claire Bowern"
+   ],
+   "summary": "This paper outlines the creation of three corpora for multilingual comparison and analysis of the Voynich manuscript: a corpus of Voynich texts partitioned by Currier language, scribal hand, and transcription system, a corpus of 294 language samples compiled from Wikipedia, and a corpus of eighteen transcribed historical texts in eight languages. These corpora will be utilized in subsequent work by the Voynich Working Group at Yale University. We demonstrate the utility of these corpora for studying characteristics of the Voynich script and language, with an analysis of conditional character entropy in Voynichese. We discuss the interaction between character entropy and language, script size and type, glyph compositionality, scribal conventions and abbreviations, positional character variants, and bigram frequency. This analysis characterizes the interaction between script compositionality, character size, and predictability. We show that substantial manipulations of glyph composition are not sufficient to align conditional entropy levels with natural languages. The unusually predictable nature of the Voynichese script is not attributable to a particular script or transcription system, underlying language, or substitution cipher. Voynichese is distinct from every comparison text in our corpora because character placement is highly constrained within the word, and this may indicate the loss of phonemic distinctions from the underlying language.",
+   "comment": "Updated following updates to corpus files (see paper for details)",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1806.08467v1",
+   "title": "Paragraph-based complex networks: application to document classification and authenticity verification",
+   "published": "2018-06-22T01:58:44Z",
+   "updated": "2018-06-22T01:58:44Z",
+   "authors": [
+    "Henrique F. de Arruda",
+    "Vanessa Q. Marinho",
+    "Luciano da F. Costa",
+    "Diego R. Amancio"
+   ],
+   "summary": "With the increasing number of texts made available on the Internet, many applications have relied on text mining tools to tackle a diversity of problems. A relevant model to represent texts is the so-called word adjacency (co-occurrence) representation, which is known to capture mainly syntactical features of texts.In this study, we introduce a novel network representation that considers the semantic similarity between paragraphs. Two main properties of paragraph networks are considered: (i) their ability to incorporate characteristics that can discriminate real from artificial, shuffled manuscripts and (ii) their ability to capture syntactical and semantic textual features. Our results revealed that real texts are organized into communities, which turned out to be an important feature for discriminating them from artificial texts. Interestingly, we have also found that, differently from traditional co-occurrence networks, the adopted representation is able to capture semantic features. Additionally, the proposed framework was employed to analyze the Voynich manuscript, which was found to be compatible with texts written in natural languages. Taken together, our findings suggest that the proposed methodology can be combined with traditional network models to improve text classification tasks.",
+   "comment": "",
+   "doi": "10.1016/j.ipm.2018.12.008",
+   "journal": "Information Processing & Management 56 (3) 479-494, 2019",
+   "cats": [
+    "cs.CL",
+    "physics.soc-ph"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1709.01634v2",
+   "title": "The Voynich Manuscript is Written in Natural Language: The Pahlavi Hypothesis",
+   "published": "2017-09-06T00:15:37Z",
+   "updated": "2017-10-06T16:52:11Z",
+   "authors": [
+    "J. Michael Herrmann"
+   ],
+   "summary": "The late medieval Voynich Manuscript (VM) has resisted decryption and was considered a meaningless hoax or an unsolvable cipher. Here, we provide evidence that the VM is written in natural language by establishing a relation of the Voynich alphabet and the Iranian Pahlavi script. Many of the Voynich characters are upside-down versions of their Pahlavi counterparts, which may be an effect of different writing directions. Other Voynich letters can be explained as ligatures or departures from Pahlavi with the intent to cope with known problems due to the stupendous ambiguity of Pahlavi text. While a translation of the VM text is not attempted here, we can confirm the Voynich-Pahlavi relation at the character level by the transcription of many words from the VM illustrations and from parts of the main text. Many of the transcribed words can be identified as terms from Zoroastrian cosmology which is in line with the use of Pahlavi script in Zoroastrian communities from medieval times.",
+   "comment": "23 pages, 15 figures, 4 tables. Second version: one reference added, duplicate text removed from introduction",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1611.09122v1",
+   "title": "Statistical Properties of European Languages and Voynich Manuscript Analysis",
+   "published": "2016-11-18T03:48:04Z",
+   "updated": "2016-11-18T03:48:04Z",
+   "authors": [
+    "Andronik Arutyunov",
+    "Leonid Borisov",
+    "Sergey Fedorov",
+    "Anastasiya Ivchenko",
+    "Elizabeth Kirina-Lilinskaya",
+    "Yurii Orlov",
+    "Konstantin Osminin",
+    "Sergey Shilin",
+    "Dmitriy Zeniuk"
+   ],
+   "summary": "The statistical properties of letters frequencies in European literature texts are investigated. The determination of logarithmic dependence of letters sequence for one-language and two-language texts are examined. The pare of languages is suggested for Voynich Manuscript. The internal structure of Manuscript is considered. The spectral portraits of two-letters distribution are constructed.",
+   "comment": "",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "stat.AP",
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1604.04149v10",
+   "title": "Voynich Manuscript or Book of Dunstan coding and decoding methods",
+   "published": "2016-04-13T15:14:04Z",
+   "updated": "2018-06-29T15:00:00Z",
+   "authors": [
+    "Alexander Ulyanenkov"
+   ],
+   "summary": "The Voynich manuscript is the book initially dated as fifteenth century book. It written using specific and smart coding methods. This article describes the methods how it was analyzed and how coding keys were found. The last manuscript page decoding. Correlation of the last VMS page content with John Dee notes dedicated to 12th of December 1587. The proof that the Voynich manuscript and the \"Book of Dunstan\" - the same manuscripts. This article contains Engish version(pages 1-86) and equal Russian (pages 87 - 192) version. The new chapter (#13) is dedicated to Christian symbolics in VMS as well as for the solution of the riddle of 3 queens in astrological part and the riddle of diagram with 2 cancers (red and white) as additional proof of John Dee authorship of manuscript.",
+   "comment": "192 pages, (pages 1 - 86 with original English version, pages 87 - 192 with original Russian version, both versions are equal), 159 figures, 55 coding keys, 17 coded numerals. Logic in philosophy of Science. Logic of the natural language. Cryptology. History of cryptology",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1601.07435v2",
+   "title": "Co-Occurrence Patterns in the Voynich Manuscript",
+   "published": "2016-01-27T16:37:08Z",
+   "updated": "2016-02-08T08:18:24Z",
+   "authors": [
+    "Torsten Timm"
+   ],
+   "summary": "The Voynich Manuscript is a medieval book written in an unknown script. This paper studies the distribution of similarly spelled words in the Voynich Manuscript. It shows that the distribution of words within the manuscript is not compatible with natural languages.",
+   "comment": "19 pages; tables for sections of the VMS added; 'The Towneley plays' as example for English poetry added; revised version",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CL",
+    "cs.CR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1407.6639v3",
+   "title": "How the Voynich Manuscript was created",
+   "published": "2014-07-24T16:26:45Z",
+   "updated": "2015-12-09T23:38:21Z",
+   "authors": [
+    "Torsten Timm"
+   ],
+   "summary": "The Voynich manuscript is a medieval book written in an unknown script. This paper studies the relation between similarly spelled words in the Voynich manuscript. By means of a detailed analysis of similar spelled words it was possible to reveal the text generation method used for the Voynich manuscript.",
+   "comment": "96 pages, 17 figures, revised version",
+   "doi": "",
+   "journal": "",
+   "cats": [
+    "cs.CR",
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "id": "http://arxiv.org/abs/1303.0347v1",
+   "title": "Probing the statistical properties of unknown texts: application to the Voynich Manuscript",
+   "published": "2013-03-02T03:57:15Z",
+   "updated": "2013-03-02T03:57:15Z",
+   "authors": [
+    "Diego R. Amancio",
+    "Eduardo G. Altmann",
+    "Diego Rybski",
+    "Osvaldo N. Oliveira",
+    "Luciano da F. Costa"
+   ],
+   "summary": "While the use of statistical physics methods to analyze large corpora has been useful to unveil many patterns in texts, no comprehensive investigation has been performed investigating the properties of statistical measurements across different languages and texts. In this study we propose a framework that aims at determining if a text is compatible with a natural language and which languages are closest to it, without any knowledge of the meaning of the words. The approach is based on three types of statistical measurements, i.e. obtained from first-order statistics of word properties in a text, from the topology of complex networks representing text, and from intermittency concepts where text is treated as a time series. Comparative experiments were performed with the New Testament in 15 different languages and with distinct books in English and Portuguese in order to quantify the dependency of the different measurements on the language and on the story being told in the book. The metrics found to be informative in distinguishing real texts from their shuffled versions include assortativity, degree and selectivity of words. As an illustration, we analyze an undeciphered medieval manuscript known as the Voynich Manuscript. We show that it is mostly compatible with natural languages and incompatible with random texts. We also obtain candidates for key-words of the Voynich Manuscript which could be helpful in the effort of deciphering it. Because we were able to identify statistical measurements that are more dependent on the syntax than on the semantics, the framework may also serve for text analysis in language-dependent applications.",
+   "comment": "",
+   "doi": "10.1371/journal.pone.0067310",
+   "journal": "PLoS ONE 8(7): e67310 (2013)",
+   "cats": [
+    "physics.soc-ph",
+    "cs.CL",
+    "physics.data-an"
+   ]
+  }
+ ],
+ "crossref": [
+  {
+   "source": "crossref",
+   "doi": "10.1080/0161-118691861010",
+   "title": "THE VOYNICH MANUSCRIPT - BY VOYNICH?",
+   "issued": "1986-10",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "BARLOW, MICHAEL"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1163/9789004337862_lgbo_com_220666",
+   "title": "Voynich-Manuskript",
+   "issued": "",
+   "container": "Lexikon des gesamten Buchwesens Online",
+   "publishers": "Walter de Gruyter GmbH",
+   "type": "dataset",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_14",
+   "title": "The Author/Artist of the Voynich Codex",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_17",
+   "title": "Correction to: Unraveling the Voynich Codex",
+   "issued": "2019",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Janick, Jules",
+    "Tucker, Arthur O."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-030-19377-5_4",
+   "title": "Phytomorph Identification in the Voynich Codex",
+   "issued": "2019",
+   "container": "Flora of the Voynich Codex",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_2",
+   "title": "The Voynich Codex",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Janick, Jules",
+    "Tucker, Arthur O."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_1",
+   "title": "Origin and Provenance of the Voynich Codex",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1163/9789004337862__com_220666",
+   "title": "Voynich-Manuskript",
+   "issued": "",
+   "container": "Lexikon des gesamten Buchwesens Online",
+   "publishers": "Walter de Gruyter GmbH",
+   "type": "dataset",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.12987/9780300283730-004",
+   "title": "2 The Voynich Manuscript",
+   "issued": "2025-6-20",
+   "container": "Cryptic",
+   "publishers": "Yale University Press",
+   "type": "book-chapter",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_15",
+   "title": "Voynich Codex Claimants",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2013.797045",
+   "title": "A Milestone in Voynich Manuscript Research: Voynich 100 Conference in Monte Porzio Catone, Italy",
+   "issued": "2013-7-3",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Schmeh, Klaus"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_12",
+   "title": "Mesoamerican Languages and the Voynich Codex",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Moreira, Fernando A."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2307/jj.30019289.6",
+   "title": "THE VOYNICH MANUSCRIPT (c. 1404–38)",
+   "issued": "2025-6-18",
+   "container": "Cryptic",
+   "publishers": "Yale University Press",
+   "type": "book-chapter",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1146/knowable-081921-1",
+   "title": "Can statistics help crack the mysterious Voynich manuscript?",
+   "issued": "2021-8-20",
+   "container": "Knowable Magazine",
+   "publishers": "Annual Reviews",
+   "type": "journal-article",
+   "authors": [
+    "Miller, Greg"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2307/jj.30019289.15",
+   "title": "CRYPTIC WRITINGS AND THE VOYNICH MYSTERY",
+   "issued": "2025-6-18",
+   "container": "Cryptic",
+   "publishers": "Yale University Press",
+   "type": "book-chapter",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.12987/9780300283730-012",
+   "title": "10 Cryptic Writings and the Voynich Mystery",
+   "issued": "2025-6-20",
+   "container": "Cryptic",
+   "publishers": "Yale University Press",
+   "type": "book-chapter",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2139/ssrn.7367158",
+   "title": "What the Voynich Manuscript Says: Nothing",
+   "issued": "2026",
+   "container": "",
+   "publishers": "Elsevier BV",
+   "type": "posted-content",
+   "authors": [
+    "Gropper, Jonathan"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.31235/osf.io/8b4we_v1",
+   "title": "A Key to the Voynich Manuscript",
+   "issued": "2025-2-27",
+   "container": "",
+   "publishers": "Center for Open Science",
+   "type": "posted-content",
+   "authors": [
+    "Caspari, Gino",
+    "Faccini, Agnese"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-030-19377-5_1",
+   "title": "An Introduction to the Voynich Codex",
+   "issued": "2019",
+   "container": "Flora of the Voynich Codex",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1093/ww/9780199540884.013.u218597",
+   "title": "Voynich, Wilfrid Michael, (1865–1930), bibliographer, lecturer, and writer; naturalised British subject; Pole",
+   "issued": "2007-12-1",
+   "container": "Who Was Who",
+   "publishers": "Oxford University Press",
+   "type": "reference-entry",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.59350/tzbdv-mxr65",
+   "title": "Converting the Voynich Manuscript into an eBook",
+   "issued": "2013-8-23",
+   "container": "",
+   "publishers": "Front Matter",
+   "type": "posted-content",
+   "authors": [
+    "Eden, Terence"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_3",
+   "title": "An Historical Context for the Voynich Codex: Aztec Mexico and Catholic Spain",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Moreira, Fernando A."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.34055/osf.io/xq4mv_v1",
+   "title": "The Apprentice’s Codex: A Practical Origin Theory for the Voynich Manuscript",
+   "issued": "2025-10-24",
+   "container": "",
+   "publishers": "Center for Open Science",
+   "type": "posted-content",
+   "authors": [
+    "Vang, Alex Benjamin"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.59350/zhqgk-a9740",
+   "title": "Converting the Voynich Manuscript into an eBook",
+   "issued": "2013-8-23",
+   "container": "",
+   "publishers": "Front Matter",
+   "type": "posted-content",
+   "authors": [
+    "Eden, Terence"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.3318/dib.008824.v1",
+   "title": "Voynich, Ethel Lilian",
+   "issued": "2009-10-1",
+   "container": "Dictionary of Irish Biography",
+   "publishers": "Royal Irish Academy",
+   "type": "reference-entry",
+   "authors": [
+    "White, Lawrence William"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1016/s0262-4079(14)60415-2",
+   "title": "Mystery Voynich manuscript gets preliminary alphabet",
+   "issued": "2014-3",
+   "container": "New Scientist",
+   "publishers": "Elsevier BV",
+   "type": "journal-article",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3_5",
+   "title": "Phytomorphs in the Pharmaceutical Section: The Rosetta Stone of the Voynich Codex",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book-chapter",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2018.1435196",
+   "title": "Review of <i>The Voynich Manuscript</i> by Raymond Clemens and <i>The Voynich Manuscript: The world's most Mysterious and Esoteric Codex</i> by Stephen Skinner",
+   "issued": "2018-2-23",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Schmeh, Klaus"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.31219/osf.io/syu3n",
+   "title": "Subtle Signs of Scribal Intent in the Voynich Manuscript",
+   "issued": "2024-2-14",
+   "container": "",
+   "publishers": "Center for Open Science",
+   "type": "posted-content",
+   "authors": [
+    "Steckley, Andrew",
+    "Steckley, Noah"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.65649/8eb34993",
+   "title": "Unlocking the Voynich Cipher via the New Algorithmic Coding Hypothesis",
+   "issued": "2025",
+   "container": "Longevity Horizon",
+   "publishers": "Young Scientists' Club Named After Academician Ilia Vekua",
+   "type": "journal-article",
+   "authors": [
+    "Tkemaladze, Jaba"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.20935/al4020",
+   "title": "The Manuscript and the Meandering Mind: Voynich Codex.",
+   "issued": "2021-12-1",
+   "container": "Academia Letters",
+   "publishers": "Academia.edu",
+   "type": "journal-article",
+   "authors": [
+    "Cheshire, Gerard"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2139/ssrn.6149568",
+   "title": "A Morphological Operator Grammar and Unsupervised POS Tagging Framework for the Voynich Manuscript",
+   "issued": "2026",
+   "container": "",
+   "publishers": "Elsevier BV",
+   "type": "posted-content",
+   "authors": [
+    "Nazzal, Mohammad"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2139/ssrn.5748782",
+   "title": "Developing a Decipherment Framework (VEMORIC) to Solve the Voynich Manuscript via Quantitative Morphology",
+   "issued": "2025",
+   "container": "",
+   "publishers": "Elsevier BV",
+   "type": "posted-content",
+   "authors": [
+    "Bodla, Sriyan"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.25223/brad.n40.2022.a17",
+   "title": "The succulents in the mysterious Voynich manuscript",
+   "issued": "2022-5-23",
+   "container": "Bradleya",
+   "publishers": "British Cactus and Succulent Society",
+   "type": "journal-article",
+   "authors": [
+    "Thomson, George"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1016/s0262-4079(11)61201-3",
+   "title": "Uncrackable codes: The Voynich manuscript",
+   "issued": "2011-5",
+   "container": "New Scientist",
+   "publishers": "Elsevier BV",
+   "type": "journal-article",
+   "authors": [
+    "Campbell, MacGregor"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1146/knowable-082321-1",
+   "title": "Parsing the bizarre Voynich manuscript, and talking in whistles",
+   "issued": "2021-8-22",
+   "container": "Knowable Magazine",
+   "publishers": "Annual Reviews",
+   "type": "journal-article",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.15406/jhaas.2022.07.00262",
+   "title": "The Voynich Manuscript: Decoded",
+   "issued": "2022-11-22",
+   "container": "Journal of Historical Archaeology &amp; Anthropological Sciences",
+   "publishers": "MedCrave Group Kft.",
+   "type": "journal-article",
+   "authors": [
+    "Crowe, Fletcher"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1353/pgn.2017.0007",
+   "title": "The Voynich Manuscript ed. by Clemens, Raymond",
+   "issued": "2017",
+   "container": "Parergon",
+   "publishers": "Project MUSE",
+   "type": "journal-article",
+   "authors": [
+    "Burrows, Toby"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2019.1706063",
+   "title": "On the Voynich manuscript",
+   "issued": "2020-2-4",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Daruka, István"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/0161-119991887964",
+   "title": "A NOTE ON THE VOYNICH MANUSCRIPT",
+   "issued": "1999-10",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Williams, Robert L."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2139/ssrn.7753661",
+   "title": "A Text Generator for Herbal A of the Voynich Manuscript: Design, Implementation, and Statistical Evaluation",
+   "issued": "2026",
+   "container": "",
+   "publishers": "Elsevier BV",
+   "type": "posted-content",
+   "authors": [
+    "Izumo, Takashi"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1353/wlt.2024.a936118",
+   "title": "The Voynich Manuscript",
+   "issued": "2024-9",
+   "container": "World Literature Today",
+   "publishers": "Project MUSE",
+   "type": "journal-article",
+   "authors": [
+    "Esposito, Veronica"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.20944/preprints202509.0403.v1",
+   "title": "Voynich Manuscript Decryption: A Novel Compression-Based Hypothesis and Computational Framework",
+   "issued": "2025-9-4",
+   "container": "",
+   "publishers": "MDPI AG",
+   "type": "posted-content",
+   "authors": [
+    "Tkemaladze, Jaba"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1016/s0262-4079(16)31772-9",
+   "title": "Voynich text may be elaborate hoax",
+   "issued": "2016-10",
+   "container": "New Scientist",
+   "publishers": "Elsevier BV",
+   "type": "journal-article",
+   "authors": [
+    "Boyle, Rebecca"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1002/9781119281269.ch1",
+   "title": "Identification of Phytomorphs in the Voynich Codex",
+   "issued": "2016-9-24",
+   "container": "Horticultural Reviews",
+   "publishers": "John Wiley & Sons, Inc.",
+   "type": "book-chapter",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-319-77294-3",
+   "title": "Unraveling the Voynich Codex",
+   "issued": "2018",
+   "container": "Fascinating Life Sciences",
+   "publishers": "Springer International Publishing",
+   "type": "book",
+   "authors": [
+    "Janick, Jules",
+    "Tucker, Arthur O."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.32388/dliilj",
+   "title": "The Theoretical Background of (Dis) similarity Algorithms: Analyzing the Voynich Manuscript as an Application",
+   "issued": "2026-11-17",
+   "container": "",
+   "publishers": "Qeios Ltd",
+   "type": "posted-content",
+   "authors": [
+    "Carbó-Dorca, Ramon"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.55248/gengpi.5.0624.1511",
+   "title": "The Doorway to Deciphering: Methodology and Analysis of Successful Decoding Results in the Voynich Manuscript",
+   "issued": "2024-6",
+   "container": "International Journal of Research Publication and Reviews",
+   "publishers": "Genesis Global Publication",
+   "type": "journal-article",
+   "authors": [
+    "Gladyševa, Alisa"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.4000/16k0a",
+   "title": "Singulion Structure and the Voynich Manuscript",
+   "issued": "2026",
+   "container": "Digital Medievalist",
+   "publishers": "OpenEdition",
+   "type": "journal-article",
+   "authors": [
+    "Layfield, Colin",
+    "Davis, Lisa Fagin"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2139/ssrn.5359060",
+   "title": "Voynich Decrypted Evidence of Czech Shorthand and Latin Alchemical Compression in a 15th-Century Manuscript",
+   "issued": "2025",
+   "container": "",
+   "publishers": "Elsevier BV",
+   "type": "posted-content",
+   "authors": [
+    "Quereshi, Advocate Anwar M"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.9783/9781512818239-004",
+   "title": "II. The Voynich Cipher Manuscript of Roger Bacon: Sketch of Its History",
+   "issued": "1928-12-31",
+   "container": "The Cipher of Roger Bacon",
+   "publishers": "University of Pennsylvania Press",
+   "type": "book-chapter",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/0161-119591883737",
+   "title": "WILLIAM F. FRIEDMAN'S TRANSCRIPTION OF THE VOYNICH MANUSCRIPT",
+   "issued": "1995-1",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Reeds, Jim"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.19080/gjaa.2018.04.555666",
+   "title": "The Voynich Manuscript Interprupted as Tibetan",
+   "issued": "2018-7-20",
+   "container": "Global Journal of Archaeology &amp; Anthropology",
+   "publishers": "Juniper Publishers",
+   "type": "journal-article",
+   "authors": [
+    "Cusack, Paul TE"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611190601133539",
+   "title": "The Voynich Manuscript: Evidence of the Hoax Hypothesis",
+   "issued": "2007-3-28",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Schinner, Andreas"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.63744/2ezxpskcezq4",
+   "title": "The Application of Latent Semantic Analysis to the Voynich Manuscript",
+   "issued": "2026-5-15",
+   "container": "Digital Humanities Quarterly",
+   "publishers": "The Association for Computers and the Humanities",
+   "type": "journal-article",
+   "authors": [
+    "Layfield, Colin",
+    "Davis, Lisa Fagin"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.55277/researchhub.6mperx6d.1",
+   "title": "Download PDF Cryptic: From Voynich to the Angel Diaries, the Story of the World's Mysterious Manuscripts by Garry J. Shaw",
+   "issued": "2026-5-4",
+   "container": "",
+   "publishers": "ResearchHub Technologies, Inc.",
+   "type": "report",
+   "authors": [
+    "Quintero, Wayne"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1016/s0262-4079(13)61585-7",
+   "title": "New signs of language surface in mystery Voynich text",
+   "issued": "2013-6",
+   "container": "New Scientist",
+   "publishers": "Elsevier BV",
+   "type": "journal-article",
+   "authors": [
+    "Grossman, Lisa"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.5040/9781350179240.00000175",
+   "title": "Doctor Voynich and Her Children",
+   "issued": "2021",
+   "container": "The Methuen Drama Book of Trans Plays",
+   "publishers": "Methuen Drama",
+   "type": "other",
+   "authors": [
+    "Keyes, Leanna",
+    "Mantoan, Lindsey",
+    "Schiller, Angela Farr"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1371/journal.pone.0260948",
+   "title": "The Voynich manuscript: Symbol roles revisited",
+   "issued": "2022-1-27",
+   "container": "PLOS ONE",
+   "publishers": "Public Library of Science (PLoS)",
+   "type": "journal-article",
+   "authors": [
+    "Matlach, Vladimír",
+    "Janečková, Barbora Anna",
+    "Dostál, Daniel"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1093/ref:odnb/38488",
+   "title": "Voynich [née Boole], Ethel Lilian [Lily] [E. L. V.]",
+   "issued": "2004-9-23",
+   "container": "Oxford Dictionary of National Biography",
+   "publishers": "Oxford University PressOxford",
+   "type": "reference-entry",
+   "authors": [
+    "Waddington, Patrick"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/0161-119191865876",
+   "title": "STATISTICAL PROPERTIES OF TWO FOLIOS OF THE VOYNICH MANUSCRIPT",
+   "issued": "1991-7",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Guy, Jacques B. M."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.5040/9798216012986.0019",
+   "title": "FATHER AND FATHERHOOD: ETHEL VOYNICH AND GRAHAM GREENE",
+   "issued": "2007",
+   "container": "The Serpent and the Dove",
+   "publishers": "Praeger",
+   "type": "other",
+   "authors": []
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2307/2848508",
+   "title": "Roger Bacon and the Voynich MS",
+   "issued": "1931-7",
+   "container": "Speculum",
+   "publishers": "University of Chicago Press",
+   "type": "journal-article",
+   "authors": [
+    "Manly, John Matthews"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2026.2697318",
+   "title": "The Voynich Manuscript’s positional entropy collapse: comparative evidence from languages and ciphers",
+   "issued": "2026-9-7",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Kinnison, Rod"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.55277/researchhub.c8utfzk3.1",
+   "title": "[PDF/Kindle] Cryptic: From Voynich to the Angel Diaries, the Story of the World's Mysterious Manuscripts by Garry J. Shaw",
+   "issued": "2026-4-26",
+   "container": "",
+   "publishers": "ResearchHub Technologies, Inc.",
+   "type": "report",
+   "authors": [
+    "Brooks, Shawna"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.18562/fdlc0019",
+   "title": "El códice Voynich",
+   "issued": "2017",
+   "container": "Fronteras de la Ciencia",
+   "publishers": "Universidad Metropolitana",
+   "type": "journal-article",
+   "authors": [
+    "Violat Bordonau, Francisco A."
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1007/978-3-030-19377-5",
+   "title": "Flora of the Voynich Codex",
+   "issued": "2019",
+   "container": "",
+   "publishers": "Springer International Publishing",
+   "type": "book",
+   "authors": [
+    "Tucker, Arthur O.",
+    "Janick, Jules"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2021.1919944",
+   "title": "Deciphering the Voynich manuscript: propositions to unlock research",
+   "issued": "2021-7-20",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Parmentier, François"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.21203/rs.3.rs-9755825/v1",
+   "title": "A Statistical Turing Test for the Voynich Manuscript: Evaluating Eight Quantitative Linguistic Properties Across Nine Generative Model Families",
+   "issued": "2026-5-20",
+   "container": "",
+   "publishers": "Springer Science and Business Media LLC",
+   "type": "posted-content",
+   "authors": [
+    "Ou, Yang"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2016.1206753",
+   "title": "Hoaxing statistical features of the Voynich Manuscript",
+   "issued": "2016-9-13",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Rugg, Gordon",
+    "Taylor, Gavin"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2019.1596998",
+   "title": "Glyph combinations across word breaks in the Voynich manuscript",
+   "issued": "2019-6-3",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Smith, Emma May",
+    "Ponzi, Marco"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/01611194.2012.660846",
+   "title": "100 Years Times Two: Alan Turing and the Voynich Manuscript",
+   "issued": "2012-4",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Bauer, Craig"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1038/scientificamerican0704-104",
+   "title": "The Mystery of the Voynich Manuscript",
+   "issued": "2004-7",
+   "container": "Scientific American",
+   "publishers": "Springer Science and Business Media LLC",
+   "type": "journal-article",
+   "authors": [
+    "Rugg, Gordon"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.2307/2856859",
+   "title": "Botanical Observations on the Voynich MS.",
+   "issued": "1944-1",
+   "container": "Speculum",
+   "publishers": "University of Chicago Press",
+   "type": "journal-article",
+   "authors": [
+    "O'Neill, Hugh"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.55277/researchhub.eoy766ki.1",
+   "title": "{epub download} Cryptic: From Voynich to the Angel Diaries, the Story of the World's Mysterious Manuscripts by Garry J. Shaw",
+   "issued": "2026-5-5",
+   "container": "",
+   "publishers": "ResearchHub Technologies, Inc.",
+   "type": "report",
+   "authors": [
+    "Mayer, Jerry"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1080/0161-110491892755",
+   "title": "AN ELEGANT HOAX? A POSSIBLE SOLUTION TO THE VOYNICH MANUSCRIPT",
+   "issued": "2004-1",
+   "container": "Cryptologia",
+   "publishers": "Informa UK Limited",
+   "type": "journal-article",
+   "authors": [
+    "Rugg, Gordon"
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1353/tyr.2017.0044",
+   "title": "THE UNKNOWN IS STILL WINNING: THE VOYNICH MANUSCRIPT",
+   "issued": "2017",
+   "container": "The Yale Review",
+   "publishers": "Project MUSE",
+   "type": "journal-article",
+   "authors": [
+    "Trilling, James"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "news",
+   "title": "The 600-Year-Old Book That No One Can Read—and How Computers May Finally Crack the World’s Most Baffling Code - Popular Mechanics",
+   "pubDate": "Wed, 09 Dec 2026 19:00:00 GMT",
+   "outlet": "Popular Mechanics",
+   "url": "https://www.popularmechanics.com"
+  },
+  {
+   "source": "news",
+   "title": "We May Have Been Reading The Voynich Manuscript In The Wrong Order For Over A Century - IFLScience",
+   "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
+   "outlet": "IFLScience",
+   "url": "https://www.iflscience.com"
+  },
+  {
+   "source": "news",
+   "title": "Voynich manuscript was bound in the wrong order, new study finds - Archaeology News Online Magazine",
+   "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "outlet": "Archaeology News Online Magazine",
+   "url": "https://archaeologymag.com"
+  },
+  {
+   "source": "news",
+   "title": "Nobody Can Read the Voynich Manuscript. Its Pages May Also Be Out of Order. - Ancient Origins",
+   "pubDate": "Thu, 03 Dec 2026 19:01:05 GMT",
+   "outlet": "Ancient Origins",
+   "url": "https://www.ancient-origins.net"
+  },
+  {
+   "source": "news",
+   "title": "A medieval manuscript has confounded scholars for centuries. Have they been reading it wrong all this time? - The Guardian",
+   "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com"
+  },
+  {
+   "source": "news",
+   "title": "Mad about Science: The Voynich Manuscript - Sandpoint Reader",
+   "pubDate": "Sun, 04 Oct 2026 07:00:00 GMT",
+   "outlet": "Sandpoint Reader",
+   "url": "https://sandpointreader.com"
+  },
+  {
+   "source": "news",
+   "title": "This Mysterious Medieval Manuscript Has Stumped Scholars for Well Over a Century. Could Its Pages Have Been Bound Out of Order This Whole Time? - Smithsonian Magazine",
+   "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "outlet": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com"
+  },
+  {
+   "source": "news",
+   "title": "Undeciphered Voynich manuscript may have been bound out of order, study finds - Live Science",
+   "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
+   "outlet": "Live Science",
+   "url": "https://www.livescience.com"
+  },
+  {
+   "source": "news",
+   "title": "Philly Fringe 2026: Cannonball presents Nick Gillette and Nick Jonczak’s VOYNICH - Broad Street Review",
+   "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
+   "outlet": "Broad Street Review",
+   "url": "https://www.broadstreetreview.com"
+  },
+  {
+   "source": "news",
+   "title": "A 1571 Letter Undercuts the Hoax Theory Around the “Other Voynich Manuscript” and Reveals a Terrified Scribe - La Brújula Verde",
+   "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
+   "outlet": "La Brújula Verde",
+   "url": "https://www.labrujulaverde.com"
+  },
+  {
+   "source": "news",
+   "title": "No Wonder We Can’t Read the Voynich Manuscript—Its Pages Are Probably Out of Order - Gizmodo",
+   "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "outlet": "Gizmodo",
+   "url": "https://gizmodo.com"
+  },
+  {
+   "source": "news",
+   "title": "The mysterious Voynich Manuscript may have been read in the wrong order for centuries - Українські Національні Новини (УНН)",
+   "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "outlet": "Українські Національні Новини (УНН)",
+   "url": "https://unn.ua"
+  },
+  {
+   "source": "news",
+   "title": "Why the Mysterious Voynich Manuscript Is Still Impossible to Decode - Futura, le média qui explore le monde",
+   "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
+   "outlet": "Futura, le média qui explore le monde",
+   "url": "https://www.futura-sciences.com"
+  },
+  {
+   "source": "news",
+   "title": "Historically Plausible Cipher Recreates Statistical Signature of Voynich Manuscript - Sci.News",
+   "pubDate": "Tue, 06 Jan 2026 08:00:00 GMT",
+   "outlet": "Sci.News",
+   "url": "https://www.sci.news"
+  },
+  {
+   "source": "news",
+   "title": "10 Open-Access Medieval Studies Articles Published in July 2026 - Medievalists.net",
+   "pubDate": "Sun, 02 Aug 2026 07:00:00 GMT",
+   "outlet": "Medievalists.net",
+   "url": "https://www.medievalists.net"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich Manuscript: The ‘World’s Most Mysterious Book’ - All That's Interesting",
+   "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+   "outlet": "All That's Interesting",
+   "url": "https://allthatsinteresting.com"
+  },
+  {
+   "source": "news",
+   "title": "Can a new cipher help to explain the mysterious Voynich Manuscript? - The Art Newspaper",
+   "pubDate": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "outlet": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com"
+  },
+  {
+   "source": "news",
+   "title": "Reading the Unreadable Voynich: A New Study Proposes Cipher – and Tarot Connection - The Wild Hunt",
+   "pubDate": "Tue, 13 Jan 2026 08:00:00 GMT",
+   "outlet": "The Wild Hunt",
+   "url": "https://wildhunt.org"
+  },
+  {
+   "source": "news",
+   "title": "A Notoriously Unsolvable 600-Year-Old Puzzle May Have Just Been In The Wrong Order All Along - Popular Mechanics",
+   "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
+   "outlet": "Popular Mechanics",
+   "url": "https://www.popularmechanics.com"
+  },
+  {
+   "source": "news",
+   "title": "Voynich Manuscript Was Bound in the Wrong Order, New Study Finds - Ancient Origins",
+   "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
+   "outlet": "Ancient Origins",
+   "url": "https://www.ancient-origins.net"
+  },
+  {
+   "source": "news",
+   "title": "A Voynich Manifesto probes the unsolved mysteries of a medieval manuscript - Stir",
+   "pubDate": "Wed, 29 Apr 2026 07:00:00 GMT",
+   "outlet": "Stir",
+   "url": "https://www.createastir.ca"
+  },
+  {
+   "source": "news",
+   "title": "A new study suggests the mysterious Voynich Manuscript may be a medieval cipher - Archaeology News Online Magazine",
+   "pubDate": "Sat, 03 Jan 2026 08:00:00 GMT",
+   "outlet": "Archaeology News Online Magazine",
+   "url": "https://archaeologymag.com"
+  },
+  {
+   "source": "news",
+   "title": "The Mystery of the 600-Year-Old Book That No One Can Decipher - GreekReporter.com",
+   "pubDate": "Sun, 13 Sep 2026 07:00:00 GMT",
+   "outlet": "GreekReporter.com",
+   "url": "https://greekreporter.com"
+  },
+  {
+   "source": "news",
+   "title": "Mysterious Voynich manuscript may be a cipher, a new study suggests - Live Science",
+   "pubDate": "Sat, 03 Jan 2026 08:00:00 GMT",
+   "outlet": "Live Science",
+   "url": "https://www.livescience.com"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich manuscript: History’s strangest unsolved book - YourStory.com",
+   "pubDate": "Fri, 27 Mar 2026 07:00:00 GMT",
+   "outlet": "YourStory.com",
+   "url": "https://yourstory.com"
+  },
+  {
+   "source": "news",
+   "title": "‘Middle East Peace’ as a Voynich Manuscript - Israel & Jewish News - JNS",
+   "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "outlet": "JNS",
+   "url": "https://www.jns.org"
+  },
+  {
+   "source": "news",
+   "title": "Study unravels secrets of history’s ‘most mysterious manuscript’ - The Independent",
+   "pubDate": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "outlet": "The Independent",
+   "url": "https://www.independent.co.uk"
+  },
+  {
+   "source": "news",
+   "title": "Could This Discovery Help Unlock the Voynich Manuscript’s Mysteries? - ColombiaOne.com",
+   "pubDate": "Sun, 01 Nov 2026 07:00:00 GMT",
+   "outlet": "ColombiaOne.com",
+   "url": "https://colombiaone.com"
+  },
+  {
+   "source": "news",
+   "title": "The Mysterious Contents of the Voynich Manuscript - History.com",
+   "pubDate": "Tue, 27 May 2025 07:00:00 GMT",
+   "outlet": "History.com",
+   "url": "https://www.history.com"
+  },
+  {
+   "source": "news",
+   "title": "This 15th-Century Book Has Defied Translation. Cards and Dice May Be Key - Newsweek",
+   "pubDate": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "outlet": "Newsweek",
+   "url": "https://www.newsweek.com"
+  },
+  {
+   "source": "news",
+   "title": "New multispectral analysis of Voynich manuscript reveals hidden details - Ars Technica",
+   "pubDate": "Mon, 09 Sep 2024 07:00:00 GMT",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com"
+  },
+  {
+   "source": "news",
+   "title": "For 600 years the Voynich manuscript has remained a mystery. Now we think it’s partly about sex - The Conversation",
+   "pubDate": "Mon, 15 Apr 2024 07:00:00 GMT",
+   "outlet": "The Conversation",
+   "url": "https://theconversation.com"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich Manuscript revealed: five things you probably didn't know about the Medieval masterpiece - The Art Newspaper",
+   "pubDate": "Mon, 05 May 2025 07:00:00 GMT",
+   "outlet": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com"
+  },
+  {
+   "source": "news",
+   "title": "Voynich manuscript: researchers say its pages were put out of order - Around Prague",
+   "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+   "outlet": "Around Prague",
+   "url": "https://aroundprague.cz"
+  },
+  {
+   "source": "news",
+   "title": "The Book No One Can Read: The Mystery of the Voynich Manuscript - YouTube",
+   "pubDate": "Thu, 14 May 2026 07:00:00 GMT",
+   "outlet": "YouTube",
+   "url": "https://youtu.be"
+  },
+  {
+   "source": "news",
+   "title": "Could One Of The Mysteries Of The Voynich Manuscript Relate To Female Sex? - IFLScience",
+   "pubDate": "Mon, 22 Apr 2024 07:00:00 GMT",
+   "outlet": "IFLScience",
+   "url": "https://www.iflscience.com"
+  },
+  {
+   "source": "news",
+   "title": "An Intoxicating 500-Year-Old Mystery - The Atlantic",
+   "pubDate": "Thu, 08 Aug 2024 07:00:00 GMT",
+   "outlet": "The Atlantic",
+   "url": "https://www.theatlantic.com"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich Manuscript: The World’s Most Unbreakable Code - Vocal",
+   "pubDate": "Thu, 01 Jan 2026 23:52:31 GMT",
+   "outlet": "Vocal",
+   "url": "https://vocal.media"
+  },
+  {
+   "source": "news",
+   "title": "New study may have solved mystery of Voynich manuscript - The Independent",
+   "pubDate": "Wed, 07 Jan 2026 08:00:00 GMT",
+   "outlet": "The Independent",
+   "url": "https://www.independent.co.uk"
+  },
+  {
+   "source": "news",
+   "title": "The nine weirdest things at Yale - Yale Daily News",
+   "pubDate": "Sun, 18 Jan 2026 00:57:31 GMT",
+   "outlet": "Yale Daily News",
+   "url": "https://yaledailynews.com"
+  },
+  {
+   "source": "news",
+   "title": "Could the Mysterious Voynich Manuscript Actually Be About Sex? - Artnet News",
+   "pubDate": "Wed, 15 May 2024 07:00:00 GMT",
+   "outlet": "Artnet News",
+   "url": "https://news.artnet.com"
+  },
+  {
+   "source": "news",
+   "title": "Voynich Manuscript scans reveal early decoding attempt - The Art Newspaper",
+   "pubDate": "Wed, 25 Sep 2024 07:00:00 GMT",
+   "outlet": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com"
+  },
+  {
+   "source": "news",
+   "title": "Another Theory to Explain the Meaning of the Mysterious Voynich Manuscript - Rare Book Hub",
+   "pubDate": "Tue, 01 Oct 2024 07:00:00 GMT",
+   "outlet": "Rare Book Hub",
+   "url": "https://www.rarebookhub.com"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich Manuscript Appears To Follow Zipf's Law. Could It Be A Real Language? - IFLScience",
+   "pubDate": "Fri, 09 May 2025 07:00:00 GMT",
+   "outlet": "IFLScience",
+   "url": "https://www.iflscience.com"
+  },
+  {
+   "source": "news",
+   "title": "Voynich Manuscript Finally Decoded? Medieval Sex Secrets May Hide in Mysterious Text - ScienceAlert",
+   "pubDate": "Wed, 17 Apr 2024 07:00:00 GMT",
+   "outlet": "ScienceAlert",
+   "url": "https://www.sciencealert.com"
+  },
+  {
+   "source": "news",
+   "title": "Was the World’s Most Mysterious Manuscript from the Middle Ages A Hoax? - Discover Magazine",
+   "pubDate": "Wed, 31 Jan 2024 08:00:00 GMT",
+   "outlet": "Discover Magazine",
+   "url": "https://www.discovermagazine.com"
+  },
+  {
+   "source": "news",
+   "title": "Archaeological discoveries that raised more questions than they answered - AOL.com",
+   "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "outlet": "AOL.com",
+   "url": "https://www.aol.com"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich Manuscript May Have Been Misread for Over 100 Years - UA.NEWS",
+   "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
+   "outlet": "UA.NEWS",
+   "url": "https://ua.news"
+  },
+  {
+   "source": "news",
+   "title": "Q&A DR MARCELO MONTEMURRO - PressReader",
+   "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "outlet": "PressReader",
+   "url": "https://www.pressreader.com"
+  },
+  {
+   "source": "news",
+   "title": "Voynich manuscript may have been bound incorrectly in the 15th century — Live Science - UA.NEWS",
+   "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
+   "outlet": "UA.NEWS",
+   "url": "https://ua.news"
+  },
+  {
+   "source": "news",
+   "title": "Hidden Secrets of the Voynich Manuscript Revealed Through Cutting-Edge Scans - Medievalists.net",
+   "pubDate": "Mon, 09 Sep 2024 07:00:00 GMT",
+   "outlet": "Medievalists.net",
+   "url": "https://www.medievalists.net"
+  },
+  {
+   "source": "news",
+   "title": "The Voynich Manuscript Code Has Finally Been Cracked...Or Not - Rare Book Hub",
+   "pubDate": "Tue, 01 Oct 2024 06:39:28 GMT",
+   "outlet": "Rare Book Hub",
+   "url": "https://www.rarebookhub.com"
+  },
+  {
+   "source": "news",
+   "title": "'World's Most Mysterious Book' Might Be Decoded With a Cipher - Newser",
+   "pubDate": "Sat, 10 Jan 2026 08:00:00 GMT",
+   "outlet": "Newser",
+   "url": "https://www.newser.com"
+  }
+ ]
+}

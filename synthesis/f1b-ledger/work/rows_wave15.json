@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 15,
+  "id": "Q01",
+  "question": "What can a quill-gesture trial close without the bench?",
+  "metric": "pre-registered predictions passed",
+  "value": "12/12; port exact 0.05975 vs 0.0598 and 0.16875 vs 0.1688",
+  "control": "P1 reproduces X3 ±0.01",
+  "gain": "dip z=0.176 reproduced by balanced z'=0.177 (residual 1.2e-7) → not separable by volume",
+  "source": "wave15/q01-quill-trial/REPORT.md"
+ },
+ {
+  "wave": 15,
+  "id": "Q02",
+  "question": "What can be settled about pause-without-ink without a real quill?",
+  "metric": "proportionality cells passed",
+  "value": "36/36 (max deviation 1.2e-14 vs 1e-10 threshold)",
+  "control": "full dip called H_B 100%; null BER exactly 0.5; no-exchange pause never called refill",
+  "gain": "amplitude ratios exactly 4:6:7; crossing 23.5-55.8 mm across configs",
+  "source": "wave15/q02-pause-without-ink/REPORT.md"
+ },
+ {
+  "wave": 15,
+  "id": "Q06",
+  "question": "What would a decoy-preserving test demand of a new rule?",
+  "metric": "pre-registered prediction cells confirmed",
+  "value": "27/29 (93.1%); every statistic blind to ≥ 1 decoy level; h2 blind to all six",
+  "control": "six-level decoy ladder; bijective renaming rejected by none (≤ 4.4e-16)",
+  "gain": "2^433.7 arrangements preserve edges, lengths and lines",
+  "source": "wave15/q06-general-requirement/REPORT.md"
+ },
+ {
+  "wave": 15,
+  "id": "Q07",
+  "question": "Does a contemporary first-hand witness to the manuscript's intention exist?",
+  "metric": "witnesses passing attachment + dating + first-hand intention",
+  "value": "0 strict, 0 generous (23 inventoried; 14 attached; 1 dated strictly = f116v)",
+  "control": "Marci letter must classify second-hand; f116v negative control; Tepenec positive",
+  "gain": "2 centuries between vellum (1404-1438) and first attached testimony",
+  "source": "wave15/q07-contemporary-witness/REPORT.md"
+ },
+ {
+  "wave": 15,
+  "id": "Q52",
+  "question": "Can f106r.45 initials be resolved and what must a new key state?",
+  "metric": "o/a types with attested twin",
+  "value": "268/2,126 = 12.6% by type (52% frequency-weighted); 89 doublets same initial in ZL/IT",
+  "control": "prediction table commits both branches with fixed decision rule; 34-card V sheet without answers",
+  "gain": "",
+  "source": "wave15/q52/REPORT.md"
+ },
+ {
+  "wave": 15,
+  "id": "Q54",
+  "question": "Can a more powerful design test whole-word and three-piece segmentation?",
+  "metric": "HMM exact-letter recovery on the positive control",
+  "value": "10.7% vs 99.8% (Codex solver) → HMM fails; three-piece solver: witness 69.1% (Codex 70.3%), Voynich 5.667 bits ZL vs witness 5.315",
+  "control": "paired witness with known plaintext; Caesar Latin LM; Pliny/Augustine held-out",
+  "gain": "bits criterion fails by 0.05 (ZL) / 0.10 (IT); order gain 0.20-0.27 vs half-witness 0.189",
+  "source": "wave15/q54/REPORT.md"
+ }
+]

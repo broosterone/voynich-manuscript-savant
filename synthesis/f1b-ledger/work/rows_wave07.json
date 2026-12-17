@@ -1,0 +1,52 @@
+[
+ {
+  "wave": 7,
+  "id": "E4",
+  "question": "What would change our mind, and what can the manuscript size resolve?",
+  "metric": "S_dep ZL−Latin gap in SDs; two-corpus MDEs",
+  "value": "gap ≈ 250 SD (S_dep overpowered); F7b 0.0264±0.0011; h2 2.194±0.0067",
+  "control": "5,000-word control MDE 0.0060 bits (S_dep); 10,000-word 0.0043",
+  "gain": "paragraph chaining needs NMI 0.0235 for 80% power at N=533 (Caesar 0.0206 at 68%)",
+  "source": "wave7/e4-decisive/REPORT.md"
+ },
+ {
+  "wave": 7,
+  "id": "G1",
+  "question": "Is within-line word dependence mediated by position in line?",
+  "metric": "share of ΔMI remaining after conditioning on position classes",
+  "value": "ZL 0.95 (5% explained); IT 1.16; glyph S_dep 0.1857 vs E1 0.1800",
+  "control": "Latin share 0.69 (31% explained); Naibbe 0.83; Timm 1.03",
+  "gain": "",
+  "source": "wave7/g1-position-dependence/REPORT.md"
+ },
+ {
+  "wave": 7,
+  "id": "G2",
+  "question": "Does the suffix-class transition matrix look like a natural language?",
+  "metric": "diagonal share / independence ratio",
+  "value": "ZL 1.50 (diagonal 0.178 vs 0.118 expected)",
+  "control": "SHUF_V 1.38; LATIN 1.07; ITALIAN 0.98; NAIBBE 0.97",
+  "gain": "ZL ≈ shuffled control, not language-like",
+  "source": "wave7/g2-suffix-grammar/REPORT.md"
+ },
+ {
+  "wave": 7,
+  "id": "G3",
+  "question": "Do position effects alone explain the within-line MI?",
+  "metric": "within-line MI residual over positional null (bits)",
+  "value": "0.1758 (observed 0.1728 − POS mean −0.0030)",
+  "control": "POS null reproduces position NMI 0.0106 vs 0.0102 observed; UNI control",
+  "gain": "17× the 0.01-bit equivalence margin; refuted in ZL, replicated in IT and Latin",
+  "source": "wave7/g3-positional-null/REPORT.md"
+ },
+ {
+  "wave": 7,
+  "id": "P1",
+  "question": "Is the Codex package merge-ready (reproducible code, mapping, attribution)?",
+  "metric": "X1/X2/X3 outputs regenerated",
+  "value": "18/18 data files identical (1 differs only by removed timestamp); mapping 20 rows: 12 answered, 7 extended, 1 not replayed",
+  "control": "Port check: 12 published X3 values within 2e-9; X2 0 mismatches",
+  "gain": "X1 12/12 predictions",
+  "source": "wave7/p1-codex-package/REPORT.md"
+ }
+]

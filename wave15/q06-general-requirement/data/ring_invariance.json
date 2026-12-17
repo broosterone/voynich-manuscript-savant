@@ -1,0 +1,78 @@
+{
+ "IT_joined": {
+  "dx": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "dy": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "multiset_equal": true,
+  "sum_dx": "89/28",
+  "sum_dy": "89/28",
+  "max_abs_weighted_diff": 0.0,
+  "n_weightings": 100000
+ },
+ "IT_split": {
+  "dx": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "dy": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "multiset_equal": true,
+  "sum_dx": "89/28",
+  "sum_dy": "89/28",
+  "max_abs_weighted_diff": 0.0,
+  "n_weightings": 100000
+ },
+ "ZL_joined": {
+  "dx": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "dy": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "multiset_equal": true,
+  "sum_dx": "89/28",
+  "sum_dy": "89/28",
+  "max_abs_weighted_diff": 0.0,
+  "n_weightings": 100000
+ },
+ "ZL_split": {
+  "dx": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "dy": [
+   "3/4",
+   "5/7",
+   "6/7",
+   "6/7"
+  ],
+  "multiset_equal": true,
+  "sum_dx": "89/28",
+  "sum_dy": "89/28",
+  "max_abs_weighted_diff": 0.0,
+  "n_weightings": 100000
+ }
+}

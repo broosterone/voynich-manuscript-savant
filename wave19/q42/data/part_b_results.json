@@ -1,0 +1,411 @@
+{
+  "f1r1_vms": [
+    "VAS92",
+    "9FAE",
+    "AR",
+    "APAM",
+    "ZOE",
+    "ZOR9",
+    "QOR92",
+    "9",
+    "FOR",
+    "ZOE89"
+  ],
+  "f1r1_matches_paper": true,
+  "keys": [
+    {
+      "2": "ת",
+      "8": "נ",
+      "9": "ו",
+      "A": "ה",
+      "E": "ש",
+      "F": "ע",
+      "M": "כ",
+      "O": "י",
+      "P": "ן",
+      "Q": "ב",
+      "R": "ל",
+      "S": "מ",
+      "V": "צ",
+      "Z": "א"
+    },
+    {
+      "2": "ת",
+      "8": "נ",
+      "9": "ו",
+      "A": "ה",
+      "E": "ש",
+      "F": "ע",
+      "M": "כ",
+      "O": "י",
+      "P": "ן",
+      "Q": "ב",
+      "R": "ל",
+      "S": "צ",
+      "V": "מ",
+      "Z": "א"
+    },
+    {
+      "2": "ת",
+      "8": "נ",
+      "9": "ו",
+      "A": "ה",
+      "E": "ש",
+      "F": "ע",
+      "M": "ן",
+      "O": "י",
+      "P": "כ",
+      "Q": "ב",
+      "R": "ל",
+      "S": "מ",
+      "V": "צ",
+      "Z": "א"
+    },
+    {
+      "2": "ת",
+      "8": "נ",
+      "9": "ו",
+      "A": "ה",
+      "E": "ש",
+      "F": "ע",
+      "M": "ן",
+      "O": "י",
+      "P": "כ",
+      "Q": "ב",
+      "R": "ל",
+      "S": "צ",
+      "V": "מ",
+      "Z": "א"
+    }
+  ],
+  "n_first_occurrence_groups": 142,
+  "n_unknown_sign_groups": 64,
+  "observed_primary": {
+    "determined": 78,
+    "forced": 45,
+    "E27": 7,
+    "E22": 9,
+    "B27": 26,
+    "B22": 28
+  },
+  "observed_hits": [
+    {
+      "word": "ZAR",
+      "string": "אהל",
+      "conv": 27
+    },
+    {
+      "word": "ZO8",
+      "string": "אינ",
+      "conv": 22
+    },
+    {
+      "word": "OE",
+      "string": "יש",
+      "conv": 27
+    },
+    {
+      "word": "ZOR",
+      "string": "איל",
+      "conv": 27
+    },
+    {
+      "word": "ZO9",
+      "string": "איו",
+      "conv": 27
+    },
+    {
+      "word": "ZO",
+      "string": "אי",
+      "conv": 27
+    },
+    {
+      "word": "Q9",
+      "string": "בו",
+      "conv": 27
+    },
+    {
+      "word": "FO8",
+      "string": "עינ",
+      "conv": 22
+    },
+    {
+      "word": "OFOE",
+      "string": "יעיש",
+      "conv": 27
+    }
+  ],
+  "perm_E27": {
+    "observed": 7,
+    "p_one_sided": 0.504,
+    "null_median": 7,
+    "null_max": 18
+  },
+  "perm_E22": {
+    "observed": 9,
+    "p_one_sided": 0.488,
+    "null_median": 8,
+    "null_max": 22
+  },
+  "perm_B27": {
+    "observed": 26,
+    "p_one_sided": 0.287,
+    "null_median": 23,
+    "null_max": 37
+  },
+  "perm_B22": {
+    "observed": 28,
+    "p_one_sided": 0.192,
+    "null_median": 22,
+    "null_max": 36
+  },
+  "per_solution_primary": [
+    {
+      "solution": 1,
+      "forced": 78,
+      "E27": 10,
+      "E22": 13,
+      "B27": 47,
+      "B22": 50
+    },
+    {
+      "solution": 2,
+      "forced": 78,
+      "E27": 9,
+      "E22": 12,
+      "B27": 47,
+      "B22": 47
+    },
+    {
+      "solution": 3,
+      "forced": 78,
+      "E27": 12,
+      "E22": 13,
+      "B27": 44,
+      "B22": 44
+    },
+    {
+      "solution": 4,
+      "forced": 78,
+      "E27": 11,
+      "E22": 12,
+      "B27": 44,
+      "B22": 40
+    }
+  ],
+  "observed_all_books": {
+    "forced": 45,
+    "E27": 10,
+    "E22": 12,
+    "B27": 29,
+    "B22": 32
+  },
+  "C1_positive_control": {
+    "words": 500,
+    "exact_recovered": 500,
+    "rate": 1.0
+  },
+  "C2_alignment_A_2018": [
+    {
+      "exact": 2,
+      "bag": 10,
+      "determined": 10
+    },
+    {
+      "exact": 2,
+      "bag": 10,
+      "determined": 10
+    },
+    {
+      "exact": 3,
+      "bag": 10,
+      "determined": 10
+    },
+    {
+      "exact": 3,
+      "bag": 10,
+      "determined": 10
+    }
+  ],
+  "C2_alignment_B_2016het": [
+    {
+      "exact": 2,
+      "bag": 9,
+      "determined": 10
+    },
+    {
+      "exact": 2,
+      "bag": 9,
+      "determined": 10
+    },
+    {
+      "exact": 3,
+      "bag": 9,
+      "determined": 10
+    },
+    {
+      "exact": 3,
+      "bag": 9,
+      "determined": 10
+    }
+  ],
+  "C3_alignment_reverse_2018": [
+    {
+      "exact": 0,
+      "bag": 0,
+      "determined": 10
+    },
+    {
+      "exact": 0,
+      "bag": 0,
+      "determined": 10
+    },
+    {
+      "exact": 0,
+      "bag": 0,
+      "determined": 10
+    },
+    {
+      "exact": 0,
+      "bag": 0,
+      "determined": 10
+    }
+  ],
+  "published_word_anagram_multiplicity": [
+    {
+      "word": "המצות",
+      "lexicon_anagrams": [
+        "המצות",
+        "הצמות"
+      ]
+    },
+    {
+      "word": "ועשה",
+      "lexicon_anagrams": [
+        "הושע",
+        "והשע",
+        "ועשה",
+        "עושה",
+        "עשהו"
+      ]
+    },
+    {
+      "word": "לה",
+      "lexicon_anagrams": [
+        "לה"
+      ]
+    },
+    {
+      "word": "הכהן",
+      "lexicon_anagrams": [
+        "הכהן"
+      ]
+    },
+    {
+      "word": "איש",
+      "lexicon_anagrams": [
+        "איש",
+        "אשי",
+        "יאש",
+        "ישא",
+        "שאי"
+      ]
+    },
+    {
+      "word": "אליו",
+      "lexicon_anagrams": [
+        "אויל",
+        "אולי",
+        "אליו",
+        "ואיל",
+        "ואלי",
+        "ויאל",
+        "יואל"
+      ]
+    },
+    {
+      "word": "לביתו",
+      "lexicon_anagrams": [
+        "בתולי",
+        "ולבית",
+        "לביתו"
+      ]
+    },
+    {
+      "word": "ו",
+      "lexicon_anagrams": []
+    },
+    {
+      "word": "עלי",
+      "lexicon_anagrams": [
+        "ילע",
+        "יעל",
+        "לעי",
+        "עלי"
+      ]
+    },
+    {
+      "word": "אנשיו",
+      "lexicon_anagrams": [
+        "אנשיו",
+        "ואנשי",
+        "ויאנש",
+        "וינשא",
+        "ונשיא",
+        "ינשאו",
+        "ישנאו",
+        "נושאי",
+        "שאוני",
+        "שנאיו"
+      ]
+    }
+  ],
+  "C4_transport": {
+    "f1v": {
+      "groups": 56,
+      "sol1": {
+        "forced": 38,
+        "E27": 6,
+        "B27": 25
+      },
+      "sol2": {
+        "forced": 38,
+        "E27": 8,
+        "B27": 21
+      },
+      "sol3": {
+        "forced": 38,
+        "E27": 6,
+        "B27": 25
+      },
+      "sol4": {
+        "forced": 38,
+        "E27": 8,
+        "B27": 22
+      }
+    },
+    "f75r": {
+      "groups": 203,
+      "sol1": {
+        "forced": 54,
+        "E27": 8,
+        "B27": 31
+      },
+      "sol2": {
+        "forced": 54,
+        "E27": 10,
+        "B27": 30
+      },
+      "sol3": {
+        "forced": 54,
+        "E27": 10,
+        "B27": 32
+      },
+      "sol4": {
+        "forced": 54,
+        "E27": 12,
+        "B27": 31
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 13,
+  "id": "Q13",
+  "question": "Can documented contact marks between leaves be recovered first?",
+  "metric": "rank of documented pair 33v-40r among 49",
+  "value": "6/49 (colour), 41/49 (blue); 6% of circular shifts equal it (limit 5% → fail)",
+  "control": "49 witness pairs; 200 circular shifts",
+  "gain": "no class-B positive control exists → unanswerable yet",
+  "source": "wave13/q13-contact-indices/REPORT.md"
+ },
+ {
+  "wave": 13,
+  "id": "Q14",
+  "question": "Do edge marks inform stacking at numbering, and can a drawing across a fold indicate pages worked side by side?",
+  "metric": "arrangements producing the 24v-23v contact",
+  "value": "book arrangements: none; stack: 1/8",
+  "control": "symmetry tests pre-registered; 8 tests",
+  "gain": "weak line-length hint 1.44 chars < 2.2 threshold, does not replicate",
+  "source": "wave13/q14-stacking-marks/REPORT.md"
+ },
+ {
+  "wave": 13,
+  "id": "Q15",
+  "question": "Are the small strokes under quire marks 1 and 3 shared with other photographs?",
+  "metric": "normalized cross-correlation of fit/check windows",
+  "value": "mark 3: fit 0.992, check 0.929 (shift controls −0.227 to −0.014); mark 1: fit 0.841 < 0.90",
+  "control": "Otsu vs percentile windows; shift controls; d05 positive control",
+  "gain": "",
+  "source": "wave13/q15-quire-strokes/REPORT.md"
+ },
+ {
+  "wave": 13,
+  "id": "Q16",
+  "question": "Can a reclame (catchword) imposed by book manufacture be found?",
+  "metric": "quire-seam token matches across 14 true transitions",
+  "value": "m = 0 in all (3 transcriptions); page-level catchwords 0/223",
+  "control": "292 control pairs: m=0 292/292; permutation p = 1.0",
+  "gain": "no reclame pair at any seam, even one word",
+  "source": "wave13/q16-reclame-pair/REPORT.md"
+ },
+ {
+  "wave": 13,
+  "id": "Q19",
+  "question": "Do the Davis expansions f = te, p = ke hold outside their neighbourhood?",
+  "metric": "order-3 prediction gain Δ (nats)",
+  "value": "Δ_f = −0.647 [−0.738, −0.552]; Δ_p = −0.635 [−0.688, −0.577]; IT Δ_f = −0.653",
+  "control": "positive controls Δ_te = +0.447, Δ_ke = +0.459; simulated world with true f=te gives +0.437; power 1.0",
+  "gain": "NOT supported (excludes half the te effect)",
+  "source": "wave13/q19-abstention-f115r/REPORT.md"
+ },
+ {
+  "wave": 13,
+  "id": "Q23",
+  "question": "What could restore a plaintext from the fragment table?",
+  "metric": "information carried by the call (bits/word)",
+  "value": "Voynich 1.98 (2,644 competing types/token) vs Latin control 10.15 (89.7% known-type)",
+  "control": "Latin Pliny 8,999 words; oracle context; random-class negative control",
+  "gain": "Latin call alone recovers 10.4% exactly (19.4% seen)",
+  "source": "wave13/q23-fragment-table/REPORT.md"
+ }
+]

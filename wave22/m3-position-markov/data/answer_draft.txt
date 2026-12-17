@@ -1,0 +1,7 @@
+M3 position Markov (wave22/m3-position-markov) delivered: PRE-REGISTRATION.md, REPORT.md (English + French abstract), src/, data/.
+Generator: position-state Markov ladder S3/S5/S8 (states = position classes, Markov transitions, state-specific word emissions), calibrated on ZL, plus G3 fixed-length, sticky and permutation envelopes and word/class-level ladder controls.
+It reproduces the position grammar (NMI3 0.0102 observed vs 0.0099-0.0104 generated) and the line-final suffix register (LR_MI 0.0276 vs 0.0268-0.0280), but not the boundary anomaly: S_dep = -0.0027 [-0.0048, -0.0005] (S5 rand), indistinguishable from G3's position-only -0.0030 and 0.17 bits below the observed 0.1727 -> UNDER-EXPLAINED for all 9 variants (sticky envelope -0.0001).
+Data-processing bound: for ANY transition matrix, I(last glyph; first glyph) <= 0.016 bits with within-line marginals (<= 0.052 with stationary marginals; 0.057 at 22 states), an order of magnitude below the observed anomaly - the whole family is refuted independently of calibration.
+Word-bigram Markov control: S_dep = +0.1073 [+0.0990, +0.1163] with B6 backoff, +0.1703 [+0.1614, +0.1803] pure bigram (reproduces Q58's B3 0.179); suffix-class Markov: -0.0023 -> the anomaly needs word-level, not class-level, order.
+IT replicates (0.1574 observed vs -0.0021 generated), Latin reference 0.0309 vs -0.0056, full-size ZL 0.1839 vs -0.0021.
+Known-answer controls pass: S3 fixed = G3 POS (-0.0029 vs -0.0030), observed = G3 (0.1727 vs 0.1728), negative shuffle control -0.0011.

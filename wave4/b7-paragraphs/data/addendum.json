@@ -1,0 +1,24 @@
+{
+ "ZL": {
+  "cv_words_observed": 0.7447485118925529,
+  "cv_words_null_mean": 0.9081259830516344,
+  "cv_words_null_q95": 0.9534238511425555,
+  "S1_global_null_mean": 0.598644544174023,
+  "S1_global_null_q95": 0.6145043977943001,
+  "S1_observed": 0.9026958999271703
+ },
+ "IT": {
+  "cv_words_observed": 0.7681201823673462,
+  "cv_words_null_mean": 0.9197601602806963,
+  "cv_words_null_q95": 0.969525431298904,
+  "S1_global_null_mean": 0.6006206679350131,
+  "S1_global_null_q95": 0.6158656683473129,
+  "S1_observed": 0.8998551701170256
+ },
+ "Caesar_GG_pooled": {
+  "S1_observed": 0.8602868268917366,
+  "S1_global_null_mean": 0.7831653114439128,
+  "S1_global_null_q95": 0.7992152145197537,
+  "cv_words_observed": 0.4378830106487295
+ }
+}

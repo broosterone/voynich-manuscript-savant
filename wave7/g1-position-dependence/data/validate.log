@@ -1,0 +1,4 @@
+SYN-POS word: delta=-0.0309 delta_cmi_cell=-0.0030 share_cell=None p_cell=0.690
+SYN-POS glyph: delta=-0.0002 delta_cmi_cell=-0.0007 share_cell=None p_cell=0.810
+SYN-COPY word: delta=0.1937 delta_cmi_cell=0.1821 share_cell=0.94 p_cell=0.010
+SYN-COPY glyph: delta=0.0010 delta_cmi_cell=0.0014 share_cell=None p_cell=0.060

@@ -1,0 +1,2 @@
+temoin {"test_bits": 5.69009, "train_bits": 4.91411, "symboles": 1240, "gardes": 294, "fenetres_test": 2066, "lettres_train": 22936, "mots_exacts_parmi_lus": 0.2011, "part_lue": 0.786, "extrait": "u c o si ?e ? ? se ti m ?e i s si u s x l? ?i ?i t? a ri ? ni"}
+saved /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave15/q54/src/../data/solver_deux_1000_witmot.json

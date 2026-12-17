@@ -1,0 +1,73 @@
+== ZL ==
+  CHAIN: N=533 (3.5s)
+  CHAIN_ADJ: N=495 (1.4s)
+  FF: N=533 (1.5s)
+  LL: N=533 (1.5s)
+  WI: N=740 (4.3s)
+  LINE: N=3377 (2.7s)
+  ADJ: N=34027 (15.4s)
+  CHAIN_nullS done (31s)
+  done ZL at 33s
+== IT ==
+  CHAIN: N=566 (3.6s)
+  CHAIN_ADJ: N=529 (1.4s)
+  FF: N=566 (1.5s)
+  LL: N=566 (1.5s)
+  WI: N=772 (4.4s)
+  LINE: N=3345 (2.6s)
+  ADJ: N=33639 (15.3s)
+  CHAIN_nullS done (64s)
+  done IT at 66s
+saved /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave5/b9-paragraph-chain/data/voynich_results.json
+Caesar paragraphs 459 Augustine 1105
+  Caesar CHAIN: N=457 (2.5s)
+  Caesar CHAIN_ADJ: N=457 (0.8s)
+  Caesar FF: N=457 (0.8s)
+  Caesar LL: N=457 (0.8s)
+  Caesar WI: N=459 (0.8s)
+  Caesar LINE: N=5080 (2.6s)
+  Caesar ADJ: N=50646 (18.4s)
+  CaesarPP CHAIN: N=274 (2.3s)
+  CaesarPP CHAIN_ADJ: N=274 (1.1s)
+  CaesarPP FF: N=274 (1.2s)
+  CaesarPP LL: N=274 (1.2s)
+  CaesarPP WI: N=459 (1.4s)
+  CaesarPP LINE: N=5080 (3.3s)
+  CaesarPP ADJ: N=50646 (20.5s)
+  Augustine CHAIN: N=1104 (5.0s)
+  Augustine CHAIN_ADJ: N=1104 (1.1s)
+  Augustine FF: N=1104 (1.1s)
+  Augustine LL: N=1104 (1.1s)
+  Augustine WI: N=1105 (1.1s)
+  Augustine LINE: N=10747 (4.7s)
+  Augustine ADJ: N=119889 (48.4s)
+TIMM clean tokens 38000
+  TIMM CHAIN: N=533 (3.3s)
+  TIMM CHAIN_ADJ: N=533 (1.4s)
+  TIMM FF: N=533 (1.5s)
+  TIMM LL: N=533 (1.5s)
+  TIMM WI: N=740 (1.6s)
+  TIMM LINE: N=3377 (2.8s)
+  TIMM ADJ: N=34027 (14.1s)
+controls done 147s
+saved controls_results.json
+q 0.05 power 0.07
+q 0.1 power 0.04
+q 0.2 power 0.1
+ZL CHAIN {'N': 533, 'reps': 200, 'excess_mean': 0.0007073872623213162, 'excess_p2.5': -0.0021354353155385425, 'excess_p97.5': 0.0038296795024798055, 'excess_nmi_mean': 0.0003053765232724718, 'detect_rate_p05': 0.0}
+ZL WI {'N': 533, 'reps': 200, 'excess_mean': 0.02244229861603937, 'excess_p2.5': 0.0021606596025887923, 'excess_p97.5': 0.044107186524740404, 'excess_nmi_mean': 0.00894530031697537, 'detect_rate_p05': 0.315}
+ZL LINE {'N': 533, 'reps': 200, 'excess_mean': -0.000872398149038118, 'excess_p2.5': -0.02874214091955112, 'excess_p97.5': 0.02961908148018903, 'excess_nmi_mean': -0.00032862124478059583, 'detect_rate_p05': 0.04}
+ZL ADJ {'N': 533, 'reps': 200, 'excess_mean': 0.14630830098212447, 'excess_p2.5': 0.09434597131759634, 'excess_p97.5': 0.20435701273218437, 'excess_nmi_mean': 0.059589825377746555, 'detect_rate_p05': 1.0}
+IT CHAIN {'N': 533, 'reps': 200, 'excess_mean': -0.005508222063476684, 'excess_p2.5': -0.014990927016140031, 'excess_p97.5': 0.0053270683622429526, 'excess_nmi_mean': -0.0023795901392025267, 'detect_rate_p05': 0.0}
+IT WI {'N': 533, 'reps': 200, 'excess_mean': 0.009245504198154723, 'excess_p2.5': -0.013162336334346882, 'excess_p97.5': 0.03360589600639349, 'excess_nmi_mean': 0.00362258203320872, 'detect_rate_p05': 0.095}
+IT LINE {'N': 533, 'reps': 200, 'excess_mean': -0.00023426509738880017, 'excess_p2.5': -0.02572216106597174, 'excess_p97.5': 0.029376547706718423, 'excess_nmi_mean': -8.30233517790487e-05, 'detect_rate_p05': 0.035}
+IT ADJ {'N': 533, 'reps': 200, 'excess_mean': 0.1345767112896482, 'excess_p2.5': 0.08240234837146661, 'excess_p97.5': 0.19519533652139248, 'excess_nmi_mean': 0.05571059713331335, 'detect_rate_p05': 1.0}
+Caesar CHAIN {'N': 458, 'reps': 200, 'excess_mean': 0.03695103971314423, 'excess_p2.5': 0.03320230304239138, 'excess_p97.5': 0.04058999474916606, 'excess_nmi_mean': 0.020578457411046927, 'detect_rate_p05': 0.68}
+Caesar WI {'N': 459, 'reps': 200, 'excess_mean': -0.019753447515294092, 'excess_p2.5': -0.02431829413309531, 'excess_p97.5': -0.01521805574022102, 'excess_nmi_mean': -0.005936750994797022, 'detect_rate_p05': 0.0}
+Caesar LINE {'N': 533, 'reps': 200, 'excess_mean': 0.02351476386264523, 'excess_p2.5': -0.024576707551806572, 'excess_p97.5': 0.07380138495782462, 'excess_nmi_mean': 0.0072420863225600264, 'detect_rate_p05': 0.26}
+Caesar ADJ {'N': 533, 'reps': 200, 'excess_mean': 0.02584358341269742, 'excess_p2.5': -0.020557415084913634, 'excess_p97.5': 0.07540001202617314, 'excess_nmi_mean': 0.007938458222512258, 'detect_rate_p05': 0.245}
+Augustine CHAIN {'N': 533, 'reps': 200, 'excess_mean': 0.02315678030256512, 'excess_p2.5': -0.034975757372066305, 'excess_p97.5': 0.06992184101306599, 'excess_nmi_mean': 0.006336786153789624, 'detect_rate_p05': 0.225}
+Augustine WI {'N': 533, 'reps': 200, 'excess_mean': 0.013887680110914912, 'excess_p2.5': -0.028680716812795746, 'excess_p97.5': 0.0555599327470419, 'excess_nmi_mean': 0.003975437985345763, 'detect_rate_p05': 0.105}
+Augustine LINE {'N': 533, 'reps': 200, 'excess_mean': 0.017967696115575752, 'excess_p2.5': -0.03350379629300649, 'excess_p97.5': 0.07051496034935674, 'excess_nmi_mean': 0.005325913275660063, 'detect_rate_p05': 0.17}
+Augustine ADJ {'N': 533, 'reps': 200, 'excess_mean': 0.022720697134681913, 'excess_p2.5': -0.024010332549891437, 'excess_p97.5': 0.08108133541318249, 'excess_nmi_mean': 0.006676170886027226, 'detect_rate_p05': 0.23}
+saved 197.23278498649597

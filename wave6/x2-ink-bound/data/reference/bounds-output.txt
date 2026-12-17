@@ -1,0 +1,6 @@
+PASS: 1455 (amount, capacity) pairs and 465 single-refill windows.
+0%: minimum additions = 1
+10%: minimum additions = 1
+14%: minimum additions = 1
+15%: minimum additions = 0
+20%: minimum additions = 0

@@ -1,0 +1,12 @@
+{
+ "ZL": {
+  "log2_arrangements": 433.7383500317304,
+  "arrangements_lower_bound": "2^433.7",
+  "groups": 395
+ },
+ "IT": {
+  "log2_arrangements": 455.3233125324515,
+  "arrangements_lower_bound": "2^455.3",
+  "groups": 414
+ }
+}

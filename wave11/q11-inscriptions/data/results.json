@@ -1,0 +1,835 @@
+{
+ "ZL": {
+  "transcription": "ZL",
+  "A1": {
+   "signs": [
+    "s",
+    "d",
+    "q",
+    "s",
+    "o",
+    "l",
+    "k",
+    "r",
+    "s"
+   ],
+   "items": [
+    {
+     "sign": "s",
+     "next_word": "qokedy",
+     "match": false,
+     "p_null": 0.17857142857142858
+    },
+    {
+     "sign": "d",
+     "next_word": "qoaiin",
+     "match": false,
+     "p_null": 0.0625
+    },
+    {
+     "sign": "q",
+     "next_word": "qotedshedy",
+     "match": true,
+     "p_null": 0.2017857142857143
+    },
+    {
+     "sign": "s",
+     "next_word": "chorshedy",
+     "match": false,
+     "p_null": 0.17857142857142858
+    },
+    {
+     "sign": "o",
+     "next_word": "dcheedy",
+     "match": false,
+     "p_null": 0.19285714285714287
+    },
+    {
+     "sign": "l",
+     "next_word": "sheedy",
+     "match": false,
+     "p_null": 0.07321428571428572
+    },
+    {
+     "sign": "k",
+     "next_word": "soin",
+     "match": false,
+     "p_null": 0.014285714285714285
+    },
+    {
+     "sign": "r",
+     "next_word": "cheo",
+     "match": false,
+     "p_null": 0.01607142857142857
+    },
+    {
+     "sign": "s",
+     "next_word": "oteey",
+     "match": false,
+     "p_null": 0.17857142857142858
+    }
+   ],
+   "K": 1,
+   "p_poisson_binomial": 0.6990845075040636,
+   "criterion": "K>=5"
+  },
+  "A3": {
+   "items": [
+    {
+     "sign": "s",
+     "prev_word": "aiiny",
+     "match": false,
+     "p_null": 0.17857142857142858
+    },
+    {
+     "sign": "d",
+     "prev_word": "dar",
+     "match": true,
+     "p_null": 0.0625
+    },
+    {
+     "sign": "q",
+     "prev_word": "daly",
+     "match": false,
+     "p_null": 0.2017857142857143
+    },
+    {
+     "sign": "s",
+     "prev_word": "sar",
+     "match": true,
+     "p_null": 0.17857142857142858
+    },
+    {
+     "sign": "o",
+     "prev_word": "qokaloro",
+     "match": false,
+     "p_null": 0.19285714285714287
+    },
+    {
+     "sign": "l",
+     "prev_word": "oleeed",
+     "match": false,
+     "p_null": 0.07321428571428572
+    },
+    {
+     "sign": "k",
+     "prev_word": "dy",
+     "match": false,
+     "p_null": 0.014285714285714285
+    },
+    {
+     "sign": "r",
+     "prev_word": "chy",
+     "match": false,
+     "p_null": 0.01607142857142857
+    },
+    {
+     "sign": "s",
+     "prev_word": "oly",
+     "match": false,
+     "p_null": 0.17857142857142858
+    }
+   ],
+   "K": 2
+  },
+  "A2": {
+   "lcsubstr": 4,
+   "p_perm": 0.39825,
+   "threshold": 6,
+   "null_tail": {
+    "3": 0.96675,
+    "4": 0.39825,
+    "5": 0.0535,
+    "6": 0.0069,
+    "7": 0.00065
+   }
+  },
+  "B": {
+   "pairs": [
+    [
+     "okshy",
+     "saral"
+    ],
+    [
+     "dokal",
+     "darol"
+    ],
+    [
+     "daldy",
+     "dalshd"
+    ],
+    [
+     "dalkar",
+     "qokal"
+    ],
+    [
+     "dly",
+     "ory"
+    ],
+    [
+     "oty",
+     "lchy"
+    ],
+    [
+     "dary",
+     "dal"
+    ],
+    [
+     "daldy",
+     "qoted"
+    ],
+    [
+     "rkal",
+     "ykedy"
+    ],
+    [
+     "olkchy",
+     "otoly"
+    ]
+   ],
+   "labels": [
+    "okshy",
+    "saral",
+    "dokal",
+    "darol",
+    "daldy",
+    "dalshd",
+    "dalkar",
+    "qokal",
+    "dly",
+    "ory",
+    "oty",
+    "lchy",
+    "dary",
+    "dal",
+    "daldy",
+    "qoted",
+    "rkal",
+    "ykedy",
+    "olkchy",
+    "otoly"
+   ],
+   "n_text_words": 323,
+   "pool": [
+    "darchdar",
+    "dotedy",
+    "otchdy",
+    "saroral",
+    "oeoedu",
+    "toroly",
+    "olchdy",
+    "okaly",
+    "okolo",
+    "okary",
+    "opor",
+    "olky",
+    "otalshedy",
+    "okar",
+    "okan",
+    "okor",
+    "okal",
+    "okaldy",
+    "okairady",
+    "sororl",
+    "olkoky",
+    "sokoly",
+    "dolol",
+    "olaiin",
+    "okeear",
+    "otechdy",
+    "otedy",
+    "olkeedy",
+    "okalchy",
+    "okain",
+    "okol",
+    "okchdy"
+   ],
+   "S": {
+    "okshy": 4,
+    "saral": 4,
+    "dokal": 4,
+    "darol": 3,
+    "daldy": 3,
+    "dalshd": 4,
+    "dalkar": 4,
+    "qokal": 5,
+    "dly": 2,
+    "ory": 2,
+    "oty": 2,
+    "lchy": 3,
+    "dary": 3,
+    "dal": 3,
+    "qoted": 5,
+    "rkal": 3,
+    "ykedy": 4,
+    "olkchy": 4,
+    "otoly": 4
+   },
+   "B1": {
+    "M": 3.3,
+    "p": 1.0,
+    "null_mean": 4.224175,
+    "criterion": "p<=0.01"
+   },
+   "B2": [
+    {
+     "label": "okshy",
+     "S": 4,
+     "p_markov": 0.527736131934033,
+     "linked": false
+    },
+    {
+     "label": "saral",
+     "S": 4,
+     "p_markov": 0.6281859070464768,
+     "linked": false
+    },
+    {
+     "label": "dokal",
+     "S": 4,
+     "p_markov": 0.23738130934532733,
+     "linked": false
+    },
+    {
+     "label": "darol",
+     "S": 3,
+     "p_markov": 0.7131434282858571,
+     "linked": false
+    },
+    {
+     "label": "daldy",
+     "S": 3,
+     "p_markov": 0.7141429285357321,
+     "linked": false
+    },
+    {
+     "label": "dalshd",
+     "S": 4,
+     "p_markov": 0.3953023488255872,
+     "linked": false
+    },
+    {
+     "label": "dalkar",
+     "S": 4,
+     "p_markov": 0.40429785107446276,
+     "linked": false
+    },
+    {
+     "label": "qokal",
+     "S": 5,
+     "p_markov": 0.3773113443278361,
+     "linked": false
+    },
+    {
+     "label": "dly",
+     "S": 2,
+     "p_markov": 0.9865067466266867,
+     "linked": false
+    },
+    {
+     "label": "ory",
+     "S": 2,
+     "p_markov": 0.9970014992503748,
+     "linked": false
+    },
+    {
+     "label": "oty",
+     "S": 2,
+     "p_markov": 0.9985007496251874,
+     "linked": false
+    },
+    {
+     "label": "lchy",
+     "S": 3,
+     "p_markov": 0.7491254372813593,
+     "linked": false
+    },
+    {
+     "label": "dary",
+     "S": 3,
+     "p_markov": 0.544727636181909,
+     "linked": false
+    },
+    {
+     "label": "dal",
+     "S": 3,
+     "p_markov": 0.18790604697651175,
+     "linked": false
+    },
+    {
+     "label": "daldy",
+     "S": 3,
+     "p_markov": 0.7081459270364817,
+     "linked": false
+    },
+    {
+     "label": "qoted",
+     "S": 5,
+     "p_markov": 0.3748125937031484,
+     "linked": false
+    },
+    {
+     "label": "rkal",
+     "S": 3,
+     "p_markov": 0.6156921539230384,
+     "linked": false
+    },
+    {
+     "label": "ykedy",
+     "S": 4,
+     "p_markov": 0.33233383308345826,
+     "linked": false
+    },
+    {
+     "label": "olkchy",
+     "S": 4,
+     "p_markov": 0.6281859070464768,
+     "linked": false
+    },
+    {
+     "label": "otoly",
+     "S": 4,
+     "p_markov": 0.5227386306846576,
+     "linked": false
+    }
+   ],
+   "B2_linked": [],
+   "B3": {
+    "recurrence": 2,
+    "p": 0.9809019098090191,
+    "null_mean": 5.0579
+   },
+   "B4": {
+    "D": -0.45,
+    "p": 0.4547545245475452,
+    "null_mean": -0.50279
+   },
+   "recurrent_labels": [
+    "qokal",
+    "dal"
+   ]
+  }
+ },
+ "IT": {
+  "transcription": "IT",
+  "A1": {
+   "signs": [
+    "s",
+    "d",
+    "q",
+    "s",
+    "o",
+    "l",
+    "k",
+    "r",
+    "s"
+   ],
+   "items": [
+    {
+     "sign": "s",
+     "next_word": "qokedy",
+     "match": false,
+     "p_null": 0.19012797074954296
+    },
+    {
+     "sign": "d",
+     "next_word": "qoaiin",
+     "match": false,
+     "p_null": 0.062157221206581355
+    },
+    {
+     "sign": "q",
+     "next_word": "qotedshedy",
+     "match": true,
+     "p_null": 0.20658135283363802
+    },
+    {
+     "sign": "s",
+     "next_word": "chor",
+     "match": false,
+     "p_null": 0.19012797074954296
+    },
+    {
+     "sign": "o",
+     "next_word": "dcheedy",
+     "match": false,
+     "p_null": 0.19195612431444242
+    },
+    {
+     "sign": "l",
+     "next_word": "sheedy",
+     "match": false,
+     "p_null": 0.0712979890310786
+    },
+    {
+     "sign": "k",
+     "next_word": "soin",
+     "match": false,
+     "p_null": 0.010968921389396709
+    },
+    {
+     "sign": "r",
+     "next_word": "cheor",
+     "match": false,
+     "p_null": 0.010968921389396709
+    },
+    {
+     "sign": "s",
+     "next_word": "oteey",
+     "match": false,
+     "p_null": 0.19012797074954296
+    }
+   ],
+   "K": 1,
+   "p_poisson_binomial": 0.7098564983287438,
+   "criterion": "K>=5"
+  },
+  "A3": {
+   "items": [
+    {
+     "sign": "s",
+     "prev_word": "aiiny",
+     "match": false,
+     "p_null": 0.19012797074954296
+    },
+    {
+     "sign": "d",
+     "prev_word": "dar",
+     "match": true,
+     "p_null": 0.062157221206581355
+    },
+    {
+     "sign": "q",
+     "prev_word": "daly",
+     "match": false,
+     "p_null": 0.20658135283363802
+    },
+    {
+     "sign": "s",
+     "prev_word": "sar",
+     "match": true,
+     "p_null": 0.19012797074954296
+    },
+    {
+     "sign": "o",
+     "prev_word": "qokaloro",
+     "match": false,
+     "p_null": 0.19195612431444242
+    },
+    {
+     "sign": "l",
+     "prev_word": "oleeed",
+     "match": false,
+     "p_null": 0.0712979890310786
+    },
+    {
+     "sign": "k",
+     "prev_word": "sy",
+     "match": false,
+     "p_null": 0.010968921389396709
+    },
+    {
+     "sign": "r",
+     "prev_word": "chy",
+     "match": false,
+     "p_null": 0.010968921389396709
+    },
+    {
+     "sign": "s",
+     "prev_word": "oly",
+     "match": false,
+     "p_null": 0.19012797074954296
+    }
+   ],
+   "K": 2
+  },
+  "A2": {
+   "lcsubstr": 3,
+   "p_perm": 0.9804,
+   "threshold": 6,
+   "null_tail": {
+    "3": 0.9804,
+    "4": 0.4369,
+    "5": 0.05695,
+    "6": 0.00645,
+    "7": 0.001
+   }
+  },
+  "B": {
+   "pairs": [
+    [
+     "okshy",
+     "saral"
+    ],
+    [
+     "dokal",
+     "darol"
+    ],
+    [
+     "daldy",
+     "dalshd"
+    ],
+    [
+     "dalkar",
+     "qokal"
+    ],
+    [
+     "dly",
+     "ory"
+    ],
+    [
+     "oty",
+     "lchy"
+    ],
+    [
+     "dary",
+     "dal"
+    ],
+    [
+     "daldy",
+     "qoted"
+    ],
+    [
+     "rkal",
+     "ykedy"
+    ],
+    [
+     "olkchy",
+     "otoly"
+    ]
+   ],
+   "labels": [
+    "okshy",
+    "saral",
+    "dokal",
+    "darol",
+    "daldy",
+    "dalshd",
+    "dalkar",
+    "qokal",
+    "dly",
+    "ory",
+    "oty",
+    "lchy",
+    "dary",
+    "dal",
+    "daldy",
+    "qoted",
+    "rkal",
+    "ykedy",
+    "olkchy",
+    "otoly"
+   ],
+   "n_text_words": 321,
+   "pool": [
+    "darchdar",
+    "dotedy",
+    "otchdy",
+    "sosoral",
+    "oleoeder",
+    "yoraly",
+    "olchdy",
+    "okaly",
+    "okolo",
+    "okory",
+    "opor",
+    "olky",
+    "otalshedy",
+    "okar",
+    "otan",
+    "okar",
+    "okal",
+    "okoldy",
+    "okairady",
+    "sororl",
+    "olkoky",
+    "sokoly",
+    "dolol",
+    "olaiin",
+    "okeeor",
+    "otechdy",
+    "otedy",
+    "olkeedy",
+    "okalchy",
+    "okain",
+    "okol",
+    "okchdy",
+    "orshekar",
+    "ydy",
+    "okedy",
+    "oloy",
+    "doiis",
+    "olshy",
+    "otedy",
+    "lkol",
+    "okolshy",
+    "otoly",
+    "dshedy"
+   ],
+   "S": {
+    "okshy": 4,
+    "saral": 4,
+    "dokal": 4,
+    "darol": 3,
+    "daldy": 3,
+    "dalshd": 4,
+    "dalkar": 4,
+    "qokal": 5,
+    "dly": 2,
+    "ory": 2,
+    "oty": 2,
+    "lchy": 3,
+    "dary": 3,
+    "dal": 3,
+    "qoted": 5,
+    "rkal": 3,
+    "ykedy": 5,
+    "olkchy": 6,
+    "otoly": 4
+   },
+   "B1": {
+    "M": 3.45,
+    "p": 0.9998000199980002,
+    "null_mean": 3.9311949999999998,
+    "criterion": "p<=0.01"
+   },
+   "B2": [
+    {
+     "label": "okshy",
+     "S": 4,
+     "p_markov": 0.5217391304347826,
+     "linked": false
+    },
+    {
+     "label": "saral",
+     "S": 4,
+     "p_markov": 0.617191404297851,
+     "linked": false
+    },
+    {
+     "label": "dokal",
+     "S": 4,
+     "p_markov": 0.3638180909545227,
+     "linked": false
+    },
+    {
+     "label": "darol",
+     "S": 3,
+     "p_markov": 0.782608695652174,
+     "linked": false
+    },
+    {
+     "label": "daldy",
+     "S": 3,
+     "p_markov": 0.769615192403798,
+     "linked": false
+    },
+    {
+     "label": "dalshd",
+     "S": 4,
+     "p_markov": 0.4877561219390305,
+     "linked": false
+    },
+    {
+     "label": "dalkar",
+     "S": 4,
+     "p_markov": 0.4587706146926537,
+     "linked": false
+    },
+    {
+     "label": "qokal",
+     "S": 5,
+     "p_markov": 0.3613193403298351,
+     "linked": false
+    },
+    {
+     "label": "dly",
+     "S": 2,
+     "p_markov": 0.9890054972513743,
+     "linked": false
+    },
+    {
+     "label": "ory",
+     "S": 2,
+     "p_markov": 0.9970014992503748,
+     "linked": false
+    },
+    {
+     "label": "oty",
+     "S": 2,
+     "p_markov": 0.9980009995002499,
+     "linked": false
+    },
+    {
+     "label": "lchy",
+     "S": 3,
+     "p_markov": 0.7086456771614192,
+     "linked": false
+    },
+    {
+     "label": "dary",
+     "S": 3,
+     "p_markov": 0.6296851574212894,
+     "linked": false
+    },
+    {
+     "label": "dal",
+     "S": 3,
+     "p_markov": 0.4292853573213393,
+     "linked": false
+    },
+    {
+     "label": "daldy",
+     "S": 3,
+     "p_markov": 0.7766116941529235,
+     "linked": false
+    },
+    {
+     "label": "qoted",
+     "S": 5,
+     "p_markov": 0.33883058470764615,
+     "linked": false
+    },
+    {
+     "label": "rkal",
+     "S": 3,
+     "p_markov": 0.6361819090454772,
+     "linked": false
+    },
+    {
+     "label": "ykedy",
+     "S": 5,
+     "p_markov": 0.08245877061469266,
+     "linked": false
+    },
+    {
+     "label": "olkchy",
+     "S": 6,
+     "p_markov": 0.09045477261369315,
+     "linked": false
+    },
+    {
+     "label": "otoly",
+     "S": 4,
+     "p_markov": 0.5162418790604698,
+     "linked": false
+    }
+   ],
+   "B2_linked": [],
+   "B3": {
+    "recurrence": 2,
+    "p": 0.9764023597640236,
+    "null_mean": 4.894
+   },
+   "B4": {
+    "D": -0.45,
+    "p": 0.041495850414958506,
+    "null_mean": -0.7419399999999999
+   },
+   "recurrent_labels": [
+    "qokal",
+    "dal"
+   ]
+  }
+ }
+}

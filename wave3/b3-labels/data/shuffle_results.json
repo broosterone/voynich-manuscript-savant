@@ -1,0 +1,166 @@
+{
+  "ZL": {
+    "primary": {
+      "R": {
+        "observed": 55,
+        "null_mean": 58.8809,
+        "p2_5": 56,
+        "p97_5": 60,
+        "p_value": 0.9993000699930007
+      },
+      "E": {
+        "observed": 96,
+        "null_mean": 123.8771,
+        "p2_5": 118,
+        "p97_5": 129,
+        "p_value": 1.0
+      },
+      "tokens": 602,
+      "pages_with_labels": 56,
+      "permutations": 10000,
+      "seed": 20261216
+    },
+    "S1_multichar": {
+      "R": {
+        "observed": 45,
+        "null_mean": 46.961,
+        "p2_5": 45,
+        "p97_5": 48,
+        "p_value": 0.9809019098090191
+      },
+      "E": {
+        "observed": 68,
+        "null_mean": 70.4936,
+        "p2_5": 67,
+        "p97_5": 74,
+        "p_value": 0.9432056794320568
+      },
+      "tokens": 527,
+      "pages_with_labels": 54,
+      "permutations": 10000,
+      "seed": 20261216
+    },
+    "S2_no_question": {
+      "R": {
+        "observed": 55,
+        "null_mean": 58.885,
+        "p2_5": 56,
+        "p97_5": 60,
+        "p_value": 0.9995000499950005
+      },
+      "E": {
+        "observed": 96,
+        "null_mean": 123.8602,
+        "p2_5": 118,
+        "p97_5": 129,
+        "p_value": 1.0
+      },
+      "tokens": 591,
+      "pages_with_labels": 56,
+      "permutations": 10000,
+      "seed": 20261216
+    },
+    "S3_within_section": {
+      "R": {
+        "observed": 55,
+        "null_mean": 57.6577,
+        "p2_5": 55,
+        "p97_5": 60,
+        "p_value": 0.9869013098690131
+      },
+      "E": {
+        "observed": 96,
+        "null_mean": 107.5746,
+        "p2_5": 102,
+        "p97_5": 113,
+        "p_value": 1.0
+      },
+      "tokens": 602,
+      "pages_with_labels": 56,
+      "permutations": 10000,
+      "seed": 20261216
+    }
+  },
+  "IT": {
+    "primary": {
+      "R": {
+        "observed": 54,
+        "null_mean": 58.9098,
+        "p2_5": 57,
+        "p97_5": 60,
+        "p_value": 1.0
+      },
+      "E": {
+        "observed": 97,
+        "null_mean": 129.9896,
+        "p2_5": 124,
+        "p97_5": 136,
+        "p_value": 1.0
+      },
+      "tokens": 603,
+      "pages_with_labels": 52,
+      "permutations": 10000,
+      "seed": 20261216
+    },
+    "S1_multichar": {
+      "R": {
+        "observed": 44,
+        "null_mean": 45.9772,
+        "p2_5": 44,
+        "p97_5": 47,
+        "p_value": 0.9835016498350165
+      },
+      "E": {
+        "observed": 72,
+        "null_mean": 73.9191,
+        "p2_5": 70,
+        "p97_5": 77,
+        "p_value": 0.8948105189481051
+      },
+      "tokens": 523,
+      "pages_with_labels": 50,
+      "permutations": 10000,
+      "seed": 20261216
+    },
+    "S2_no_question": {
+      "R": {
+        "observed": 53,
+        "null_mean": 57.9071,
+        "p2_5": 56,
+        "p97_5": 59,
+        "p_value": 0.9999000099990001
+      },
+      "E": {
+        "observed": 96,
+        "null_mean": 123.855,
+        "p2_5": 118,
+        "p97_5": 129,
+        "p_value": 1.0
+      },
+      "tokens": 587,
+      "pages_with_labels": 52,
+      "permutations": 10000,
+      "seed": 20261216
+    },
+    "S3_within_section": {
+      "R": {
+        "observed": 54,
+        "null_mean": 57.0962,
+        "p2_5": 54,
+        "p97_5": 60,
+        "p_value": 0.9881011898810119
+      },
+      "E": {
+        "observed": 97,
+        "null_mean": 105.7772,
+        "p2_5": 100,
+        "p97_5": 111,
+        "p_value": 0.9992000799920008
+      },
+      "tokens": 603,
+      "pages_with_labels": 52,
+      "permutations": 10000,
+      "seed": 20261216
+    }
+  }
+}

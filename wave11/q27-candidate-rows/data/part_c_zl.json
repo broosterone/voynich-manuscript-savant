@@ -1,0 +1,106 @@
+{
+  "seed": 20261216,
+  "permutations": 9999,
+  "C1_all": {
+    "label": "C1_all",
+    "tokens": 289,
+    "separators": 296,
+    "map_hits": 170,
+    "map_recall": 0.5743243243243243,
+    "cut1_hits": 126,
+    "cut2_hits": 44,
+    "any_candidate_hits": 201,
+    "any_candidate_recall": 0.6790540540540541,
+    "dot": [
+      28,
+      38
+    ],
+    "comma": [
+      142,
+      258
+    ],
+    "four_boundary": [
+      170,
+      296
+    ],
+    "expected_uniform": 134.81428571428586,
+    "expected_uniform_recall": 0.45545366795366843,
+    "expected_random_row": 182.0,
+    "expected_random_row_recall": 0.6148648648648649,
+    "expected_random_cut1": 142.0,
+    "expected_random_cut2": 40.0,
+    "perm_p_ge": 0.0001,
+    "perm_p_le": 1.0,
+    "random_row_p_map_worse": 0.0002,
+    "random_row_p_map_better": 1.0,
+    "random_row_mean_hits": 182.009500950095
+  },
+  "C1_single_row": {
+    "label": "C1_single_row",
+    "tokens": 237,
+    "separators": 243,
+    "map_hits": 150,
+    "map_recall": 0.6172839506172839,
+    "cut1_hits": 116,
+    "cut2_hits": 34,
+    "any_candidate_hits": 150,
+    "any_candidate_recall": 0.6172839506172839,
+    "dot": [
+      26,
+      33
+    ],
+    "comma": [
+      124,
+      210
+    ],
+    "four_boundary": [
+      150,
+      243
+    ],
+    "expected_uniform": 114.23095238095249,
+    "expected_uniform_recall": 0.4700862237899279,
+    "expected_random_row": 150.0,
+    "expected_random_row_recall": 0.6172839506172839,
+    "expected_random_cut1": 116.0,
+    "expected_random_cut2": 34.0,
+    "perm_p_ge": 0.0001,
+    "perm_p_le": 1.0,
+    "random_row_p_map_worse": 1.0,
+    "random_row_p_map_better": 1.0,
+    "random_row_mean_hits": 150.0
+  },
+  "C2_multi_row": {
+    "label": "C2_multi_row",
+    "tokens": 52,
+    "separators": 53,
+    "map_hits": 20,
+    "map_recall": 0.37735849056603776,
+    "cut1_hits": 10,
+    "cut2_hits": 10,
+    "any_candidate_hits": 51,
+    "any_candidate_recall": 0.9622641509433962,
+    "dot": [
+      2,
+      5
+    ],
+    "comma": [
+      18,
+      48
+    ],
+    "four_boundary": [
+      20,
+      53
+    ],
+    "expected_uniform": 20.58333333333334,
+    "expected_uniform_recall": 0.388364779874214,
+    "expected_random_row": 32.0,
+    "expected_random_row_recall": 0.6037735849056604,
+    "expected_random_cut1": 26.0,
+    "expected_random_cut2": 6.0,
+    "perm_p_ge": 0.6332,
+    "perm_p_le": 0.4872,
+    "random_row_p_map_worse": 0.0003,
+    "random_row_p_map_better": 0.9999,
+    "random_row_mean_hits": 32.02330233023302
+  }
+}

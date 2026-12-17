@@ -1,0 +1,17 @@
+transcription,variant,statistic,observed,null_mean,p2_5,p97_5,p_value
+ZL,primary,R,55,58.88,56,60,0.9993
+ZL,primary,E,96,123.88,118,129,1.0
+ZL,S1_multichar,R,45,46.96,45,48,0.9809
+ZL,S1_multichar,E,68,70.49,67,74,0.9432
+ZL,S2_no_question,R,55,58.88,56,60,0.9995
+ZL,S2_no_question,E,96,123.86,118,129,1.0
+ZL,S3_within_section,R,55,57.66,55,60,0.9869
+ZL,S3_within_section,E,96,107.57,102,113,1.0
+IT,primary,R,54,58.91,57,60,1.0
+IT,primary,E,97,129.99,124,136,1.0
+IT,S1_multichar,R,44,45.98,44,47,0.9835
+IT,S1_multichar,E,72,73.92,70,77,0.8948
+IT,S2_no_question,R,53,57.91,56,59,0.9999
+IT,S2_no_question,E,96,123.86,118,129,1.0
+IT,S3_within_section,R,54,57.1,54,60,0.9881
+IT,S3_within_section,E,97,105.78,100,111,0.9992

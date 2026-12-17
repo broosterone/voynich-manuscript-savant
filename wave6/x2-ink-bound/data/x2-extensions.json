@@ -1,0 +1,213 @@
+{
+  "speed": {
+    "A": 16.578947368421055,
+    "a": 2.6526315789473687,
+    "b": 0.2775,
+    "q0": 0.008080263157894738,
+    "profiles": {
+      "constant": {
+        "M": 0.161605263157896,
+        "C": 0.121203947368422,
+        "distanceWindow": [
+          5,
+          14.999999999999996
+        ],
+        "bruteForceWindow": [
+          5,
+          15
+        ],
+        "vBar": 5,
+        "Mbar": 0.16160526315789475,
+        "jensenGap": 1.2490009027033011e-15,
+        "vMax": 5,
+        "MminAtVmax": 0.16160526315789475,
+        "depositAtConstant5": 0.16160526315789475
+      },
+      "ramp": {
+        "M": 0.17807760666745773,
+        "C": 0.1335582050005933,
+        "distanceWindow": [
+          3.283308827751661,
+          13.252521493987356
+        ],
+        "bruteForceWindow": [
+          3.29,
+          13.25
+        ],
+        "vBar": 5,
+        "Mbar": 0.16160526315789475,
+        "jensenGap": 0.016472343509562976,
+        "vMax": 8,
+        "MminAtVmax": 0.12181578947368421,
+        "depositAtConstant5": 0.16160526315789475
+      },
+      "piecewise": {
+        "M": 0.22125631578948338,
+        "C": 0.16594223684211254,
+        "distanceWindow": [
+          3.448904750184747,
+          10.914210201104385
+        ],
+        "bruteForceWindow": [
+          3.45,
+          10.9
+        ],
+        "vBar": 5,
+        "Mbar": 0.16160526315789475,
+        "jensenGap": 0.059651052631588625,
+        "vMax": 8,
+        "MminAtVmax": 0.12181578947368421,
+        "depositAtConstant5": 0.16160526315789475
+      },
+      "sinusoid": {
+        "M": 0.23234210526315824,
+        "C": 0.17425657894736868,
+        "distanceWindow": [
+          9.227927895629449,
+          15.934700626181304
+        ],
+        "bruteForceWindow": [
+          9.23,
+          15.93
+        ],
+        "vBar": 5,
+        "Mbar": 0.16160526315789475,
+        "jensenGap": 0.07073684210526349,
+        "vMax": 9,
+        "MminAtVmax": 0.11444736842105266,
+        "depositAtConstant5": 0.16160526315789475
+      }
+    }
+  },
+  "evaporation": {
+    "noEvaporationWindow": [
+      10,
+      30
+    ],
+    "evaporationWindow": [
+      15,
+      25
+    ],
+    "evaporatedCharge": {
+      "depositedVolume": 10,
+      "depositedPigment": 30,
+      "c0C": 30
+    },
+    "preConcentrated": {
+      "P0": 50,
+      "depositedPigment": 50,
+      "depositedVolume": 30,
+      "extraDips": 1,
+      "charges": 2,
+      "naiveMassBound_n0": 30,
+      "boundCountingAllCharges": 60,
+      "volumeBound_n0": 30
+    },
+    "random": {
+      "trials": 10000,
+      "massViolations": 0,
+      "volumeViolations": 0,
+      "bookkeepingFailures": 0
+    }
+  },
+  "meniscus": {
+    "noRefill": [
+      {
+        "Cint": 10,
+        "m": 0,
+        "maxDeposit": 10,
+        "interiorOnly": 10,
+        "falselyForced": false
+      },
+      {
+        "Cint": 10,
+        "m": 5,
+        "maxDeposit": 15,
+        "interiorOnly": 10,
+        "falselyForced": true
+      },
+      {
+        "Cint": 10,
+        "m": 10,
+        "maxDeposit": 20,
+        "interiorOnly": 10,
+        "falselyForced": true
+      },
+      {
+        "Cint": 20,
+        "m": 0,
+        "maxDeposit": 20,
+        "interiorOnly": 20,
+        "falselyForced": false
+      },
+      {
+        "Cint": 20,
+        "m": 5,
+        "maxDeposit": 25,
+        "interiorOnly": 20,
+        "falselyForced": true
+      },
+      {
+        "Cint": 20,
+        "m": 10,
+        "maxDeposit": 30,
+        "interiorOnly": 20,
+        "falselyForced": true
+      },
+      {
+        "Cint": 30,
+        "m": 0,
+        "maxDeposit": 30,
+        "interiorOnly": 30,
+        "falselyForced": false
+      },
+      {
+        "Cint": 30,
+        "m": 5,
+        "maxDeposit": 35,
+        "interiorOnly": 30,
+        "falselyForced": true
+      },
+      {
+        "Cint": 30,
+        "m": 10,
+        "maxDeposit": 40,
+        "interiorOnly": 30,
+        "falselyForced": true
+      }
+    ],
+    "windowGrid": {
+      "cases": 450,
+      "mismatches": 0
+    },
+    "probe75": {
+      "replenished": {
+        "feasible": true,
+        "p": 35
+      },
+      "notReplenished": {
+        "feasible": false
+      }
+    },
+    "localization": {
+      "M": 45,
+      "Ctot": 40,
+      "inkWindow": [
+        5,
+        40
+      ],
+      "distanceWindow": [
+        1,
+        32
+      ],
+      "simulated": [
+        1.0000000000000007,
+        32.0000000000022
+      ],
+      "uniformAssumption": [
+        5,
+        40
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+ "cut": "deux",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1
+ ],
+ "balayages": 50,
+ "temoin": {
+  "test_bits": 4.28279,
+  "train_bits": 4.27831,
+  "symboles": 1325,
+  "gardes": 303,
+  "fenetres_test": 1995,
+  "lettres_train": 22198,
+  "graines": [
+   [
+    1,
+    4.27831,
+    4.28279
+   ],
+   [
+    3,
+    4.88374,
+    5.59126
+   ],
+   [
+    6,
+    4.8855,
+    5.41264
+   ],
+   [
+    5,
+    4.89759,
+    5.76165
+   ],
+   [
+    4,
+    4.9162,
+    5.80947
+   ],
+   [
+    2,
+    4.931,
+    5.72881
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.9223,
+  "part_lue": 0.791,
+  "extrait": "r u? no ct iu m? u ?s i n? u l ar ?m i nt e r a ?? i s e f ?u"
+ },
+ "voynich_ZL": {
+  "test_bits": 5.66401,
+  "train_bits": 4.97473,
+  "symboles": 1492,
+  "gardes": 292,
+  "fenetres_test": 2083,
+  "lettres_train": 22842,
+  "graines": [
+   [
+    2,
+    4.97473,
+    5.66401
+   ],
+   [
+    5,
+    4.97913,
+    5.79296
+   ],
+   [
+    6,
+    4.99462,
+    5.72694
+   ],
+   [
+    3,
+    5.01032,
+    5.84695
+   ],
+   [
+    1,
+    5.0104,
+    5.83525
+   ],
+   [
+    4,
+    5.03468,
+    5.87059
+   ]
+  ],
+  "extrait": "?i n? ?o ?o ?? ?? e ?o m ?o t u ro to ? ne t i ?e ni u u u i re"
+ },
+ "secondes": 73.6
+}

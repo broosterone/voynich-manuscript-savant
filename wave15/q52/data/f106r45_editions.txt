@@ -1,0 +1,22 @@
+# f106r.45 - edition states (shared corpus tmp/voynich-2026-12-16)
+
+ZL3b-n.txt line 7200 (f106r.45):
+y,sheedal.okain.okain.otar.kaiin.chdalkair.olkai[?:r].al,keedy.okal
+tokens: y sheedal okain okain otar kaiin chdalkair olkai? al keedy okal
+
+IT2a-n.txt line 4653 (f106r.45):
+ysheedal.okain.okain.otar.kaiin.chdalkair.olkair.alkeedy.okal
+tokens: ysheedal okain okain otar kaiin chdalkair olkair alkeedy okal
+
+GC2a-n.txt line 5015 (f106r.45):
+9,2cc8ae.ohan.ahan.okay.ham.17ae,haz.oehaz.ae,hcc89.ohae
+tokens: 9 2cc8ae ohan ahan okay ham 17ae haz oehaz ae hcc89 ohae
+
+# Codex register (resultats/68-initiales/register.csv), rows for this line:
+f106r.45.w2,1,f106r,T4,3,B,S,okain,o,probe,31,named,ohan,o,kain,k,686,3073,849,3153
+f106r.45.w3,1,f106r,T4,3,B,S,okain,o,probe,31,named,ahan,a,kain,k,867,3079,1051,3159
+f106r.45.w4,1,f106r,T4,3,B,S,otar,o,omitted,31,named_line,okay,o,tar,t,1080,3064,1232,3154
+f106r.45.w9,1,f106r,T4,3,B,S,okal,o,omitted,31,named_line,ohae,o,kal,k,2155,3080,2296,3159
+
+# Note: the register's word numbering follows the IT tokenization
+# (w2 = first okain), while ZL splits the initial "y,sheedal" into two tokens.

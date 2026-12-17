@@ -1,0 +1,11 @@
+call,tokens,types,top_words
+"('o', False)",18974,4069,ol; chol; or; qokeey; qokeedy
+"('e', False)",8049,1831,chedy; shedy; chey; shey; cheey
+"('a', False)",7270,1330,daiin; aiin; ar; dar; al
+"('-', False)",3204,387,y; dy; l; chy; r
+"('o', True)",577,271,chos; os; oteos; ols; okees
+"('-', True)",423,33,s; chs; ls; shs; dys
+"('e', True)",349,143,ches; chees; cheos; shes; sheos
+"('a', True)",96,61,as; dals; als; das; ais
+"('i', False)",35,34,ih; cthiar; lchiody; iiin; ithor
+"('u', False)",4,3,du; tu; u

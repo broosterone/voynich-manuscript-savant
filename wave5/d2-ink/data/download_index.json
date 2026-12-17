@@ -1,0 +1,358 @@
+[
+ {
+  "canvas_index": 6,
+  "label": "3r",
+  "section": "herbal",
+  "file": "data/img/006_3r.jpg",
+  "bytes": 793708,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 15,
+  "label": "7v",
+  "section": "herbal",
+  "file": "data/img/015_7v.jpg",
+  "bytes": 711812,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 24,
+  "label": "13r",
+  "section": "herbal",
+  "file": "data/img/024_13r.jpg",
+  "bytes": 870064,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 33,
+  "label": "17v",
+  "section": "herbal",
+  "file": "data/img/033_17v.jpg",
+  "bytes": 737604,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 42,
+  "label": "22r",
+  "section": "herbal",
+  "file": "data/img/042_22r.jpg",
+  "bytes": 860749,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 51,
+  "label": "26v",
+  "section": "herbal",
+  "file": "data/img/051_26v.jpg",
+  "bytes": 800459,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 61,
+  "label": "31v",
+  "section": "herbal",
+  "file": "data/img/061_31v.jpg",
+  "bytes": 837840,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 70,
+  "label": "36r",
+  "section": "herbal",
+  "file": "data/img/070_36r.jpg",
+  "bytes": 776799,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 79,
+  "label": "40v",
+  "section": "herbal",
+  "file": "data/img/079_40v.jpg",
+  "bytes": 822099,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 88,
+  "label": "45r",
+  "section": "herbal",
+  "file": "data/img/088_45r.jpg",
+  "bytes": 776192,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 97,
+  "label": "49v",
+  "section": "herbal",
+  "file": "data/img/097_49v.jpg",
+  "bytes": 843773,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 106,
+  "label": "54r",
+  "section": "herbal",
+  "file": "data/img/106_54r.jpg",
+  "bytes": 591215,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 115,
+  "label": "58v",
+  "section": "herbal",
+  "file": "data/img/115_58v.jpg",
+  "bytes": 695708,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 120,
+  "label": "67r",
+  "section": "astronomical",
+  "file": "data/img/120_67r.jpg",
+  "bytes": 418320,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 121,
+  "label": "67v",
+  "section": "astronomical",
+  "file": "data/img/121_67v.jpg",
+  "bytes": 404987,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 122,
+  "label": "68r",
+  "section": "astronomical",
+  "file": "data/img/122_68r.jpg",
+  "bytes": 200634,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 123,
+  "label": "68v",
+  "section": "astronomical",
+  "file": "data/img/123_68v.jpg",
+  "bytes": 211160,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 124,
+  "label": "69r",
+  "section": "astronomical",
+  "file": "data/img/124_69r.jpg",
+  "bytes": 770836,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 128,
+  "label": "71r",
+  "section": "zodiac",
+  "file": "data/img/128_71r.jpg",
+  "bytes": 852000,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 132,
+  "label": "73r",
+  "section": "zodiac",
+  "file": "data/img/132_73r.jpg",
+  "bytes": 797847,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 133,
+  "label": "73v",
+  "section": "zodiac",
+  "file": "data/img/133_73v.jpg",
+  "bytes": 748481,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 135,
+  "label": "75v",
+  "section": "balneological",
+  "file": "data/img/135_75v.jpg",
+  "bytes": 813836,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 139,
+  "label": "77v",
+  "section": "balneological",
+  "file": "data/img/139_77v.jpg",
+  "bytes": 820927,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 142,
+  "label": "79r",
+  "section": "balneological",
+  "file": "data/img/142_79r.jpg",
+  "bytes": 891417,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 145,
+  "label": "80v",
+  "section": "balneological",
+  "file": "data/img/145_80v.jpg",
+  "bytes": 887951,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 149,
+  "label": "82v",
+  "section": "balneological",
+  "file": "data/img/149_82v.jpg",
+  "bytes": 865855,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 152,
+  "label": "84r",
+  "section": "balneological",
+  "file": "data/img/152_84r.jpg",
+  "bytes": 902166,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 159,
+  "label": "87v",
+  "section": "pharmaceutical",
+  "file": "data/img/159_87v.jpg",
+  "bytes": 821824,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 164,
+  "label": "90r",
+  "section": "pharmaceutical",
+  "file": "data/img/164_90r.jpg",
+  "bytes": 827791,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 167,
+  "label": "93v",
+  "section": "pharmaceutical",
+  "file": "data/img/167_93v.jpg",
+  "bytes": 789776,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 171,
+  "label": "95v",
+  "section": "pharmaceutical",
+  "file": "data/img/171_95v.jpg",
+  "bytes": 824454,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 173,
+  "label": "96v",
+  "section": "pharmaceutical",
+  "file": "data/img/173_96v.jpg",
+  "bytes": 796737,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 175,
+  "label": "99v",
+  "section": "pharmaceutical",
+  "file": "data/img/175_99v.jpg",
+  "bytes": 900128,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 184,
+  "label": "104r",
+  "section": "recipes",
+  "file": "data/img/184_104r.jpg",
+  "bytes": 960435,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 188,
+  "label": "106r",
+  "section": "recipes",
+  "file": "data/img/188_106r.jpg",
+  "bytes": 920503,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 192,
+  "label": "108r",
+  "section": "recipes",
+  "file": "data/img/192_108r.jpg",
+  "bytes": 964583,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 196,
+  "label": "112r",
+  "section": "recipes",
+  "file": "data/img/196_112r.jpg",
+  "bytes": 904560,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 200,
+  "label": "114r",
+  "section": "recipes",
+  "file": "data/img/200_114r.jpg",
+  "bytes": 874468,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 204,
+  "label": "116r",
+  "section": "recipes",
+  "file": "data/img/204_116r.jpg",
+  "bytes": 878794,
+  "status": "cached"
+ },
+ {
+  "canvas_index": 157,
+  "label": "85v and 86r",
+  "section": "rosettes-foldout",
+  "file": "data/img/157_85v_and_86r.jpg",
+  "bytes": 499235,
+  "status": "ok"
+ },
+ {
+  "canvas_index": 6,
+  "label": "3r",
+  "section": "control",
+  "file": "data/controls/006_3r_height1600.jpg",
+  "bytes": 368761,
+  "status": "cached",
+  "spec": "height1600"
+ },
+ {
+  "canvas_index": 88,
+  "label": "45r",
+  "section": "control",
+  "file": "data/controls/088_45r_height1600.jpg",
+  "bytes": 414326,
+  "status": "cached",
+  "spec": "height1600"
+ },
+ {
+  "canvas_index": 184,
+  "label": "104r",
+  "section": "control",
+  "file": "data/controls/184_104r_height1600.jpg",
+  "bytes": 465159,
+  "status": "cached",
+  "spec": "height1600"
+ },
+ {
+  "canvas_index": 33,
+  "label": "17v",
+  "section": "control",
+  "file": "data/controls/033_17v_width1200.jpg",
+  "bytes": 381523,
+  "status": "cached",
+  "spec": "width1200"
+ }
+]

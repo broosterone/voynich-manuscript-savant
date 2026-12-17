@@ -1,0 +1,33 @@
+Caesar paragraphs 459 Augustine 1105
+  Caesar CHAIN: N=457 (2.6s)
+  Caesar CHAIN_ADJ: N=457 (0.8s)
+  Caesar FF: N=457 (0.9s)
+  Caesar LL: N=457 (0.8s)
+  Caesar WI: N=459 (0.9s)
+  Caesar LINE: N=5080 (2.7s)
+  Caesar ADJ: N=50646 (21.6s)
+  CaesarPP CHAIN: N=274 (2.3s)
+  CaesarPP CHAIN_ADJ: N=274 (1.1s)
+  CaesarPP FF: N=274 (1.2s)
+  CaesarPP LL: N=274 (1.2s)
+  CaesarPP WI: N=459 (1.4s)
+  CaesarPP LINE: N=5080 (3.3s)
+  CaesarPP ADJ: N=50646 (21.5s)
+  Augustine CHAIN: N=1104 (5.0s)
+  Augustine CHAIN_ADJ: N=1104 (1.1s)
+  Augustine FF: N=1104 (1.1s)
+  Augustine LL: N=1104 (1.1s)
+  Augustine WI: N=1105 (1.1s)
+  Augustine LINE: N=10747 (4.6s)
+  Augustine ADJ: N=119889 (48.4s)
+TIMM clean tokens 38000
+  TIMM CHAIN: N=533 (3.3s)
+  TIMM CHAIN_ADJ: N=533 (1.3s)
+  TIMM FF: N=533 (1.5s)
+  TIMM LL: N=533 (1.4s)
+  TIMM WI: N=740 (1.6s)
+  TIMM LINE: N=3377 (2.7s)
+  TIMM ADJ: N=34027 (14.4s)
+controls done 152s
+saved controls_results.json
+EXIT=0

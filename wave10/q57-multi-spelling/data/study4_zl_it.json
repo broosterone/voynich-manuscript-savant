@@ -1,0 +1,18 @@
+{
+ "shared_loci": 4118,
+ "equal_token_count_lines": 2952,
+ "aligned_clean_pairs": 33738,
+ "identical": 26379,
+ "identity_rate": 0.7818780010670461,
+ "edit_distance": {
+  "0": 26379,
+  "1": 1566,
+  "2": 798,
+  "3": 877,
+  "4": 1377,
+  "5": 1482,
+  "6": 1259
+ },
+ "zl_types_with_multiple_it_spellings": 1289,
+ "it_types_with_multiple_zl_spellings": 1441
+}

@@ -1,0 +1,10 @@
+{
+  "full_dip_call_B_rate_sigma0.05": 1.0,
+  "null_BER": 0.5,
+  "null_FPR": 0.0,
+  "no_exchange_call_B_rate": 0.0,
+  "rival_1p5x_call_B_rate": 0.0,
+  "rival_1p5x_mean_fhat": 0.7431079515000001,
+  "sigma_D": 0.05,
+  "positive_control_pass": true
+}

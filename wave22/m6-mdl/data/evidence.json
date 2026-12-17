@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "title": "M6 evidence inventory",
+    "date": "2026-12-17",
+    "scope": "Read-only synthesis of wave22 M1–M5 outputs; no Voynich word is assigned a meaning.",
+    "sources": [
+      "wave22/m1-boundary-ligatures/REPORT.md and data/results.json",
+      "wave22/m2-template-grammar/REPORT.md and data/results.json",
+      "wave22/m3-position-markov/PRE-REGISTRATION.md, data/results_ZL_full.json, data/run_ZL.log, data/run_IT.log, data/run_LATIN.log",
+      "wave22/m4-abbreviations/PRE-REGISTRATION.md, data/run_CAESAR.log, data/rule_applications.csv",
+      "wave22/m5-context-cipher/REPORT.md and data/exp_b.json"
+    ]
+  },
+  "registered_thresholds": {
+    "sdep_target_bits": 0.18,
+    "sdep_tolerance_bits": 0.02,
+    "full_profile": {
+      "F4_min": 0.1,
+      "F7b_min": 0.0113,
+      "h2_max": 2.6,
+      "F5_abs_max": 0.081
+    },
+    "heldout_mdl_advantage_bits": 10
+  },
+  "controls": {
+    "M1": {
+      "status": "mixed; main estimator/parsing controls pass",
+      "details": [
+        "E1 reproduction: ZL 0.1800, IT 0.1657, Latin 0.0319; pass.",
+        "Parser agreement with B1: 0 mismatches at 5,385 ZL and 5,215 IT loci; pass.",
+        "Pure shuffle Delta=0.0004; pass.",
+        "P2 diagonal synthetic control share_M1=1.43; pass.",
+        "P1 family injection share_M3=0.769 vs 0.80 threshold; narrow miss.",
+        "Shape-specific S has only 5 events and is underpowered; do not treat as a resolved control.",
+        "Original K3 copy-on-M2 control was a no-op; corrected amendments are retained in M1 report."
+      ]
+    },
+    "M2": {
+      "status": "zero control passes; positive control failure disclosed",
+      "details": [
+        "UNI control S_dep=-0.0021±0.0005; near zero.",
+        "Whole-word COPY positive control S_dep=-0.0014±0.0005; failed to inject boundary coupling.",
+        "Post-hoc COUPLED edge injection S_dep=0.2876±0.0043; detects imposed edge dependence.",
+        "TPL-CHAIN is explicitly a trained ceiling, not an explanatory mechanism."
+      ]
+    },
+    "M3": {
+      "status": "partial; validation controls pass where reported",
+      "details": [
+        "KAT-1 S3-fixed=-0.0029, interval [-0.0050,-0.0011]; pass.",
+        "KAT-2 20k observed ZL S_dep=0.1727, within registered 0.1728±0.005; pass.",
+        "20k ZL run stops during S3-sticky at 100/200; primary S5 ZL result and NC-1/LAD-1 outputs are not present.",
+        "Full-size S5-rand sensitivity is present: -0.0021, 95% replicate interval [-0.0035,-0.0006], n=100.",
+        "Secondary unconstrained S5 raw-MI envelope is 0.2702 vs observed raw MI 0.2059; therefore do not call every possible position-state chain mathematically impossible."
+      ]
+    },
+    "M4": {
+      "status": "not evaluated; no valid outcome",
+      "details": [
+        "No REPORT.md, no result JSON, run.log is empty; Caesar runner records 8 attempts with rc=137.",
+        "rule_applications.csv is only a partial transformation tally, not a boundary-statistic result.",
+        "Do not interpret the missing output as a negative abbreviation result."
+      ]
+    },
+    "M5": {
+      "status": "reference and code controls pass; failures retained",
+      "details": [
+        "Plain Latin S_dep=0.0319; identity C=1 reproduces it; C7 metric cross-check differences ≤0.0003.",
+        "Simple homophonic cipher maximum across tested keys/seeds=0.0337; never approaches 0.18.",
+        "BCH context construction reaches/exceeds 0.18 at K=29 (999-shuffle remeasure=0.2418); K=28 path value=0.1772 used 199 shuffles and was not remeasured at 999.",
+        "At K=29, h2=3.0985 and F7b=0.0028, both outside full-profile thresholds.",
+        "Pre-registered V-WORD prediction was refuted: C=24 gives S_dep=0.0982, not <0.06."
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "id": "natural-language-prose",
+      "family": "Natural-language prose",
+      "variant": "Caesar / Gutenberg 218 plaintext reference",
+      "sdep": 0.0319,
+      "measure_type": "observed reference",
+      "replicates": 1,
+      "permutations": 999,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {
+        "F4": 0.0288,
+        "F7b": 0.0026,
+        "h2": 3.1377,
+        "F5": null
+      },
+      "profile_status": "fails S_dep, F4, F7b, h2; F5 not reported in M5",
+      "burden": "One Latin reference corpus (20,547 words, 2,152 lines); no fitted natural-language generator or grammar/lexicon code length was measured.",
+      "source": "wave22/m5-context-cipher/REPORT.md; wave22/m4-abbreviations/PRE-REGISTRATION.md"
+    },
+    {
+      "id": "verbose-naibbe",
+      "family": "Verbose cipher",
+      "variant": "Naibbe reference",
+      "sdep": 0.0043,
+      "measure_type": "existing reference",
+      "replicates": null,
+      "permutations": null,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {},
+      "profile_status": "not a full-profile hit; only S_dep reference available here",
+      "burden": "Generator/codebook cost not recomputed in M6.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "verbose-timm",
+      "family": "Verbose cipher",
+      "variant": "Timm-style reference",
+      "sdep": 0.0055,
+      "measure_type": "existing reference",
+      "replicates": null,
+      "permutations": null,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {},
+      "profile_status": "not a full-profile hit; only S_dep reference available here",
+      "burden": "Generator/codebook cost not recomputed in M6.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "simple-homophonic",
+      "family": "Verbose cipher",
+      "variant": "M5 simple homophonic baseline",
+      "sdep": null,
+      "measure_type": "range/max",
+      "sdep_range": {
+        "key_min": 24,
+        "key_max": 384,
+        "mean_at_K24": 0.0312,
+        "mean_at_K384": 0.007,
+        "max_over_keys_seeds": 0.0337
+      },
+      "replicates": 5,
+      "permutations": 999,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {},
+      "profile_status": "never reaches S_dep target",
+      "burden": "Key sizes K=24–384; no homophonic key in the tested range breaks the data-processing bound.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "bch-K28",
+      "family": "Verbose cipher",
+      "variant": "M5 bigram-conditioned homophonic (BCH), greedy path K=28",
+      "sdep": 0.1772,
+      "measure_type": "path estimate",
+      "replicates": 1,
+      "permutations": 199,
+      "validated": false,
+      "explanatory_eligible": false,
+      "profile": {},
+      "profile_status": "nominally within M6 ±0.02 target, but only a 199-shuffle path point; not 999-confirmed",
+      "burden": "28 glyph-key entries on the reported greedy path (24 base entries plus 4 refinements); also requires the context-class rule and Latin stream assumptions.",
+      "source": "wave22/m5-context-cipher/REPORT.md and PRE-REGISTRATION.md"
+    },
+    {
+      "id": "bch-K29",
+      "family": "Verbose cipher",
+      "variant": "M5 BCH first >=0.18 crossing, remeasured K=29",
+      "sdep": 0.2418,
+      "measure_type": "remeasured crossing",
+      "replicates": 1,
+      "permutations": 999,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {
+        "h2": 3.0985,
+        "F7b": 0.0028,
+        "F4": null,
+        "F5": null
+      },
+      "profile_status": "misses M6 ±0.02 target by overshoot and fails h2/F7b full-profile criteria",
+      "burden": "29 glyph-key entries (24 base plus 5 refinements), reversible context-dependent mapping; key-size metric is not total MDL bits.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "template-independent",
+      "family": "Template grammar",
+      "variant": "M2 TPL-MARG / TPL-COND / TPL-POS",
+      "sdep": 0,
+      "measure_type": "mean of 20 replicates",
+      "replicates": 20,
+      "permutations": 99,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {
+        "position_nmi_TPL_POS": 0.0097,
+        "h2_TPL_POS": 2.719
+      },
+      "profile_status": "position NMI close to observed 0.0107, but S_dep near zero and h2 too high",
+      "burden": "29 onsets, 31 suffix classes, 2,101 stems, 476 templates, and fitted stem/template distributions; TPL-POS has position-conditioned distributions.",
+      "source": "wave22/m2-template-grammar/REPORT.md"
+    },
+    {
+      "id": "template-chain",
+      "family": "Template grammar",
+      "variant": "M2 TPL-CHAIN trained on observed template transitions (ceiling)",
+      "sdep": 0.189,
+      "measure_type": "mean±SD of 20 replicates",
+      "sd": 0.0035,
+      "replicates": 20,
+      "permutations": 99,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {
+        "position_nmi": 0.0001,
+        "h2": 2.728
+      },
+      "profile_status": "scalar match; fails h2 and position-pattern coordinates; full-profile not met",
+      "burden": "476 observed template states; empirical first-order transition table with thousands of counts (up to 476×476=226,576 possible cells), trained on the evaluated ZL corpus; explicitly a ceiling.",
+      "source": "wave22/m2-template-grammar/REPORT.md"
+    },
+    {
+      "id": "position-markov",
+      "family": "Position Markov",
+      "variant": "M3 S5 position-state Markov, full-size ZL sensitivity",
+      "sdep": -0.002141,
+      "measure_type": "mean of 100 replicates",
+      "sd": 0.000722,
+      "replicates": 100,
+      "permutations": 99,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {
+        "observed_NMI5": 0.01207,
+        "generated_NMI5": 0.01234
+      },
+      "profile_status": "position NMI reproduced, S_dep near zero; primary 20k ZL S5 outcome missing",
+      "burden": "5 position states; 7,009-word vocabulary, so at most about 35,045 state-word emission weights plus a small constrained transition matrix; estimated from ZL.",
+      "source": "wave22/m3-position-markov/PRE-REGISTRATION.md; data/results_ZL_full.json; data/run_ZL.log"
+    },
+    {
+      "id": "abbreviation",
+      "family": "Abbreviation",
+      "variant": "M4 documented Latin abbreviation rules + re-expansion",
+      "sdep": null,
+      "measure_type": "no valid result",
+      "replicates": 0,
+      "permutations": 0,
+      "validated": false,
+      "explanatory_eligible": false,
+      "profile": {},
+      "profile_status": "not assessed; M4 run produced no valid S_dep output",
+      "burden": "17 ordered rewrite rules (6 whole-form, 8 suffix, 2 prefix, 1 suspension), 9 special marks and a fixed-alphabet re-expansion scheme; abbreviation applications were tallied but outcome was not measured.",
+      "source": "wave22/m4-abbreviations/PRE-REGISTRATION.md; data/run_CAESAR.log; data/rule_applications.csv"
+    },
+    {
+      "id": "sandhi",
+      "family": "Sandhi",
+      "variant": "M1 documented shape-merging M2; maximal-merge sensitivity",
+      "sdep": 0.065,
+      "measure_type": "maximum synthetic upper bound",
+      "replicates": null,
+      "permutations": null,
+      "validated": true,
+      "explanatory_eligible": false,
+      "profile": {
+        "observed_share_M2_ZL": -0.082,
+        "observed_share_M2_IT": -0.066,
+        "max_delta_M2": 0.065
+      },
+      "profile_status": "upper bound <0.09 registered half-target; observed M2 contribution is negative",
+      "burden": "Four non-identical shape-compatible core pairs plus merge operation (and identical-pair controls); only 5 core-S events in ZL/IT, structurally underpowered.",
+      "source": "wave22/m1-boundary-ligatures/REPORT.md"
+    }
+  ]
+}

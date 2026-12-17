@@ -1,0 +1,10 @@
+{
+  "x3_published_ber": 0.0598,
+  "reproduced_ber": 0.05975000000000002,
+  "within_0.01": true,
+  "auc": 0.989681,
+  "nrep": 2000,
+  "x3_published_ber_Tprofiled": 0.1688,
+  "reproduced_ber_Tprofiled": 0.16875,
+  "within_0.01_Tprofiled": true
+}

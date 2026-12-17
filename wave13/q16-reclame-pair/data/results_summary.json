@@ -1,0 +1,105 @@
+{
+ "quire_seams": {
+  "zl": {
+   "n_true": 14,
+   "n_controls": 292,
+   "m_ctrl_dist": {
+    "0": 292
+   },
+   "m1_ctrl_dist": {
+    "1": 292
+   },
+   "true_m_all": 0,
+   "true_m1_all": 1,
+   "global_S": 0,
+   "global_p": 1.0
+  },
+  "it": {
+   "n_true": 14,
+   "n_controls": 292,
+   "m_ctrl_dist": {
+    "0": 292
+   },
+   "m1_ctrl_dist": {
+    "1": 292
+   },
+   "true_m_all": 0,
+   "true_m1_all": 1,
+   "global_S": 0,
+   "global_p": 1.0
+  },
+  "gc": {
+   "n_true": 14,
+   "n_controls": 292,
+   "m_ctrl_dist": {
+    "0": 292
+   },
+   "m1_ctrl_dist": {
+    "1": 292
+   },
+   "true_m_all": 0,
+   "true_m1_all": 1,
+   "global_S": 0,
+   "global_p": 1.0
+  }
+ },
+ "page_level": {
+  "zl": {
+   "n_cons": 223,
+   "n_ctrl": 49729,
+   "ctrl_0": 49722,
+   "ctrl_1": 7,
+   "hits": 0
+  },
+  "it": {
+   "n_cons": 223,
+   "n_ctrl": 49729,
+   "ctrl_0": 49727,
+   "ctrl_1": 2,
+   "hits": 0
+  },
+  "gc": {
+   "n_cons": 223,
+   "n_ctrl": 49729,
+   "ctrl_0": 49725,
+   "ctrl_1": 4,
+   "hits": 0
+  }
+ },
+ "long_repeats": {
+  "zl": {
+   "n": 6,
+   "max_len": 15,
+   "all_f57v2": true,
+   "reclame_config": 0
+  },
+  "it": {
+   "n": 4,
+   "max_len": 12,
+   "all_f57v2": true,
+   "reclame_config": 0
+  },
+  "shuffle_null_200": {
+   "max_len_p95": 0,
+   "count_p95": 0
+  }
+ },
+ "ngram_cross_page_zl": {
+  "2": 2694,
+  "3": 170,
+  "4": 1,
+  "5": 0
+ },
+ "ngram_cross_page_it": {
+  "3": 135,
+  "4": 2,
+  "5": 0
+ },
+ "ngram_cross_page_gc": {
+  "3": 153,
+  "4": 3,
+  "5": 0
+ },
+ "fuzzy_page_pairs_ge2_shared_4grams": 0,
+ "max_shared_4grams_between_pages": 1
+}

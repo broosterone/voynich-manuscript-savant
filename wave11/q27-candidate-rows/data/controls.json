@@ -1,0 +1,8 @@
+{
+  "brute_force_forms_checked": 500,
+  "brute_force_mismatches": 0,
+  "brute_force_all_forms_mismatches": 0,
+  "sampler_draws": 200000,
+  "sampler_top100_max_abs_diff": 0.00035803487276231307,
+  "sampler_top100_max_se": 0.0001949280556339937
+}

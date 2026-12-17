@@ -1,0 +1,13 @@
+{
+  "char_accuracy": 0.7825352112676056,
+  "substitutions": 2098,
+  "insertions": 218,
+  "deletions": 271,
+  "truth_letters": 10650,
+  "matched": 8334,
+  "token_accuracy": 0.7111301125837253,
+  "atoms": 315,
+  "fallback_atoms": 3,
+  "unresolved_2letter_tokens": 0,
+  "crossing_atoms": 863
+}

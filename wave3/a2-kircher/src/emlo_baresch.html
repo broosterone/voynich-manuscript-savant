@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/app.css">
+    <link rel="icon" type="image/x-icon" href="/static/img/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <title>Early Modern Letters Online : Work</title>
+    
+<link rel="stylesheet" href="/static/css/chart.css">
+<style>
+   .content{
+    margin-left: 40px;
+   }
+   .tiny{
+        padding-top: 0.625rem;
+        padding-right: 1.25rem;
+        padding-bottom: 0.6875rem;
+        padding-left: 1.25rem;
+        font-size: 0.6875rem;
+    }
+	h3.worklegend{font-size:25px !important;margin-top: 0.5rem;margin-bottom: 0.2rem;}
+    .workspacing h4{
+        margin-top: 0.5rem;margin-bottom: 0.2rem;
+    }
+	.profilepart h4{font-size:22px !important}
+	.profilepart h5 { font-size: 20px !important; }
+	p {
+        font-family: "Arvo-sans", sans-serif;
+        font-weight: normal;
+        font-size: 1rem;
+        line-height: 1.6;
+        text-rendering: optimizeLegibility;
+    }
+	.people,.locations {
+		margin-bottom: 17px;
+		margin-left: 10px;
+	}
+	.fieldlabel { color:#172854; min-width: 120px; margin-right: 10px;display:inline-block }
+	.flags{font-size:smaller}
+	.flags:before { content:"("}
+	.flags:after { content:")"}
+	.profilepart .profilepart .content { margin-left: 6px; }
+	.workspacing .display_details_of_one_object.true {
+		border-left: 1px dashed #777;
+		padding: 5px 0 5px 20px;
+		margin-bottom: 10px;
+	}
+    h3,h4,h5,h6 {
+        font-weight: normal;
+        font-style: normal;
+        text-rendering: optimizeLegibility;
+    }
+	.comment {
+		margin-top: 10px;
+	}
+    #repo{
+        display: none;
+    }
+    .highlight-box{
+        margin-bottom: 20px;
+    }
+    #work-profile p{
+        margin-bottom: 0px;
+    }
+    .large-9 {
+        margin-left: 25px;
+        width: 70%;
+    }
+
+</style>
+
+    <script>
+        function quickSearch(event) {
+            event.preventDefault();
+
+            try {
+                const searchQuery = document.getElementById("all_search").value
+
+                window.location.href = `${window.location.origin}/forms/quick?everything=${searchQuery}&search_type=quick`
+            } catch(err) {
+                console.error(err)
+            } 
+        }
+
+        function redirectShortURL(event) {
+            event.preventDefault(); // stop the default wrong navigation
+            let href = event.currentTarget.getAttribute("href");
+
+            // if no protocol is present, add http://
+            if (!/^https?:\/\//i.test(href)) {
+                href = "http://" + href;
+            }
+
+            window.location.href = href; // navigate
+        }
+
+        // Controlling the search letters centrally for browse page
+        function searchLetters(browsePage) {
+            const baseURL = `${window.location.origin}/forms/advanced`;
+            const urlParams = new URLSearchParams(window.location.search);
+            const uuids = urlParams.get("uuids");
+            const currentLetter = urlParams.get("letter");
+            const filters = urlParams.get("filters");
+            if (uuids) {
+                window.location.href = `${baseURL}?uuids=${uuids}&browsing=${browsePage}&filters=${filters}&letter=${currentLetter != null ? currentLetter : 'a'}`;
+            }
+        }
+        
+        // Controlling the text fill for all the forms within the EMLO app
+        function textFill(element , defaultText){
+            if(element.value == "") {
+                element.value = element.dataset.default
+            }
+        }
+
+        // Controlling the text clear for all the forms within the EMLO app
+        function textClear(element , defaultText){
+            if(element.value == element.dataset.default) {
+                element.value = ""
+            }
+        }
+    </script>
+    <script src="/static/js/top.js"> </script>
+    <script src="/static/js/combo_box.js"> </script>
+</head>
+<body>
+    <div id="back-top" style="display:block;"><a href="#top"><span>Top</span></a></div>
+    <!-- START header / menu -->
+    <div class="contain-to-grid yellow-bg">
+        <nav class="top-bar yellow-bg" data-topbar>
+            <ul class="title-area">
+                <li class="name">
+                    <h1>
+                        <a style="min-width:152px" class="no-decoration" href="/" accesskey="1">
+                            <img style="width:152px;"
+                                src="/static/img/emlo_logo.png"
+                                alt="EMLO logo"
+                                class="show-for-large-up menu-name"/>
+                        </a>
+                        <strong>
+                            <a class="no-decoration hide-for-large-up" href="/" accesskey="1">EMLO</a>
+                        </strong>
+                    </h1>
+                </li>
+                <li class="toggle-topbar menu-icon">
+                    <a href="/">Menu</a>
+                </li>
+            </ul>
+
+            <section class="top-bar-section yellow-bg">
+                <!-- Left Nav Section -->
+                <ul class="left yellow-bg">
+                    <li><a href="/home">Home</a></li>
+                    <li><a href="/advanced">Search+</a></li>
+                    <li><a href="/browse/">Browse</a></li>
+                    <li><a href="http://emlo-portal.bodleian.ox.ac.uk/collections/?page_id=480">Collections</a></li>
+                    <li><a href="http://emlo-portal.bodleian.ox.ac.uk/collections/?page_id=907">Contribute</a></li>
+                    <li><a href="http://emlo-portal.bodleian.ox.ac.uk/collections/?page_id=913">About</a></li>
+		    <!--
+                    <li><a href="/contribute">Contribute</a></li>
+                    <li><a href="/about">About</a></li>
+		    -->
+                </ul>
+
+                <!-- Right Nav Section -->
+                <ul class="right yellow-bg">
+                    <!-- search bar -->
+                    <li class="has-form">
+                        <form onSubmit="quickSearch(event)" id="circle-search">
+                            <div class="row">
+                                <input style="position: static; margin-top: 7px" id="all_search" type="search" placeholder="Keywords..."/>
+                            </div>
+                        </form>
+                    </li>
+                    <!-- end of search bar -->
+                </ul>
+
+            </section>
+        </nav>
+    </div>
+    <!-- END header / menu -->
+
+    <!-- START content -->
+    <div>
+        
+    <div id="profile-display" style="min-height: 300px;"></div>
+
+    </div>
+    <!-- END content -->
+
+    <!-- START footer -->
+    <div class="footer-divider">
+        <div class="row footer">
+            <div class="large-3 medium-6 columns centered">
+                <a href="http://www.culturesofknowledge.org/" target="_blank">
+                    <img src="/static/img/CofKLogoBlack.png"
+                        alt="Cultures of Knowledge Logo"
+                        class="hide-for-small"/>
+                    <span class="hide-for-medium-up">Cultures of Knowledge</span>
+                </a>
+            </div>
+
+            <div class="large-3  medium-6 columns centered">
+                <a href="http://www.bodleian.ox.ac.uk/" target="_blank">
+                    <img src="/static/img/Bodleian_Libraries_logo.svg"
+                        alt="Bodleian Libraries Logo" width="120"
+                        class="hide-for-small"
+                        style="margin-left:40px;"/>
+                    <span class="hide-for-medium-up">Bodleian Libraries</span>
+                </a>
+            </div>
+
+            <div class="large-3 medium-6 columns centered">
+                <a href="http://www.mellon.org/" target="_blank">
+                    <img src="/static/img/Andrew_Mellon_Foundation_logo.svg"
+                        alt="Andrew Mellon Foundation Logo" width="140"
+                        class="hide-for-small"/>
+                    <span class="hide-for-medium-up">Andrew Mellon Foundation</span>
+                </a>
+            </div>
+
+            <div class="large-3 medium-6 columns centered">
+                <a href="http://ox.ac.uk" target="_blank">
+                    <img src="/static/img/University_of_Oxford_logo.gif"
+                        alt="University of Oxford Logo"
+                        class="hide-for-small"/>
+                    <span class="hide-for-medium-up">University of Oxford</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <!-- END footer -->
+
+    
+    
+<script type="text/javascript" src="/static/libs/edges/vendor/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/edges.js"></script>
+    
+
+<script type="text/javascript" src="/static/libs/edges/src/datasources/solr9x.js"></script>
+
+
+<script type="text/javascript" src="/static/libs/edges/src/components/RefiningANDTermSelector.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/components/ResultsDisplay.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/components/FullSearchController.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/components/Pager.js"></script>
+
+
+<script type="text/javascript" src="/static/libs/edges/src/templates/bs3/Facetview.js"></script>
+
+
+<script type="text/javascript" src="/static/libs/edges/src/renderers/bs3/RefiningANDTermSelector.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/renderers/bs3/ResultsFieldsByRow.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/renderers/bs3/FullSearchController.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/renderers/bs3/Pager.js"></script>
+<script type="text/javascript" src="/static/libs/edges/src/renderers/bs5/SearchBox.js"></script>
+    <script type="module" src="/static/js/profile.edges.js"></script>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    
+    <script type="text/javascript" src="/static/libs/d3/d3.v3.min.js"></script>
+
+    <script type="module">
+        import { searchQueryObj } from "/static/js/search.js";
+        import { modifyCurrentSearch } from "/static/js/helper/modifyCurrentSearch.js";
+        import { buildSolrQuery } from "/static/js/helper/buildSolrQuery.js";
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const uuid = urlParams.get('uuid');
+            const type = urlParams.get('type');
+            const start = parseInt(urlParams.get('start') || '0');
+            const numFound = parseInt(urlParams.get('numFound') || '0');
+            const sort = urlParams.get('sort');
+            const letter = urlParams.get('letter');
+            const browsing = urlParams.get('browsing');
+            const uuids = urlParams.get('uuids');
+            const filters = urlParams.get('filters');
+
+            let modDoc = document.getElementById("modify-search")
+            let controlDoc = document.getElementById("control")
+            let backResultDoc = document.getElementById("back-to-results")
+            let backBrowseDoc = document.getElementById("back-to-browse")
+
+            const queryObj = searchQueryObj()
+
+            console.log("queryObj", queryObj)
+
+
+            const query = buildSolrQuery(queryObj.openingQuery)
+
+            // Only make the API call if uuid, type, and start are present
+            if (!isNaN(start)) {
+                let apiUrl = '/results?';
+                let qAndOp = "{!q.op=AND} "
+
+                if(queryObj.collection && queryObj.collection == "/solr/all/select") {
+                    qAndOp = ""
+                }
+
+                if(query) apiUrl += `q=${qAndOp}${query}&`
+
+                // Add parameters only if they exist
+                if (uuid) apiUrl += `uuid=${uuid}&`;
+                if (type) apiUrl += `type=${type}&`;
+                if (!isNaN(start)) apiUrl += `start=${start}&`;
+                if (!isNaN(numFound)) apiUrl += `numFound=${numFound}&`;
+                if (sort) apiUrl += `sort=${sort}&`;
+                if (uuids) apiUrl += `uuids=${uuids}&`;
+
+                // Remove trailing '&' if exists
+                apiUrl = apiUrl.endsWith('&') ? apiUrl.slice(0, -1) : apiUrl;
+
+                // API call logic here
+                fetch(apiUrl)
+                    .then(response => response.json())
+                    .then(data => {
+                        const { first_entry, prev_entry, next_entry, last_entry } = data;
+
+                        // Enable/Disable navigation buttons based on API response
+                        if (!prev_entry) {
+                            document.getElementById('prev-entry').disabled = true;
+                        }
+                        if (!next_entry) {
+                            document.getElementById('next-entry').disabled = true;
+                        }
+
+                        if(start == 0) {
+                            document.getElementById('first-entry').disabled = true;
+                        }
+
+                        if(start >= numFound - 1) {
+                            document.getElementById('last-entry').disabled = true;
+                        }
+
+                        // Hide navigation buttons if start and numFound are missing
+                        if (!urlParams.get('start') || !urlParams.get('numFound')) {
+                            document.getElementById('navigation-buttons').style.display = 'none';
+                        }
+
+                         // Deleting start from params after adding it's value
+                        urlParams.delete("start")
+                        
+                        // Set navigation button actions
+                        document.getElementById('first-entry').onclick = () => window.location.href = `/profile/${first_entry.object_type}/${first_entry.uuid}?${urlParams}&start=0`;
+                        document.getElementById('prev-entry').onclick = () => window.location.href = `/profile/${prev_entry.object_type}/${prev_entry.uuid}?${urlParams}&start=${start - 1}`;
+                        document.getElementById('next-entry').onclick = () => window.location.href = `/profile/${next_entry.object_type}/${next_entry.uuid}?${urlParams}&start=${start + 1}`;
+                        document.getElementById('last-entry').onclick = () => window.location.href = `/profile/${last_entry.object_type}/${last_entry.uuid}?${urlParams}&start=${numFound -1}`;
+
+                        // Back to browse
+                        if (browsing) {
+                            backBrowseDoc.style.display = ""
+                            document.getElementById('back-to-browse').onclick = () => window.location.href = `/browse/${browsing}?letter=${letter}&uuids=${uuids}&filters=${filters}`;
+                        }
+
+                        // Back to results
+                        if (type) {
+                            // enable divs
+                           
+                            if(!browsing) {
+                                modDoc.style.display = "inline"
+                            }
+
+                           backResultDoc.style.display = "inline"
+                           controlDoc.style.display = "inline"
+
+                            const params = new URLSearchParams(window.location.search);
+
+                            // Delete 'type' and 'numFound' if present
+                            params.delete('type');
+                            params.delete('numFound');
+
+                            let pageNumber = 0;
+                            const start = params.get("start")
+                            if (start != null) {
+                                // Calculate page number from start offset
+                                pageNumber = Math.floor(start / 50) * 50;
+                            }
+                            
+                            params.set('start' , pageNumber);
+                            const newQuery = params.toString()
+                            const href = newQuery ? `/forms/advanced?${newQuery}` : '/forms/advanced';
+                            const modSearch =  newQuery ? `/advanced?${newQuery}` : '/advanced';
+                            document.getElementById('back-to-results').onclick = () => window.location.href = href;
+                            document.getElementById('modify-search').onclick = () => modifyCurrentSearch()
+                        }
+
+                        if(numFound && start >= 0) {
+                            const count = document.getElementById("count-heading")
+                            if(count) {
+                                count.innerHTML = `Result ${start + 1} of ${numFound}`
+                            }
+                        }
+                    });
+            }
+
+            // Initialize the map after rendering the HTML
+            const checkMapElement = setInterval(function() {
+                const mapElement = document.getElementById('location-map');
+
+                if (mapElement) {
+                    clearInterval(checkMapElement);
+                    
+                    const lat = mapElement.getAttribute("data-lat");
+                    const long = mapElement.getAttribute("data-long");
+                    
+                    const map = L.map('location-map').setView([lat, long], 8); // Adjust zoom level as needed
+                   
+                    // Add OpenStreetMap tile layer
+                    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                    }).addTo(map);
+
+                    // Add a marker at the given lat, long
+                    L.marker([lat, long]).addTo(map)
+                        .bindPopup("Location: " + lat + ", " + long)
+                        .openPopup();
+                }
+            }, 100);
+        })
+    </script>
+
+
+    <script src="/static/js/mobile-menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,450 @@
+[
+  {
+    "name": "agreement159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/agreement159.csv",
+    "sha": "8f97fb6254af46463018df4f86954e48836c8f94",
+    "size": 730,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/agreement159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/agreement159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8f97fb6254af46463018df4f86954e48836c8f94",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/agreement159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/agreement159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8f97fb6254af46463018df4f86954e48836c8f94",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/agreement159.csv"
+    }
+  },
+  {
+    "name": "angular_steps.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/angular_steps.csv",
+    "sha": "2ae5b22daf4de882322d7aa43ca05829e3827112",
+    "size": 36610,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/angular_steps.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/angular_steps.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/2ae5b22daf4de882322d7aa43ca05829e3827112",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/angular_steps.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/angular_steps.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/2ae5b22daf4de882322d7aa43ca05829e3827112",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/angular_steps.csv"
+    }
+  },
+  {
+    "name": "arcs.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/arcs.csv",
+    "sha": "708a69ecbc43b2d5ed8271a4fb66bfa23bbd23fe",
+    "size": 3351,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/arcs.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/arcs.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/708a69ecbc43b2d5ed8271a4fb66bfa23bbd23fe",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/arcs.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/arcs.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/708a69ecbc43b2d5ed8271a4fb66bfa23bbd23fe",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/arcs.csv"
+    }
+  },
+  {
+    "name": "audit159.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/audit159.json",
+    "sha": "10577ed1610ff075d7df84b5226397429b26b63b",
+    "size": 1771,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/audit159.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/audit159.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/10577ed1610ff075d7df84b5226397429b26b63b",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/audit159.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/audit159.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/10577ed1610ff075d7df84b5226397429b26b63b",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/audit159.json"
+    }
+  },
+  {
+    "name": "blind160.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/blind160.csv",
+    "sha": "471f997970a8a8affaeab18cb8954c58e59d7f4e",
+    "size": 8346,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/blind160.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/blind160.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/471f997970a8a8affaeab18cb8954c58e59d7f4e",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/blind160.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/blind160.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/471f997970a8a8affaeab18cb8954c58e59d7f4e",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/blind160.csv"
+    }
+  },
+  {
+    "name": "blocks159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/blocks159.csv",
+    "sha": "98a50e625debd91fc9638b2189fcf87922fbddf7",
+    "size": 83243,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/blocks159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/blocks159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/98a50e625debd91fc9638b2189fcf87922fbddf7",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/blocks159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/blocks159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/98a50e625debd91fc9638b2189fcf87922fbddf7",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/blocks159.csv"
+    }
+  },
+  {
+    "name": "bounds159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/bounds159.csv",
+    "sha": "edc0bf67984a6430bccb7bc460a13efbab7ee7e5",
+    "size": 9523,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/edc0bf67984a6430bccb7bc460a13efbab7ee7e5",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/edc0bf67984a6430bccb7bc460a13efbab7ee7e5",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.csv"
+    }
+  },
+  {
+    "name": "bounds159.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/bounds159.json",
+    "sha": "eb31fca86a59b248f786e25f083266445b0e11a6",
+    "size": 4316,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/eb31fca86a59b248f786e25f083266445b0e11a6",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/eb31fca86a59b248f786e25f083266445b0e11a6",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/bounds159.json"
+    }
+  },
+  {
+    "name": "choices160.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/choices160.csv",
+    "sha": "8bd5c142c383960b229f4f0dc5585f35a4f5db08",
+    "size": 20380,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/choices160.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/choices160.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8bd5c142c383960b229f4f0dc5585f35a4f5db08",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/choices160.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/choices160.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8bd5c142c383960b229f4f0dc5585f35a4f5db08",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/choices160.csv"
+    }
+  },
+  {
+    "name": "choices160.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/choices160.json",
+    "sha": "219e24df4a98b3591e1979b8dffa34476b1a42e4",
+    "size": 3121,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/choices160.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/choices160.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/219e24df4a98b3591e1979b8dffa34476b1a42e4",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/choices160.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/choices160.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/219e24df4a98b3591e1979b8dffa34476b1a42e4",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/choices160.json"
+    }
+  },
+  {
+    "name": "control158.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/control158.json",
+    "sha": "ebac637d32f3398ee859eceba5f2e0f59bd2dd21",
+    "size": 6112,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/control158.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/control158.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/ebac637d32f3398ee859eceba5f2e0f59bd2dd21",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/control158.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/control158.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/ebac637d32f3398ee859eceba5f2e0f59bd2dd21",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/control158.json"
+    }
+  },
+  {
+    "name": "control159.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/control159.json",
+    "sha": "81144655c00cea2ae83c2f9c6866bc1508a99a81",
+    "size": 6080,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/control159.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/control159.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/81144655c00cea2ae83c2f9c6866bc1508a99a81",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/control159.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/control159.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/81144655c00cea2ae83c2f9c6866bc1508a99a81",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/control159.json"
+    }
+  },
+  {
+    "name": "control160.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/control160.json",
+    "sha": "a832ba3776dce011619a8cda31548bcec5370b6d",
+    "size": 1817,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/control160.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/control160.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/a832ba3776dce011619a8cda31548bcec5370b6d",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/control160.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/control160.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/a832ba3776dce011619a8cda31548bcec5370b6d",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/control160.json"
+    }
+  },
+  {
+    "name": "edges159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/edges159.csv",
+    "sha": "33274fcd77617e7550423d5e033ff73a73339c96",
+    "size": 243094,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/edges159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/edges159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/33274fcd77617e7550423d5e033ff73a73339c96",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/edges159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/edges159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/33274fcd77617e7550423d5e033ff73a73339c96",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/edges159.csv"
+    }
+  },
+  {
+    "name": "examples159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/examples159.csv",
+    "sha": "8476dd11c59907962d4080080bf36b00f4706206",
+    "size": 72331,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/examples159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/examples159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8476dd11c59907962d4080080bf36b00f4706206",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/examples159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/examples159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8476dd11c59907962d4080080bf36b00f4706206",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/examples159.csv"
+    }
+  },
+  {
+    "name": "geometry.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/geometry.json",
+    "sha": "22e642af1a74f552511c43966ebb20233c3d3701",
+    "size": 381,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/geometry.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/geometry.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/22e642af1a74f552511c43966ebb20233c3d3701",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/geometry.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/geometry.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/22e642af1a74f552511c43966ebb20233c3d3701",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/geometry.json"
+    }
+  },
+  {
+    "name": "inventory.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/inventory.json",
+    "sha": "d0efe2b92eaab6333361118543d5c21cf6627b1d",
+    "size": 357,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/inventory.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/inventory.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/d0efe2b92eaab6333361118543d5c21cf6627b1d",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/inventory.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/inventory.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/d0efe2b92eaab6333361118543d5c21cf6627b1d",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/inventory.json"
+    }
+  },
+  {
+    "name": "marks.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/marks.csv",
+    "sha": "b92e9214e19462276914e4f78bdac9ffd0b8d25f",
+    "size": 3507,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/marks.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/marks.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/b92e9214e19462276914e4f78bdac9ffd0b8d25f",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/marks.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/marks.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/b92e9214e19462276914e4f78bdac9ffd0b8d25f",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/marks.csv"
+    }
+  },
+  {
+    "name": "permutations159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/permutations159.csv",
+    "sha": "05b60e19426b494387460f22c917682817e35ed4",
+    "size": 2543,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/permutations159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/permutations159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/05b60e19426b494387460f22c917682817e35ed4",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/permutations159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/permutations159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/05b60e19426b494387460f22c917682817e35ed4",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/permutations159.csv"
+    }
+  },
+  {
+    "name": "proofs.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/proofs.csv",
+    "sha": "d073d88ed9670d2427416266e299592ff6f34bb4",
+    "size": 5972,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/proofs.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/proofs.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/d073d88ed9670d2427416266e299592ff6f34bb4",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/proofs.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/proofs.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/d073d88ed9670d2427416266e299592ff6f34bb4",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/proofs.csv"
+    }
+  },
+  {
+    "name": "proofs.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/proofs.json",
+    "sha": "f51ae0bb1085beee3fe135ca8b3e1a3936869afd",
+    "size": 4201,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/proofs.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/proofs.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/f51ae0bb1085beee3fe135ca8b3e1a3936869afd",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/proofs.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/proofs.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/f51ae0bb1085beee3fe135ca8b3e1a3936869afd",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/proofs.json"
+    }
+  },
+  {
+    "name": "prose158.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/prose158.csv",
+    "sha": "8b0e2beccedd04566f616de913216ffae6b7f0b4",
+    "size": 60346,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/prose158.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/prose158.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8b0e2beccedd04566f616de913216ffae6b7f0b4",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/prose158.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/prose158.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/8b0e2beccedd04566f616de913216ffae6b7f0b4",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/prose158.csv"
+    }
+  },
+  {
+    "name": "ring159.json",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/ring159.json",
+    "sha": "5b4e40382bdbfc73a4c910639a72e4a361b90ec2",
+    "size": 4457,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/ring159.json?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/ring159.json",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/5b4e40382bdbfc73a4c910639a72e4a361b90ec2",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/ring159.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/ring159.json?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/5b4e40382bdbfc73a4c910639a72e4a361b90ec2",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/ring159.json"
+    }
+  },
+  {
+    "name": "rings159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/rings159.csv",
+    "sha": "45baaef6f81643b05445e8d303aa986fc322290b",
+    "size": 17299,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/rings159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/rings159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/45baaef6f81643b05445e8d303aa986fc322290b",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/rings159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/rings159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/45baaef6f81643b05445e8d303aa986fc322290b",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/rings159.csv"
+    }
+  },
+  {
+    "name": "scans.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/scans.csv",
+    "sha": "9caa0931dc656811774ba878b08c79758a1cc0f2",
+    "size": 3427,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/scans.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/scans.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/9caa0931dc656811774ba878b08c79758a1cc0f2",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/scans.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/scans.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/9caa0931dc656811774ba878b08c79758a1cc0f2",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/scans.csv"
+    }
+  },
+  {
+    "name": "scope159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv",
+    "sha": "f709f3851445dcf9c3199c18fb7bebac0648f19e",
+    "size": 3850,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/f709f3851445dcf9c3199c18fb7bebac0648f19e",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/f709f3851445dcf9c3199c18fb7bebac0648f19e",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv"
+    }
+  },
+  {
+    "name": "shuffles159.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/shuffles159.csv",
+    "sha": "fd3e0781e391b2505183cee0ec256dfca9786ef5",
+    "size": 18307,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/shuffles159.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/shuffles159.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/fd3e0781e391b2505183cee0ec256dfca9786ef5",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/shuffles159.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/shuffles159.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/fd3e0781e391b2505183cee0ec256dfca9786ef5",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/shuffles159.csv"
+    }
+  },
+  {
+    "name": "sim160.csv",
+    "path": "research/2026-12-15-le-debut-du-cercle/resultats/sim160.csv",
+    "sha": "1ccea067708b61cb7f73a9e367ccf902341272c9",
+    "size": 12915,
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/sim160.csv?ref=main",
+    "html_url": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/sim160.csv",
+    "git_url": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/1ccea067708b61cb7f73a9e367ccf902341272c9",
+    "download_url": "https://raw.githubusercontent.com/alxbouchard/voynich-research/main/research/2026-12-15-le-debut-du-cercle/resultats/sim160.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/alxbouchard/voynich-research/contents/research/2026-12-15-le-debut-du-cercle/resultats/sim160.csv?ref=main",
+      "git": "https://api.github.com/repos/alxbouchard/voynich-research/git/blobs/1ccea067708b61cb7f73a9e367ccf902341272c9",
+      "html": "https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-15-le-debut-du-cercle/resultats/sim160.csv"
+    }
+  }
+]

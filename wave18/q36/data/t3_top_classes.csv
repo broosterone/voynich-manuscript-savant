@@ -1,0 +1,31 @@
+corpus,bag,n_tokens,n_forms,top_forms
+ZL,a|d|i|i|n,848,1,daiin:848
+ZL,l|o,580,2,ol:560, lo:20
+ZL,ch|d|e|y,525,3,chedy:506, dchey:17, yched:2
+ZL,a|i|i|n,504,1,aiin:504
+ZL,d|e|sh|y,445,2,shedy:434, dshey:11
+ZL,a|r,403,1,ar:403
+ZL,ch|l|o,402,2,chol:395, lcho:7
+ZL,o|r,399,2,or:390, ro:9
+ZL,ch|e|y,351,1,chey:351
+ZL,s,350,1,s:350
+ZL,a|d|r,323,1,dar:323
+ZL,d|e|e|k|o|q|y,311,4,qokeedy:307, qoekedy:2, qekeody:1, qkeeody:1
+ZL,e|e|k|o|q|y,307,1,qokeey:307
+ZL,y,305,1,y:305
+ZL,e|sh|y,279,2,shey:278, yshe:1
+IT,a|d|i|i|n,863,1,daiin:863
+IT,l|o,552,2,ol:537, lo:15
+IT,ch|d|e|y,523,4,chedy:501, dchey:18, yched:3, cheyd:1
+IT,a|i|i|n,469,1,aiin:469
+IT,d|e|sh|y,440,2,shedy:426, dshey:14
+IT,ch|l|o,399,2,chol:396, lcho:3
+IT,o|r,373,2,or:363, ro:10
+IT,a|r,350,1,ar:350
+IT,ch|e|y,345,2,chey:344, echy:1
+IT,a|d|r,318,1,dar:318
+IT,d|e|e|k|o|q|y,309,4,qokeedy:305, qoekedy:2, qekeody:1, qkeeody:1
+IT,e|e|k|o|q|y,308,1,qokeey:308
+IT,e|sh|y,284,2,shey:283, yshe:1
+IT,a|i|k|n|o|q,279,1,qokain:279
+IT,d|e|k|o|q|y,274,2,qokedy:272, qkeody:2

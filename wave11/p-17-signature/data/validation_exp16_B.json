@@ -1,0 +1,126 @@
+{
+  "odd_pages": 41,
+  "n_odd_tokens": 11730,
+  "rows": [
+    {
+      "signature": "1_immed_rep_ratio",
+      "mine": 1.358,
+      "published": 1.496,
+      "diff": -0.138,
+      "rel": 0.092
+    },
+    {
+      "signature": "2_adj_edit12_excess_pp",
+      "mine": 1.49,
+      "published": 1.4,
+      "diff": 0.09,
+      "rel": 0.064
+    },
+    {
+      "signature": "3_intra_line_seam_bits",
+      "mine": 0.2419,
+      "published": 0.2416,
+      "diff": 0.0003,
+      "rel": 0.001
+    },
+    {
+      "signature": "4a_post_break_q_after_y",
+      "mine": 0.0758,
+      "published": 0.0758,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "4b_pre_break_len_diff",
+      "mine": -0.937,
+      "published": -0.937,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "5_line_start_dys_rate",
+      "mine": 0.4786,
+      "published": 0.4786,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "6a_full_line_last_len_diff",
+      "mine": -0.627,
+      "published": -0.627,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "6b_line_end_m_rate",
+      "mine": 0.2146,
+      "published": 0.2146,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "7_peeled_core_lag1_bits",
+      "mine": 0.0362,
+      "published": 0.0377,
+      "diff": -0.0015,
+      "rel": 0.04
+    },
+    {
+      "signature": "8_mean_word_len",
+      "mine": 5.089,
+      "published": 5.089,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "9_char_cond_entropy_bits",
+      "mine": 1.9863,
+      "published": 1.9863,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "10_type_token_ratio",
+      "mine": 0.2477,
+      "published": 0.2477,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "11_hapax_type_share",
+      "mine": 0.6716,
+      "published": 0.6716,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "12a_hollow_mid_6_20_share",
+      "mine": 0.1772,
+      "published": 0.1772,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "12b_core_gt20_share",
+      "mine": 0.5005,
+      "published": 0.5005,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "13_hapax_mid_to_edge_ratio",
+      "mine": 0.497,
+      "published": 0.497,
+      "diff": 0.0,
+      "rel": 0.0
+    },
+    {
+      "signature": "14_cross_half_type_exist",
+      "mine": 0.3976,
+      "published": 0.3976,
+      "diff": 0.0,
+      "rel": 0.0
+    }
+  ],
+  "max_abs_diff_non_shuffle": 0.0
+}

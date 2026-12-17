@@ -1,0 +1,42 @@
+{
+  "O2_sigma0.011": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  },
+  "O2_sigma0.03": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  },
+  "O2_sigma0.05": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  },
+  "O2_sigma0.082": {
+    "z_star": 0.0069,
+    "share_of_refill_family": 0.026858699883223043,
+    "verdict": "partially identifiable"
+  },
+  "O1_sigma0.011": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  },
+  "O1_sigma0.03": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  },
+  "O1_sigma0.05": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  },
+  "O1_sigma0.082": {
+    "z_star": 0.0,
+    "share_of_refill_family": 0.0,
+    "verdict": "identifiable"
+  }
+}

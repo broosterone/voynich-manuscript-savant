@@ -1,0 +1,20 @@
+{
+  "lines_matched": 4572,
+  "lines_zl": 4598,
+  "lines_it": 5215,
+  "dup_keys_zl": 0,
+  "dup_keys_it": 0,
+  "tokens": {
+    "aligned": 34129,
+    "identical": 30679,
+    "different": 3450,
+    "gap": 1736
+  },
+  "agreement_rate": 0.898912947932843
+}
+events {'ZL': {'alt': 671, 'unc': 357, 'unknown': 94, 'uncertain-space': 2473, 'gap': 750}, 'IT': {'alt': 0, 'unc': 0, 'unknown': 148, 'uncertain-space': 0, 'gap': 785}}
+H1 6 supported True
+split {'spearman_rho': 0.9711389420253702, 'p': 5.711451013887818e-19, 'n_glyphs': 30, 'stable': True}
+register {'rate_A': 0.10991418659850283, 'rate_B': 0.09112979364294385, 'diff': 0.018784392955558976, 'p_perm': 0.0001, 'pages_A': 114, 'pages_B': 81, 'tokens_A': 10954, 'tokens_B': 22243, 'supported': False}
+H4 {'swap_odd_train': {'n_candidates': 2840, 'n_prefix_95': 2490, 'ratio': 0.8767605633802817, 'events': 918}, 'swap_even_train': {'n_candidates': 3124, 'n_prefix_95': 2739, 'ratio': 0.8767605633802817, 'events': 963}, 'supported': False}
+injection {'tested': 200, 'recovered': 200, 'rate': 1.0, 'valid': True}

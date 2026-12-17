@@ -1,0 +1,260 @@
+{
+ "results": {
+  "ZL": {
+   "name": "ZL",
+   "pages": 218,
+   "tokens": 35532,
+   "types": 7567,
+   "tested": 734,
+   "significant": 183,
+   "frac_p01_obs": 0.2997,
+   "perm_count_max": 17,
+   "perm_count_p99": 8.0,
+   "perm_count_mean": 1.1,
+   "per_section": {
+    "herbal": {
+     "tested": 188,
+     "significant": 0,
+     "frac_p01": 0.0532
+    },
+    "astronomical": {
+     "tested": 58,
+     "significant": 4,
+     "frac_p01": 0.069
+    },
+    "cosmological": {
+     "tested": 66,
+     "significant": 5,
+     "frac_p01": 0.1515
+    },
+    "biological": {
+     "tested": 144,
+     "significant": 67,
+     "frac_p01": 0.5208
+    },
+    "pharmaceutical": {
+     "tested": 81,
+     "significant": 18,
+     "frac_p01": 0.2222
+    },
+    "recipes": {
+     "tested": 197,
+     "significant": 89,
+     "frac_p01": 0.5228
+    }
+   }
+  },
+  "IT": {
+   "name": "IT",
+   "pages": 217,
+   "tokens": 34732,
+   "types": 7571,
+   "tested": 705,
+   "significant": 189,
+   "frac_p01_obs": 0.3135,
+   "perm_count_max": 16,
+   "perm_count_p99": 9.0,
+   "perm_count_mean": 1.12,
+   "per_section": {
+    "herbal": {
+     "tested": 180,
+     "significant": 0,
+     "frac_p01": 0.05
+    },
+    "astronomical": {
+     "tested": 56,
+     "significant": 3,
+     "frac_p01": 0.0536
+    },
+    "cosmological": {
+     "tested": 52,
+     "significant": 6,
+     "frac_p01": 0.1538
+    },
+    "biological": {
+     "tested": 144,
+     "significant": 69,
+     "frac_p01": 0.5278
+    },
+    "pharmaceutical": {
+     "tested": 79,
+     "significant": 19,
+     "frac_p01": 0.2405
+    },
+    "recipes": {
+     "tested": 194,
+     "significant": 92,
+     "frac_p01": 0.5464
+    }
+   }
+  },
+  "GCmapped": {
+   "name": "GCmapped",
+   "pages": 218,
+   "tokens": 37095,
+   "types": 6677,
+   "tested": 779,
+   "significant": 180,
+   "frac_p01_obs": 0.2696,
+   "perm_count_max": 33,
+   "perm_count_p99": 9.0,
+   "perm_count_mean": 1.13,
+   "per_section": {
+    "herbal": {
+     "tested": 194,
+     "significant": 0,
+     "frac_p01": 0.0464
+    },
+    "astronomical": {
+     "tested": 63,
+     "significant": 6,
+     "frac_p01": 0.1111
+    },
+    "cosmological": {
+     "tested": 68,
+     "significant": 7,
+     "frac_p01": 0.1176
+    },
+    "biological": {
+     "tested": 155,
+     "significant": 62,
+     "frac_p01": 0.4387
+    },
+    "pharmaceutical": {
+     "tested": 87,
+     "significant": 24,
+     "frac_p01": 0.2759
+    },
+    "recipes": {
+     "tested": 212,
+     "significant": 81,
+     "frac_p01": 0.4434
+    }
+   }
+  },
+  "GCnative": {
+   "name": "GCnative",
+   "pages": 218,
+   "tokens": 37124,
+   "types": 8974,
+   "tested": 705,
+   "significant": 199,
+   "frac_p01_obs": 0.3234,
+   "perm_count_max": 20,
+   "perm_count_p99": 10.0,
+   "perm_count_mean": 1.29,
+   "per_section": {
+    "herbal": {
+     "tested": 174,
+     "significant": 4,
+     "frac_p01": 0.0345
+    },
+    "astronomical": {
+     "tested": 53,
+     "significant": 4,
+     "frac_p01": 0.0943
+    },
+    "cosmological": {
+     "tested": 56,
+     "significant": 11,
+     "frac_p01": 0.2143
+    },
+    "biological": {
+     "tested": 150,
+     "significant": 69,
+     "frac_p01": 0.5533
+    },
+    "pharmaceutical": {
+     "tested": 84,
+     "significant": 15,
+     "frac_p01": 0.1905
+    },
+    "recipes": {
+     "tested": 188,
+     "significant": 96,
+     "frac_p01": 0.5638
+    }
+   }
+  }
+ },
+ "spearman_vs_ZL": {
+  "IT": {
+   "herbal": [
+    0.9843,
+    178
+   ],
+   "astronomical": [
+    0.9229,
+    51
+   ],
+   "cosmological": [
+    0.8782,
+    50
+   ],
+   "biological": [
+    0.9887,
+    138
+   ],
+   "pharmaceutical": [
+    0.9734,
+    73
+   ],
+   "recipes": [
+    0.9792,
+    186
+   ]
+  },
+  "GCmapped": {
+   "herbal": [
+    0.9741,
+    168
+   ],
+   "astronomical": [
+    0.925,
+    52
+   ],
+   "cosmological": [
+    0.9532,
+    56
+   ],
+   "biological": [
+    0.965,
+    129
+   ],
+   "pharmaceutical": [
+    0.9433,
+    71
+   ],
+   "recipes": [
+    0.9458,
+    174
+   ]
+  },
+  "GCnative": {
+   "herbal": [
+    0.4857,
+    6
+   ],
+   "astronomical": [
+    null,
+    4
+   ],
+   "cosmological": [
+    1.0,
+    5
+   ],
+   "biological": [
+    null,
+    3
+   ],
+   "pharmaceutical": [
+    null,
+    3
+   ],
+   "recipes": [
+    0.8,
+    5
+   ]
+  }
+ }
+}

@@ -1,0 +1,634 @@
+{
+  "summary": {
+    "rows": 879,
+    "forms": 51068,
+    "weight_total": 763234896456024000,
+    "by_preimages": {
+      "2": 1668,
+      "1": 49398,
+      "3": 2
+    },
+    "unique_mass": 0.8045272022806598,
+    "best_rate": 0.9823406295322309,
+    "entropy_rows": 7.541993706178548,
+    "entropy_given_form": 0.061842798768162933,
+    "mutual_info": 7.480150907410385,
+    "prior_rate": 0.010381054155492687
+  },
+  "A1_control": {
+    "pass_": true,
+    "checks": [
+      {
+        "check": "rows",
+        "mine": 879,
+        "published": 879,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "forms",
+        "mine": 51068,
+        "published": 51068,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "by_preimages_1",
+        "mine": 49398,
+        "published": 49398,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "by_preimages_2",
+        "mine": 1668,
+        "published": 1668,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "by_preimages_3",
+        "mine": 2,
+        "published": 2,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "best_rate",
+        "mine": 0.9823406295322309,
+        "published": 0.9823406295322309,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "unique_mass",
+        "mine": 0.8045272022806598,
+        "published": 0.8045272022806598,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "entropy_rows",
+        "mine": 7.541993706178548,
+        "published": 7.541993706178548,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "mutual_info",
+        "mine": 7.480150907410385,
+        "published": 7.480150907410385,
+        "rel_err": 0.0,
+        "pass_": true
+      },
+      {
+        "check": "weight_total",
+        "mine": 763234896456024000,
+        "published": 763234896456024000,
+        "rel_err": 0.0,
+        "pass_": true
+      }
+    ],
+    "descriptive": {
+      "published_prior_rate": 0.030327294565108597,
+      "max_row_marginal": 0.030327294565108597,
+      "prior_rate_is_max_marginal": true
+    }
+  },
+  "A2": {
+    "collision": 0.010381054155492687,
+    "effective_rows": 96.32933081953851,
+    "share_exact": 0.012329413847985962,
+    "max_row_marginal": 0.030327294565108597,
+    "equals_published_prior_rate": false
+  },
+  "pair_counts": {
+    "IT": 19,
+    "ZL": 19,
+    "target_pages_missing": []
+  },
+  "C3": {
+    "pass_": true,
+    "rows": [
+      {
+        "label": "sorory",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "ofaldo",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "otoldy",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "ararchodaiin",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "otorain",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "okam",
+        "mine": 1,
+        "published": 1,
+        "mine_rows": [
+          "o||k|m"
+        ],
+        "published_rows": "o||k|m"
+      },
+      {
+        "label": "chokaro",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "chokam",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "oaro",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "cheotchy",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "tolsasy",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "otoldy",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "otoky",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "doldam",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "opchor",
+        "mine": 1,
+        "published": 1,
+        "mine_rows": [
+          "o||p|r"
+        ],
+        "published_rows": "o||p|r"
+      },
+      {
+        "label": "koldarod",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "odalydary",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "sarol",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      },
+      {
+        "label": "loralody",
+        "mine": 0,
+        "published": 0,
+        "mine_rows": [],
+        "published_rows": ""
+      }
+    ]
+  },
+  "A3": {
+    "M_observed": 0,
+    "p_M_ge_1": 0.0,
+    "m_star_05": 1,
+    "p_M_ge_2": 0.0,
+    "per_label": [
+      {
+        "label": "sorory",
+        "target": "f15v",
+        "in_model": false
+      },
+      {
+        "label": "ofaldo",
+        "target": "f90r2",
+        "in_model": false
+      },
+      {
+        "label": "otoldy",
+        "target": "f57r",
+        "in_model": false
+      },
+      {
+        "label": "ararchodaiin",
+        "target": "f43v",
+        "in_model": false
+      },
+      {
+        "label": "otorain",
+        "target": "f30r",
+        "in_model": false
+      },
+      {
+        "label": "okam",
+        "target": "f10v",
+        "in_model": true,
+        "row_n": 1,
+        "expected_lambda": 0.0,
+        "p_at_least_one": 0.0,
+        "p_none": 1.0
+      },
+      {
+        "label": "chokaro",
+        "target": "f40v",
+        "in_model": false
+      },
+      {
+        "label": "chokam",
+        "target": "f48v",
+        "in_model": false
+      },
+      {
+        "label": "oaro",
+        "target": "f51r",
+        "in_model": false
+      },
+      {
+        "label": "cheotchy",
+        "target": "f9v",
+        "in_model": false
+      },
+      {
+        "label": "tolsasy",
+        "target": "f96v",
+        "in_model": false
+      },
+      {
+        "label": "otoldy",
+        "target": "f44r",
+        "in_model": false
+      },
+      {
+        "label": "otoky",
+        "target": "f3v",
+        "in_model": false
+      },
+      {
+        "label": "doldam",
+        "target": "f55r",
+        "in_model": false
+      },
+      {
+        "label": "opchor",
+        "target": "f13v",
+        "in_model": true,
+        "row_n": 1,
+        "expected_lambda": 0.0,
+        "p_at_least_one": 0.0,
+        "p_none": 1.0
+      },
+      {
+        "label": "koldarod",
+        "target": "f18v",
+        "in_model": false
+      },
+      {
+        "label": "odalydary",
+        "target": "f23r",
+        "in_model": false
+      },
+      {
+        "label": "sarol",
+        "target": "f36r",
+        "in_model": false
+      },
+      {
+        "label": "loralody",
+        "target": "f19r",
+        "in_model": false
+      }
+    ]
+  },
+  "A4": {
+    "expected_labels_with_hit": 1.0,
+    "observed": 1,
+    "central95": [
+      0,
+      2
+    ],
+    "per_label": [
+      {
+        "label": "okam",
+        "competitor_pages": [
+          "f15v",
+          "f30r",
+          "f90r2"
+        ],
+        "p_any": 0.0,
+        "hit_pages": []
+      },
+      {
+        "label": "opchor",
+        "competitor_pages": [
+          "f18v",
+          "f19r",
+          "f23r",
+          "f36r",
+          "f3v",
+          "f44r",
+          "f51r",
+          "f96v",
+          "f9v"
+        ],
+        "p_any": 1.0,
+        "hit_pages": [
+          "f51r",
+          "f96v"
+        ]
+      }
+    ]
+  },
+  "A5": {
+    "k_nominal": 1,
+    "k_80power_half_true": 2,
+    "power_table": [
+      {
+        "k": 1,
+        "mcrit": 1,
+        "power": 0.010381054155492687
+      },
+      {
+        "k": 2,
+        "mcrit": 1,
+        "power": 1.0
+      },
+      {
+        "k": 3,
+        "mcrit": 1,
+        "power": 0.9999999999999999
+      },
+      {
+        "k": 4,
+        "mcrit": 1,
+        "power": 0.9999999999999999
+      },
+      {
+        "k": 5,
+        "mcrit": 2,
+        "power": 0.9999999999999999
+      },
+      {
+        "k": 6,
+        "mcrit": 2,
+        "power": 0.9999999999999999
+      },
+      {
+        "k": 7,
+        "mcrit": 2,
+        "power": 0.9999999999999999
+      },
+      {
+        "k": 8,
+        "mcrit": 2,
+        "power": 0.9999999999999999
+      },
+      {
+        "k": 9,
+        "mcrit": 2,
+        "power": 0.9999999999999998
+      },
+      {
+        "k": 10,
+        "mcrit": 2,
+        "power": 0.9999999999999998
+      },
+      {
+        "k": 11,
+        "mcrit": 2,
+        "power": 0.9999999999999998
+      },
+      {
+        "k": 12,
+        "mcrit": 2,
+        "power": 0.9999999999999998
+      },
+      {
+        "k": 13,
+        "mcrit": 2,
+        "power": 0.9999999999999998
+      },
+      {
+        "k": 14,
+        "mcrit": 2,
+        "power": 0.9999999999999998
+      },
+      {
+        "k": 15,
+        "mcrit": 2,
+        "power": 0.9999999999999997
+      },
+      {
+        "k": 16,
+        "mcrit": 2,
+        "power": 0.9999999999999997
+      },
+      {
+        "k": 17,
+        "mcrit": 2,
+        "power": 0.9999999999999997
+      },
+      {
+        "k": 18,
+        "mcrit": 2,
+        "power": 0.9999999999999997
+      },
+      {
+        "k": 19,
+        "mcrit": 2,
+        "power": 0.9999999999999997
+      },
+      {
+        "k": 20,
+        "mcrit": 2,
+        "power": 0.9999999999999997
+      },
+      {
+        "k": 21,
+        "mcrit": 2,
+        "power": 0.9999999999999996
+      },
+      {
+        "k": 22,
+        "mcrit": 2,
+        "power": 0.9999999999999996
+      },
+      {
+        "k": 23,
+        "mcrit": 2,
+        "power": 0.9999999999999996
+      },
+      {
+        "k": 24,
+        "mcrit": 2,
+        "power": 0.9999999999999996
+      },
+      {
+        "k": 25,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 26,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 27,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 28,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 29,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 30,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 31,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 32,
+        "mcrit": 2,
+        "power": 0.9999999999999994
+      },
+      {
+        "k": 33,
+        "mcrit": 2,
+        "power": 0.9999999999999993
+      },
+      {
+        "k": 34,
+        "mcrit": 2,
+        "power": 0.9999999999999993
+      },
+      {
+        "k": 35,
+        "mcrit": 3,
+        "power": 0.9999999999999993
+      },
+      {
+        "k": 36,
+        "mcrit": 3,
+        "power": 0.9999999999999993
+      },
+      {
+        "k": 37,
+        "mcrit": 3,
+        "power": 0.9999999999999992
+      },
+      {
+        "k": 38,
+        "mcrit": 3,
+        "power": 0.9999999999999992
+      },
+      {
+        "k": 39,
+        "mcrit": 3,
+        "power": 0.9999999999999991
+      },
+      {
+        "k": 40,
+        "mcrit": 3,
+        "power": 0.9999999999999991
+      }
+    ]
+  },
+  "C1": {
+    "share_rate": 0.01208,
+    "c": 0.010381054155492687,
+    "share_exact": 0.012329413847985962,
+    "z_vs_c": 5.30059724702788,
+    "z_vs_exact": -0.7147320999169061,
+    "pass_vs_c": false,
+    "pass_vs_exact": true
+  },
+  "C2": {
+    "trials": 1000,
+    "failed": 0,
+    "pass_": true
+  },
+  "C4": [
+    {
+      "label": "okam",
+      "mc_p_none": 1.0,
+      "analytic_p_none": 1.0
+    },
+    {
+      "label": "opchor",
+      "mc_p_none": 1.0,
+      "analytic_p_none": 1.0
+    }
+  ]
+}

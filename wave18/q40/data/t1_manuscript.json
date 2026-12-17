@@ -1,0 +1,8778 @@
+{
+ "ZL|ltr|T1a|free=True": {
+  "best": "y",
+  "best_E": 297,
+  "best_cov": 0.9621845296624058,
+  "best_windows": 24408,
+  "best_freq": 13741,
+  "signs": {
+   "f": {
+    "freq": 18,
+    "windows": 24408,
+    "covered": 1017,
+    "E": 3473,
+    "cov": 0.041667
+   },
+   "a": {
+    "freq": 57,
+    "windows": 24408,
+    "covered": 1209,
+    "E": 3453,
+    "cov": 0.049533
+   },
+   "ch": {
+    "freq": 23,
+    "windows": 24408,
+    "covered": 1069,
+    "E": 3471,
+    "cov": 0.043797
+   },
+   "y": {
+    "freq": 13741,
+    "windows": 24408,
+    "covered": 23485,
+    "E": 297,
+    "cov": 0.962185
+   },
+   "s": {
+    "freq": 1082,
+    "windows": 24408,
+    "covered": 5734,
+    "E": 3010,
+    "cov": 0.234923
+   },
+   "k": {
+    "freq": 78,
+    "windows": 24408,
+    "covered": 1314,
+    "E": 3444,
+    "cov": 0.053835
+   },
+   "l": {
+    "freq": 5272,
+    "windows": 24408,
+    "covered": 17571,
+    "E": 1514,
+    "cov": 0.719887
+   },
+   "r": {
+    "freq": 5026,
+    "windows": 24408,
+    "covered": 16692,
+    "E": 1616,
+    "cov": 0.683874
+   },
+   "t": {
+    "freq": 62,
+    "windows": 24408,
+    "covered": 1274,
+    "E": 3448,
+    "cov": 0.052196
+   },
+   "i": {
+    "freq": 10,
+    "windows": 24408,
+    "covered": 1000,
+    "E": 3476,
+    "cov": 0.04097
+   },
+   "n": {
+    "freq": 5561,
+    "windows": 24408,
+    "covered": 18004,
+    "E": 1424,
+    "cov": 0.737627
+   },
+   "sh": {
+    "freq": 32,
+    "windows": 24408,
+    "covered": 1114,
+    "E": 3463,
+    "cov": 0.045641
+   },
+   "o": {
+    "freq": 1141,
+    "windows": 24408,
+    "covered": 5637,
+    "E": 2966,
+    "cov": 0.230949
+   },
+   "cth": {
+    "freq": 6,
+    "windows": 24408,
+    "covered": 977,
+    "E": 3479,
+    "cov": 0.040028
+   },
+   "e": {
+    "freq": 76,
+    "windows": 24408,
+    "covered": 1371,
+    "E": 3444,
+    "cov": 0.05617
+   },
+   "d": {
+    "freq": 558,
+    "windows": 24408,
+    "covered": 3592,
+    "E": 3220,
+    "cov": 0.147165
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 24408,
+    "covered": 968,
+    "E": 3481,
+    "cov": 0.039659
+   },
+   "c": {
+    "freq": 2,
+    "windows": 24408,
+    "covered": 960,
+    "E": 3479,
+    "cov": 0.039331
+   },
+   "m": {
+    "freq": 856,
+    "windows": 24408,
+    "covered": 5293,
+    "E": 3102,
+    "cov": 0.216855
+   },
+   "p": {
+    "freq": 28,
+    "windows": 24408,
+    "covered": 1085,
+    "E": 3466,
+    "cov": 0.044453
+   },
+   "g": {
+    "freq": 106,
+    "windows": 24408,
+    "covered": 1399,
+    "E": 3431,
+    "cov": 0.057317
+   },
+   "b": {
+    "freq": 15,
+    "windows": 24408,
+    "covered": 1004,
+    "E": 3476,
+    "cov": 0.041134
+   },
+   "h": {
+    "freq": 3,
+    "windows": 24408,
+    "covered": 966,
+    "E": 3478,
+    "cov": 0.039577
+   },
+   "j": {
+    "freq": 3,
+    "windows": 24408,
+    "covered": 967,
+    "E": 3480,
+    "cov": 0.039618
+   },
+   "u": {
+    "freq": 7,
+    "windows": 24408,
+    "covered": 991,
+    "E": 3477,
+    "cov": 0.040601
+   },
+   "x": {
+    "freq": 7,
+    "windows": 24408,
+    "covered": 984,
+    "E": 3478,
+    "cov": 0.040315
+   }
+  }
+ },
+ "ZL|ltr|T1a|free=False": {
+  "best": "y",
+  "best_E": 297,
+  "best_cov": 0.960651404697958,
+  "best_windows": 23457,
+  "best_freq": 13741,
+  "signs": {
+   "f": {
+    "freq": 18,
+    "windows": 23457,
+    "covered": 66,
+    "E": 3473,
+    "cov": 0.002814
+   },
+   "a": {
+    "freq": 57,
+    "windows": 23457,
+    "covered": 258,
+    "E": 3453,
+    "cov": 0.010999
+   },
+   "ch": {
+    "freq": 23,
+    "windows": 23457,
+    "covered": 118,
+    "E": 3471,
+    "cov": 0.00503
+   },
+   "y": {
+    "freq": 13741,
+    "windows": 23457,
+    "covered": 22534,
+    "E": 297,
+    "cov": 0.960651
+   },
+   "s": {
+    "freq": 1082,
+    "windows": 23457,
+    "covered": 4783,
+    "E": 3010,
+    "cov": 0.203905
+   },
+   "k": {
+    "freq": 78,
+    "windows": 23457,
+    "covered": 363,
+    "E": 3444,
+    "cov": 0.015475
+   },
+   "l": {
+    "freq": 5272,
+    "windows": 23457,
+    "covered": 16620,
+    "E": 1514,
+    "cov": 0.708531
+   },
+   "r": {
+    "freq": 5026,
+    "windows": 23457,
+    "covered": 15741,
+    "E": 1616,
+    "cov": 0.671058
+   },
+   "t": {
+    "freq": 62,
+    "windows": 23457,
+    "covered": 323,
+    "E": 3448,
+    "cov": 0.01377
+   },
+   "i": {
+    "freq": 10,
+    "windows": 23457,
+    "covered": 49,
+    "E": 3476,
+    "cov": 0.002089
+   },
+   "n": {
+    "freq": 5561,
+    "windows": 23457,
+    "covered": 17053,
+    "E": 1424,
+    "cov": 0.72699
+   },
+   "sh": {
+    "freq": 32,
+    "windows": 23457,
+    "covered": 163,
+    "E": 3463,
+    "cov": 0.006949
+   },
+   "o": {
+    "freq": 1141,
+    "windows": 23457,
+    "covered": 4686,
+    "E": 2966,
+    "cov": 0.19977
+   },
+   "cth": {
+    "freq": 6,
+    "windows": 23457,
+    "covered": 26,
+    "E": 3479,
+    "cov": 0.001108
+   },
+   "e": {
+    "freq": 76,
+    "windows": 23457,
+    "covered": 420,
+    "E": 3444,
+    "cov": 0.017905
+   },
+   "d": {
+    "freq": 558,
+    "windows": 23457,
+    "covered": 2641,
+    "E": 3220,
+    "cov": 0.112589
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 23457,
+    "covered": 17,
+    "E": 3481,
+    "cov": 0.000725
+   },
+   "c": {
+    "freq": 2,
+    "windows": 23457,
+    "covered": 9,
+    "E": 3479,
+    "cov": 0.000384
+   },
+   "m": {
+    "freq": 856,
+    "windows": 23457,
+    "covered": 4342,
+    "E": 3102,
+    "cov": 0.185105
+   },
+   "p": {
+    "freq": 28,
+    "windows": 23457,
+    "covered": 134,
+    "E": 3466,
+    "cov": 0.005713
+   },
+   "g": {
+    "freq": 106,
+    "windows": 23457,
+    "covered": 448,
+    "E": 3431,
+    "cov": 0.019099
+   },
+   "b": {
+    "freq": 15,
+    "windows": 23457,
+    "covered": 53,
+    "E": 3476,
+    "cov": 0.002259
+   },
+   "h": {
+    "freq": 3,
+    "windows": 23457,
+    "covered": 15,
+    "E": 3478,
+    "cov": 0.000639
+   },
+   "j": {
+    "freq": 3,
+    "windows": 23457,
+    "covered": 16,
+    "E": 3480,
+    "cov": 0.000682
+   },
+   "u": {
+    "freq": 7,
+    "windows": 23457,
+    "covered": 40,
+    "E": 3477,
+    "cov": 0.001705
+   },
+   "x": {
+    "freq": 7,
+    "windows": 23457,
+    "covered": 33,
+    "E": 3478,
+    "cov": 0.001407
+   }
+  }
+ },
+ "ZL|ltr|T1b|free=True": {
+  "best": "y",
+  "best_E": 109,
+  "best_cov": 0.9702334120115395,
+  "best_windows": 7626,
+  "best_freq": 13741,
+  "signs": {
+   "f": {
+    "freq": 18,
+    "windows": 7626,
+    "covered": 321,
+    "E": 2172,
+    "cov": 0.042093
+   },
+   "a": {
+    "freq": 57,
+    "windows": 7626,
+    "covered": 377,
+    "E": 2162,
+    "cov": 0.049436
+   },
+   "ch": {
+    "freq": 23,
+    "windows": 7626,
+    "covered": 319,
+    "E": 2169,
+    "cov": 0.041831
+   },
+   "y": {
+    "freq": 13741,
+    "windows": 7626,
+    "covered": 7399,
+    "E": 109,
+    "cov": 0.970233
+   },
+   "s": {
+    "freq": 1082,
+    "windows": 7626,
+    "covered": 1764,
+    "E": 1862,
+    "cov": 0.231314
+   },
+   "k": {
+    "freq": 78,
+    "windows": 7626,
+    "covered": 434,
+    "E": 2147,
+    "cov": 0.056911
+   },
+   "l": {
+    "freq": 5272,
+    "windows": 7626,
+    "covered": 5541,
+    "E": 817,
+    "cov": 0.726593
+   },
+   "r": {
+    "freq": 5026,
+    "windows": 7626,
+    "covered": 5406,
+    "E": 901,
+    "cov": 0.708891
+   },
+   "t": {
+    "freq": 62,
+    "windows": 7626,
+    "covered": 397,
+    "E": 2156,
+    "cov": 0.052059
+   },
+   "i": {
+    "freq": 10,
+    "windows": 7626,
+    "covered": 311,
+    "E": 2173,
+    "cov": 0.040782
+   },
+   "n": {
+    "freq": 5561,
+    "windows": 7626,
+    "covered": 5552,
+    "E": 831,
+    "cov": 0.728036
+   },
+   "sh": {
+    "freq": 32,
+    "windows": 7626,
+    "covered": 332,
+    "E": 2170,
+    "cov": 0.043535
+   },
+   "o": {
+    "freq": 1141,
+    "windows": 7626,
+    "covered": 1730,
+    "E": 1888,
+    "cov": 0.226855
+   },
+   "cth": {
+    "freq": 6,
+    "windows": 7626,
+    "covered": 296,
+    "E": 2177,
+    "cov": 0.038815
+   },
+   "e": {
+    "freq": 76,
+    "windows": 7626,
+    "covered": 429,
+    "E": 2151,
+    "cov": 0.056255
+   },
+   "d": {
+    "freq": 558,
+    "windows": 7626,
+    "covered": 1088,
+    "E": 2003,
+    "cov": 0.14267
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 7626,
+    "covered": 302,
+    "E": 2176,
+    "cov": 0.039601
+   },
+   "c": {
+    "freq": 2,
+    "windows": 7626,
+    "covered": 295,
+    "E": 2177,
+    "cov": 0.038683
+   },
+   "m": {
+    "freq": 856,
+    "windows": 7626,
+    "covered": 992,
+    "E": 2086,
+    "cov": 0.130081
+   },
+   "p": {
+    "freq": 28,
+    "windows": 7626,
+    "covered": 360,
+    "E": 2164,
+    "cov": 0.047207
+   },
+   "g": {
+    "freq": 106,
+    "windows": 7626,
+    "covered": 355,
+    "E": 2161,
+    "cov": 0.046551
+   },
+   "b": {
+    "freq": 15,
+    "windows": 7626,
+    "covered": 304,
+    "E": 2175,
+    "cov": 0.039864
+   },
+   "h": {
+    "freq": 3,
+    "windows": 7626,
+    "covered": 297,
+    "E": 2176,
+    "cov": 0.038946
+   },
+   "j": {
+    "freq": 3,
+    "windows": 7626,
+    "covered": 294,
+    "E": 2177,
+    "cov": 0.038552
+   },
+   "u": {
+    "freq": 7,
+    "windows": 7626,
+    "covered": 302,
+    "E": 2175,
+    "cov": 0.039601
+   },
+   "x": {
+    "freq": 7,
+    "windows": 7626,
+    "covered": 320,
+    "E": 2173,
+    "cov": 0.041962
+   }
+  }
+ },
+ "ZL|ltr|T1b|free=False": {
+  "best": "y",
+  "best_E": 109,
+  "best_cov": 0.9690398254228041,
+  "best_windows": 7332,
+  "best_freq": 13741,
+  "signs": {
+   "f": {
+    "freq": 18,
+    "windows": 7332,
+    "covered": 27,
+    "E": 2172,
+    "cov": 0.003682
+   },
+   "a": {
+    "freq": 57,
+    "windows": 7332,
+    "covered": 83,
+    "E": 2162,
+    "cov": 0.01132
+   },
+   "ch": {
+    "freq": 23,
+    "windows": 7332,
+    "covered": 25,
+    "E": 2169,
+    "cov": 0.00341
+   },
+   "y": {
+    "freq": 13741,
+    "windows": 7332,
+    "covered": 7105,
+    "E": 109,
+    "cov": 0.96904
+   },
+   "s": {
+    "freq": 1082,
+    "windows": 7332,
+    "covered": 1470,
+    "E": 1862,
+    "cov": 0.200491
+   },
+   "k": {
+    "freq": 78,
+    "windows": 7332,
+    "covered": 140,
+    "E": 2147,
+    "cov": 0.019094
+   },
+   "l": {
+    "freq": 5272,
+    "windows": 7332,
+    "covered": 5247,
+    "E": 817,
+    "cov": 0.71563
+   },
+   "r": {
+    "freq": 5026,
+    "windows": 7332,
+    "covered": 5112,
+    "E": 901,
+    "cov": 0.697218
+   },
+   "t": {
+    "freq": 62,
+    "windows": 7332,
+    "covered": 103,
+    "E": 2156,
+    "cov": 0.014048
+   },
+   "i": {
+    "freq": 10,
+    "windows": 7332,
+    "covered": 17,
+    "E": 2173,
+    "cov": 0.002319
+   },
+   "n": {
+    "freq": 5561,
+    "windows": 7332,
+    "covered": 5258,
+    "E": 831,
+    "cov": 0.71713
+   },
+   "sh": {
+    "freq": 32,
+    "windows": 7332,
+    "covered": 38,
+    "E": 2170,
+    "cov": 0.005183
+   },
+   "o": {
+    "freq": 1141,
+    "windows": 7332,
+    "covered": 1436,
+    "E": 1888,
+    "cov": 0.195854
+   },
+   "cth": {
+    "freq": 6,
+    "windows": 7332,
+    "covered": 2,
+    "E": 2177,
+    "cov": 0.000273
+   },
+   "e": {
+    "freq": 76,
+    "windows": 7332,
+    "covered": 135,
+    "E": 2151,
+    "cov": 0.018412
+   },
+   "d": {
+    "freq": 558,
+    "windows": 7332,
+    "covered": 794,
+    "E": 2003,
+    "cov": 0.108292
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 7332,
+    "covered": 8,
+    "E": 2176,
+    "cov": 0.001091
+   },
+   "c": {
+    "freq": 2,
+    "windows": 7332,
+    "covered": 1,
+    "E": 2177,
+    "cov": 0.000136
+   },
+   "m": {
+    "freq": 856,
+    "windows": 7332,
+    "covered": 698,
+    "E": 2086,
+    "cov": 0.095199
+   },
+   "p": {
+    "freq": 28,
+    "windows": 7332,
+    "covered": 66,
+    "E": 2164,
+    "cov": 0.009002
+   },
+   "g": {
+    "freq": 106,
+    "windows": 7332,
+    "covered": 61,
+    "E": 2161,
+    "cov": 0.00832
+   },
+   "b": {
+    "freq": 15,
+    "windows": 7332,
+    "covered": 10,
+    "E": 2175,
+    "cov": 0.001364
+   },
+   "h": {
+    "freq": 3,
+    "windows": 7332,
+    "covered": 3,
+    "E": 2176,
+    "cov": 0.000409
+   },
+   "j": {
+    "freq": 3,
+    "windows": 7332,
+    "covered": 0,
+    "E": 2177,
+    "cov": 0.0
+   },
+   "u": {
+    "freq": 7,
+    "windows": 7332,
+    "covered": 8,
+    "E": 2175,
+    "cov": 0.001091
+   },
+   "x": {
+    "freq": 7,
+    "windows": 7332,
+    "covered": 26,
+    "E": 2173,
+    "cov": 0.003546
+   }
+  }
+ },
+ "ZL|rtl|T1a|free=True": {
+  "best": "o",
+  "best_E": 1144,
+  "best_cov": 0.7999016715830876,
+  "best_windows": 24408,
+  "best_freq": 6904,
+  "signs": {
+   "f": {
+    "freq": 107,
+    "windows": 24408,
+    "covered": 1357,
+    "E": 3450,
+    "cov": 0.055597
+   },
+   "a": {
+    "freq": 1725,
+    "windows": 24408,
+    "covered": 8470,
+    "E": 2732,
+    "cov": 0.347017
+   },
+   "ch": {
+    "freq": 5494,
+    "windows": 24408,
+    "covered": 17712,
+    "E": 1489,
+    "cov": 0.725664
+   },
+   "y": {
+    "freq": 1635,
+    "windows": 24408,
+    "covered": 8147,
+    "E": 2728,
+    "cov": 0.333784
+   },
+   "s": {
+    "freq": 1120,
+    "windows": 24408,
+    "covered": 6253,
+    "E": 2975,
+    "cov": 0.256186
+   },
+   "k": {
+    "freq": 1184,
+    "windows": 24408,
+    "covered": 6328,
+    "E": 2942,
+    "cov": 0.259259
+   },
+   "l": {
+    "freq": 1380,
+    "windows": 24408,
+    "covered": 7463,
+    "E": 2866,
+    "cov": 0.30576
+   },
+   "r": {
+    "freq": 475,
+    "windows": 24408,
+    "covered": 3634,
+    "E": 3234,
+    "cov": 0.148886
+   },
+   "t": {
+    "freq": 927,
+    "windows": 24408,
+    "covered": 5078,
+    "E": 3064,
+    "cov": 0.208047
+   },
+   "i": {
+    "freq": 16,
+    "windows": 24408,
+    "covered": 1041,
+    "E": 3472,
+    "cov": 0.04265
+   },
+   "n": {
+    "freq": 3,
+    "windows": 24408,
+    "covered": 964,
+    "E": 3479,
+    "cov": 0.039495
+   },
+   "sh": {
+    "freq": 2981,
+    "windows": 24408,
+    "covered": 12264,
+    "E": 2233,
+    "cov": 0.502458
+   },
+   "o": {
+    "freq": 6904,
+    "windows": 24408,
+    "covered": 19524,
+    "E": 1144,
+    "cov": 0.799902
+   },
+   "cth": {
+    "freq": 460,
+    "windows": 24408,
+    "covered": 2715,
+    "E": 3293,
+    "cov": 0.111234
+   },
+   "e": {
+    "freq": 97,
+    "windows": 24408,
+    "covered": 1495,
+    "E": 3429,
+    "cov": 0.06125
+   },
+   "d": {
+    "freq": 3165,
+    "windows": 24408,
+    "covered": 12009,
+    "E": 2257,
+    "cov": 0.492011
+   },
+   "ckh": {
+    "freq": 176,
+    "windows": 24408,
+    "covered": 1755,
+    "E": 3390,
+    "cov": 0.071903
+   },
+   "cph": {
+    "freq": 117,
+    "windows": 24408,
+    "covered": 1431,
+    "E": 3431,
+    "cov": 0.058628
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 24408,
+    "covered": 1057,
+    "E": 3469,
+    "cov": 0.043305
+   },
+   "c": {
+    "freq": 53,
+    "windows": 24408,
+    "covered": 1119,
+    "E": 3457,
+    "cov": 0.045846
+   },
+   "m": {
+    "freq": 7,
+    "windows": 24408,
+    "covered": 1003,
+    "E": 3478,
+    "cov": 0.041093
+   },
+   "p": {
+    "freq": 524,
+    "windows": 24408,
+    "covered": 2215,
+    "E": 3345,
+    "cov": 0.090749
+   },
+   "q": {
+    "freq": 5172,
+    "windows": 24408,
+    "covered": 17658,
+    "E": 1477,
+    "cov": 0.723451
+   },
+   "g": {
+    "freq": 12,
+    "windows": 24408,
+    "covered": 1005,
+    "E": 3475,
+    "cov": 0.041175
+   },
+   "v": {
+    "freq": 1,
+    "windows": 24408,
+    "covered": 956,
+    "E": 3481,
+    "cov": 0.039167
+   },
+   "j": {
+    "freq": 1,
+    "windows": 24408,
+    "covered": 954,
+    "E": 3481,
+    "cov": 0.039086
+   },
+   "z": {
+    "freq": 1,
+    "windows": 24408,
+    "covered": 951,
+    "E": 3481,
+    "cov": 0.038963
+   },
+   "x": {
+    "freq": 6,
+    "windows": 24408,
+    "covered": 987,
+    "E": 3477,
+    "cov": 0.040438
+   }
+  }
+ },
+ "ZL|rtl|T1a|free=False": {
+  "best": "o",
+  "best_E": 1144,
+  "best_cov": 0.7917892313595088,
+  "best_windows": 23457,
+  "best_freq": 6904,
+  "signs": {
+   "f": {
+    "freq": 107,
+    "windows": 23457,
+    "covered": 406,
+    "E": 3450,
+    "cov": 0.017308
+   },
+   "a": {
+    "freq": 1725,
+    "windows": 23457,
+    "covered": 7519,
+    "E": 2732,
+    "cov": 0.320544
+   },
+   "ch": {
+    "freq": 5494,
+    "windows": 23457,
+    "covered": 16761,
+    "E": 1489,
+    "cov": 0.714542
+   },
+   "y": {
+    "freq": 1635,
+    "windows": 23457,
+    "covered": 7196,
+    "E": 2728,
+    "cov": 0.306774
+   },
+   "s": {
+    "freq": 1120,
+    "windows": 23457,
+    "covered": 5302,
+    "E": 2975,
+    "cov": 0.226031
+   },
+   "k": {
+    "freq": 1184,
+    "windows": 23457,
+    "covered": 5377,
+    "E": 2942,
+    "cov": 0.229228
+   },
+   "l": {
+    "freq": 1380,
+    "windows": 23457,
+    "covered": 6512,
+    "E": 2866,
+    "cov": 0.277614
+   },
+   "r": {
+    "freq": 475,
+    "windows": 23457,
+    "covered": 2683,
+    "E": 3234,
+    "cov": 0.11438
+   },
+   "t": {
+    "freq": 927,
+    "windows": 23457,
+    "covered": 4127,
+    "E": 3064,
+    "cov": 0.175939
+   },
+   "i": {
+    "freq": 16,
+    "windows": 23457,
+    "covered": 90,
+    "E": 3472,
+    "cov": 0.003837
+   },
+   "n": {
+    "freq": 3,
+    "windows": 23457,
+    "covered": 13,
+    "E": 3479,
+    "cov": 0.000554
+   },
+   "sh": {
+    "freq": 2981,
+    "windows": 23457,
+    "covered": 11313,
+    "E": 2233,
+    "cov": 0.482287
+   },
+   "o": {
+    "freq": 6904,
+    "windows": 23457,
+    "covered": 18573,
+    "E": 1144,
+    "cov": 0.791789
+   },
+   "cth": {
+    "freq": 460,
+    "windows": 23457,
+    "covered": 1764,
+    "E": 3293,
+    "cov": 0.075201
+   },
+   "e": {
+    "freq": 97,
+    "windows": 23457,
+    "covered": 544,
+    "E": 3429,
+    "cov": 0.023191
+   },
+   "d": {
+    "freq": 3165,
+    "windows": 23457,
+    "covered": 11058,
+    "E": 2257,
+    "cov": 0.471416
+   },
+   "ckh": {
+    "freq": 176,
+    "windows": 23457,
+    "covered": 804,
+    "E": 3390,
+    "cov": 0.034275
+   },
+   "cph": {
+    "freq": 117,
+    "windows": 23457,
+    "covered": 480,
+    "E": 3431,
+    "cov": 0.020463
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 23457,
+    "covered": 106,
+    "E": 3469,
+    "cov": 0.004519
+   },
+   "c": {
+    "freq": 53,
+    "windows": 23457,
+    "covered": 168,
+    "E": 3457,
+    "cov": 0.007162
+   },
+   "m": {
+    "freq": 7,
+    "windows": 23457,
+    "covered": 52,
+    "E": 3478,
+    "cov": 0.002217
+   },
+   "p": {
+    "freq": 524,
+    "windows": 23457,
+    "covered": 1264,
+    "E": 3345,
+    "cov": 0.053886
+   },
+   "q": {
+    "freq": 5172,
+    "windows": 23457,
+    "covered": 16707,
+    "E": 1477,
+    "cov": 0.712239
+   },
+   "g": {
+    "freq": 12,
+    "windows": 23457,
+    "covered": 54,
+    "E": 3475,
+    "cov": 0.002302
+   },
+   "v": {
+    "freq": 1,
+    "windows": 23457,
+    "covered": 5,
+    "E": 3481,
+    "cov": 0.000213
+   },
+   "j": {
+    "freq": 1,
+    "windows": 23457,
+    "covered": 3,
+    "E": 3481,
+    "cov": 0.000128
+   },
+   "z": {
+    "freq": 1,
+    "windows": 23457,
+    "covered": 0,
+    "E": 3481,
+    "cov": 0.0
+   },
+   "x": {
+    "freq": 6,
+    "windows": 23457,
+    "covered": 36,
+    "E": 3477,
+    "cov": 0.001535
+   }
+  }
+ },
+ "ZL|rtl|T1b|free=True": {
+  "best": "o",
+  "best_E": 588,
+  "best_cov": 0.8193023865722528,
+  "best_windows": 7626,
+  "best_freq": 6904,
+  "signs": {
+   "f": {
+    "freq": 107,
+    "windows": 7626,
+    "covered": 466,
+    "E": 2148,
+    "cov": 0.061107
+   },
+   "a": {
+    "freq": 1725,
+    "windows": 7626,
+    "covered": 3048,
+    "E": 1676,
+    "cov": 0.399685
+   },
+   "ch": {
+    "freq": 5494,
+    "windows": 7626,
+    "covered": 5584,
+    "E": 773,
+    "cov": 0.732232
+   },
+   "y": {
+    "freq": 1635,
+    "windows": 7626,
+    "covered": 1976,
+    "E": 1792,
+    "cov": 0.259114
+   },
+   "s": {
+    "freq": 1120,
+    "windows": 7626,
+    "covered": 1442,
+    "E": 1922,
+    "cov": 0.18909
+   },
+   "k": {
+    "freq": 1184,
+    "windows": 7626,
+    "covered": 2136,
+    "E": 1798,
+    "cov": 0.280094
+   },
+   "l": {
+    "freq": 1380,
+    "windows": 7626,
+    "covered": 2610,
+    "E": 1706,
+    "cov": 0.34225
+   },
+   "r": {
+    "freq": 475,
+    "windows": 7626,
+    "covered": 1187,
+    "E": 2000,
+    "cov": 0.155652
+   },
+   "t": {
+    "freq": 927,
+    "windows": 7626,
+    "covered": 1404,
+    "E": 1940,
+    "cov": 0.184107
+   },
+   "i": {
+    "freq": 16,
+    "windows": 7626,
+    "covered": 316,
+    "E": 2173,
+    "cov": 0.041437
+   },
+   "n": {
+    "freq": 3,
+    "windows": 7626,
+    "covered": 295,
+    "E": 2177,
+    "cov": 0.038683
+   },
+   "sh": {
+    "freq": 2981,
+    "windows": 7626,
+    "covered": 3895,
+    "E": 1245,
+    "cov": 0.510753
+   },
+   "o": {
+    "freq": 6904,
+    "windows": 7626,
+    "covered": 6248,
+    "E": 588,
+    "cov": 0.819302
+   },
+   "cth": {
+    "freq": 460,
+    "windows": 7626,
+    "covered": 597,
+    "E": 2089,
+    "cov": 0.078285
+   },
+   "e": {
+    "freq": 97,
+    "windows": 7626,
+    "covered": 476,
+    "E": 2135,
+    "cov": 0.062418
+   },
+   "d": {
+    "freq": 3165,
+    "windows": 7626,
+    "covered": 3049,
+    "E": 1490,
+    "cov": 0.399816
+   },
+   "ckh": {
+    "freq": 176,
+    "windows": 7626,
+    "covered": 466,
+    "E": 2130,
+    "cov": 0.061107
+   },
+   "cph": {
+    "freq": 117,
+    "windows": 7626,
+    "covered": 420,
+    "E": 2141,
+    "cov": 0.055075
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 7626,
+    "covered": 317,
+    "E": 2168,
+    "cov": 0.041568
+   },
+   "c": {
+    "freq": 53,
+    "windows": 7626,
+    "covered": 332,
+    "E": 2168,
+    "cov": 0.043535
+   },
+   "m": {
+    "freq": 7,
+    "windows": 7626,
+    "covered": 298,
+    "E": 2177,
+    "cov": 0.039077
+   },
+   "p": {
+    "freq": 524,
+    "windows": 7626,
+    "covered": 834,
+    "E": 2080,
+    "cov": 0.109363
+   },
+   "q": {
+    "freq": 5172,
+    "windows": 7626,
+    "covered": 5642,
+    "E": 713,
+    "cov": 0.739837
+   },
+   "g": {
+    "freq": 12,
+    "windows": 7626,
+    "covered": 301,
+    "E": 2176,
+    "cov": 0.03947
+   },
+   "v": {
+    "freq": 1,
+    "windows": 7626,
+    "covered": 294,
+    "E": 2177,
+    "cov": 0.038552
+   },
+   "j": {
+    "freq": 1,
+    "windows": 7626,
+    "covered": 296,
+    "E": 2176,
+    "cov": 0.038815
+   },
+   "z": {
+    "freq": 1,
+    "windows": 7626,
+    "covered": 294,
+    "E": 2177,
+    "cov": 0.038552
+   },
+   "x": {
+    "freq": 6,
+    "windows": 7626,
+    "covered": 302,
+    "E": 2175,
+    "cov": 0.039601
+   }
+  }
+ },
+ "ZL|rtl|T1b|free=False": {
+  "best": "o",
+  "best_E": 588,
+  "best_cov": 0.8120567375886525,
+  "best_windows": 7332,
+  "best_freq": 6904,
+  "signs": {
+   "f": {
+    "freq": 107,
+    "windows": 7332,
+    "covered": 172,
+    "E": 2148,
+    "cov": 0.023459
+   },
+   "a": {
+    "freq": 1725,
+    "windows": 7332,
+    "covered": 2754,
+    "E": 1676,
+    "cov": 0.375614
+   },
+   "ch": {
+    "freq": 5494,
+    "windows": 7332,
+    "covered": 5290,
+    "E": 773,
+    "cov": 0.721495
+   },
+   "y": {
+    "freq": 1635,
+    "windows": 7332,
+    "covered": 1682,
+    "E": 1792,
+    "cov": 0.229405
+   },
+   "s": {
+    "freq": 1120,
+    "windows": 7332,
+    "covered": 1148,
+    "E": 1922,
+    "cov": 0.156574
+   },
+   "k": {
+    "freq": 1184,
+    "windows": 7332,
+    "covered": 1842,
+    "E": 1798,
+    "cov": 0.251227
+   },
+   "l": {
+    "freq": 1380,
+    "windows": 7332,
+    "covered": 2316,
+    "E": 1706,
+    "cov": 0.315876
+   },
+   "r": {
+    "freq": 475,
+    "windows": 7332,
+    "covered": 893,
+    "E": 2000,
+    "cov": 0.121795
+   },
+   "t": {
+    "freq": 927,
+    "windows": 7332,
+    "covered": 1110,
+    "E": 1940,
+    "cov": 0.151391
+   },
+   "i": {
+    "freq": 16,
+    "windows": 7332,
+    "covered": 22,
+    "E": 2173,
+    "cov": 0.003001
+   },
+   "n": {
+    "freq": 3,
+    "windows": 7332,
+    "covered": 1,
+    "E": 2177,
+    "cov": 0.000136
+   },
+   "sh": {
+    "freq": 2981,
+    "windows": 7332,
+    "covered": 3601,
+    "E": 1245,
+    "cov": 0.491135
+   },
+   "o": {
+    "freq": 6904,
+    "windows": 7332,
+    "covered": 5954,
+    "E": 588,
+    "cov": 0.812057
+   },
+   "cth": {
+    "freq": 460,
+    "windows": 7332,
+    "covered": 303,
+    "E": 2089,
+    "cov": 0.041326
+   },
+   "e": {
+    "freq": 97,
+    "windows": 7332,
+    "covered": 182,
+    "E": 2135,
+    "cov": 0.024823
+   },
+   "d": {
+    "freq": 3165,
+    "windows": 7332,
+    "covered": 2755,
+    "E": 1490,
+    "cov": 0.37575
+   },
+   "ckh": {
+    "freq": 176,
+    "windows": 7332,
+    "covered": 172,
+    "E": 2130,
+    "cov": 0.023459
+   },
+   "cph": {
+    "freq": 117,
+    "windows": 7332,
+    "covered": 126,
+    "E": 2141,
+    "cov": 0.017185
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 7332,
+    "covered": 23,
+    "E": 2168,
+    "cov": 0.003137
+   },
+   "c": {
+    "freq": 53,
+    "windows": 7332,
+    "covered": 38,
+    "E": 2168,
+    "cov": 0.005183
+   },
+   "m": {
+    "freq": 7,
+    "windows": 7332,
+    "covered": 4,
+    "E": 2177,
+    "cov": 0.000546
+   },
+   "p": {
+    "freq": 524,
+    "windows": 7332,
+    "covered": 540,
+    "E": 2080,
+    "cov": 0.07365
+   },
+   "q": {
+    "freq": 5172,
+    "windows": 7332,
+    "covered": 5348,
+    "E": 713,
+    "cov": 0.729405
+   },
+   "g": {
+    "freq": 12,
+    "windows": 7332,
+    "covered": 7,
+    "E": 2176,
+    "cov": 0.000955
+   },
+   "v": {
+    "freq": 1,
+    "windows": 7332,
+    "covered": 0,
+    "E": 2177,
+    "cov": 0.0
+   },
+   "j": {
+    "freq": 1,
+    "windows": 7332,
+    "covered": 2,
+    "E": 2176,
+    "cov": 0.000273
+   },
+   "z": {
+    "freq": 1,
+    "windows": 7332,
+    "covered": 0,
+    "E": 2177,
+    "cov": 0.0
+   },
+   "x": {
+    "freq": 6,
+    "windows": 7332,
+    "covered": 8,
+    "E": 2175,
+    "cov": 0.001091
+   }
+  }
+ },
+ "IT|ltr|T1a|free=True": {
+  "best": "y",
+  "best_E": 289,
+  "best_cov": 0.9617691787766137,
+  "best_windows": 23672,
+  "best_freq": 13673,
+  "signs": {
+   "f": {
+    "freq": 13,
+    "windows": 23672,
+    "covered": 319,
+    "E": 3446,
+    "cov": 0.013476
+   },
+   "a": {
+    "freq": 63,
+    "windows": 23672,
+    "covered": 588,
+    "E": 3423,
+    "cov": 0.024839
+   },
+   "ch": {
+    "freq": 16,
+    "windows": 23672,
+    "covered": 358,
+    "E": 3441,
+    "cov": 0.015123
+   },
+   "y": {
+    "freq": 13673,
+    "windows": 23672,
+    "covered": 22767,
+    "E": 289,
+    "cov": 0.961769
+   },
+   "s": {
+    "freq": 1020,
+    "windows": 23672,
+    "covered": 4757,
+    "E": 2996,
+    "cov": 0.200955
+   },
+   "k": {
+    "freq": 56,
+    "windows": 23672,
+    "covered": 538,
+    "E": 3422,
+    "cov": 0.022727
+   },
+   "l": {
+    "freq": 5247,
+    "windows": 23672,
+    "covered": 16890,
+    "E": 1500,
+    "cov": 0.713501
+   },
+   "r": {
+    "freq": 4970,
+    "windows": 23672,
+    "covered": 15915,
+    "E": 1619,
+    "cov": 0.672313
+   },
+   "t": {
+    "freq": 41,
+    "windows": 23672,
+    "covered": 469,
+    "E": 3432,
+    "cov": 0.019812
+   },
+   "i": {
+    "freq": 6,
+    "windows": 23672,
+    "covered": 298,
+    "E": 3448,
+    "cov": 0.012589
+   },
+   "n": {
+    "freq": 5618,
+    "windows": 23672,
+    "covered": 17479,
+    "E": 1389,
+    "cov": 0.738383
+   },
+   "sh": {
+    "freq": 23,
+    "windows": 23672,
+    "covered": 381,
+    "E": 3439,
+    "cov": 0.016095
+   },
+   "o": {
+    "freq": 993,
+    "windows": 23672,
+    "covered": 4374,
+    "E": 2998,
+    "cov": 0.184775
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 23672,
+    "covered": 283,
+    "E": 3448,
+    "cov": 0.011955
+   },
+   "e": {
+    "freq": 74,
+    "windows": 23672,
+    "covered": 631,
+    "E": 3415,
+    "cov": 0.026656
+   },
+   "d": {
+    "freq": 551,
+    "windows": 23672,
+    "covered": 2881,
+    "E": 3208,
+    "cov": 0.121705
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 23672,
+    "covered": 275,
+    "E": 3449,
+    "cov": 0.011617
+   },
+   "c": {
+    "freq": 3,
+    "windows": 23672,
+    "covered": 279,
+    "E": 3450,
+    "cov": 0.011786
+   },
+   "m": {
+    "freq": 908,
+    "windows": 23672,
+    "covered": 4812,
+    "E": 3039,
+    "cov": 0.203278
+   },
+   "p": {
+    "freq": 20,
+    "windows": 23672,
+    "covered": 345,
+    "E": 3441,
+    "cov": 0.014574
+   },
+   "g": {
+    "freq": 66,
+    "windows": 23672,
+    "covered": 533,
+    "E": 3421,
+    "cov": 0.022516
+   },
+   "h": {
+    "freq": 2,
+    "windows": 23672,
+    "covered": 270,
+    "E": 3450,
+    "cov": 0.011406
+   },
+   "x": {
+    "freq": 6,
+    "windows": 23672,
+    "covered": 289,
+    "E": 3450,
+    "cov": 0.012209
+   }
+  }
+ },
+ "IT|ltr|T1a|free=False": {
+  "best": "y",
+  "best_E": 289,
+  "best_cov": 0.9613396556879833,
+  "best_windows": 23409,
+  "best_freq": 13673,
+  "signs": {
+   "f": {
+    "freq": 13,
+    "windows": 23409,
+    "covered": 56,
+    "E": 3446,
+    "cov": 0.002392
+   },
+   "a": {
+    "freq": 63,
+    "windows": 23409,
+    "covered": 325,
+    "E": 3423,
+    "cov": 0.013884
+   },
+   "ch": {
+    "freq": 16,
+    "windows": 23409,
+    "covered": 95,
+    "E": 3441,
+    "cov": 0.004058
+   },
+   "y": {
+    "freq": 13673,
+    "windows": 23409,
+    "covered": 22504,
+    "E": 289,
+    "cov": 0.96134
+   },
+   "s": {
+    "freq": 1020,
+    "windows": 23409,
+    "covered": 4494,
+    "E": 2996,
+    "cov": 0.191977
+   },
+   "k": {
+    "freq": 56,
+    "windows": 23409,
+    "covered": 275,
+    "E": 3422,
+    "cov": 0.011748
+   },
+   "l": {
+    "freq": 5247,
+    "windows": 23409,
+    "covered": 16627,
+    "E": 1500,
+    "cov": 0.710282
+   },
+   "r": {
+    "freq": 4970,
+    "windows": 23409,
+    "covered": 15652,
+    "E": 1619,
+    "cov": 0.668632
+   },
+   "t": {
+    "freq": 41,
+    "windows": 23409,
+    "covered": 206,
+    "E": 3432,
+    "cov": 0.0088
+   },
+   "i": {
+    "freq": 6,
+    "windows": 23409,
+    "covered": 35,
+    "E": 3448,
+    "cov": 0.001495
+   },
+   "n": {
+    "freq": 5618,
+    "windows": 23409,
+    "covered": 17216,
+    "E": 1389,
+    "cov": 0.735444
+   },
+   "sh": {
+    "freq": 23,
+    "windows": 23409,
+    "covered": 118,
+    "E": 3439,
+    "cov": 0.005041
+   },
+   "o": {
+    "freq": 993,
+    "windows": 23409,
+    "covered": 4111,
+    "E": 2998,
+    "cov": 0.175616
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 23409,
+    "covered": 20,
+    "E": 3448,
+    "cov": 0.000854
+   },
+   "e": {
+    "freq": 74,
+    "windows": 23409,
+    "covered": 368,
+    "E": 3415,
+    "cov": 0.01572
+   },
+   "d": {
+    "freq": 551,
+    "windows": 23409,
+    "covered": 2618,
+    "E": 3208,
+    "cov": 0.111837
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 23409,
+    "covered": 12,
+    "E": 3449,
+    "cov": 0.000513
+   },
+   "c": {
+    "freq": 3,
+    "windows": 23409,
+    "covered": 16,
+    "E": 3450,
+    "cov": 0.000683
+   },
+   "m": {
+    "freq": 908,
+    "windows": 23409,
+    "covered": 4549,
+    "E": 3039,
+    "cov": 0.194327
+   },
+   "p": {
+    "freq": 20,
+    "windows": 23409,
+    "covered": 82,
+    "E": 3441,
+    "cov": 0.003503
+   },
+   "g": {
+    "freq": 66,
+    "windows": 23409,
+    "covered": 270,
+    "E": 3421,
+    "cov": 0.011534
+   },
+   "h": {
+    "freq": 2,
+    "windows": 23409,
+    "covered": 7,
+    "E": 3450,
+    "cov": 0.000299
+   },
+   "x": {
+    "freq": 6,
+    "windows": 23409,
+    "covered": 26,
+    "E": 3450,
+    "cov": 0.001111
+   }
+  }
+ },
+ "IT|ltr|T1b|free=True": {
+  "best": "y",
+  "best_E": 102,
+  "best_cov": 0.9711416041872967,
+  "best_windows": 7069,
+  "best_freq": 13673,
+  "signs": {
+   "f": {
+    "freq": 13,
+    "windows": 7069,
+    "covered": 105,
+    "E": 2151,
+    "cov": 0.014854
+   },
+   "a": {
+    "freq": 63,
+    "windows": 7069,
+    "covered": 181,
+    "E": 2136,
+    "cov": 0.025605
+   },
+   "ch": {
+    "freq": 16,
+    "windows": 7069,
+    "covered": 106,
+    "E": 2150,
+    "cov": 0.014995
+   },
+   "y": {
+    "freq": 13673,
+    "windows": 7069,
+    "covered": 6865,
+    "E": 102,
+    "cov": 0.971142
+   },
+   "s": {
+    "freq": 1020,
+    "windows": 7069,
+    "covered": 1342,
+    "E": 1854,
+    "cov": 0.189843
+   },
+   "k": {
+    "freq": 56,
+    "windows": 7069,
+    "covered": 182,
+    "E": 2133,
+    "cov": 0.025746
+   },
+   "l": {
+    "freq": 5247,
+    "windows": 7069,
+    "covered": 5104,
+    "E": 795,
+    "cov": 0.722026
+   },
+   "r": {
+    "freq": 4970,
+    "windows": 7069,
+    "covered": 4909,
+    "E": 895,
+    "cov": 0.694441
+   },
+   "t": {
+    "freq": 41,
+    "windows": 7069,
+    "covered": 150,
+    "E": 2141,
+    "cov": 0.021219
+   },
+   "i": {
+    "freq": 6,
+    "windows": 7069,
+    "covered": 100,
+    "E": 2154,
+    "cov": 0.014146
+   },
+   "n": {
+    "freq": 5618,
+    "windows": 7069,
+    "covered": 5145,
+    "E": 785,
+    "cov": 0.727826
+   },
+   "sh": {
+    "freq": 23,
+    "windows": 7069,
+    "covered": 109,
+    "E": 2151,
+    "cov": 0.015419
+   },
+   "o": {
+    "freq": 993,
+    "windows": 7069,
+    "covered": 1243,
+    "E": 1903,
+    "cov": 0.175838
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 7069,
+    "covered": 89,
+    "E": 2156,
+    "cov": 0.01259
+   },
+   "e": {
+    "freq": 74,
+    "windows": 7069,
+    "covered": 196,
+    "E": 2138,
+    "cov": 0.027727
+   },
+   "d": {
+    "freq": 551,
+    "windows": 7069,
+    "covered": 873,
+    "E": 1987,
+    "cov": 0.123497
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 7069,
+    "covered": 90,
+    "E": 2157,
+    "cov": 0.012732
+   },
+   "c": {
+    "freq": 3,
+    "windows": 7069,
+    "covered": 88,
+    "E": 2157,
+    "cov": 0.012449
+   },
+   "m": {
+    "freq": 908,
+    "windows": 7069,
+    "covered": 789,
+    "E": 2053,
+    "cov": 0.111614
+   },
+   "p": {
+    "freq": 20,
+    "windows": 7069,
+    "covered": 130,
+    "E": 2146,
+    "cov": 0.01839
+   },
+   "g": {
+    "freq": 66,
+    "windows": 7069,
+    "covered": 131,
+    "E": 2148,
+    "cov": 0.018532
+   },
+   "h": {
+    "freq": 2,
+    "windows": 7069,
+    "covered": 88,
+    "E": 2157,
+    "cov": 0.012449
+   },
+   "x": {
+    "freq": 6,
+    "windows": 7069,
+    "covered": 106,
+    "E": 2155,
+    "cov": 0.014995
+   }
+  }
+ },
+ "IT|ltr|T1b|free=False": {
+  "best": "y",
+  "best_E": 102,
+  "best_cov": 0.9707778255264289,
+  "best_windows": 6981,
+  "best_freq": 13673,
+  "signs": {
+   "f": {
+    "freq": 13,
+    "windows": 6981,
+    "covered": 17,
+    "E": 2151,
+    "cov": 0.002435
+   },
+   "a": {
+    "freq": 63,
+    "windows": 6981,
+    "covered": 93,
+    "E": 2136,
+    "cov": 0.013322
+   },
+   "ch": {
+    "freq": 16,
+    "windows": 6981,
+    "covered": 18,
+    "E": 2150,
+    "cov": 0.002578
+   },
+   "y": {
+    "freq": 13673,
+    "windows": 6981,
+    "covered": 6777,
+    "E": 102,
+    "cov": 0.970778
+   },
+   "s": {
+    "freq": 1020,
+    "windows": 6981,
+    "covered": 1254,
+    "E": 1854,
+    "cov": 0.17963
+   },
+   "k": {
+    "freq": 56,
+    "windows": 6981,
+    "covered": 94,
+    "E": 2133,
+    "cov": 0.013465
+   },
+   "l": {
+    "freq": 5247,
+    "windows": 6981,
+    "covered": 5016,
+    "E": 795,
+    "cov": 0.718522
+   },
+   "r": {
+    "freq": 4970,
+    "windows": 6981,
+    "covered": 4821,
+    "E": 895,
+    "cov": 0.690589
+   },
+   "t": {
+    "freq": 41,
+    "windows": 6981,
+    "covered": 62,
+    "E": 2141,
+    "cov": 0.008881
+   },
+   "i": {
+    "freq": 6,
+    "windows": 6981,
+    "covered": 12,
+    "E": 2154,
+    "cov": 0.001719
+   },
+   "n": {
+    "freq": 5618,
+    "windows": 6981,
+    "covered": 5057,
+    "E": 785,
+    "cov": 0.724395
+   },
+   "sh": {
+    "freq": 23,
+    "windows": 6981,
+    "covered": 21,
+    "E": 2151,
+    "cov": 0.003008
+   },
+   "o": {
+    "freq": 993,
+    "windows": 6981,
+    "covered": 1155,
+    "E": 1903,
+    "cov": 0.165449
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 6981,
+    "covered": 1,
+    "E": 2156,
+    "cov": 0.000143
+   },
+   "e": {
+    "freq": 74,
+    "windows": 6981,
+    "covered": 108,
+    "E": 2138,
+    "cov": 0.015471
+   },
+   "d": {
+    "freq": 551,
+    "windows": 6981,
+    "covered": 785,
+    "E": 1987,
+    "cov": 0.112448
+   },
+   "ckh": {
+    "freq": 4,
+    "windows": 6981,
+    "covered": 2,
+    "E": 2157,
+    "cov": 0.000286
+   },
+   "c": {
+    "freq": 3,
+    "windows": 6981,
+    "covered": 0,
+    "E": 2157,
+    "cov": 0.0
+   },
+   "m": {
+    "freq": 908,
+    "windows": 6981,
+    "covered": 701,
+    "E": 2053,
+    "cov": 0.100415
+   },
+   "p": {
+    "freq": 20,
+    "windows": 6981,
+    "covered": 42,
+    "E": 2146,
+    "cov": 0.006016
+   },
+   "g": {
+    "freq": 66,
+    "windows": 6981,
+    "covered": 43,
+    "E": 2148,
+    "cov": 0.00616
+   },
+   "h": {
+    "freq": 2,
+    "windows": 6981,
+    "covered": 0,
+    "E": 2157,
+    "cov": 0.0
+   },
+   "x": {
+    "freq": 6,
+    "windows": 6981,
+    "covered": 18,
+    "E": 2155,
+    "cov": 0.002578
+   }
+  }
+ },
+ "IT|rtl|T1a|free=True": {
+  "best": "o",
+  "best_E": 1124,
+  "best_cov": 0.797524501520784,
+  "best_windows": 23672,
+  "best_freq": 6892,
+  "signs": {
+   "f": {
+    "freq": 111,
+    "windows": 23672,
+    "covered": 690,
+    "E": 3413,
+    "cov": 0.029148
+   },
+   "a": {
+    "freq": 1591,
+    "windows": 23672,
+    "covered": 7216,
+    "E": 2767,
+    "cov": 0.304833
+   },
+   "ch": {
+    "freq": 5407,
+    "windows": 23672,
+    "covered": 16845,
+    "E": 1470,
+    "cov": 0.7116
+   },
+   "y": {
+    "freq": 1582,
+    "windows": 23672,
+    "covered": 7212,
+    "E": 2726,
+    "cov": 0.304664
+   },
+   "s": {
+    "freq": 1107,
+    "windows": 23672,
+    "covered": 5536,
+    "E": 2952,
+    "cov": 0.233863
+   },
+   "k": {
+    "freq": 1101,
+    "windows": 23672,
+    "covered": 5210,
+    "E": 2953,
+    "cov": 0.220091
+   },
+   "l": {
+    "freq": 1311,
+    "windows": 23672,
+    "covered": 6580,
+    "E": 2864,
+    "cov": 0.277966
+   },
+   "r": {
+    "freq": 453,
+    "windows": 23672,
+    "covered": 2833,
+    "E": 3239,
+    "cov": 0.119677
+   },
+   "t": {
+    "freq": 900,
+    "windows": 23672,
+    "covered": 4331,
+    "E": 3057,
+    "cov": 0.182959
+   },
+   "i": {
+    "freq": 12,
+    "windows": 23672,
+    "covered": 327,
+    "E": 3446,
+    "cov": 0.013814
+   },
+   "n": {
+    "freq": 3,
+    "windows": 23672,
+    "covered": 282,
+    "E": 3450,
+    "cov": 0.011913
+   },
+   "sh": {
+    "freq": 2990,
+    "windows": 23672,
+    "covered": 11722,
+    "E": 2180,
+    "cov": 0.495184
+   },
+   "o": {
+    "freq": 6892,
+    "windows": 23672,
+    "covered": 18879,
+    "E": 1124,
+    "cov": 0.797525
+   },
+   "cth": {
+    "freq": 483,
+    "windows": 23672,
+    "covered": 2066,
+    "E": 3245,
+    "cov": 0.087276
+   },
+   "e": {
+    "freq": 98,
+    "windows": 23672,
+    "covered": 797,
+    "E": 3394,
+    "cov": 0.033668
+   },
+   "d": {
+    "freq": 3194,
+    "windows": 23672,
+    "covered": 11457,
+    "E": 2214,
+    "cov": 0.48399
+   },
+   "ckh": {
+    "freq": 187,
+    "windows": 23672,
+    "covered": 1128,
+    "E": 3361,
+    "cov": 0.047651
+   },
+   "cph": {
+    "freq": 125,
+    "windows": 23672,
+    "covered": 757,
+    "E": 3404,
+    "cov": 0.031979
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 23672,
+    "covered": 361,
+    "E": 3441,
+    "cov": 0.01525
+   },
+   "c": {
+    "freq": 62,
+    "windows": 23672,
+    "covered": 542,
+    "E": 3422,
+    "cov": 0.022896
+   },
+   "m": {
+    "freq": 10,
+    "windows": 23672,
+    "covered": 316,
+    "E": 3446,
+    "cov": 0.013349
+   },
+   "p": {
+    "freq": 531,
+    "windows": 23672,
+    "covered": 1548,
+    "E": 3319,
+    "cov": 0.065394
+   },
+   "q": {
+    "freq": 5179,
+    "windows": 23672,
+    "covered": 17064,
+    "E": 1458,
+    "cov": 0.720852
+   },
+   "g": {
+    "freq": 15,
+    "windows": 23672,
+    "covered": 329,
+    "E": 3444,
+    "cov": 0.013898
+   },
+   "h": {
+    "freq": 1,
+    "windows": 23672,
+    "covered": 265,
+    "E": 3450,
+    "cov": 0.011195
+   },
+   "z": {
+    "freq": 1,
+    "windows": 23672,
+    "covered": 263,
+    "E": 3451,
+    "cov": 0.01111
+   },
+   "x": {
+    "freq": 6,
+    "windows": 23672,
+    "covered": 301,
+    "E": 3447,
+    "cov": 0.012715
+   }
+  }
+ },
+ "IT|rtl|T1a|free=False": {
+  "best": "o",
+  "best_E": 1124,
+  "best_cov": 0.7952496902900594,
+  "best_windows": 23409,
+  "best_freq": 6892,
+  "signs": {
+   "f": {
+    "freq": 111,
+    "windows": 23409,
+    "covered": 427,
+    "E": 3413,
+    "cov": 0.018241
+   },
+   "a": {
+    "freq": 1591,
+    "windows": 23409,
+    "covered": 6953,
+    "E": 2767,
+    "cov": 0.297023
+   },
+   "ch": {
+    "freq": 5407,
+    "windows": 23409,
+    "covered": 16582,
+    "E": 1470,
+    "cov": 0.70836
+   },
+   "y": {
+    "freq": 1582,
+    "windows": 23409,
+    "covered": 6949,
+    "E": 2726,
+    "cov": 0.296852
+   },
+   "s": {
+    "freq": 1107,
+    "windows": 23409,
+    "covered": 5273,
+    "E": 2952,
+    "cov": 0.225255
+   },
+   "k": {
+    "freq": 1101,
+    "windows": 23409,
+    "covered": 4947,
+    "E": 2953,
+    "cov": 0.211329
+   },
+   "l": {
+    "freq": 1311,
+    "windows": 23409,
+    "covered": 6317,
+    "E": 2864,
+    "cov": 0.269853
+   },
+   "r": {
+    "freq": 453,
+    "windows": 23409,
+    "covered": 2570,
+    "E": 3239,
+    "cov": 0.109787
+   },
+   "t": {
+    "freq": 900,
+    "windows": 23409,
+    "covered": 4068,
+    "E": 3057,
+    "cov": 0.173779
+   },
+   "i": {
+    "freq": 12,
+    "windows": 23409,
+    "covered": 64,
+    "E": 3446,
+    "cov": 0.002734
+   },
+   "n": {
+    "freq": 3,
+    "windows": 23409,
+    "covered": 19,
+    "E": 3450,
+    "cov": 0.000812
+   },
+   "sh": {
+    "freq": 2990,
+    "windows": 23409,
+    "covered": 11459,
+    "E": 2180,
+    "cov": 0.489513
+   },
+   "o": {
+    "freq": 6892,
+    "windows": 23409,
+    "covered": 18616,
+    "E": 1124,
+    "cov": 0.79525
+   },
+   "cth": {
+    "freq": 483,
+    "windows": 23409,
+    "covered": 1803,
+    "E": 3245,
+    "cov": 0.077022
+   },
+   "e": {
+    "freq": 98,
+    "windows": 23409,
+    "covered": 534,
+    "E": 3394,
+    "cov": 0.022812
+   },
+   "d": {
+    "freq": 3194,
+    "windows": 23409,
+    "covered": 11194,
+    "E": 2214,
+    "cov": 0.478192
+   },
+   "ckh": {
+    "freq": 187,
+    "windows": 23409,
+    "covered": 865,
+    "E": 3361,
+    "cov": 0.036952
+   },
+   "cph": {
+    "freq": 125,
+    "windows": 23409,
+    "covered": 494,
+    "E": 3404,
+    "cov": 0.021103
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 23409,
+    "covered": 98,
+    "E": 3441,
+    "cov": 0.004186
+   },
+   "c": {
+    "freq": 62,
+    "windows": 23409,
+    "covered": 279,
+    "E": 3422,
+    "cov": 0.011918
+   },
+   "m": {
+    "freq": 10,
+    "windows": 23409,
+    "covered": 53,
+    "E": 3446,
+    "cov": 0.002264
+   },
+   "p": {
+    "freq": 531,
+    "windows": 23409,
+    "covered": 1285,
+    "E": 3319,
+    "cov": 0.054893
+   },
+   "q": {
+    "freq": 5179,
+    "windows": 23409,
+    "covered": 16801,
+    "E": 1458,
+    "cov": 0.717715
+   },
+   "g": {
+    "freq": 15,
+    "windows": 23409,
+    "covered": 66,
+    "E": 3444,
+    "cov": 0.002819
+   },
+   "h": {
+    "freq": 1,
+    "windows": 23409,
+    "covered": 2,
+    "E": 3450,
+    "cov": 8.5e-05
+   },
+   "z": {
+    "freq": 1,
+    "windows": 23409,
+    "covered": 0,
+    "E": 3451,
+    "cov": 0.0
+   },
+   "x": {
+    "freq": 6,
+    "windows": 23409,
+    "covered": 38,
+    "E": 3447,
+    "cov": 0.001623
+   }
+  }
+ },
+ "IT|rtl|T1b|free=True": {
+  "best": "o",
+  "best_E": 555,
+  "best_cov": 0.8221813552129014,
+  "best_windows": 7069,
+  "best_freq": 6892,
+  "signs": {
+   "f": {
+    "freq": 111,
+    "windows": 7069,
+    "covered": 255,
+    "E": 2127,
+    "cov": 0.036073
+   },
+   "a": {
+    "freq": 1591,
+    "windows": 7069,
+    "covered": 2537,
+    "E": 1694,
+    "cov": 0.358891
+   },
+   "ch": {
+    "freq": 5407,
+    "windows": 7069,
+    "covered": 5074,
+    "E": 772,
+    "cov": 0.717782
+   },
+   "y": {
+    "freq": 1582,
+    "windows": 7069,
+    "covered": 1578,
+    "E": 1789,
+    "cov": 0.223228
+   },
+   "s": {
+    "freq": 1107,
+    "windows": 7069,
+    "covered": 1118,
+    "E": 1918,
+    "cov": 0.158155
+   },
+   "k": {
+    "freq": 1101,
+    "windows": 7069,
+    "covered": 1704,
+    "E": 1794,
+    "cov": 0.241052
+   },
+   "l": {
+    "freq": 1311,
+    "windows": 7069,
+    "covered": 2203,
+    "E": 1713,
+    "cov": 0.311642
+   },
+   "r": {
+    "freq": 453,
+    "windows": 7069,
+    "covered": 858,
+    "E": 1998,
+    "cov": 0.121375
+   },
+   "t": {
+    "freq": 900,
+    "windows": 7069,
+    "covered": 1132,
+    "E": 1926,
+    "cov": 0.160136
+   },
+   "i": {
+    "freq": 12,
+    "windows": 7069,
+    "covered": 112,
+    "E": 2150,
+    "cov": 0.015844
+   },
+   "n": {
+    "freq": 3,
+    "windows": 7069,
+    "covered": 89,
+    "E": 2156,
+    "cov": 0.01259
+   },
+   "sh": {
+    "freq": 2990,
+    "windows": 7069,
+    "covered": 3612,
+    "E": 1207,
+    "cov": 0.510963
+   },
+   "o": {
+    "freq": 6892,
+    "windows": 7069,
+    "covered": 5812,
+    "E": 555,
+    "cov": 0.822181
+   },
+   "cth": {
+    "freq": 483,
+    "windows": 7069,
+    "covered": 369,
+    "E": 2062,
+    "cov": 0.0522
+   },
+   "e": {
+    "freq": 98,
+    "windows": 7069,
+    "covered": 265,
+    "E": 2114,
+    "cov": 0.037488
+   },
+   "d": {
+    "freq": 3194,
+    "windows": 7069,
+    "covered": 2754,
+    "E": 1461,
+    "cov": 0.389588
+   },
+   "ckh": {
+    "freq": 187,
+    "windows": 7069,
+    "covered": 267,
+    "E": 2100,
+    "cov": 0.037771
+   },
+   "cph": {
+    "freq": 125,
+    "windows": 7069,
+    "covered": 221,
+    "E": 2121,
+    "cov": 0.031263
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 7069,
+    "covered": 109,
+    "E": 2151,
+    "cov": 0.015419
+   },
+   "c": {
+    "freq": 62,
+    "windows": 7069,
+    "covered": 144,
+    "E": 2142,
+    "cov": 0.020371
+   },
+   "m": {
+    "freq": 10,
+    "windows": 7069,
+    "covered": 92,
+    "E": 2157,
+    "cov": 0.013015
+   },
+   "p": {
+    "freq": 531,
+    "windows": 7069,
+    "covered": 620,
+    "E": 2055,
+    "cov": 0.087707
+   },
+   "q": {
+    "freq": 5179,
+    "windows": 7069,
+    "covered": 5267,
+    "E": 665,
+    "cov": 0.745084
+   },
+   "g": {
+    "freq": 15,
+    "windows": 7069,
+    "covered": 100,
+    "E": 2155,
+    "cov": 0.014146
+   },
+   "h": {
+    "freq": 1,
+    "windows": 7069,
+    "covered": 88,
+    "E": 2157,
+    "cov": 0.012449
+   },
+   "z": {
+    "freq": 1,
+    "windows": 7069,
+    "covered": 88,
+    "E": 2157,
+    "cov": 0.012449
+   },
+   "x": {
+    "freq": 6,
+    "windows": 7069,
+    "covered": 99,
+    "E": 2154,
+    "cov": 0.014005
+   }
+  }
+ },
+ "IT|rtl|T1b|free=False": {
+  "best": "o",
+  "best_E": 555,
+  "best_cov": 0.8199398366996132,
+  "best_windows": 6981,
+  "best_freq": 6892,
+  "signs": {
+   "f": {
+    "freq": 111,
+    "windows": 6981,
+    "covered": 167,
+    "E": 2127,
+    "cov": 0.023922
+   },
+   "a": {
+    "freq": 1591,
+    "windows": 6981,
+    "covered": 2449,
+    "E": 1694,
+    "cov": 0.350809
+   },
+   "ch": {
+    "freq": 5407,
+    "windows": 6981,
+    "covered": 4986,
+    "E": 772,
+    "cov": 0.714224
+   },
+   "y": {
+    "freq": 1582,
+    "windows": 6981,
+    "covered": 1490,
+    "E": 1789,
+    "cov": 0.213436
+   },
+   "s": {
+    "freq": 1107,
+    "windows": 6981,
+    "covered": 1030,
+    "E": 1918,
+    "cov": 0.147543
+   },
+   "k": {
+    "freq": 1101,
+    "windows": 6981,
+    "covered": 1616,
+    "E": 1794,
+    "cov": 0.231485
+   },
+   "l": {
+    "freq": 1311,
+    "windows": 6981,
+    "covered": 2115,
+    "E": 1713,
+    "cov": 0.302965
+   },
+   "r": {
+    "freq": 453,
+    "windows": 6981,
+    "covered": 770,
+    "E": 1998,
+    "cov": 0.110299
+   },
+   "t": {
+    "freq": 900,
+    "windows": 6981,
+    "covered": 1044,
+    "E": 1926,
+    "cov": 0.149549
+   },
+   "i": {
+    "freq": 12,
+    "windows": 6981,
+    "covered": 24,
+    "E": 2150,
+    "cov": 0.003438
+   },
+   "n": {
+    "freq": 3,
+    "windows": 6981,
+    "covered": 1,
+    "E": 2156,
+    "cov": 0.000143
+   },
+   "sh": {
+    "freq": 2990,
+    "windows": 6981,
+    "covered": 3524,
+    "E": 1207,
+    "cov": 0.504799
+   },
+   "o": {
+    "freq": 6892,
+    "windows": 6981,
+    "covered": 5724,
+    "E": 555,
+    "cov": 0.81994
+   },
+   "cth": {
+    "freq": 483,
+    "windows": 6981,
+    "covered": 281,
+    "E": 2062,
+    "cov": 0.040252
+   },
+   "e": {
+    "freq": 98,
+    "windows": 6981,
+    "covered": 177,
+    "E": 2114,
+    "cov": 0.025355
+   },
+   "d": {
+    "freq": 3194,
+    "windows": 6981,
+    "covered": 2666,
+    "E": 1461,
+    "cov": 0.381894
+   },
+   "ckh": {
+    "freq": 187,
+    "windows": 6981,
+    "covered": 179,
+    "E": 2100,
+    "cov": 0.025641
+   },
+   "cph": {
+    "freq": 125,
+    "windows": 6981,
+    "covered": 133,
+    "E": 2121,
+    "cov": 0.019052
+   },
+   "cfh": {
+    "freq": 31,
+    "windows": 6981,
+    "covered": 21,
+    "E": 2151,
+    "cov": 0.003008
+   },
+   "c": {
+    "freq": 62,
+    "windows": 6981,
+    "covered": 56,
+    "E": 2142,
+    "cov": 0.008022
+   },
+   "m": {
+    "freq": 10,
+    "windows": 6981,
+    "covered": 4,
+    "E": 2157,
+    "cov": 0.000573
+   },
+   "p": {
+    "freq": 531,
+    "windows": 6981,
+    "covered": 532,
+    "E": 2055,
+    "cov": 0.076207
+   },
+   "q": {
+    "freq": 5179,
+    "windows": 6981,
+    "covered": 5179,
+    "E": 665,
+    "cov": 0.741871
+   },
+   "g": {
+    "freq": 15,
+    "windows": 6981,
+    "covered": 12,
+    "E": 2155,
+    "cov": 0.001719
+   },
+   "h": {
+    "freq": 1,
+    "windows": 6981,
+    "covered": 0,
+    "E": 2157,
+    "cov": 0.0
+   },
+   "z": {
+    "freq": 1,
+    "windows": 6981,
+    "covered": 0,
+    "E": 2157,
+    "cov": 0.0
+   },
+   "x": {
+    "freq": 6,
+    "windows": 6981,
+    "covered": 11,
+    "E": 2154,
+    "cov": 0.001576
+   }
+  }
+ },
+ "ZL-A|ltr|T1a|free=True": {
+  "best": "y",
+  "best_E": 165,
+  "best_cov": 0.9180303481106813,
+  "best_windows": 6722,
+  "best_freq": 3551,
+  "signs": {
+   "f": {
+    "freq": 6,
+    "windows": 6722,
+    "covered": 412,
+    "E": 1037,
+    "cov": 0.061291
+   },
+   "a": {
+    "freq": 29,
+    "windows": 6722,
+    "covered": 506,
+    "E": 1027,
+    "cov": 0.075275
+   },
+   "ch": {
+    "freq": 12,
+    "windows": 6722,
+    "covered": 469,
+    "E": 1034,
+    "cov": 0.069771
+   },
+   "y": {
+    "freq": 3551,
+    "windows": 6722,
+    "covered": 6171,
+    "E": 165,
+    "cov": 0.91803
+   },
+   "s": {
+    "freq": 538,
+    "windows": 6722,
+    "covered": 2465,
+    "E": 814,
+    "cov": 0.366706
+   },
+   "k": {
+    "freq": 25,
+    "windows": 6722,
+    "covered": 498,
+    "E": 1028,
+    "cov": 0.074085
+   },
+   "l": {
+    "freq": 2051,
+    "windows": 6722,
+    "covered": 5233,
+    "E": 383,
+    "cov": 0.778489
+   },
+   "r": {
+    "freq": 1857,
+    "windows": 6722,
+    "covered": 5008,
+    "E": 398,
+    "cov": 0.745016
+   },
+   "t": {
+    "freq": 33,
+    "windows": 6722,
+    "covered": 542,
+    "E": 1026,
+    "cov": 0.080631
+   },
+   "i": {
+    "freq": 6,
+    "windows": 6722,
+    "covered": 426,
+    "E": 1036,
+    "cov": 0.063374
+   },
+   "n": {
+    "freq": 1735,
+    "windows": 6722,
+    "covered": 4697,
+    "E": 455,
+    "cov": 0.69875
+   },
+   "sh": {
+    "freq": 19,
+    "windows": 6722,
+    "covered": 494,
+    "E": 1026,
+    "cov": 0.07349
+   },
+   "o": {
+    "freq": 614,
+    "windows": 6722,
+    "covered": 2407,
+    "E": 781,
+    "cov": 0.358078
+   },
+   "cth": {
+    "freq": 5,
+    "windows": 6722,
+    "covered": 420,
+    "E": 1038,
+    "cov": 0.062481
+   },
+   "e": {
+    "freq": 31,
+    "windows": 6722,
+    "covered": 560,
+    "E": 1023,
+    "cov": 0.083309
+   },
+   "d": {
+    "freq": 194,
+    "windows": 6722,
+    "covered": 1113,
+    "E": 951,
+    "cov": 0.165576
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 6722,
+    "covered": 411,
+    "E": 1039,
+    "cov": 0.061143
+   },
+   "c": {
+    "freq": 1,
+    "windows": 6722,
+    "covered": 403,
+    "E": 1038,
+    "cov": 0.059952
+   },
+   "m": {
+    "freq": 327,
+    "windows": 6722,
+    "covered": 1676,
+    "E": 903,
+    "cov": 0.249331
+   },
+   "p": {
+    "freq": 8,
+    "windows": 6722,
+    "covered": 434,
+    "E": 1034,
+    "cov": 0.064564
+   },
+   "g": {
+    "freq": 63,
+    "windows": 6722,
+    "covered": 608,
+    "E": 1014,
+    "cov": 0.090449
+   },
+   "b": {
+    "freq": 13,
+    "windows": 6722,
+    "covered": 439,
+    "E": 1036,
+    "cov": 0.065308
+   },
+   "h": {
+    "freq": 1,
+    "windows": 6722,
+    "covered": 407,
+    "E": 1038,
+    "cov": 0.060547
+   },
+   "j": {
+    "freq": 3,
+    "windows": 6722,
+    "covered": 418,
+    "E": 1038,
+    "cov": 0.062184
+   },
+   "u": {
+    "freq": 5,
+    "windows": 6722,
+    "covered": 426,
+    "E": 1037,
+    "cov": 0.063374
+   }
+  }
+ },
+ "ZL-A|ltr|T1a|free=False": {
+  "best": "y",
+  "best_E": 165,
+  "best_cov": 0.9128164556962025,
+  "best_windows": 6320,
+  "best_freq": 3551,
+  "signs": {
+   "f": {
+    "freq": 6,
+    "windows": 6320,
+    "covered": 10,
+    "E": 1037,
+    "cov": 0.001582
+   },
+   "a": {
+    "freq": 29,
+    "windows": 6320,
+    "covered": 104,
+    "E": 1027,
+    "cov": 0.016456
+   },
+   "ch": {
+    "freq": 12,
+    "windows": 6320,
+    "covered": 67,
+    "E": 1034,
+    "cov": 0.010601
+   },
+   "y": {
+    "freq": 3551,
+    "windows": 6320,
+    "covered": 5769,
+    "E": 165,
+    "cov": 0.912816
+   },
+   "s": {
+    "freq": 538,
+    "windows": 6320,
+    "covered": 2063,
+    "E": 814,
+    "cov": 0.326424
+   },
+   "k": {
+    "freq": 25,
+    "windows": 6320,
+    "covered": 96,
+    "E": 1028,
+    "cov": 0.01519
+   },
+   "l": {
+    "freq": 2051,
+    "windows": 6320,
+    "covered": 4831,
+    "E": 383,
+    "cov": 0.764399
+   },
+   "r": {
+    "freq": 1857,
+    "windows": 6320,
+    "covered": 4606,
+    "E": 398,
+    "cov": 0.728797
+   },
+   "t": {
+    "freq": 33,
+    "windows": 6320,
+    "covered": 140,
+    "E": 1026,
+    "cov": 0.022152
+   },
+   "i": {
+    "freq": 6,
+    "windows": 6320,
+    "covered": 24,
+    "E": 1036,
+    "cov": 0.003797
+   },
+   "n": {
+    "freq": 1735,
+    "windows": 6320,
+    "covered": 4295,
+    "E": 455,
+    "cov": 0.679589
+   },
+   "sh": {
+    "freq": 19,
+    "windows": 6320,
+    "covered": 92,
+    "E": 1026,
+    "cov": 0.014557
+   },
+   "o": {
+    "freq": 614,
+    "windows": 6320,
+    "covered": 2005,
+    "E": 781,
+    "cov": 0.317247
+   },
+   "cth": {
+    "freq": 5,
+    "windows": 6320,
+    "covered": 18,
+    "E": 1038,
+    "cov": 0.002848
+   },
+   "e": {
+    "freq": 31,
+    "windows": 6320,
+    "covered": 158,
+    "E": 1023,
+    "cov": 0.025
+   },
+   "d": {
+    "freq": 194,
+    "windows": 6320,
+    "covered": 711,
+    "E": 951,
+    "cov": 0.1125
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 6320,
+    "covered": 9,
+    "E": 1039,
+    "cov": 0.001424
+   },
+   "c": {
+    "freq": 1,
+    "windows": 6320,
+    "covered": 1,
+    "E": 1038,
+    "cov": 0.000158
+   },
+   "m": {
+    "freq": 327,
+    "windows": 6320,
+    "covered": 1274,
+    "E": 903,
+    "cov": 0.201582
+   },
+   "p": {
+    "freq": 8,
+    "windows": 6320,
+    "covered": 32,
+    "E": 1034,
+    "cov": 0.005063
+   },
+   "g": {
+    "freq": 63,
+    "windows": 6320,
+    "covered": 206,
+    "E": 1014,
+    "cov": 0.032595
+   },
+   "b": {
+    "freq": 13,
+    "windows": 6320,
+    "covered": 37,
+    "E": 1036,
+    "cov": 0.005854
+   },
+   "h": {
+    "freq": 1,
+    "windows": 6320,
+    "covered": 5,
+    "E": 1038,
+    "cov": 0.000791
+   },
+   "j": {
+    "freq": 3,
+    "windows": 6320,
+    "covered": 16,
+    "E": 1038,
+    "cov": 0.002532
+   },
+   "u": {
+    "freq": 5,
+    "windows": 6320,
+    "covered": 24,
+    "E": 1037,
+    "cov": 0.003797
+   }
+  }
+ },
+ "ZL-A|ltr|T1b|free=True": {
+  "best": "y",
+  "best_E": 47,
+  "best_cov": 0.926657263751763,
+  "best_windows": 1418,
+  "best_freq": 3551,
+  "signs": {
+   "f": {
+    "freq": 6,
+    "windows": 1418,
+    "covered": 144,
+    "E": 458,
+    "cov": 0.101551
+   },
+   "a": {
+    "freq": 29,
+    "windows": 1418,
+    "covered": 157,
+    "E": 453,
+    "cov": 0.110719
+   },
+   "ch": {
+    "freq": 12,
+    "windows": 1418,
+    "covered": 147,
+    "E": 453,
+    "cov": 0.103667
+   },
+   "y": {
+    "freq": 3551,
+    "windows": 1418,
+    "covered": 1314,
+    "E": 47,
+    "cov": 0.926657
+   },
+   "s": {
+    "freq": 538,
+    "windows": 1418,
+    "covered": 588,
+    "E": 327,
+    "cov": 0.414669
+   },
+   "k": {
+    "freq": 25,
+    "windows": 1418,
+    "covered": 180,
+    "E": 449,
+    "cov": 0.126939
+   },
+   "l": {
+    "freq": 2051,
+    "windows": 1418,
+    "covered": 1148,
+    "E": 132,
+    "cov": 0.809591
+   },
+   "r": {
+    "freq": 1857,
+    "windows": 1418,
+    "covered": 1127,
+    "E": 140,
+    "cov": 0.794781
+   },
+   "t": {
+    "freq": 33,
+    "windows": 1418,
+    "covered": 149,
+    "E": 453,
+    "cov": 0.105078
+   },
+   "i": {
+    "freq": 6,
+    "windows": 1418,
+    "covered": 142,
+    "E": 457,
+    "cov": 0.100141
+   },
+   "n": {
+    "freq": 1735,
+    "windows": 1418,
+    "covered": 950,
+    "E": 195,
+    "cov": 0.669958
+   },
+   "sh": {
+    "freq": 19,
+    "windows": 1418,
+    "covered": 149,
+    "E": 454,
+    "cov": 0.105078
+   },
+   "o": {
+    "freq": 614,
+    "windows": 1418,
+    "covered": 518,
+    "E": 340,
+    "cov": 0.365303
+   },
+   "cth": {
+    "freq": 5,
+    "windows": 1418,
+    "covered": 139,
+    "E": 458,
+    "cov": 0.098025
+   },
+   "e": {
+    "freq": 31,
+    "windows": 1418,
+    "covered": 181,
+    "E": 446,
+    "cov": 0.127645
+   },
+   "d": {
+    "freq": 194,
+    "windows": 1418,
+    "covered": 243,
+    "E": 421,
+    "cov": 0.171368
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 1418,
+    "covered": 145,
+    "E": 457,
+    "cov": 0.102257
+   },
+   "c": {
+    "freq": 1,
+    "windows": 1418,
+    "covered": 139,
+    "E": 458,
+    "cov": 0.098025
+   },
+   "m": {
+    "freq": 327,
+    "windows": 1418,
+    "covered": 310,
+    "E": 418,
+    "cov": 0.218618
+   },
+   "p": {
+    "freq": 8,
+    "windows": 1418,
+    "covered": 150,
+    "E": 454,
+    "cov": 0.105783
+   },
+   "g": {
+    "freq": 63,
+    "windows": 1418,
+    "covered": 162,
+    "E": 450,
+    "cov": 0.114245
+   },
+   "b": {
+    "freq": 13,
+    "windows": 1418,
+    "covered": 141,
+    "E": 457,
+    "cov": 0.099436
+   },
+   "h": {
+    "freq": 1,
+    "windows": 1418,
+    "covered": 139,
+    "E": 458,
+    "cov": 0.098025
+   },
+   "j": {
+    "freq": 3,
+    "windows": 1418,
+    "covered": 139,
+    "E": 458,
+    "cov": 0.098025
+   },
+   "u": {
+    "freq": 5,
+    "windows": 1418,
+    "covered": 141,
+    "E": 457,
+    "cov": 0.099436
+   }
+  }
+ },
+ "ZL-A|ltr|T1b|free=False": {
+  "best": "y",
+  "best_E": 47,
+  "best_cov": 0.9186864738076622,
+  "best_windows": 1279,
+  "best_freq": 3551,
+  "signs": {
+   "f": {
+    "freq": 6,
+    "windows": 1279,
+    "covered": 5,
+    "E": 458,
+    "cov": 0.003909
+   },
+   "a": {
+    "freq": 29,
+    "windows": 1279,
+    "covered": 18,
+    "E": 453,
+    "cov": 0.014073
+   },
+   "ch": {
+    "freq": 12,
+    "windows": 1279,
+    "covered": 8,
+    "E": 453,
+    "cov": 0.006255
+   },
+   "y": {
+    "freq": 3551,
+    "windows": 1279,
+    "covered": 1175,
+    "E": 47,
+    "cov": 0.918686
+   },
+   "s": {
+    "freq": 538,
+    "windows": 1279,
+    "covered": 449,
+    "E": 327,
+    "cov": 0.351056
+   },
+   "k": {
+    "freq": 25,
+    "windows": 1279,
+    "covered": 41,
+    "E": 449,
+    "cov": 0.032056
+   },
+   "l": {
+    "freq": 2051,
+    "windows": 1279,
+    "covered": 1009,
+    "E": 132,
+    "cov": 0.788898
+   },
+   "r": {
+    "freq": 1857,
+    "windows": 1279,
+    "covered": 988,
+    "E": 140,
+    "cov": 0.772478
+   },
+   "t": {
+    "freq": 33,
+    "windows": 1279,
+    "covered": 10,
+    "E": 453,
+    "cov": 0.007819
+   },
+   "i": {
+    "freq": 6,
+    "windows": 1279,
+    "covered": 3,
+    "E": 457,
+    "cov": 0.002346
+   },
+   "n": {
+    "freq": 1735,
+    "windows": 1279,
+    "covered": 811,
+    "E": 195,
+    "cov": 0.634089
+   },
+   "sh": {
+    "freq": 19,
+    "windows": 1279,
+    "covered": 10,
+    "E": 454,
+    "cov": 0.007819
+   },
+   "o": {
+    "freq": 614,
+    "windows": 1279,
+    "covered": 379,
+    "E": 340,
+    "cov": 0.296325
+   },
+   "cth": {
+    "freq": 5,
+    "windows": 1279,
+    "covered": 0,
+    "E": 458,
+    "cov": 0.0
+   },
+   "e": {
+    "freq": 31,
+    "windows": 1279,
+    "covered": 42,
+    "E": 446,
+    "cov": 0.032838
+   },
+   "d": {
+    "freq": 194,
+    "windows": 1279,
+    "covered": 104,
+    "E": 421,
+    "cov": 0.081314
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 1279,
+    "covered": 6,
+    "E": 457,
+    "cov": 0.004691
+   },
+   "c": {
+    "freq": 1,
+    "windows": 1279,
+    "covered": 0,
+    "E": 458,
+    "cov": 0.0
+   },
+   "m": {
+    "freq": 327,
+    "windows": 1279,
+    "covered": 171,
+    "E": 418,
+    "cov": 0.133698
+   },
+   "p": {
+    "freq": 8,
+    "windows": 1279,
+    "covered": 11,
+    "E": 454,
+    "cov": 0.0086
+   },
+   "g": {
+    "freq": 63,
+    "windows": 1279,
+    "covered": 23,
+    "E": 450,
+    "cov": 0.017983
+   },
+   "b": {
+    "freq": 13,
+    "windows": 1279,
+    "covered": 2,
+    "E": 457,
+    "cov": 0.001564
+   },
+   "h": {
+    "freq": 1,
+    "windows": 1279,
+    "covered": 0,
+    "E": 458,
+    "cov": 0.0
+   },
+   "j": {
+    "freq": 3,
+    "windows": 1279,
+    "covered": 0,
+    "E": 458,
+    "cov": 0.0
+   },
+   "u": {
+    "freq": 5,
+    "windows": 1279,
+    "covered": 2,
+    "E": 457,
+    "cov": 0.001564
+   }
+  }
+ },
+ "ZL-A|rtl|T1a|free=True": {
+  "best": "ch",
+  "best_E": 369,
+  "best_cov": 0.7789348408211841,
+  "best_windows": 6722,
+  "best_freq": 2138,
+  "signs": {
+   "f": {
+    "freq": 39,
+    "windows": 6722,
+    "covered": 510,
+    "E": 1030,
+    "cov": 0.07587
+   },
+   "a": {
+    "freq": 283,
+    "windows": 6722,
+    "covered": 1610,
+    "E": 913,
+    "cov": 0.239512
+   },
+   "ch": {
+    "freq": 2138,
+    "windows": 6722,
+    "covered": 5236,
+    "E": 369,
+    "cov": 0.778935
+   },
+   "y": {
+    "freq": 691,
+    "windows": 6722,
+    "covered": 3047,
+    "E": 732,
+    "cov": 0.453288
+   },
+   "s": {
+    "freq": 498,
+    "windows": 6722,
+    "covered": 2212,
+    "E": 833,
+    "cov": 0.329069
+   },
+   "k": {
+    "freq": 466,
+    "windows": 6722,
+    "covered": 2043,
+    "E": 846,
+    "cov": 0.303927
+   },
+   "l": {
+    "freq": 87,
+    "windows": 6722,
+    "covered": 764,
+    "E": 997,
+    "cov": 0.113657
+   },
+   "r": {
+    "freq": 88,
+    "windows": 6722,
+    "covered": 762,
+    "E": 997,
+    "cov": 0.113359
+   },
+   "t": {
+    "freq": 339,
+    "windows": 6722,
+    "covered": 1700,
+    "E": 890,
+    "cov": 0.252901
+   },
+   "i": {
+    "freq": 5,
+    "windows": 6722,
+    "covered": 428,
+    "E": 1037,
+    "cov": 0.063672
+   },
+   "n": {
+    "freq": 3,
+    "windows": 6722,
+    "covered": 415,
+    "E": 1037,
+    "cov": 0.061738
+   },
+   "sh": {
+    "freq": 990,
+    "windows": 6722,
+    "covered": 3389,
+    "E": 659,
+    "cov": 0.504165
+   },
+   "o": {
+    "freq": 1854,
+    "windows": 6722,
+    "covered": 5071,
+    "E": 410,
+    "cov": 0.754389
+   },
+   "cth": {
+    "freq": 401,
+    "windows": 6722,
+    "covered": 1848,
+    "E": 877,
+    "cov": 0.274918
+   },
+   "e": {
+    "freq": 45,
+    "windows": 6722,
+    "covered": 630,
+    "E": 1013,
+    "cov": 0.093722
+   },
+   "d": {
+    "freq": 1661,
+    "windows": 6722,
+    "covered": 4565,
+    "E": 476,
+    "cov": 0.679113
+   },
+   "ckh": {
+    "freq": 145,
+    "windows": 6722,
+    "covered": 1050,
+    "E": 963,
+    "cov": 0.156204
+   },
+   "cph": {
+    "freq": 81,
+    "windows": 6722,
+    "covered": 698,
+    "E": 1005,
+    "cov": 0.103838
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 6722,
+    "covered": 480,
+    "E": 1028,
+    "cov": 0.071407
+   },
+   "c": {
+    "freq": 47,
+    "windows": 6722,
+    "covered": 543,
+    "E": 1017,
+    "cov": 0.08078
+   },
+   "m": {
+    "freq": 3,
+    "windows": 6722,
+    "covered": 426,
+    "E": 1038,
+    "cov": 0.063374
+   },
+   "p": {
+    "freq": 118,
+    "windows": 6722,
+    "covered": 626,
+    "E": 1016,
+    "cov": 0.093127
+   },
+   "q": {
+    "freq": 1112,
+    "windows": 6722,
+    "covered": 4037,
+    "E": 574,
+    "cov": 0.600565
+   },
+   "g": {
+    "freq": 8,
+    "windows": 6722,
+    "covered": 428,
+    "E": 1036,
+    "cov": 0.063672
+   },
+   "v": {
+    "freq": 1,
+    "windows": 6722,
+    "covered": 407,
+    "E": 1039,
+    "cov": 0.060547
+   },
+   "j": {
+    "freq": 1,
+    "windows": 6722,
+    "covered": 405,
+    "E": 1039,
+    "cov": 0.06025
+   },
+   "z": {
+    "freq": 1,
+    "windows": 6722,
+    "covered": 402,
+    "E": 1039,
+    "cov": 0.059804
+   }
+  }
+ },
+ "ZL-A|rtl|T1a|free=False": {
+  "best": "ch",
+  "best_E": 369,
+  "best_cov": 0.764873417721519,
+  "best_windows": 6320,
+  "best_freq": 2138,
+  "signs": {
+   "f": {
+    "freq": 39,
+    "windows": 6320,
+    "covered": 108,
+    "E": 1030,
+    "cov": 0.017089
+   },
+   "a": {
+    "freq": 283,
+    "windows": 6320,
+    "covered": 1208,
+    "E": 913,
+    "cov": 0.191139
+   },
+   "ch": {
+    "freq": 2138,
+    "windows": 6320,
+    "covered": 4834,
+    "E": 369,
+    "cov": 0.764873
+   },
+   "y": {
+    "freq": 691,
+    "windows": 6320,
+    "covered": 2645,
+    "E": 732,
+    "cov": 0.418513
+   },
+   "s": {
+    "freq": 498,
+    "windows": 6320,
+    "covered": 1810,
+    "E": 833,
+    "cov": 0.286392
+   },
+   "k": {
+    "freq": 466,
+    "windows": 6320,
+    "covered": 1641,
+    "E": 846,
+    "cov": 0.259652
+   },
+   "l": {
+    "freq": 87,
+    "windows": 6320,
+    "covered": 362,
+    "E": 997,
+    "cov": 0.057278
+   },
+   "r": {
+    "freq": 88,
+    "windows": 6320,
+    "covered": 360,
+    "E": 997,
+    "cov": 0.056962
+   },
+   "t": {
+    "freq": 339,
+    "windows": 6320,
+    "covered": 1298,
+    "E": 890,
+    "cov": 0.20538
+   },
+   "i": {
+    "freq": 5,
+    "windows": 6320,
+    "covered": 26,
+    "E": 1037,
+    "cov": 0.004114
+   },
+   "n": {
+    "freq": 3,
+    "windows": 6320,
+    "covered": 13,
+    "E": 1037,
+    "cov": 0.002057
+   },
+   "sh": {
+    "freq": 990,
+    "windows": 6320,
+    "covered": 2987,
+    "E": 659,
+    "cov": 0.472627
+   },
+   "o": {
+    "freq": 1854,
+    "windows": 6320,
+    "covered": 4669,
+    "E": 410,
+    "cov": 0.738766
+   },
+   "cth": {
+    "freq": 401,
+    "windows": 6320,
+    "covered": 1446,
+    "E": 877,
+    "cov": 0.228797
+   },
+   "e": {
+    "freq": 45,
+    "windows": 6320,
+    "covered": 228,
+    "E": 1013,
+    "cov": 0.036076
+   },
+   "d": {
+    "freq": 1661,
+    "windows": 6320,
+    "covered": 4163,
+    "E": 476,
+    "cov": 0.658703
+   },
+   "ckh": {
+    "freq": 145,
+    "windows": 6320,
+    "covered": 648,
+    "E": 963,
+    "cov": 0.102532
+   },
+   "cph": {
+    "freq": 81,
+    "windows": 6320,
+    "covered": 296,
+    "E": 1005,
+    "cov": 0.046835
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 6320,
+    "covered": 78,
+    "E": 1028,
+    "cov": 0.012342
+   },
+   "c": {
+    "freq": 47,
+    "windows": 6320,
+    "covered": 141,
+    "E": 1017,
+    "cov": 0.02231
+   },
+   "m": {
+    "freq": 3,
+    "windows": 6320,
+    "covered": 24,
+    "E": 1038,
+    "cov": 0.003797
+   },
+   "p": {
+    "freq": 118,
+    "windows": 6320,
+    "covered": 224,
+    "E": 1016,
+    "cov": 0.035443
+   },
+   "q": {
+    "freq": 1112,
+    "windows": 6320,
+    "covered": 3635,
+    "E": 574,
+    "cov": 0.575158
+   },
+   "g": {
+    "freq": 8,
+    "windows": 6320,
+    "covered": 26,
+    "E": 1036,
+    "cov": 0.004114
+   },
+   "v": {
+    "freq": 1,
+    "windows": 6320,
+    "covered": 5,
+    "E": 1039,
+    "cov": 0.000791
+   },
+   "j": {
+    "freq": 1,
+    "windows": 6320,
+    "covered": 3,
+    "E": 1039,
+    "cov": 0.000475
+   },
+   "z": {
+    "freq": 1,
+    "windows": 6320,
+    "covered": 0,
+    "E": 1039,
+    "cov": 0.0
+   }
+  }
+ },
+ "ZL-A|rtl|T1b|free=True": {
+  "best": "o",
+  "best_E": 136,
+  "best_cov": 0.8110014104372355,
+  "best_windows": 1418,
+  "best_freq": 1854,
+  "signs": {
+   "f": {
+    "freq": 39,
+    "windows": 1418,
+    "covered": 184,
+    "E": 448,
+    "cov": 0.12976
+   },
+   "a": {
+    "freq": 283,
+    "windows": 1418,
+    "covered": 497,
+    "E": 371,
+    "cov": 0.350494
+   },
+   "ch": {
+    "freq": 2138,
+    "windows": 1418,
+    "covered": 1084,
+    "E": 142,
+    "cov": 0.764457
+   },
+   "y": {
+    "freq": 691,
+    "windows": 1418,
+    "covered": 598,
+    "E": 315,
+    "cov": 0.421721
+   },
+   "s": {
+    "freq": 498,
+    "windows": 1418,
+    "covered": 461,
+    "E": 368,
+    "cov": 0.325106
+   },
+   "k": {
+    "freq": 466,
+    "windows": 1418,
+    "covered": 468,
+    "E": 366,
+    "cov": 0.330042
+   },
+   "l": {
+    "freq": 87,
+    "windows": 1418,
+    "covered": 225,
+    "E": 430,
+    "cov": 0.158674
+   },
+   "r": {
+    "freq": 88,
+    "windows": 1418,
+    "covered": 224,
+    "E": 434,
+    "cov": 0.157969
+   },
+   "t": {
+    "freq": 339,
+    "windows": 1418,
+    "covered": 329,
+    "E": 398,
+    "cov": 0.232017
+   },
+   "i": {
+    "freq": 5,
+    "windows": 1418,
+    "covered": 140,
+    "E": 457,
+    "cov": 0.098731
+   },
+   "n": {
+    "freq": 3,
+    "windows": 1418,
+    "covered": 140,
+    "E": 458,
+    "cov": 0.098731
+   },
+   "sh": {
+    "freq": 990,
+    "windows": 1418,
+    "covered": 763,
+    "E": 243,
+    "cov": 0.538082
+   },
+   "o": {
+    "freq": 1854,
+    "windows": 1418,
+    "covered": 1150,
+    "E": 136,
+    "cov": 0.811001
+   },
+   "cth": {
+    "freq": 401,
+    "windows": 1418,
+    "covered": 325,
+    "E": 396,
+    "cov": 0.229196
+   },
+   "e": {
+    "freq": 45,
+    "windows": 1418,
+    "covered": 200,
+    "E": 439,
+    "cov": 0.141044
+   },
+   "d": {
+    "freq": 1661,
+    "windows": 1418,
+    "covered": 949,
+    "E": 197,
+    "cov": 0.669252
+   },
+   "ckh": {
+    "freq": 145,
+    "windows": 1418,
+    "covered": 249,
+    "E": 419,
+    "cov": 0.175599
+   },
+   "cph": {
+    "freq": 81,
+    "windows": 1418,
+    "covered": 188,
+    "E": 441,
+    "cov": 0.132581
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 1418,
+    "covered": 153,
+    "E": 451,
+    "cov": 0.107898
+   },
+   "c": {
+    "freq": 47,
+    "windows": 1418,
+    "covered": 170,
+    "E": 451,
+    "cov": 0.119887
+   },
+   "m": {
+    "freq": 3,
+    "windows": 1418,
+    "covered": 140,
+    "E": 458,
+    "cov": 0.098731
+   },
+   "p": {
+    "freq": 118,
+    "windows": 1418,
+    "covered": 211,
+    "E": 434,
+    "cov": 0.148801
+   },
+   "q": {
+    "freq": 1112,
+    "windows": 1418,
+    "covered": 893,
+    "E": 216,
+    "cov": 0.62976
+   },
+   "g": {
+    "freq": 8,
+    "windows": 1418,
+    "covered": 143,
+    "E": 457,
+    "cov": 0.100846
+   },
+   "v": {
+    "freq": 1,
+    "windows": 1418,
+    "covered": 139,
+    "E": 458,
+    "cov": 0.098025
+   },
+   "j": {
+    "freq": 1,
+    "windows": 1418,
+    "covered": 141,
+    "E": 457,
+    "cov": 0.099436
+   },
+   "z": {
+    "freq": 1,
+    "windows": 1418,
+    "covered": 139,
+    "E": 458,
+    "cov": 0.098025
+   }
+  }
+ },
+ "ZL-A|rtl|T1b|free=False": {
+  "best": "o",
+  "best_E": 136,
+  "best_cov": 0.7904612978889758,
+  "best_windows": 1279,
+  "best_freq": 1854,
+  "signs": {
+   "f": {
+    "freq": 39,
+    "windows": 1279,
+    "covered": 45,
+    "E": 448,
+    "cov": 0.035184
+   },
+   "a": {
+    "freq": 283,
+    "windows": 1279,
+    "covered": 358,
+    "E": 371,
+    "cov": 0.279906
+   },
+   "ch": {
+    "freq": 2138,
+    "windows": 1279,
+    "covered": 945,
+    "E": 142,
+    "cov": 0.738858
+   },
+   "y": {
+    "freq": 691,
+    "windows": 1279,
+    "covered": 459,
+    "E": 315,
+    "cov": 0.358874
+   },
+   "s": {
+    "freq": 498,
+    "windows": 1279,
+    "covered": 322,
+    "E": 368,
+    "cov": 0.251759
+   },
+   "k": {
+    "freq": 466,
+    "windows": 1279,
+    "covered": 329,
+    "E": 366,
+    "cov": 0.257232
+   },
+   "l": {
+    "freq": 87,
+    "windows": 1279,
+    "covered": 86,
+    "E": 430,
+    "cov": 0.06724
+   },
+   "r": {
+    "freq": 88,
+    "windows": 1279,
+    "covered": 85,
+    "E": 434,
+    "cov": 0.066458
+   },
+   "t": {
+    "freq": 339,
+    "windows": 1279,
+    "covered": 190,
+    "E": 398,
+    "cov": 0.148554
+   },
+   "i": {
+    "freq": 5,
+    "windows": 1279,
+    "covered": 1,
+    "E": 457,
+    "cov": 0.000782
+   },
+   "n": {
+    "freq": 3,
+    "windows": 1279,
+    "covered": 1,
+    "E": 458,
+    "cov": 0.000782
+   },
+   "sh": {
+    "freq": 990,
+    "windows": 1279,
+    "covered": 624,
+    "E": 243,
+    "cov": 0.487881
+   },
+   "o": {
+    "freq": 1854,
+    "windows": 1279,
+    "covered": 1011,
+    "E": 136,
+    "cov": 0.790461
+   },
+   "cth": {
+    "freq": 401,
+    "windows": 1279,
+    "covered": 186,
+    "E": 396,
+    "cov": 0.145426
+   },
+   "e": {
+    "freq": 45,
+    "windows": 1279,
+    "covered": 61,
+    "E": 439,
+    "cov": 0.047694
+   },
+   "d": {
+    "freq": 1661,
+    "windows": 1279,
+    "covered": 810,
+    "E": 197,
+    "cov": 0.633307
+   },
+   "ckh": {
+    "freq": 145,
+    "windows": 1279,
+    "covered": 110,
+    "E": 419,
+    "cov": 0.086005
+   },
+   "cph": {
+    "freq": 81,
+    "windows": 1279,
+    "covered": 49,
+    "E": 441,
+    "cov": 0.038311
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 1279,
+    "covered": 14,
+    "E": 451,
+    "cov": 0.010946
+   },
+   "c": {
+    "freq": 47,
+    "windows": 1279,
+    "covered": 31,
+    "E": 451,
+    "cov": 0.024238
+   },
+   "m": {
+    "freq": 3,
+    "windows": 1279,
+    "covered": 1,
+    "E": 458,
+    "cov": 0.000782
+   },
+   "p": {
+    "freq": 118,
+    "windows": 1279,
+    "covered": 72,
+    "E": 434,
+    "cov": 0.056294
+   },
+   "q": {
+    "freq": 1112,
+    "windows": 1279,
+    "covered": 754,
+    "E": 216,
+    "cov": 0.589523
+   },
+   "g": {
+    "freq": 8,
+    "windows": 1279,
+    "covered": 4,
+    "E": 457,
+    "cov": 0.003127
+   },
+   "v": {
+    "freq": 1,
+    "windows": 1279,
+    "covered": 0,
+    "E": 458,
+    "cov": 0.0
+   },
+   "j": {
+    "freq": 1,
+    "windows": 1279,
+    "covered": 2,
+    "E": 457,
+    "cov": 0.001564
+   },
+   "z": {
+    "freq": 1,
+    "windows": 1279,
+    "covered": 0,
+    "E": 458,
+    "cov": 0.0
+   }
+  }
+ },
+ "IT-A|ltr|T1a|free=True": {
+  "best": "y",
+  "best_E": 149,
+  "best_cov": 0.9174880763116057,
+  "best_windows": 6290,
+  "best_freq": 3527,
+  "signs": {
+   "f": {
+    "freq": 4,
+    "windows": 6290,
+    "covered": 160,
+    "E": 1014,
+    "cov": 0.025437
+   },
+   "a": {
+    "freq": 42,
+    "windows": 6290,
+    "covered": 341,
+    "E": 996,
+    "cov": 0.054213
+   },
+   "ch": {
+    "freq": 9,
+    "windows": 6290,
+    "covered": 205,
+    "E": 1010,
+    "cov": 0.032591
+   },
+   "y": {
+    "freq": 3527,
+    "windows": 6290,
+    "covered": 5771,
+    "E": 149,
+    "cov": 0.917488
+   },
+   "s": {
+    "freq": 512,
+    "windows": 6290,
+    "covered": 2037,
+    "E": 803,
+    "cov": 0.323847
+   },
+   "k": {
+    "freq": 13,
+    "windows": 6290,
+    "covered": 184,
+    "E": 1011,
+    "cov": 0.029253
+   },
+   "l": {
+    "freq": 2049,
+    "windows": 6290,
+    "covered": 4881,
+    "E": 370,
+    "cov": 0.775994
+   },
+   "r": {
+    "freq": 1862,
+    "windows": 6290,
+    "covered": 4671,
+    "E": 387,
+    "cov": 0.742607
+   },
+   "t": {
+    "freq": 20,
+    "windows": 6290,
+    "covered": 238,
+    "E": 1007,
+    "cov": 0.037838
+   },
+   "i": {
+    "freq": 3,
+    "windows": 6290,
+    "covered": 166,
+    "E": 1014,
+    "cov": 0.026391
+   },
+   "n": {
+    "freq": 1750,
+    "windows": 6290,
+    "covered": 4377,
+    "E": 439,
+    "cov": 0.695866
+   },
+   "sh": {
+    "freq": 16,
+    "windows": 6290,
+    "covered": 227,
+    "E": 1006,
+    "cov": 0.036089
+   },
+   "o": {
+    "freq": 551,
+    "windows": 6290,
+    "covered": 1984,
+    "E": 777,
+    "cov": 0.315421
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 6290,
+    "covered": 170,
+    "E": 1012,
+    "cov": 0.027027
+   },
+   "e": {
+    "freq": 33,
+    "windows": 6290,
+    "covered": 293,
+    "E": 1000,
+    "cov": 0.046582
+   },
+   "d": {
+    "freq": 183,
+    "windows": 6290,
+    "covered": 784,
+    "E": 938,
+    "cov": 0.124642
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 6290,
+    "covered": 154,
+    "E": 1013,
+    "cov": 0.024483
+   },
+   "c": {
+    "freq": 2,
+    "windows": 6290,
+    "covered": 158,
+    "E": 1015,
+    "cov": 0.025119
+   },
+   "m": {
+    "freq": 351,
+    "windows": 6290,
+    "covered": 1455,
+    "E": 867,
+    "cov": 0.23132
+   },
+   "p": {
+    "freq": 7,
+    "windows": 6290,
+    "covered": 173,
+    "E": 1012,
+    "cov": 0.027504
+   },
+   "g": {
+    "freq": 40,
+    "windows": 6290,
+    "covered": 260,
+    "E": 998,
+    "cov": 0.041335
+   },
+   "h": {
+    "freq": 1,
+    "windows": 6290,
+    "covered": 156,
+    "E": 1014,
+    "cov": 0.024801
+   }
+  }
+ },
+ "IT-A|ltr|T1a|free=False": {
+  "best": "y",
+  "best_E": 149,
+  "best_cov": 0.9154723127035831,
+  "best_windows": 6140,
+  "best_freq": 3527,
+  "signs": {
+   "f": {
+    "freq": 4,
+    "windows": 6140,
+    "covered": 10,
+    "E": 1014,
+    "cov": 0.001629
+   },
+   "a": {
+    "freq": 42,
+    "windows": 6140,
+    "covered": 191,
+    "E": 996,
+    "cov": 0.031107
+   },
+   "ch": {
+    "freq": 9,
+    "windows": 6140,
+    "covered": 55,
+    "E": 1010,
+    "cov": 0.008958
+   },
+   "y": {
+    "freq": 3527,
+    "windows": 6140,
+    "covered": 5621,
+    "E": 149,
+    "cov": 0.915472
+   },
+   "s": {
+    "freq": 512,
+    "windows": 6140,
+    "covered": 1887,
+    "E": 803,
+    "cov": 0.307329
+   },
+   "k": {
+    "freq": 13,
+    "windows": 6140,
+    "covered": 34,
+    "E": 1011,
+    "cov": 0.005537
+   },
+   "l": {
+    "freq": 2049,
+    "windows": 6140,
+    "covered": 4731,
+    "E": 370,
+    "cov": 0.770521
+   },
+   "r": {
+    "freq": 1862,
+    "windows": 6140,
+    "covered": 4521,
+    "E": 387,
+    "cov": 0.736319
+   },
+   "t": {
+    "freq": 20,
+    "windows": 6140,
+    "covered": 88,
+    "E": 1007,
+    "cov": 0.014332
+   },
+   "i": {
+    "freq": 3,
+    "windows": 6140,
+    "covered": 16,
+    "E": 1014,
+    "cov": 0.002606
+   },
+   "n": {
+    "freq": 1750,
+    "windows": 6140,
+    "covered": 4227,
+    "E": 439,
+    "cov": 0.688436
+   },
+   "sh": {
+    "freq": 16,
+    "windows": 6140,
+    "covered": 77,
+    "E": 1006,
+    "cov": 0.012541
+   },
+   "o": {
+    "freq": 551,
+    "windows": 6140,
+    "covered": 1834,
+    "E": 777,
+    "cov": 0.298697
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 6140,
+    "covered": 20,
+    "E": 1012,
+    "cov": 0.003257
+   },
+   "e": {
+    "freq": 33,
+    "windows": 6140,
+    "covered": 143,
+    "E": 1000,
+    "cov": 0.02329
+   },
+   "d": {
+    "freq": 183,
+    "windows": 6140,
+    "covered": 634,
+    "E": 938,
+    "cov": 0.103257
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 6140,
+    "covered": 4,
+    "E": 1013,
+    "cov": 0.000651
+   },
+   "c": {
+    "freq": 2,
+    "windows": 6140,
+    "covered": 8,
+    "E": 1015,
+    "cov": 0.001303
+   },
+   "m": {
+    "freq": 351,
+    "windows": 6140,
+    "covered": 1305,
+    "E": 867,
+    "cov": 0.212541
+   },
+   "p": {
+    "freq": 7,
+    "windows": 6140,
+    "covered": 23,
+    "E": 1012,
+    "cov": 0.003746
+   },
+   "g": {
+    "freq": 40,
+    "windows": 6140,
+    "covered": 110,
+    "E": 998,
+    "cov": 0.017915
+   },
+   "h": {
+    "freq": 1,
+    "windows": 6140,
+    "covered": 6,
+    "E": 1014,
+    "cov": 0.000977
+   }
+  }
+ },
+ "IT-A|ltr|T1b|free=True": {
+  "best": "y",
+  "best_E": 42,
+  "best_cov": 0.9229422066549913,
+  "best_windows": 1142,
+  "best_freq": 3527,
+  "signs": {
+   "f": {
+    "freq": 4,
+    "windows": 1142,
+    "covered": 51,
+    "E": 440,
+    "cov": 0.044658
+   },
+   "a": {
+    "freq": 42,
+    "windows": 1142,
+    "covered": 87,
+    "E": 431,
+    "cov": 0.076182
+   },
+   "ch": {
+    "freq": 9,
+    "windows": 1142,
+    "covered": 54,
+    "E": 438,
+    "cov": 0.047285
+   },
+   "y": {
+    "freq": 3527,
+    "windows": 1142,
+    "covered": 1054,
+    "E": 42,
+    "cov": 0.922942
+   },
+   "s": {
+    "freq": 512,
+    "windows": 1142,
+    "covered": 366,
+    "E": 325,
+    "cov": 0.32049
+   },
+   "k": {
+    "freq": 13,
+    "windows": 1142,
+    "covered": 58,
+    "E": 438,
+    "cov": 0.050788
+   },
+   "l": {
+    "freq": 2049,
+    "windows": 1142,
+    "covered": 923,
+    "E": 122,
+    "cov": 0.808231
+   },
+   "r": {
+    "freq": 1862,
+    "windows": 1142,
+    "covered": 878,
+    "E": 135,
+    "cov": 0.768827
+   },
+   "t": {
+    "freq": 20,
+    "windows": 1142,
+    "covered": 53,
+    "E": 439,
+    "cov": 0.04641
+   },
+   "i": {
+    "freq": 3,
+    "windows": 1142,
+    "covered": 51,
+    "E": 441,
+    "cov": 0.044658
+   },
+   "n": {
+    "freq": 1750,
+    "windows": 1142,
+    "covered": 742,
+    "E": 186,
+    "cov": 0.649737
+   },
+   "sh": {
+    "freq": 16,
+    "windows": 1142,
+    "covered": 56,
+    "E": 439,
+    "cov": 0.049037
+   },
+   "o": {
+    "freq": 551,
+    "windows": 1142,
+    "covered": 367,
+    "E": 332,
+    "cov": 0.321366
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 1142,
+    "covered": 49,
+    "E": 441,
+    "cov": 0.042907
+   },
+   "e": {
+    "freq": 33,
+    "windows": 1142,
+    "covered": 77,
+    "E": 431,
+    "cov": 0.067426
+   },
+   "d": {
+    "freq": 183,
+    "windows": 1142,
+    "covered": 131,
+    "E": 411,
+    "cov": 0.114711
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 1142,
+    "covered": 48,
+    "E": 442,
+    "cov": 0.042032
+   },
+   "c": {
+    "freq": 2,
+    "windows": 1142,
+    "covered": 48,
+    "E": 442,
+    "cov": 0.042032
+   },
+   "m": {
+    "freq": 351,
+    "windows": 1142,
+    "covered": 206,
+    "E": 395,
+    "cov": 0.180385
+   },
+   "p": {
+    "freq": 7,
+    "windows": 1142,
+    "covered": 57,
+    "E": 438,
+    "cov": 0.049912
+   },
+   "g": {
+    "freq": 40,
+    "windows": 1142,
+    "covered": 65,
+    "E": 438,
+    "cov": 0.056918
+   },
+   "h": {
+    "freq": 1,
+    "windows": 1142,
+    "covered": 48,
+    "E": 442,
+    "cov": 0.042032
+   }
+  }
+ },
+ "IT-A|ltr|T1b|free=False": {
+  "best": "y",
+  "best_E": 42,
+  "best_cov": 0.9195612431444241,
+  "best_windows": 1094,
+  "best_freq": 3527,
+  "signs": {
+   "f": {
+    "freq": 4,
+    "windows": 1094,
+    "covered": 3,
+    "E": 440,
+    "cov": 0.002742
+   },
+   "a": {
+    "freq": 42,
+    "windows": 1094,
+    "covered": 39,
+    "E": 431,
+    "cov": 0.035649
+   },
+   "ch": {
+    "freq": 9,
+    "windows": 1094,
+    "covered": 6,
+    "E": 438,
+    "cov": 0.005484
+   },
+   "y": {
+    "freq": 3527,
+    "windows": 1094,
+    "covered": 1006,
+    "E": 42,
+    "cov": 0.919561
+   },
+   "s": {
+    "freq": 512,
+    "windows": 1094,
+    "covered": 318,
+    "E": 325,
+    "cov": 0.290676
+   },
+   "k": {
+    "freq": 13,
+    "windows": 1094,
+    "covered": 10,
+    "E": 438,
+    "cov": 0.009141
+   },
+   "l": {
+    "freq": 2049,
+    "windows": 1094,
+    "covered": 875,
+    "E": 122,
+    "cov": 0.799817
+   },
+   "r": {
+    "freq": 1862,
+    "windows": 1094,
+    "covered": 830,
+    "E": 135,
+    "cov": 0.758684
+   },
+   "t": {
+    "freq": 20,
+    "windows": 1094,
+    "covered": 5,
+    "E": 439,
+    "cov": 0.00457
+   },
+   "i": {
+    "freq": 3,
+    "windows": 1094,
+    "covered": 3,
+    "E": 441,
+    "cov": 0.002742
+   },
+   "n": {
+    "freq": 1750,
+    "windows": 1094,
+    "covered": 694,
+    "E": 186,
+    "cov": 0.634369
+   },
+   "sh": {
+    "freq": 16,
+    "windows": 1094,
+    "covered": 8,
+    "E": 439,
+    "cov": 0.007313
+   },
+   "o": {
+    "freq": 551,
+    "windows": 1094,
+    "covered": 319,
+    "E": 332,
+    "cov": 0.29159
+   },
+   "cth": {
+    "freq": 10,
+    "windows": 1094,
+    "covered": 1,
+    "E": 441,
+    "cov": 0.000914
+   },
+   "e": {
+    "freq": 33,
+    "windows": 1094,
+    "covered": 29,
+    "E": 431,
+    "cov": 0.026508
+   },
+   "d": {
+    "freq": 183,
+    "windows": 1094,
+    "covered": 83,
+    "E": 411,
+    "cov": 0.075868
+   },
+   "ckh": {
+    "freq": 3,
+    "windows": 1094,
+    "covered": 0,
+    "E": 442,
+    "cov": 0.0
+   },
+   "c": {
+    "freq": 2,
+    "windows": 1094,
+    "covered": 0,
+    "E": 442,
+    "cov": 0.0
+   },
+   "m": {
+    "freq": 351,
+    "windows": 1094,
+    "covered": 158,
+    "E": 395,
+    "cov": 0.144424
+   },
+   "p": {
+    "freq": 7,
+    "windows": 1094,
+    "covered": 9,
+    "E": 438,
+    "cov": 0.008227
+   },
+   "g": {
+    "freq": 40,
+    "windows": 1094,
+    "covered": 17,
+    "E": 438,
+    "cov": 0.015539
+   },
+   "h": {
+    "freq": 1,
+    "windows": 1094,
+    "covered": 0,
+    "E": 442,
+    "cov": 0.0
+   }
+  }
+ },
+ "IT-A|rtl|T1a|free=True": {
+  "best": "ch",
+  "best_E": 354,
+  "best_cov": 0.7626391096979332,
+  "best_windows": 6290,
+  "best_freq": 2098,
+  "signs": {
+   "f": {
+    "freq": 42,
+    "windows": 6290,
+    "covered": 261,
+    "E": 1002,
+    "cov": 0.041494
+   },
+   "a": {
+    "freq": 240,
+    "windows": 6290,
+    "covered": 1102,
+    "E": 915,
+    "cov": 0.175199
+   },
+   "ch": {
+    "freq": 2098,
+    "windows": 6290,
+    "covered": 4797,
+    "E": 354,
+    "cov": 0.762639
+   },
+   "y": {
+    "freq": 675,
+    "windows": 6290,
+    "covered": 2646,
+    "E": 717,
+    "cov": 0.420668
+   },
+   "s": {
+    "freq": 506,
+    "windows": 6290,
+    "covered": 1941,
+    "E": 812,
+    "cov": 0.308585
+   },
+   "k": {
+    "freq": 430,
+    "windows": 6290,
+    "covered": 1646,
+    "E": 842,
+    "cov": 0.261685
+   },
+   "l": {
+    "freq": 67,
+    "windows": 6290,
+    "covered": 418,
+    "E": 981,
+    "cov": 0.066455
+   },
+   "r": {
+    "freq": 83,
+    "windows": 6290,
+    "covered": 452,
+    "E": 986,
+    "cov": 0.07186
+   },
+   "t": {
+    "freq": 317,
+    "windows": 6290,
+    "covered": 1364,
+    "E": 876,
+    "cov": 0.216852
+   },
+   "i": {
+    "freq": 2,
+    "windows": 6290,
+    "covered": 161,
+    "E": 1013,
+    "cov": 0.025596
+   },
+   "n": {
+    "freq": 3,
+    "windows": 6290,
+    "covered": 169,
+    "E": 1014,
+    "cov": 0.026868
+   },
+   "sh": {
+    "freq": 995,
+    "windows": 6290,
+    "covered": 3171,
+    "E": 618,
+    "cov": 0.504134
+   },
+   "o": {
+    "freq": 1833,
+    "windows": 6290,
+    "covered": 4644,
+    "E": 406,
+    "cov": 0.738315
+   },
+   "cth": {
+    "freq": 423,
+    "windows": 6290,
+    "covered": 1646,
+    "E": 836,
+    "cov": 0.261685
+   },
+   "e": {
+    "freq": 40,
+    "windows": 6290,
+    "covered": 331,
+    "E": 989,
+    "cov": 0.052623
+   },
+   "d": {
+    "freq": 1679,
+    "windows": 6290,
+    "covered": 4242,
+    "E": 449,
+    "cov": 0.674404
+   },
+   "ckh": {
+    "freq": 154,
+    "windows": 6290,
+    "covered": 846,
+    "E": 941,
+    "cov": 0.134499
+   },
+   "cph": {
+    "freq": 87,
+    "windows": 6290,
+    "covered": 452,
+    "E": 982,
+    "cov": 0.07186
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 6290,
+    "covered": 220,
+    "E": 1008,
+    "cov": 0.034976
+   },
+   "c": {
+    "freq": 40,
+    "windows": 6290,
+    "covered": 301,
+    "E": 998,
+    "cov": 0.047854
+   },
+   "m": {
+    "freq": 6,
+    "windows": 6290,
+    "covered": 175,
+    "E": 1013,
+    "cov": 0.027822
+   },
+   "p": {
+    "freq": 120,
+    "windows": 6290,
+    "covered": 361,
+    "E": 989,
+    "cov": 0.057393
+   },
+   "q": {
+    "freq": 1114,
+    "windows": 6290,
+    "covered": 3706,
+    "E": 573,
+    "cov": 0.589189
+   },
+   "g": {
+    "freq": 8,
+    "windows": 6290,
+    "covered": 174,
+    "E": 1012,
+    "cov": 0.027663
+   },
+   "z": {
+    "freq": 1,
+    "windows": 6290,
+    "covered": 150,
+    "E": 1015,
+    "cov": 0.023847
+   }
+  }
+ },
+ "IT-A|rtl|T1a|free=False": {
+  "best": "ch",
+  "best_E": 354,
+  "best_cov": 0.7568403908794789,
+  "best_windows": 6140,
+  "best_freq": 2098,
+  "signs": {
+   "f": {
+    "freq": 42,
+    "windows": 6140,
+    "covered": 111,
+    "E": 1002,
+    "cov": 0.018078
+   },
+   "a": {
+    "freq": 240,
+    "windows": 6140,
+    "covered": 952,
+    "E": 915,
+    "cov": 0.155049
+   },
+   "ch": {
+    "freq": 2098,
+    "windows": 6140,
+    "covered": 4647,
+    "E": 354,
+    "cov": 0.75684
+   },
+   "y": {
+    "freq": 675,
+    "windows": 6140,
+    "covered": 2496,
+    "E": 717,
+    "cov": 0.406515
+   },
+   "s": {
+    "freq": 506,
+    "windows": 6140,
+    "covered": 1791,
+    "E": 812,
+    "cov": 0.291694
+   },
+   "k": {
+    "freq": 430,
+    "windows": 6140,
+    "covered": 1496,
+    "E": 842,
+    "cov": 0.243648
+   },
+   "l": {
+    "freq": 67,
+    "windows": 6140,
+    "covered": 268,
+    "E": 981,
+    "cov": 0.043648
+   },
+   "r": {
+    "freq": 83,
+    "windows": 6140,
+    "covered": 302,
+    "E": 986,
+    "cov": 0.049186
+   },
+   "t": {
+    "freq": 317,
+    "windows": 6140,
+    "covered": 1214,
+    "E": 876,
+    "cov": 0.19772
+   },
+   "i": {
+    "freq": 2,
+    "windows": 6140,
+    "covered": 11,
+    "E": 1013,
+    "cov": 0.001792
+   },
+   "n": {
+    "freq": 3,
+    "windows": 6140,
+    "covered": 19,
+    "E": 1014,
+    "cov": 0.003094
+   },
+   "sh": {
+    "freq": 995,
+    "windows": 6140,
+    "covered": 3021,
+    "E": 618,
+    "cov": 0.49202
+   },
+   "o": {
+    "freq": 1833,
+    "windows": 6140,
+    "covered": 4494,
+    "E": 406,
+    "cov": 0.731922
+   },
+   "cth": {
+    "freq": 423,
+    "windows": 6140,
+    "covered": 1496,
+    "E": 836,
+    "cov": 0.243648
+   },
+   "e": {
+    "freq": 40,
+    "windows": 6140,
+    "covered": 181,
+    "E": 989,
+    "cov": 0.029479
+   },
+   "d": {
+    "freq": 1679,
+    "windows": 6140,
+    "covered": 4092,
+    "E": 449,
+    "cov": 0.66645
+   },
+   "ckh": {
+    "freq": 154,
+    "windows": 6140,
+    "covered": 696,
+    "E": 941,
+    "cov": 0.113355
+   },
+   "cph": {
+    "freq": 87,
+    "windows": 6140,
+    "covered": 302,
+    "E": 982,
+    "cov": 0.049186
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 6140,
+    "covered": 70,
+    "E": 1008,
+    "cov": 0.011401
+   },
+   "c": {
+    "freq": 40,
+    "windows": 6140,
+    "covered": 151,
+    "E": 998,
+    "cov": 0.024593
+   },
+   "m": {
+    "freq": 6,
+    "windows": 6140,
+    "covered": 25,
+    "E": 1013,
+    "cov": 0.004072
+   },
+   "p": {
+    "freq": 120,
+    "windows": 6140,
+    "covered": 211,
+    "E": 989,
+    "cov": 0.034365
+   },
+   "q": {
+    "freq": 1114,
+    "windows": 6140,
+    "covered": 3556,
+    "E": 573,
+    "cov": 0.579153
+   },
+   "g": {
+    "freq": 8,
+    "windows": 6140,
+    "covered": 24,
+    "E": 1012,
+    "cov": 0.003909
+   },
+   "z": {
+    "freq": 1,
+    "windows": 6140,
+    "covered": 0,
+    "E": 1015,
+    "cov": 0.0
+   }
+  }
+ },
+ "IT-A|rtl|T1b|free=True": {
+  "best": "o",
+  "best_E": 127,
+  "best_cov": 0.787215411558669,
+  "best_windows": 1142,
+  "best_freq": 1833,
+  "signs": {
+   "f": {
+    "freq": 42,
+    "windows": 1142,
+    "covered": 86,
+    "E": 432,
+    "cov": 0.075306
+   },
+   "a": {
+    "freq": 240,
+    "windows": 1142,
+    "covered": 299,
+    "E": 374,
+    "cov": 0.261821
+   },
+   "ch": {
+    "freq": 2098,
+    "windows": 1142,
+    "covered": 829,
+    "E": 142,
+    "cov": 0.725919
+   },
+   "y": {
+    "freq": 675,
+    "windows": 1142,
+    "covered": 428,
+    "E": 305,
+    "cov": 0.374781
+   },
+   "s": {
+    "freq": 506,
+    "windows": 1142,
+    "covered": 315,
+    "E": 354,
+    "cov": 0.275832
+   },
+   "k": {
+    "freq": 430,
+    "windows": 1142,
+    "covered": 317,
+    "E": 348,
+    "cov": 0.277583
+   },
+   "l": {
+    "freq": 67,
+    "windows": 1142,
+    "covered": 89,
+    "E": 428,
+    "cov": 0.077933
+   },
+   "r": {
+    "freq": 83,
+    "windows": 1142,
+    "covered": 113,
+    "E": 426,
+    "cov": 0.098949
+   },
+   "t": {
+    "freq": 317,
+    "windows": 1142,
+    "covered": 214,
+    "E": 383,
+    "cov": 0.187391
+   },
+   "i": {
+    "freq": 2,
+    "windows": 1142,
+    "covered": 48,
+    "E": 442,
+    "cov": 0.042032
+   },
+   "n": {
+    "freq": 3,
+    "windows": 1142,
+    "covered": 49,
+    "E": 441,
+    "cov": 0.042907
+   },
+   "sh": {
+    "freq": 995,
+    "windows": 1142,
+    "covered": 622,
+    "E": 224,
+    "cov": 0.544658
+   },
+   "o": {
+    "freq": 1833,
+    "windows": 1142,
+    "covered": 899,
+    "E": 127,
+    "cov": 0.787215
+   },
+   "cth": {
+    "freq": 423,
+    "windows": 1142,
+    "covered": 225,
+    "E": 371,
+    "cov": 0.197023
+   },
+   "e": {
+    "freq": 40,
+    "windows": 1142,
+    "covered": 84,
+    "E": 427,
+    "cov": 0.073555
+   },
+   "d": {
+    "freq": 1679,
+    "windows": 1142,
+    "covered": 748,
+    "E": 180,
+    "cov": 0.654991
+   },
+   "ckh": {
+    "freq": 154,
+    "windows": 1142,
+    "covered": 160,
+    "E": 397,
+    "cov": 0.140105
+   },
+   "cph": {
+    "freq": 87,
+    "windows": 1142,
+    "covered": 98,
+    "E": 423,
+    "cov": 0.085814
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 1142,
+    "covered": 62,
+    "E": 437,
+    "cov": 0.054291
+   },
+   "c": {
+    "freq": 40,
+    "windows": 1142,
+    "covered": 81,
+    "E": 435,
+    "cov": 0.070928
+   },
+   "m": {
+    "freq": 6,
+    "windows": 1142,
+    "covered": 50,
+    "E": 442,
+    "cov": 0.043783
+   },
+   "p": {
+    "freq": 120,
+    "windows": 1142,
+    "covered": 110,
+    "E": 413,
+    "cov": 0.096322
+   },
+   "q": {
+    "freq": 1114,
+    "windows": 1142,
+    "covered": 716,
+    "E": 196,
+    "cov": 0.62697
+   },
+   "g": {
+    "freq": 8,
+    "windows": 1142,
+    "covered": 52,
+    "E": 441,
+    "cov": 0.045534
+   },
+   "z": {
+    "freq": 1,
+    "windows": 1142,
+    "covered": 48,
+    "E": 442,
+    "cov": 0.042032
+   }
+  }
+ },
+ "IT-A|rtl|T1b|free=False": {
+  "best": "o",
+  "best_E": 127,
+  "best_cov": 0.7778793418647166,
+  "best_windows": 1094,
+  "best_freq": 1833,
+  "signs": {
+   "f": {
+    "freq": 42,
+    "windows": 1094,
+    "covered": 38,
+    "E": 432,
+    "cov": 0.034735
+   },
+   "a": {
+    "freq": 240,
+    "windows": 1094,
+    "covered": 251,
+    "E": 374,
+    "cov": 0.229433
+   },
+   "ch": {
+    "freq": 2098,
+    "windows": 1094,
+    "covered": 781,
+    "E": 142,
+    "cov": 0.713894
+   },
+   "y": {
+    "freq": 675,
+    "windows": 1094,
+    "covered": 380,
+    "E": 305,
+    "cov": 0.347349
+   },
+   "s": {
+    "freq": 506,
+    "windows": 1094,
+    "covered": 267,
+    "E": 354,
+    "cov": 0.244059
+   },
+   "k": {
+    "freq": 430,
+    "windows": 1094,
+    "covered": 269,
+    "E": 348,
+    "cov": 0.245887
+   },
+   "l": {
+    "freq": 67,
+    "windows": 1094,
+    "covered": 41,
+    "E": 428,
+    "cov": 0.037477
+   },
+   "r": {
+    "freq": 83,
+    "windows": 1094,
+    "covered": 65,
+    "E": 426,
+    "cov": 0.059415
+   },
+   "t": {
+    "freq": 317,
+    "windows": 1094,
+    "covered": 166,
+    "E": 383,
+    "cov": 0.151737
+   },
+   "i": {
+    "freq": 2,
+    "windows": 1094,
+    "covered": 0,
+    "E": 442,
+    "cov": 0.0
+   },
+   "n": {
+    "freq": 3,
+    "windows": 1094,
+    "covered": 1,
+    "E": 441,
+    "cov": 0.000914
+   },
+   "sh": {
+    "freq": 995,
+    "windows": 1094,
+    "covered": 574,
+    "E": 224,
+    "cov": 0.52468
+   },
+   "o": {
+    "freq": 1833,
+    "windows": 1094,
+    "covered": 851,
+    "E": 127,
+    "cov": 0.777879
+   },
+   "cth": {
+    "freq": 423,
+    "windows": 1094,
+    "covered": 177,
+    "E": 371,
+    "cov": 0.161792
+   },
+   "e": {
+    "freq": 40,
+    "windows": 1094,
+    "covered": 36,
+    "E": 427,
+    "cov": 0.032907
+   },
+   "d": {
+    "freq": 1679,
+    "windows": 1094,
+    "covered": 700,
+    "E": 180,
+    "cov": 0.639854
+   },
+   "ckh": {
+    "freq": 154,
+    "windows": 1094,
+    "covered": 112,
+    "E": 397,
+    "cov": 0.102377
+   },
+   "cph": {
+    "freq": 87,
+    "windows": 1094,
+    "covered": 50,
+    "E": 423,
+    "cov": 0.045704
+   },
+   "cfh": {
+    "freq": 25,
+    "windows": 1094,
+    "covered": 14,
+    "E": 437,
+    "cov": 0.012797
+   },
+   "c": {
+    "freq": 40,
+    "windows": 1094,
+    "covered": 33,
+    "E": 435,
+    "cov": 0.030165
+   },
+   "m": {
+    "freq": 6,
+    "windows": 1094,
+    "covered": 2,
+    "E": 442,
+    "cov": 0.001828
+   },
+   "p": {
+    "freq": 120,
+    "windows": 1094,
+    "covered": 62,
+    "E": 413,
+    "cov": 0.056673
+   },
+   "q": {
+    "freq": 1114,
+    "windows": 1094,
+    "covered": 668,
+    "E": 196,
+    "cov": 0.610603
+   },
+   "g": {
+    "freq": 8,
+    "windows": 1094,
+    "covered": 4,
+    "E": 441,
+    "cov": 0.003656
+   },
+   "z": {
+    "freq": 1,
+    "windows": 1094,
+    "covered": 0,
+    "E": 442,
+    "cov": 0.0
+   }
+  }
+ },
+ "ZL-B|ltr|T1a|free=True": {
+  "best": "y",
+  "best_E": 131,
+  "best_cov": 0.9791892973529244,
+  "best_windows": 17491,
+  "best_freq": 10040,
+  "signs": {
+   "p": {
+    "freq": 20,
+    "windows": 17491,
+    "covered": 643,
+    "E": 2403,
+    "cov": 0.036762
+   },
+   "sh": {
+    "freq": 12,
+    "windows": 17491,
+    "covered": 611,
+    "E": 2408,
+    "cov": 0.034932
+   },
+   "e": {
+    "freq": 44,
+    "windows": 17491,
+    "covered": 795,
+    "E": 2393,
+    "cov": 0.045452
+   },
+   "o": {
+    "freq": 515,
+    "windows": 17491,
+    "covered": 3170,
+    "E": 2162,
+    "cov": 0.181236
+   },
+   "k": {
+    "freq": 52,
+    "windows": 17491,
+    "covered": 806,
+    "E": 2388,
+    "cov": 0.046081
+   },
+   "y": {
+    "freq": 10040,
+    "windows": 17491,
+    "covered": 17127,
+    "E": 131,
+    "cov": 0.979189
+   },
+   "d": {
+    "freq": 360,
+    "windows": 17491,
+    "covered": 2459,
+    "E": 2241,
+    "cov": 0.140587
+   },
+   "a": {
+    "freq": 28,
+    "windows": 17491,
+    "covered": 695,
+    "E": 2397,
+    "cov": 0.039735
+   },
+   "i": {
+    "freq": 4,
+    "windows": 17491,
+    "covered": 566,
+    "E": 2411,
+    "cov": 0.032359
+   },
+   "r": {
+    "freq": 3129,
+    "windows": 17491,
+    "covered": 11572,
+    "E": 1200,
+    "cov": 0.661597
+   },
+   "f": {
+    "freq": 12,
+    "windows": 17491,
+    "covered": 597,
+    "E": 2407,
+    "cov": 0.034132
+   },
+   "ch": {
+    "freq": 11,
+    "windows": 17491,
+    "covered": 592,
+    "E": 2408,
+    "cov": 0.033846
+   },
+   "n": {
+    "freq": 3796,
+    "windows": 17491,
+    "covered": 13206,
+    "E": 949,
+    "cov": 0.755017
+   },
+   "h": {
+    "freq": 2,
+    "windows": 17491,
+    "covered": 551,
+    "E": 2411,
+    "cov": 0.031502
+   },
+   "cth": {
+    "freq": 1,
+    "windows": 17491,
+    "covered": 549,
+    "E": 2412,
+    "cov": 0.031388
+   },
+   "t": {
+    "freq": 26,
+    "windows": 17491,
+    "covered": 707,
+    "E": 2396,
+    "cov": 0.040421
+   },
+   "l": {
+    "freq": 3183,
+    "windows": 17491,
+    "covered": 12215,
+    "E": 1116,
+    "cov": 0.698359
+   },
+   "s": {
+    "freq": 525,
+    "windows": 17491,
+    "covered": 3185,
+    "E": 2176,
+    "cov": 0.182094
+   },
+   "m": {
+    "freq": 518,
+    "windows": 17491,
+    "covered": 3567,
+    "E": 2174,
+    "cov": 0.203933
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 17491,
+    "covered": 549,
+    "E": 2413,
+    "cov": 0.031388
+   },
+   "g": {
+    "freq": 43,
+    "windows": 17491,
+    "covered": 783,
+    "E": 2388,
+    "cov": 0.044766
+   },
+   "c": {
+    "freq": 1,
+    "windows": 17491,
+    "covered": 549,
+    "E": 2412,
+    "cov": 0.031388
+   },
+   "x": {
+    "freq": 7,
+    "windows": 17491,
+    "covered": 574,
+    "E": 2410,
+    "cov": 0.032817
+   },
+   "b": {
+    "freq": 2,
+    "windows": 17491,
+    "covered": 557,
+    "E": 2411,
+    "cov": 0.031845
+   },
+   "u": {
+    "freq": 2,
+    "windows": 17491,
+    "covered": 557,
+    "E": 2411,
+    "cov": 0.031845
+   }
+  }
+ },
+ "ZL-B|ltr|T1a|free=False": {
+  "best": "y",
+  "best_E": 131,
+  "best_cov": 0.9785250737463127,
+  "best_windows": 16950,
+  "best_freq": 10040,
+  "signs": {
+   "p": {
+    "freq": 20,
+    "windows": 16950,
+    "covered": 102,
+    "E": 2403,
+    "cov": 0.006018
+   },
+   "sh": {
+    "freq": 12,
+    "windows": 16950,
+    "covered": 70,
+    "E": 2408,
+    "cov": 0.00413
+   },
+   "e": {
+    "freq": 44,
+    "windows": 16950,
+    "covered": 254,
+    "E": 2393,
+    "cov": 0.014985
+   },
+   "o": {
+    "freq": 515,
+    "windows": 16950,
+    "covered": 2629,
+    "E": 2162,
+    "cov": 0.155103
+   },
+   "k": {
+    "freq": 52,
+    "windows": 16950,
+    "covered": 265,
+    "E": 2388,
+    "cov": 0.015634
+   },
+   "y": {
+    "freq": 10040,
+    "windows": 16950,
+    "covered": 16586,
+    "E": 131,
+    "cov": 0.978525
+   },
+   "d": {
+    "freq": 360,
+    "windows": 16950,
+    "covered": 1918,
+    "E": 2241,
+    "cov": 0.113156
+   },
+   "a": {
+    "freq": 28,
+    "windows": 16950,
+    "covered": 154,
+    "E": 2397,
+    "cov": 0.009086
+   },
+   "i": {
+    "freq": 4,
+    "windows": 16950,
+    "covered": 25,
+    "E": 2411,
+    "cov": 0.001475
+   },
+   "r": {
+    "freq": 3129,
+    "windows": 16950,
+    "covered": 11031,
+    "E": 1200,
+    "cov": 0.650796
+   },
+   "f": {
+    "freq": 12,
+    "windows": 16950,
+    "covered": 56,
+    "E": 2407,
+    "cov": 0.003304
+   },
+   "ch": {
+    "freq": 11,
+    "windows": 16950,
+    "covered": 51,
+    "E": 2408,
+    "cov": 0.003009
+   },
+   "n": {
+    "freq": 3796,
+    "windows": 16950,
+    "covered": 12665,
+    "E": 949,
+    "cov": 0.747198
+   },
+   "h": {
+    "freq": 2,
+    "windows": 16950,
+    "covered": 10,
+    "E": 2411,
+    "cov": 0.00059
+   },
+   "cth": {
+    "freq": 1,
+    "windows": 16950,
+    "covered": 8,
+    "E": 2412,
+    "cov": 0.000472
+   },
+   "t": {
+    "freq": 26,
+    "windows": 16950,
+    "covered": 166,
+    "E": 2396,
+    "cov": 0.009794
+   },
+   "l": {
+    "freq": 3183,
+    "windows": 16950,
+    "covered": 11674,
+    "E": 1116,
+    "cov": 0.688732
+   },
+   "s": {
+    "freq": 525,
+    "windows": 16950,
+    "covered": 2644,
+    "E": 2176,
+    "cov": 0.155988
+   },
+   "m": {
+    "freq": 518,
+    "windows": 16950,
+    "covered": 3026,
+    "E": 2174,
+    "cov": 0.178525
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 16950,
+    "covered": 8,
+    "E": 2413,
+    "cov": 0.000472
+   },
+   "g": {
+    "freq": 43,
+    "windows": 16950,
+    "covered": 242,
+    "E": 2388,
+    "cov": 0.014277
+   },
+   "c": {
+    "freq": 1,
+    "windows": 16950,
+    "covered": 8,
+    "E": 2412,
+    "cov": 0.000472
+   },
+   "x": {
+    "freq": 7,
+    "windows": 16950,
+    "covered": 33,
+    "E": 2410,
+    "cov": 0.001947
+   },
+   "b": {
+    "freq": 2,
+    "windows": 16950,
+    "covered": 16,
+    "E": 2411,
+    "cov": 0.000944
+   },
+   "u": {
+    "freq": 2,
+    "windows": 16950,
+    "covered": 16,
+    "E": 2411,
+    "cov": 0.000944
+   }
+  }
+ },
+ "ZL-B|ltr|T1b|free=True": {
+  "best": "y",
+  "best_E": 61,
+  "best_cov": 0.9807942708333334,
+  "best_windows": 6144,
+  "best_freq": 10040,
+  "signs": {
+   "p": {
+    "freq": 20,
+    "windows": 6144,
+    "covered": 208,
+    "E": 1690,
+    "cov": 0.033854
+   },
+   "sh": {
+    "freq": 12,
+    "windows": 6144,
+    "covered": 181,
+    "E": 1696,
+    "cov": 0.02946
+   },
+   "e": {
+    "freq": 44,
+    "windows": 6144,
+    "covered": 241,
+    "E": 1686,
+    "cov": 0.039225
+   },
+   "o": {
+    "freq": 515,
+    "windows": 6144,
+    "covered": 1196,
+    "E": 1531,
+    "cov": 0.194661
+   },
+   "k": {
+    "freq": 52,
+    "windows": 6144,
+    "covered": 252,
+    "E": 1678,
+    "cov": 0.041016
+   },
+   "y": {
+    "freq": 10040,
+    "windows": 6144,
+    "covered": 6026,
+    "E": 61,
+    "cov": 0.980794
+   },
+   "d": {
+    "freq": 360,
+    "windows": 6144,
+    "covered": 841,
+    "E": 1563,
+    "cov": 0.136882
+   },
+   "a": {
+    "freq": 28,
+    "windows": 6144,
+    "covered": 218,
+    "E": 1689,
+    "cov": 0.035482
+   },
+   "i": {
+    "freq": 4,
+    "windows": 6144,
+    "covered": 167,
+    "E": 1696,
+    "cov": 0.027181
+   },
+   "r": {
+    "freq": 3129,
+    "windows": 6144,
+    "covered": 4245,
+    "E": 750,
+    "cov": 0.690918
+   },
+   "f": {
+    "freq": 12,
+    "windows": 6144,
+    "covered": 175,
+    "E": 1694,
+    "cov": 0.028483
+   },
+   "ch": {
+    "freq": 11,
+    "windows": 6144,
+    "covered": 170,
+    "E": 1696,
+    "cov": 0.027669
+   },
+   "n": {
+    "freq": 3796,
+    "windows": 6144,
+    "covered": 4559,
+    "E": 623,
+    "cov": 0.742025
+   },
+   "h": {
+    "freq": 2,
+    "windows": 6144,
+    "covered": 156,
+    "E": 1698,
+    "cov": 0.025391
+   },
+   "cth": {
+    "freq": 1,
+    "windows": 6144,
+    "covered": 155,
+    "E": 1699,
+    "cov": 0.025228
+   },
+   "t": {
+    "freq": 26,
+    "windows": 6144,
+    "covered": 242,
+    "E": 1685,
+    "cov": 0.039388
+   },
+   "l": {
+    "freq": 3183,
+    "windows": 6144,
+    "covered": 4355,
+    "E": 675,
+    "cov": 0.708822
+   },
+   "s": {
+    "freq": 525,
+    "windows": 6144,
+    "covered": 1145,
+    "E": 1520,
+    "cov": 0.186361
+   },
+   "m": {
+    "freq": 518,
+    "windows": 6144,
+    "covered": 672,
+    "E": 1650,
+    "cov": 0.109375
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 6144,
+    "covered": 155,
+    "E": 1699,
+    "cov": 0.025228
+   },
+   "g": {
+    "freq": 43,
+    "windows": 6144,
+    "covered": 191,
+    "E": 1691,
+    "cov": 0.031087
+   },
+   "c": {
+    "freq": 1,
+    "windows": 6144,
+    "covered": 154,
+    "E": 1699,
+    "cov": 0.025065
+   },
+   "x": {
+    "freq": 7,
+    "windows": 6144,
+    "covered": 179,
+    "E": 1695,
+    "cov": 0.029134
+   },
+   "b": {
+    "freq": 2,
+    "windows": 6144,
+    "covered": 161,
+    "E": 1698,
+    "cov": 0.026204
+   },
+   "u": {
+    "freq": 2,
+    "windows": 6144,
+    "covered": 159,
+    "E": 1698,
+    "cov": 0.025879
+   }
+  }
+ },
+ "ZL-B|ltr|T1b|free=False": {
+  "best": "y",
+  "best_E": 61,
+  "best_cov": 0.9803037890168587,
+  "best_windows": 5991,
+  "best_freq": 10040,
+  "signs": {
+   "p": {
+    "freq": 20,
+    "windows": 5991,
+    "covered": 55,
+    "E": 1690,
+    "cov": 0.00918
+   },
+   "sh": {
+    "freq": 12,
+    "windows": 5991,
+    "covered": 28,
+    "E": 1696,
+    "cov": 0.004674
+   },
+   "e": {
+    "freq": 44,
+    "windows": 5991,
+    "covered": 88,
+    "E": 1686,
+    "cov": 0.014689
+   },
+   "o": {
+    "freq": 515,
+    "windows": 5991,
+    "covered": 1043,
+    "E": 1531,
+    "cov": 0.174094
+   },
+   "k": {
+    "freq": 52,
+    "windows": 5991,
+    "covered": 99,
+    "E": 1678,
+    "cov": 0.016525
+   },
+   "y": {
+    "freq": 10040,
+    "windows": 5991,
+    "covered": 5873,
+    "E": 61,
+    "cov": 0.980304
+   },
+   "d": {
+    "freq": 360,
+    "windows": 5991,
+    "covered": 688,
+    "E": 1563,
+    "cov": 0.114839
+   },
+   "a": {
+    "freq": 28,
+    "windows": 5991,
+    "covered": 65,
+    "E": 1689,
+    "cov": 0.01085
+   },
+   "i": {
+    "freq": 4,
+    "windows": 5991,
+    "covered": 14,
+    "E": 1696,
+    "cov": 0.002337
+   },
+   "r": {
+    "freq": 3129,
+    "windows": 5991,
+    "covered": 4092,
+    "E": 750,
+    "cov": 0.683025
+   },
+   "f": {
+    "freq": 12,
+    "windows": 5991,
+    "covered": 22,
+    "E": 1694,
+    "cov": 0.003672
+   },
+   "ch": {
+    "freq": 11,
+    "windows": 5991,
+    "covered": 17,
+    "E": 1696,
+    "cov": 0.002838
+   },
+   "n": {
+    "freq": 3796,
+    "windows": 5991,
+    "covered": 4406,
+    "E": 623,
+    "cov": 0.735436
+   },
+   "h": {
+    "freq": 2,
+    "windows": 5991,
+    "covered": 3,
+    "E": 1698,
+    "cov": 0.000501
+   },
+   "cth": {
+    "freq": 1,
+    "windows": 5991,
+    "covered": 2,
+    "E": 1699,
+    "cov": 0.000334
+   },
+   "t": {
+    "freq": 26,
+    "windows": 5991,
+    "covered": 89,
+    "E": 1685,
+    "cov": 0.014856
+   },
+   "l": {
+    "freq": 3183,
+    "windows": 5991,
+    "covered": 4202,
+    "E": 675,
+    "cov": 0.701385
+   },
+   "s": {
+    "freq": 525,
+    "windows": 5991,
+    "covered": 992,
+    "E": 1520,
+    "cov": 0.165582
+   },
+   "m": {
+    "freq": 518,
+    "windows": 5991,
+    "covered": 519,
+    "E": 1650,
+    "cov": 0.08663
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 5991,
+    "covered": 2,
+    "E": 1699,
+    "cov": 0.000334
+   },
+   "g": {
+    "freq": 43,
+    "windows": 5991,
+    "covered": 38,
+    "E": 1691,
+    "cov": 0.006343
+   },
+   "c": {
+    "freq": 1,
+    "windows": 5991,
+    "covered": 1,
+    "E": 1699,
+    "cov": 0.000167
+   },
+   "x": {
+    "freq": 7,
+    "windows": 5991,
+    "covered": 26,
+    "E": 1695,
+    "cov": 0.00434
+   },
+   "b": {
+    "freq": 2,
+    "windows": 5991,
+    "covered": 8,
+    "E": 1698,
+    "cov": 0.001335
+   },
+   "u": {
+    "freq": 2,
+    "windows": 5991,
+    "covered": 6,
+    "E": 1698,
+    "cov": 0.001002
+   }
+  }
+ },
+ "ZL-B|rtl|T1a|free=True": {
+  "best": "o",
+  "best_E": 724,
+  "best_cov": 0.8172774569778744,
+  "best_windows": 17491,
+  "best_freq": 4998,
+  "signs": {
+   "p": {
+    "freq": 405,
+    "windows": 17491,
+    "covered": 1578,
+    "E": 2300,
+    "cov": 0.090218
+   },
+   "sh": {
+    "freq": 1947,
+    "windows": 17491,
+    "covered": 8747,
+    "E": 1562,
+    "cov": 0.500086
+   },
+   "e": {
+    "freq": 49,
+    "windows": 17491,
+    "covered": 850,
+    "E": 2388,
+    "cov": 0.048596
+   },
+   "o": {
+    "freq": 4998,
+    "windows": 17491,
+    "covered": 14295,
+    "E": 724,
+    "cov": 0.817277
+   },
+   "k": {
+    "freq": 711,
+    "windows": 17491,
+    "covered": 4245,
+    "E": 2070,
+    "cov": 0.242696
+   },
+   "y": {
+    "freq": 913,
+    "windows": 17491,
+    "covered": 5015,
+    "E": 1978,
+    "cov": 0.286719
+   },
+   "d": {
+    "freq": 1474,
+    "windows": 17491,
+    "covered": 7352,
+    "E": 1760,
+    "cov": 0.42033
+   },
+   "a": {
+    "freq": 1423,
+    "windows": 17491,
+    "covered": 6792,
+    "E": 1796,
+    "cov": 0.388314
+   },
+   "i": {
+    "freq": 10,
+    "windows": 17491,
+    "covered": 597,
+    "E": 2407,
+    "cov": 0.034132
+   },
+   "r": {
+    "freq": 385,
+    "windows": 17491,
+    "covered": 2856,
+    "E": 2209,
+    "cov": 0.163284
+   },
+   "q": {
+    "freq": 4032,
+    "windows": 17491,
+    "covered": 13501,
+    "E": 888,
+    "cov": 0.771883
+   },
+   "f": {
+    "freq": 66,
+    "windows": 17491,
+    "covered": 837,
+    "E": 2392,
+    "cov": 0.047853
+   },
+   "ch": {
+    "freq": 3301,
+    "windows": 17491,
+    "covered": 12352,
+    "E": 1108,
+    "cov": 0.706192
+   },
+   "cth": {
+    "freq": 56,
+    "windows": 17491,
+    "covered": 846,
+    "E": 2388,
+    "cov": 0.048368
+   },
+   "t": {
+    "freq": 578,
+    "windows": 17491,
+    "covered": 3342,
+    "E": 2148,
+    "cov": 0.19107
+   },
+   "l": {
+    "freq": 1292,
+    "windows": 17491,
+    "covered": 6690,
+    "E": 1840,
+    "cov": 0.382482
+   },
+   "s": {
+    "freq": 604,
+    "windows": 17491,
+    "covered": 3962,
+    "E": 2120,
+    "cov": 0.226516
+   },
+   "m": {
+    "freq": 4,
+    "windows": 17491,
+    "covered": 569,
+    "E": 2411,
+    "cov": 0.032531
+   },
+   "ckh": {
+    "freq": 30,
+    "windows": 17491,
+    "covered": 697,
+    "E": 2398,
+    "cov": 0.039849
+   },
+   "g": {
+    "freq": 4,
+    "windows": 17491,
+    "covered": 569,
+    "E": 2410,
+    "cov": 0.032531
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 17491,
+    "covered": 569,
+    "E": 2412,
+    "cov": 0.032531
+   },
+   "cph": {
+    "freq": 34,
+    "windows": 17491,
+    "covered": 721,
+    "E": 2397,
+    "cov": 0.041221
+   },
+   "c": {
+    "freq": 6,
+    "windows": 17491,
+    "covered": 568,
+    "E": 2411,
+    "cov": 0.032474
+   },
+   "x": {
+    "freq": 6,
+    "windows": 17491,
+    "covered": 577,
+    "E": 2409,
+    "cov": 0.032988
+   }
+  }
+ },
+ "ZL-B|rtl|T1a|free=False": {
+  "best": "o",
+  "best_E": 724,
+  "best_cov": 0.8114454277286136,
+  "best_windows": 16950,
+  "best_freq": 4998,
+  "signs": {
+   "p": {
+    "freq": 405,
+    "windows": 16950,
+    "covered": 1037,
+    "E": 2300,
+    "cov": 0.06118
+   },
+   "sh": {
+    "freq": 1947,
+    "windows": 16950,
+    "covered": 8206,
+    "E": 1562,
+    "cov": 0.48413
+   },
+   "e": {
+    "freq": 49,
+    "windows": 16950,
+    "covered": 309,
+    "E": 2388,
+    "cov": 0.01823
+   },
+   "o": {
+    "freq": 4998,
+    "windows": 16950,
+    "covered": 13754,
+    "E": 724,
+    "cov": 0.811445
+   },
+   "k": {
+    "freq": 711,
+    "windows": 16950,
+    "covered": 3704,
+    "E": 2070,
+    "cov": 0.218525
+   },
+   "y": {
+    "freq": 913,
+    "windows": 16950,
+    "covered": 4474,
+    "E": 1978,
+    "cov": 0.263953
+   },
+   "d": {
+    "freq": 1474,
+    "windows": 16950,
+    "covered": 6811,
+    "E": 1760,
+    "cov": 0.401829
+   },
+   "a": {
+    "freq": 1423,
+    "windows": 16950,
+    "covered": 6251,
+    "E": 1796,
+    "cov": 0.368791
+   },
+   "i": {
+    "freq": 10,
+    "windows": 16950,
+    "covered": 56,
+    "E": 2407,
+    "cov": 0.003304
+   },
+   "r": {
+    "freq": 385,
+    "windows": 16950,
+    "covered": 2315,
+    "E": 2209,
+    "cov": 0.136578
+   },
+   "q": {
+    "freq": 4032,
+    "windows": 16950,
+    "covered": 12960,
+    "E": 888,
+    "cov": 0.764602
+   },
+   "f": {
+    "freq": 66,
+    "windows": 16950,
+    "covered": 296,
+    "E": 2392,
+    "cov": 0.017463
+   },
+   "ch": {
+    "freq": 3301,
+    "windows": 16950,
+    "covered": 11811,
+    "E": 1108,
+    "cov": 0.696814
+   },
+   "cth": {
+    "freq": 56,
+    "windows": 16950,
+    "covered": 305,
+    "E": 2388,
+    "cov": 0.017994
+   },
+   "t": {
+    "freq": 578,
+    "windows": 16950,
+    "covered": 2801,
+    "E": 2148,
+    "cov": 0.165251
+   },
+   "l": {
+    "freq": 1292,
+    "windows": 16950,
+    "covered": 6149,
+    "E": 1840,
+    "cov": 0.362773
+   },
+   "s": {
+    "freq": 604,
+    "windows": 16950,
+    "covered": 3421,
+    "E": 2120,
+    "cov": 0.201829
+   },
+   "m": {
+    "freq": 4,
+    "windows": 16950,
+    "covered": 28,
+    "E": 2411,
+    "cov": 0.001652
+   },
+   "ckh": {
+    "freq": 30,
+    "windows": 16950,
+    "covered": 156,
+    "E": 2398,
+    "cov": 0.009204
+   },
+   "g": {
+    "freq": 4,
+    "windows": 16950,
+    "covered": 28,
+    "E": 2410,
+    "cov": 0.001652
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 16950,
+    "covered": 28,
+    "E": 2412,
+    "cov": 0.001652
+   },
+   "cph": {
+    "freq": 34,
+    "windows": 16950,
+    "covered": 180,
+    "E": 2397,
+    "cov": 0.010619
+   },
+   "c": {
+    "freq": 6,
+    "windows": 16950,
+    "covered": 27,
+    "E": 2411,
+    "cov": 0.001593
+   },
+   "x": {
+    "freq": 6,
+    "windows": 16950,
+    "covered": 36,
+    "E": 2409,
+    "cov": 0.002124
+   }
+  }
+ },
+ "ZL-B|rtl|T1b|free=True": {
+  "best": "o",
+  "best_E": 446,
+  "best_cov": 0.8214518229166666,
+  "best_windows": 6144,
+  "best_freq": 4998,
+  "signs": {
+   "p": {
+    "freq": 405,
+    "windows": 6144,
+    "covered": 620,
+    "E": 1627,
+    "cov": 0.100911
+   },
+   "sh": {
+    "freq": 1947,
+    "windows": 6144,
+    "covered": 3091,
+    "E": 992,
+    "cov": 0.503092
+   },
+   "e": {
+    "freq": 49,
+    "windows": 6144,
+    "covered": 272,
+    "E": 1677,
+    "cov": 0.044271
+   },
+   "o": {
+    "freq": 4998,
+    "windows": 6144,
+    "covered": 5047,
+    "E": 446,
+    "cov": 0.821452
+   },
+   "k": {
+    "freq": 711,
+    "windows": 6144,
+    "covered": 1655,
+    "E": 1414,
+    "cov": 0.269368
+   },
+   "y": {
+    "freq": 913,
+    "windows": 6144,
+    "covered": 1357,
+    "E": 1464,
+    "cov": 0.220866
+   },
+   "d": {
+    "freq": 1474,
+    "windows": 6144,
+    "covered": 2075,
+    "E": 1277,
+    "cov": 0.337728
+   },
+   "a": {
+    "freq": 1423,
+    "windows": 6144,
+    "covered": 2525,
+    "E": 1289,
+    "cov": 0.41097
+   },
+   "i": {
+    "freq": 10,
+    "windows": 6144,
+    "covered": 170,
+    "E": 1696,
+    "cov": 0.027669
+   },
+   "r": {
+    "freq": 385,
+    "windows": 6144,
+    "covered": 960,
+    "E": 1547,
+    "cov": 0.15625
+   },
+   "q": {
+    "freq": 4032,
+    "windows": 6144,
+    "covered": 4709,
+    "E": 488,
+    "cov": 0.766439
+   },
+   "f": {
+    "freq": 66,
+    "windows": 6144,
+    "covered": 280,
+    "E": 1680,
+    "cov": 0.045573
+   },
+   "ch": {
+    "freq": 3301,
+    "windows": 6144,
+    "covered": 4454,
+    "E": 624,
+    "cov": 0.724935
+   },
+   "cth": {
+    "freq": 56,
+    "windows": 6144,
+    "covered": 265,
+    "E": 1675,
+    "cov": 0.043132
+   },
+   "t": {
+    "freq": 578,
+    "windows": 6144,
+    "covered": 1064,
+    "E": 1524,
+    "cov": 0.173177
+   },
+   "l": {
+    "freq": 1292,
+    "windows": 6144,
+    "covered": 2383,
+    "E": 1256,
+    "cov": 0.387858
+   },
+   "s": {
+    "freq": 604,
+    "windows": 6144,
+    "covered": 959,
+    "E": 1538,
+    "cov": 0.156087
+   },
+   "m": {
+    "freq": 4,
+    "windows": 6144,
+    "covered": 156,
+    "E": 1699,
+    "cov": 0.025391
+   },
+   "ckh": {
+    "freq": 30,
+    "windows": 6144,
+    "covered": 215,
+    "E": 1691,
+    "cov": 0.034993
+   },
+   "g": {
+    "freq": 4,
+    "windows": 6144,
+    "covered": 156,
+    "E": 1699,
+    "cov": 0.025391
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 6144,
+    "covered": 162,
+    "E": 1697,
+    "cov": 0.026367
+   },
+   "cph": {
+    "freq": 34,
+    "windows": 6144,
+    "covered": 228,
+    "E": 1681,
+    "cov": 0.037109
+   },
+   "c": {
+    "freq": 6,
+    "windows": 6144,
+    "covered": 160,
+    "E": 1697,
+    "cov": 0.026042
+   },
+   "x": {
+    "freq": 6,
+    "windows": 6144,
+    "covered": 161,
+    "E": 1697,
+    "cov": 0.026204
+   }
+  }
+ },
+ "ZL-B|rtl|T1b|free=False": {
+  "best": "o",
+  "best_E": 446,
+  "best_cov": 0.8168920046736772,
+  "best_windows": 5991,
+  "best_freq": 4998,
+  "signs": {
+   "p": {
+    "freq": 405,
+    "windows": 5991,
+    "covered": 467,
+    "E": 1627,
+    "cov": 0.07795
+   },
+   "sh": {
+    "freq": 1947,
+    "windows": 5991,
+    "covered": 2938,
+    "E": 992,
+    "cov": 0.490402
+   },
+   "e": {
+    "freq": 49,
+    "windows": 5991,
+    "covered": 119,
+    "E": 1677,
+    "cov": 0.019863
+   },
+   "o": {
+    "freq": 4998,
+    "windows": 5991,
+    "covered": 4894,
+    "E": 446,
+    "cov": 0.816892
+   },
+   "k": {
+    "freq": 711,
+    "windows": 5991,
+    "covered": 1502,
+    "E": 1414,
+    "cov": 0.250709
+   },
+   "y": {
+    "freq": 913,
+    "windows": 5991,
+    "covered": 1204,
+    "E": 1464,
+    "cov": 0.200968
+   },
+   "d": {
+    "freq": 1474,
+    "windows": 5991,
+    "covered": 1922,
+    "E": 1277,
+    "cov": 0.320815
+   },
+   "a": {
+    "freq": 1423,
+    "windows": 5991,
+    "covered": 2372,
+    "E": 1289,
+    "cov": 0.395927
+   },
+   "i": {
+    "freq": 10,
+    "windows": 5991,
+    "covered": 17,
+    "E": 1696,
+    "cov": 0.002838
+   },
+   "r": {
+    "freq": 385,
+    "windows": 5991,
+    "covered": 807,
+    "E": 1547,
+    "cov": 0.134702
+   },
+   "q": {
+    "freq": 4032,
+    "windows": 5991,
+    "covered": 4556,
+    "E": 488,
+    "cov": 0.760474
+   },
+   "f": {
+    "freq": 66,
+    "windows": 5991,
+    "covered": 127,
+    "E": 1680,
+    "cov": 0.021198
+   },
+   "ch": {
+    "freq": 3301,
+    "windows": 5991,
+    "covered": 4301,
+    "E": 624,
+    "cov": 0.71791
+   },
+   "cth": {
+    "freq": 56,
+    "windows": 5991,
+    "covered": 112,
+    "E": 1675,
+    "cov": 0.018695
+   },
+   "t": {
+    "freq": 578,
+    "windows": 5991,
+    "covered": 911,
+    "E": 1524,
+    "cov": 0.152061
+   },
+   "l": {
+    "freq": 1292,
+    "windows": 5991,
+    "covered": 2230,
+    "E": 1256,
+    "cov": 0.372225
+   },
+   "s": {
+    "freq": 604,
+    "windows": 5991,
+    "covered": 806,
+    "E": 1538,
+    "cov": 0.134535
+   },
+   "m": {
+    "freq": 4,
+    "windows": 5991,
+    "covered": 3,
+    "E": 1699,
+    "cov": 0.000501
+   },
+   "ckh": {
+    "freq": 30,
+    "windows": 5991,
+    "covered": 62,
+    "E": 1691,
+    "cov": 0.010349
+   },
+   "g": {
+    "freq": 4,
+    "windows": 5991,
+    "covered": 3,
+    "E": 1699,
+    "cov": 0.000501
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 5991,
+    "covered": 9,
+    "E": 1697,
+    "cov": 0.001502
+   },
+   "cph": {
+    "freq": 34,
+    "windows": 5991,
+    "covered": 75,
+    "E": 1681,
+    "cov": 0.012519
+   },
+   "c": {
+    "freq": 6,
+    "windows": 5991,
+    "covered": 7,
+    "E": 1697,
+    "cov": 0.001168
+   },
+   "x": {
+    "freq": 6,
+    "windows": 5991,
+    "covered": 8,
+    "E": 1697,
+    "cov": 0.001335
+   }
+  }
+ },
+ "IT-B|ltr|T1a|free=True": {
+  "best": "y",
+  "best_E": 139,
+  "best_cov": 0.9779638351066923,
+  "best_windows": 17199,
+  "best_freq": 10001,
+  "signs": {
+   "p": {
+    "freq": 13,
+    "windows": 17199,
+    "covered": 170,
+    "E": 2401,
+    "cov": 0.009884
+   },
+   "sh": {
+    "freq": 7,
+    "windows": 17199,
+    "covered": 152,
+    "E": 2405,
+    "cov": 0.008838
+   },
+   "e": {
+    "freq": 40,
+    "windows": 17199,
+    "covered": 328,
+    "E": 2388,
+    "cov": 0.019071
+   },
+   "o": {
+    "freq": 431,
+    "windows": 17199,
+    "covered": 2344,
+    "E": 2199,
+    "cov": 0.136287
+   },
+   "k": {
+    "freq": 42,
+    "windows": 17199,
+    "covered": 350,
+    "E": 2384,
+    "cov": 0.02035
+   },
+   "y": {
+    "freq": 10001,
+    "windows": 17199,
+    "covered": 16820,
+    "E": 139,
+    "cov": 0.977964
+   },
+   "d": {
+    "freq": 364,
+    "windows": 17199,
+    "covered": 2083,
+    "E": 2243,
+    "cov": 0.121112
+   },
+   "a": {
+    "freq": 20,
+    "windows": 17199,
+    "covered": 237,
+    "E": 2400,
+    "cov": 0.01378
+   },
+   "i": {
+    "freq": 3,
+    "windows": 17199,
+    "covered": 130,
+    "E": 2406,
+    "cov": 0.007559
+   },
+   "r": {
+    "freq": 3071,
+    "windows": 17199,
+    "covered": 11144,
+    "E": 1214,
+    "cov": 0.647945
+   },
+   "f": {
+    "freq": 9,
+    "windows": 17199,
+    "covered": 157,
+    "E": 2404,
+    "cov": 0.009128
+   },
+   "s": {
+    "freq": 494,
+    "windows": 17199,
+    "covered": 2662,
+    "E": 2170,
+    "cov": 0.154776
+   },
+   "ch": {
+    "freq": 7,
+    "windows": 17199,
+    "covered": 151,
+    "E": 2403,
+    "cov": 0.00878
+   },
+   "n": {
+    "freq": 3838,
+    "windows": 17199,
+    "covered": 13004,
+    "E": 933,
+    "cov": 0.75609
+   },
+   "t": {
+    "freq": 18,
+    "windows": 17199,
+    "covered": 214,
+    "E": 2399,
+    "cov": 0.012443
+   },
+   "l": {
+    "freq": 3162,
+    "windows": 17199,
+    "covered": 11889,
+    "E": 1116,
+    "cov": 0.691261
+   },
+   "g": {
+    "freq": 23,
+    "windows": 17199,
+    "covered": 255,
+    "E": 2396,
+    "cov": 0.014826
+   },
+   "m": {
+    "freq": 547,
+    "windows": 17199,
+    "covered": 3312,
+    "E": 2147,
+    "cov": 0.192569
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 17199,
+    "covered": 119,
+    "E": 2408,
+    "cov": 0.006919
+   },
+   "c": {
+    "freq": 1,
+    "windows": 17199,
+    "covered": 119,
+    "E": 2407,
+    "cov": 0.006919
+   },
+   "x": {
+    "freq": 6,
+    "windows": 17199,
+    "covered": 137,
+    "E": 2407,
+    "cov": 0.007966
+   }
+  }
+ },
+ "IT-B|ltr|T1a|free=False": {
+  "best": "y",
+  "best_E": 139,
+  "best_cov": 0.9778206928838952,
+  "best_windows": 17088,
+  "best_freq": 10001,
+  "signs": {
+   "p": {
+    "freq": 13,
+    "windows": 17088,
+    "covered": 59,
+    "E": 2401,
+    "cov": 0.003453
+   },
+   "sh": {
+    "freq": 7,
+    "windows": 17088,
+    "covered": 41,
+    "E": 2405,
+    "cov": 0.002399
+   },
+   "e": {
+    "freq": 40,
+    "windows": 17088,
+    "covered": 217,
+    "E": 2388,
+    "cov": 0.012699
+   },
+   "o": {
+    "freq": 431,
+    "windows": 17088,
+    "covered": 2233,
+    "E": 2199,
+    "cov": 0.130676
+   },
+   "k": {
+    "freq": 42,
+    "windows": 17088,
+    "covered": 239,
+    "E": 2384,
+    "cov": 0.013986
+   },
+   "y": {
+    "freq": 10001,
+    "windows": 17088,
+    "covered": 16709,
+    "E": 139,
+    "cov": 0.977821
+   },
+   "d": {
+    "freq": 364,
+    "windows": 17088,
+    "covered": 1972,
+    "E": 2243,
+    "cov": 0.115403
+   },
+   "a": {
+    "freq": 20,
+    "windows": 17088,
+    "covered": 126,
+    "E": 2400,
+    "cov": 0.007374
+   },
+   "i": {
+    "freq": 3,
+    "windows": 17088,
+    "covered": 19,
+    "E": 2406,
+    "cov": 0.001112
+   },
+   "r": {
+    "freq": 3071,
+    "windows": 17088,
+    "covered": 11033,
+    "E": 1214,
+    "cov": 0.645658
+   },
+   "f": {
+    "freq": 9,
+    "windows": 17088,
+    "covered": 46,
+    "E": 2404,
+    "cov": 0.002692
+   },
+   "s": {
+    "freq": 494,
+    "windows": 17088,
+    "covered": 2551,
+    "E": 2170,
+    "cov": 0.149286
+   },
+   "ch": {
+    "freq": 7,
+    "windows": 17088,
+    "covered": 40,
+    "E": 2403,
+    "cov": 0.002341
+   },
+   "n": {
+    "freq": 3838,
+    "windows": 17088,
+    "covered": 12893,
+    "E": 933,
+    "cov": 0.754506
+   },
+   "t": {
+    "freq": 18,
+    "windows": 17088,
+    "covered": 103,
+    "E": 2399,
+    "cov": 0.006028
+   },
+   "l": {
+    "freq": 3162,
+    "windows": 17088,
+    "covered": 11778,
+    "E": 1116,
+    "cov": 0.689256
+   },
+   "g": {
+    "freq": 23,
+    "windows": 17088,
+    "covered": 144,
+    "E": 2396,
+    "cov": 0.008427
+   },
+   "m": {
+    "freq": 547,
+    "windows": 17088,
+    "covered": 3201,
+    "E": 2147,
+    "cov": 0.187324
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 17088,
+    "covered": 8,
+    "E": 2408,
+    "cov": 0.000468
+   },
+   "c": {
+    "freq": 1,
+    "windows": 17088,
+    "covered": 8,
+    "E": 2407,
+    "cov": 0.000468
+   },
+   "x": {
+    "freq": 6,
+    "windows": 17088,
+    "covered": 26,
+    "E": 2407,
+    "cov": 0.001522
+   }
+  }
+ },
+ "IT-B|ltr|T1b|free=True": {
+  "best": "y",
+  "best_E": 59,
+  "best_cov": 0.9809361702127659,
+  "best_windows": 5875,
+  "best_freq": 10001,
+  "signs": {
+   "p": {
+    "freq": 13,
+    "windows": 5875,
+    "covered": 73,
+    "E": 1688,
+    "cov": 0.012426
+   },
+   "sh": {
+    "freq": 7,
+    "windows": 5875,
+    "covered": 53,
+    "E": 1692,
+    "cov": 0.009021
+   },
+   "e": {
+    "freq": 40,
+    "windows": 5875,
+    "covered": 115,
+    "E": 1688,
+    "cov": 0.019574
+   },
+   "o": {
+    "freq": 431,
+    "windows": 5875,
+    "covered": 867,
+    "E": 1552,
+    "cov": 0.147574
+   },
+   "k": {
+    "freq": 42,
+    "windows": 5875,
+    "covered": 124,
+    "E": 1675,
+    "cov": 0.021106
+   },
+   "y": {
+    "freq": 10001,
+    "windows": 5875,
+    "covered": 5763,
+    "E": 59,
+    "cov": 0.980936
+   },
+   "d": {
+    "freq": 364,
+    "windows": 5875,
+    "covered": 740,
+    "E": 1557,
+    "cov": 0.125957
+   },
+   "a": {
+    "freq": 20,
+    "windows": 5875,
+    "covered": 93,
+    "E": 1686,
+    "cov": 0.01583
+   },
+   "i": {
+    "freq": 3,
+    "windows": 5875,
+    "covered": 49,
+    "E": 1693,
+    "cov": 0.00834
+   },
+   "r": {
+    "freq": 3071,
+    "windows": 5875,
+    "covered": 4007,
+    "E": 749,
+    "cov": 0.682043
+   },
+   "f": {
+    "freq": 9,
+    "windows": 5875,
+    "covered": 54,
+    "E": 1691,
+    "cov": 0.009191
+   },
+   "s": {
+    "freq": 494,
+    "windows": 5875,
+    "covered": 960,
+    "E": 1513,
+    "cov": 0.163404
+   },
+   "ch": {
+    "freq": 7,
+    "windows": 5875,
+    "covered": 52,
+    "E": 1692,
+    "cov": 0.008851
+   },
+   "n": {
+    "freq": 3838,
+    "windows": 5875,
+    "covered": 4367,
+    "E": 589,
+    "cov": 0.743319
+   },
+   "t": {
+    "freq": 18,
+    "windows": 5875,
+    "covered": 93,
+    "E": 1684,
+    "cov": 0.01583
+   },
+   "l": {
+    "freq": 3162,
+    "windows": 5875,
+    "covered": 4149,
+    "E": 664,
+    "cov": 0.706213
+   },
+   "g": {
+    "freq": 23,
+    "windows": 5875,
+    "covered": 60,
+    "E": 1692,
+    "cov": 0.010213
+   },
+   "m": {
+    "freq": 547,
+    "windows": 5875,
+    "covered": 575,
+    "E": 1641,
+    "cov": 0.097872
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 5875,
+    "covered": 42,
+    "E": 1695,
+    "cov": 0.007149
+   },
+   "c": {
+    "freq": 1,
+    "windows": 5875,
+    "covered": 40,
+    "E": 1695,
+    "cov": 0.006809
+   },
+   "x": {
+    "freq": 6,
+    "windows": 5875,
+    "covered": 58,
+    "E": 1693,
+    "cov": 0.009872
+   }
+  }
+ },
+ "IT-B|ltr|T1b|free=False": {
+  "best": "y",
+  "best_E": 59,
+  "best_cov": 0.9808054841473864,
+  "best_windows": 5835,
+  "best_freq": 10001,
+  "signs": {
+   "p": {
+    "freq": 13,
+    "windows": 5835,
+    "covered": 33,
+    "E": 1688,
+    "cov": 0.005656
+   },
+   "sh": {
+    "freq": 7,
+    "windows": 5835,
+    "covered": 13,
+    "E": 1692,
+    "cov": 0.002228
+   },
+   "e": {
+    "freq": 40,
+    "windows": 5835,
+    "covered": 75,
+    "E": 1688,
+    "cov": 0.012853
+   },
+   "o": {
+    "freq": 431,
+    "windows": 5835,
+    "covered": 827,
+    "E": 1552,
+    "cov": 0.141731
+   },
+   "k": {
+    "freq": 42,
+    "windows": 5835,
+    "covered": 84,
+    "E": 1675,
+    "cov": 0.014396
+   },
+   "y": {
+    "freq": 10001,
+    "windows": 5835,
+    "covered": 5723,
+    "E": 59,
+    "cov": 0.980805
+   },
+   "d": {
+    "freq": 364,
+    "windows": 5835,
+    "covered": 700,
+    "E": 1557,
+    "cov": 0.119966
+   },
+   "a": {
+    "freq": 20,
+    "windows": 5835,
+    "covered": 53,
+    "E": 1686,
+    "cov": 0.009083
+   },
+   "i": {
+    "freq": 3,
+    "windows": 5835,
+    "covered": 9,
+    "E": 1693,
+    "cov": 0.001542
+   },
+   "r": {
+    "freq": 3071,
+    "windows": 5835,
+    "covered": 3967,
+    "E": 749,
+    "cov": 0.679863
+   },
+   "f": {
+    "freq": 9,
+    "windows": 5835,
+    "covered": 14,
+    "E": 1691,
+    "cov": 0.002399
+   },
+   "s": {
+    "freq": 494,
+    "windows": 5835,
+    "covered": 920,
+    "E": 1513,
+    "cov": 0.157669
+   },
+   "ch": {
+    "freq": 7,
+    "windows": 5835,
+    "covered": 12,
+    "E": 1692,
+    "cov": 0.002057
+   },
+   "n": {
+    "freq": 3838,
+    "windows": 5835,
+    "covered": 4327,
+    "E": 589,
+    "cov": 0.74156
+   },
+   "t": {
+    "freq": 18,
+    "windows": 5835,
+    "covered": 53,
+    "E": 1684,
+    "cov": 0.009083
+   },
+   "l": {
+    "freq": 3162,
+    "windows": 5835,
+    "covered": 4109,
+    "E": 664,
+    "cov": 0.704199
+   },
+   "g": {
+    "freq": 23,
+    "windows": 5835,
+    "covered": 20,
+    "E": 1692,
+    "cov": 0.003428
+   },
+   "m": {
+    "freq": 547,
+    "windows": 5835,
+    "covered": 535,
+    "E": 1641,
+    "cov": 0.091688
+   },
+   "ckh": {
+    "freq": 1,
+    "windows": 5835,
+    "covered": 2,
+    "E": 1695,
+    "cov": 0.000343
+   },
+   "c": {
+    "freq": 1,
+    "windows": 5835,
+    "covered": 0,
+    "E": 1695,
+    "cov": 0.0
+   },
+   "x": {
+    "freq": 6,
+    "windows": 5835,
+    "covered": 18,
+    "E": 1693,
+    "cov": 0.003085
+   }
+  }
+ },
+ "IT-B|rtl|T1a|free=True": {
+  "best": "o",
+  "best_E": 709,
+  "best_cov": 0.8190011047153904,
+  "best_windows": 17199,
+  "best_freq": 5007,
+  "signs": {
+   "p": {
+    "freq": 410,
+    "windows": 17199,
+    "covered": 1182,
+    "E": 2302,
+    "cov": 0.068725
+   },
+   "sh": {
+    "freq": 1952,
+    "windows": 17199,
+    "covered": 8436,
+    "E": 1550,
+    "cov": 0.490494
+   },
+   "e": {
+    "freq": 55,
+    "windows": 17199,
+    "covered": 457,
+    "E": 2378,
+    "cov": 0.026571
+   },
+   "o": {
+    "freq": 5007,
+    "windows": 17199,
+    "covered": 14086,
+    "E": 709,
+    "cov": 0.819001
+   },
+   "k": {
+    "freq": 665,
+    "windows": 17199,
+    "covered": 3538,
+    "E": 2085,
+    "cov": 0.20571
+   },
+   "y": {
+    "freq": 876,
+    "windows": 17199,
+    "covered": 4486,
+    "E": 1990,
+    "cov": 0.260829
+   },
+   "d": {
+    "freq": 1485,
+    "windows": 17199,
+    "covered": 7133,
+    "E": 1745,
+    "cov": 0.414733
+   },
+   "a": {
+    "freq": 1342,
+    "windows": 17199,
+    "covered": 6076,
+    "E": 1828,
+    "cov": 0.353276
+   },
+   "i": {
+    "freq": 10,
+    "windows": 17199,
+    "covered": 164,
+    "E": 2405,
+    "cov": 0.009535
+   },
+   "r": {
+    "freq": 367,
+    "windows": 17199,
+    "covered": 2365,
+    "E": 2227,
+    "cov": 0.137508
+   },
+   "q": {
+    "freq": 4038,
+    "windows": 17199,
+    "covered": 13249,
+    "E": 870,
+    "cov": 0.770335
+   },
+   "f": {
+    "freq": 67,
+    "windows": 17199,
+    "covered": 425,
+    "E": 2384,
+    "cov": 0.024711
+   },
+   "s": {
+    "freq": 585,
+    "windows": 17199,
+    "covered": 3532,
+    "E": 2118,
+    "cov": 0.205361
+   },
+   "ch": {
+    "freq": 3255,
+    "windows": 17199,
+    "covered": 11932,
+    "E": 1105,
+    "cov": 0.693761
+   },
+   "cph": {
+    "freq": 35,
+    "windows": 17199,
+    "covered": 299,
+    "E": 2394,
+    "cov": 0.017385
+   },
+   "cth": {
+    "freq": 57,
+    "windows": 17199,
+    "covered": 402,
+    "E": 2382,
+    "cov": 0.023373
+   },
+   "h": {
+    "freq": 1,
+    "windows": 17199,
+    "covered": 113,
+    "E": 2407,
+    "cov": 0.00657
+   },
+   "t": {
+    "freq": 573,
+    "windows": 17199,
+    "covered": 2936,
+    "E": 2156,
+    "cov": 0.170708
+   },
+   "l": {
+    "freq": 1243,
+    "windows": 17199,
+    "covered": 6159,
+    "E": 1855,
+    "cov": 0.358102
+   },
+   "g": {
+    "freq": 6,
+    "windows": 17199,
+    "covered": 145,
+    "E": 2405,
+    "cov": 0.008431
+   },
+   "m": {
+    "freq": 4,
+    "windows": 17199,
+    "covered": 139,
+    "E": 2405,
+    "cov": 0.008082
+   },
+   "ckh": {
+    "freq": 33,
+    "windows": 17199,
+    "covered": 280,
+    "E": 2392,
+    "cov": 0.01628
+   },
+   "c": {
+    "freq": 20,
+    "windows": 17199,
+    "covered": 231,
+    "E": 2397,
+    "cov": 0.013431
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 17199,
+    "covered": 139,
+    "E": 2405,
+    "cov": 0.008082
+   },
+   "x": {
+    "freq": 6,
+    "windows": 17199,
+    "covered": 149,
+    "E": 2404,
+    "cov": 0.008663
+   }
+  }
+ },
+ "IT-B|rtl|T1a|free=False": {
+  "best": "o",
+  "best_E": 709,
+  "best_cov": 0.8178253745318352,
+  "best_windows": 17088,
+  "best_freq": 5007,
+  "signs": {
+   "p": {
+    "freq": 410,
+    "windows": 17088,
+    "covered": 1071,
+    "E": 2302,
+    "cov": 0.062676
+   },
+   "sh": {
+    "freq": 1952,
+    "windows": 17088,
+    "covered": 8325,
+    "E": 1550,
+    "cov": 0.487184
+   },
+   "e": {
+    "freq": 55,
+    "windows": 17088,
+    "covered": 346,
+    "E": 2378,
+    "cov": 0.020248
+   },
+   "o": {
+    "freq": 5007,
+    "windows": 17088,
+    "covered": 13975,
+    "E": 709,
+    "cov": 0.817825
+   },
+   "k": {
+    "freq": 665,
+    "windows": 17088,
+    "covered": 3427,
+    "E": 2085,
+    "cov": 0.20055
+   },
+   "y": {
+    "freq": 876,
+    "windows": 17088,
+    "covered": 4375,
+    "E": 1990,
+    "cov": 0.256028
+   },
+   "d": {
+    "freq": 1485,
+    "windows": 17088,
+    "covered": 7022,
+    "E": 1745,
+    "cov": 0.410932
+   },
+   "a": {
+    "freq": 1342,
+    "windows": 17088,
+    "covered": 5965,
+    "E": 1828,
+    "cov": 0.349075
+   },
+   "i": {
+    "freq": 10,
+    "windows": 17088,
+    "covered": 53,
+    "E": 2405,
+    "cov": 0.003102
+   },
+   "r": {
+    "freq": 367,
+    "windows": 17088,
+    "covered": 2254,
+    "E": 2227,
+    "cov": 0.131905
+   },
+   "q": {
+    "freq": 4038,
+    "windows": 17088,
+    "covered": 13138,
+    "E": 870,
+    "cov": 0.768844
+   },
+   "f": {
+    "freq": 67,
+    "windows": 17088,
+    "covered": 314,
+    "E": 2384,
+    "cov": 0.018375
+   },
+   "s": {
+    "freq": 585,
+    "windows": 17088,
+    "covered": 3421,
+    "E": 2118,
+    "cov": 0.200199
+   },
+   "ch": {
+    "freq": 3255,
+    "windows": 17088,
+    "covered": 11821,
+    "E": 1105,
+    "cov": 0.691772
+   },
+   "cph": {
+    "freq": 35,
+    "windows": 17088,
+    "covered": 188,
+    "E": 2394,
+    "cov": 0.011002
+   },
+   "cth": {
+    "freq": 57,
+    "windows": 17088,
+    "covered": 291,
+    "E": 2382,
+    "cov": 0.017029
+   },
+   "h": {
+    "freq": 1,
+    "windows": 17088,
+    "covered": 2,
+    "E": 2407,
+    "cov": 0.000117
+   },
+   "t": {
+    "freq": 573,
+    "windows": 17088,
+    "covered": 2825,
+    "E": 2156,
+    "cov": 0.165321
+   },
+   "l": {
+    "freq": 1243,
+    "windows": 17088,
+    "covered": 6048,
+    "E": 1855,
+    "cov": 0.353933
+   },
+   "g": {
+    "freq": 6,
+    "windows": 17088,
+    "covered": 34,
+    "E": 2405,
+    "cov": 0.00199
+   },
+   "m": {
+    "freq": 4,
+    "windows": 17088,
+    "covered": 28,
+    "E": 2405,
+    "cov": 0.001639
+   },
+   "ckh": {
+    "freq": 33,
+    "windows": 17088,
+    "covered": 169,
+    "E": 2392,
+    "cov": 0.00989
+   },
+   "c": {
+    "freq": 20,
+    "windows": 17088,
+    "covered": 120,
+    "E": 2397,
+    "cov": 0.007022
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 17088,
+    "covered": 28,
+    "E": 2405,
+    "cov": 0.001639
+   },
+   "x": {
+    "freq": 6,
+    "windows": 17088,
+    "covered": 38,
+    "E": 2404,
+    "cov": 0.002224
+   }
+  }
+ },
+ "IT-B|rtl|T1b|free=True": {
+  "best": "o",
+  "best_E": 422,
+  "best_cov": 0.8292765957446808,
+  "best_windows": 5875,
+  "best_freq": 5007,
+  "signs": {
+   "p": {
+    "freq": 410,
+    "windows": 5875,
+    "covered": 509,
+    "E": 1623,
+    "cov": 0.086638
+   },
+   "sh": {
+    "freq": 1952,
+    "windows": 5875,
+    "covered": 2957,
+    "E": 974,
+    "cov": 0.503319
+   },
+   "e": {
+    "freq": 55,
+    "windows": 5875,
+    "covered": 180,
+    "E": 1668,
+    "cov": 0.030638
+   },
+   "o": {
+    "freq": 5007,
+    "windows": 5875,
+    "covered": 4872,
+    "E": 422,
+    "cov": 0.829277
+   },
+   "k": {
+    "freq": 665,
+    "windows": 5875,
+    "covered": 1378,
+    "E": 1429,
+    "cov": 0.234553
+   },
+   "y": {
+    "freq": 876,
+    "windows": 5875,
+    "covered": 1133,
+    "E": 1472,
+    "cov": 0.192851
+   },
+   "d": {
+    "freq": 1485,
+    "windows": 5875,
+    "covered": 1984,
+    "E": 1266,
+    "cov": 0.337702
+   },
+   "a": {
+    "freq": 1342,
+    "windows": 5875,
+    "covered": 2222,
+    "E": 1303,
+    "cov": 0.378213
+   },
+   "i": {
+    "freq": 10,
+    "windows": 5875,
+    "covered": 64,
+    "E": 1688,
+    "cov": 0.010894
+   },
+   "r": {
+    "freq": 367,
+    "windows": 5875,
+    "covered": 744,
+    "E": 1553,
+    "cov": 0.126638
+   },
+   "q": {
+    "freq": 4038,
+    "windows": 5875,
+    "covered": 4517,
+    "E": 460,
+    "cov": 0.768851
+   },
+   "f": {
+    "freq": 67,
+    "windows": 5875,
+    "covered": 169,
+    "E": 1675,
+    "cov": 0.028766
+   },
+   "s": {
+    "freq": 585,
+    "windows": 5875,
+    "covered": 792,
+    "E": 1547,
+    "cov": 0.134809
+   },
+   "ch": {
+    "freq": 3255,
+    "windows": 5875,
+    "covered": 4208,
+    "E": 623,
+    "cov": 0.716255
+   },
+   "cph": {
+    "freq": 35,
+    "windows": 5875,
+    "covered": 121,
+    "E": 1679,
+    "cov": 0.020596
+   },
+   "cth": {
+    "freq": 57,
+    "windows": 5875,
+    "covered": 139,
+    "E": 1673,
+    "cov": 0.02366
+   },
+   "h": {
+    "freq": 1,
+    "windows": 5875,
+    "covered": 40,
+    "E": 1695,
+    "cov": 0.006809
+   },
+   "t": {
+    "freq": 573,
+    "windows": 5875,
+    "covered": 909,
+    "E": 1526,
+    "cov": 0.154723
+   },
+   "l": {
+    "freq": 1243,
+    "windows": 5875,
+    "covered": 2114,
+    "E": 1265,
+    "cov": 0.35983
+   },
+   "g": {
+    "freq": 6,
+    "windows": 5875,
+    "covered": 44,
+    "E": 1695,
+    "cov": 0.007489
+   },
+   "m": {
+    "freq": 4,
+    "windows": 5875,
+    "covered": 42,
+    "E": 1695,
+    "cov": 0.007149
+   },
+   "ckh": {
+    "freq": 33,
+    "windows": 5875,
+    "covered": 107,
+    "E": 1683,
+    "cov": 0.018213
+   },
+   "c": {
+    "freq": 20,
+    "windows": 5875,
+    "covered": 62,
+    "E": 1688,
+    "cov": 0.010553
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 5875,
+    "covered": 47,
+    "E": 1694,
+    "cov": 0.008
+   },
+   "x": {
+    "freq": 6,
+    "windows": 5875,
+    "covered": 51,
+    "E": 1692,
+    "cov": 0.008681
+   }
+  }
+ },
+ "IT-B|rtl|T1b|free=False": {
+  "best": "o",
+  "best_E": 422,
+  "best_cov": 0.8281062553556127,
+  "best_windows": 5835,
+  "best_freq": 5007,
+  "signs": {
+   "p": {
+    "freq": 410,
+    "windows": 5835,
+    "covered": 469,
+    "E": 1623,
+    "cov": 0.080377
+   },
+   "sh": {
+    "freq": 1952,
+    "windows": 5835,
+    "covered": 2917,
+    "E": 974,
+    "cov": 0.499914
+   },
+   "e": {
+    "freq": 55,
+    "windows": 5835,
+    "covered": 140,
+    "E": 1668,
+    "cov": 0.023993
+   },
+   "o": {
+    "freq": 5007,
+    "windows": 5835,
+    "covered": 4832,
+    "E": 422,
+    "cov": 0.828106
+   },
+   "k": {
+    "freq": 665,
+    "windows": 5835,
+    "covered": 1338,
+    "E": 1429,
+    "cov": 0.229306
+   },
+   "y": {
+    "freq": 876,
+    "windows": 5835,
+    "covered": 1093,
+    "E": 1472,
+    "cov": 0.187318
+   },
+   "d": {
+    "freq": 1485,
+    "windows": 5835,
+    "covered": 1944,
+    "E": 1266,
+    "cov": 0.333162
+   },
+   "a": {
+    "freq": 1342,
+    "windows": 5835,
+    "covered": 2182,
+    "E": 1303,
+    "cov": 0.37395
+   },
+   "i": {
+    "freq": 10,
+    "windows": 5835,
+    "covered": 24,
+    "E": 1688,
+    "cov": 0.004113
+   },
+   "r": {
+    "freq": 367,
+    "windows": 5835,
+    "covered": 704,
+    "E": 1553,
+    "cov": 0.120651
+   },
+   "q": {
+    "freq": 4038,
+    "windows": 5835,
+    "covered": 4477,
+    "E": 460,
+    "cov": 0.767266
+   },
+   "f": {
+    "freq": 67,
+    "windows": 5835,
+    "covered": 129,
+    "E": 1675,
+    "cov": 0.022108
+   },
+   "s": {
+    "freq": 585,
+    "windows": 5835,
+    "covered": 752,
+    "E": 1547,
+    "cov": 0.128877
+   },
+   "ch": {
+    "freq": 3255,
+    "windows": 5835,
+    "covered": 4168,
+    "E": 623,
+    "cov": 0.71431
+   },
+   "cph": {
+    "freq": 35,
+    "windows": 5835,
+    "covered": 81,
+    "E": 1679,
+    "cov": 0.013882
+   },
+   "cth": {
+    "freq": 57,
+    "windows": 5835,
+    "covered": 99,
+    "E": 1673,
+    "cov": 0.016967
+   },
+   "h": {
+    "freq": 1,
+    "windows": 5835,
+    "covered": 0,
+    "E": 1695,
+    "cov": 0.0
+   },
+   "t": {
+    "freq": 573,
+    "windows": 5835,
+    "covered": 869,
+    "E": 1526,
+    "cov": 0.148929
+   },
+   "l": {
+    "freq": 1243,
+    "windows": 5835,
+    "covered": 2074,
+    "E": 1265,
+    "cov": 0.355441
+   },
+   "g": {
+    "freq": 6,
+    "windows": 5835,
+    "covered": 4,
+    "E": 1695,
+    "cov": 0.000686
+   },
+   "m": {
+    "freq": 4,
+    "windows": 5835,
+    "covered": 2,
+    "E": 1695,
+    "cov": 0.000343
+   },
+   "ckh": {
+    "freq": 33,
+    "windows": 5835,
+    "covered": 67,
+    "E": 1683,
+    "cov": 0.011482
+   },
+   "c": {
+    "freq": 20,
+    "windows": 5835,
+    "covered": 22,
+    "E": 1688,
+    "cov": 0.00377
+   },
+   "cfh": {
+    "freq": 6,
+    "windows": 5835,
+    "covered": 7,
+    "E": 1694,
+    "cov": 0.0012
+   },
+   "x": {
+    "freq": 6,
+    "windows": 5835,
+    "covered": 11,
+    "E": 1692,
+    "cov": 0.001885
+   }
+  }
+ }
+}

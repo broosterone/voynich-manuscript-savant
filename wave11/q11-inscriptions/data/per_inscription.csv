@@ -1,0 +1,77 @@
+transcription,test,inscription,neighbour_or_bestword,match,p_null,note
+ZL,A1,s,qokedy,0,0.1786,
+ZL,A1,d,qoaiin,0,0.0625,
+ZL,A1,q,qotedshedy,1,0.2018,
+ZL,A1,s,chorshedy,0,0.1786,
+ZL,A1,o,dcheedy,0,0.1929,
+ZL,A1,l,sheedy,0,0.0732,
+ZL,A1,k,soin,0,0.0143,
+ZL,A1,r,cheo,0,0.0161,
+ZL,A1,s,oteey,0,0.1786,
+ZL,A3,s,aiiny,0,0.1786,descriptive
+ZL,A3,d,dar,1,0.0625,descriptive
+ZL,A3,q,daly,0,0.2018,descriptive
+ZL,A3,s,sar,1,0.1786,descriptive
+ZL,A3,o,qokaloro,0,0.1929,descriptive
+ZL,A3,l,oleeed,0,0.0732,descriptive
+ZL,A3,k,dy,0,0.0143,descriptive
+ZL,A3,r,chy,0,0.0161,descriptive
+ZL,A3,s,oly,0,0.1786,descriptive
+ZL,B2,okshy,,,0.5277,S=4 linked=False
+ZL,B2,saral,,,0.6282,S=4 linked=False
+ZL,B2,dokal,,,0.2374,S=4 linked=False
+ZL,B2,darol,,,0.7131,S=3 linked=False
+ZL,B2,daldy,,,0.7141,S=3 linked=False
+ZL,B2,dalshd,,,0.3953,S=4 linked=False
+ZL,B2,dalkar,,,0.4043,S=4 linked=False
+ZL,B2,qokal,,,0.3773,S=5 linked=False
+ZL,B2,dly,,,0.9865,S=2 linked=False
+ZL,B2,ory,,,0.997,S=2 linked=False
+ZL,B2,oty,,,0.9985,S=2 linked=False
+ZL,B2,lchy,,,0.7491,S=3 linked=False
+ZL,B2,dary,,,0.5447,S=3 linked=False
+ZL,B2,dal,,,0.1879,S=3 linked=False
+ZL,B2,daldy,,,0.7081,S=3 linked=False
+ZL,B2,qoted,,,0.3748,S=5 linked=False
+ZL,B2,rkal,,,0.6157,S=3 linked=False
+ZL,B2,ykedy,,,0.3323,S=4 linked=False
+ZL,B2,olkchy,,,0.6282,S=4 linked=False
+ZL,B2,otoly,,,0.5227,S=4 linked=False
+IT,A1,s,qokedy,0,0.1901,
+IT,A1,d,qoaiin,0,0.0622,
+IT,A1,q,qotedshedy,1,0.2066,
+IT,A1,s,chor,0,0.1901,
+IT,A1,o,dcheedy,0,0.192,
+IT,A1,l,sheedy,0,0.0713,
+IT,A1,k,soin,0,0.011,
+IT,A1,r,cheor,0,0.011,
+IT,A1,s,oteey,0,0.1901,
+IT,A3,s,aiiny,0,0.1901,descriptive
+IT,A3,d,dar,1,0.0622,descriptive
+IT,A3,q,daly,0,0.2066,descriptive
+IT,A3,s,sar,1,0.1901,descriptive
+IT,A3,o,qokaloro,0,0.192,descriptive
+IT,A3,l,oleeed,0,0.0713,descriptive
+IT,A3,k,sy,0,0.011,descriptive
+IT,A3,r,chy,0,0.011,descriptive
+IT,A3,s,oly,0,0.1901,descriptive
+IT,B2,okshy,,,0.5217,S=4 linked=False
+IT,B2,saral,,,0.6172,S=4 linked=False
+IT,B2,dokal,,,0.3638,S=4 linked=False
+IT,B2,darol,,,0.7826,S=3 linked=False
+IT,B2,daldy,,,0.7696,S=3 linked=False
+IT,B2,dalshd,,,0.4878,S=4 linked=False
+IT,B2,dalkar,,,0.4588,S=4 linked=False
+IT,B2,qokal,,,0.3613,S=5 linked=False
+IT,B2,dly,,,0.989,S=2 linked=False
+IT,B2,ory,,,0.997,S=2 linked=False
+IT,B2,oty,,,0.998,S=2 linked=False
+IT,B2,lchy,,,0.7086,S=3 linked=False
+IT,B2,dary,,,0.6297,S=3 linked=False
+IT,B2,dal,,,0.4293,S=3 linked=False
+IT,B2,daldy,,,0.7766,S=3 linked=False
+IT,B2,qoted,,,0.3388,S=5 linked=False
+IT,B2,rkal,,,0.6362,S=3 linked=False
+IT,B2,ykedy,,,0.0825,S=5 linked=False
+IT,B2,olkchy,,,0.0905,S=6 linked=False
+IT,B2,otoly,,,0.5162,S=4 linked=False

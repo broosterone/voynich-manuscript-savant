@@ -1,0 +1,3 @@
+vert {'gain_bits': -1.6952, 'p_cahier_langue': 0.4648, 'hasard_moyen_cahier_langue': -1.7109, 'p_bifeuillet': 0.7341, 'hasard_moyen_bifeuillet': -1.5334, 'pages_avec_trait': 60}
+dessin_grand {'gain_bits': -1.3666, 'p_cahier_langue': 0.0255, 'hasard_moyen_cahier_langue': -1.9024, 'p_bifeuillet': 0.03, 'hasard_moyen_bifeuillet': -1.8381, 'pages_avec_trait': 60}
+saved

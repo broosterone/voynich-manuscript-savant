@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "Q01",
+    "section": "pistes",
+    "statement": "Quill-gesture trial: film refills and pauses without refill, rotations and retouches on reserved writers, with comparable quills, ink and support, and matching final scans.",
+    "source": "docs/PISTES.md (Après l'étude 161)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave6/x1-refill-visibility",
+      "wave6/x3-pause",
+      "wave5/d5-pen-pilot"
+    ],
+    "note": "Modelled and pre-registered in X1/X3; the physical filmed trial was not run."
+  },
+  {
+    "id": "Q02",
+    "section": "pistes",
+    "statement": "Pause without added ink: measure absolute charges and deposits over several pause durations, controlling contact and angle, before attributing an inversion to a real quill.",
+    "source": "docs/PISTES.md (La pause sans encre ajoutée)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave6/x1-refill-visibility",
+      "wave6/x3-pause"
+    ],
+    "note": "X1/X3 characterise when the inversion is identifiable; no physical measurement."
+  },
+  {
+    "id": "Q03",
+    "section": "pistes",
+    "statement": "Third 30 mm stroke at imposed 5 mm/s: can it distinguish two ink reserves that 40 mm of deposit confused, and thereby separate feed laws?",
+    "source": "docs/PISTES.md (Simulation après l'étude 161); research/2026-12-16-physique-de-la-plume/SUITE.md",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "addressed",
+    "waves": [
+      "wave6/x1-refill-visibility"
+    ],
+    "note": "X1 P12: 0.136686 vs 0.082611 uL, ratio 0.604388 = 2 - e^(1/3); reproducible only if the next stroke is imposed."
+  },
+  {
+    "id": "Q04",
+    "section": "pistes",
+    "statement": "Before any restart: pair manuscript pages with filmed gestures for the quill pilot; determine the exact coverage of the Baresch-letter microfilm item 3550/07.",
+    "source": "docs/PISTES.md (Avant toute reprise)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/a2-kircher",
+      "wave1/a1-anchors"
+    ],
+    "note": "A2 located APUG 557, microfilm 3550, position 07, folio 354r; the coverage and gesture-paired pages remain unknown."
+  },
+  {
+    "id": "Q05",
+    "section": "pistes",
+    "statement": "Ring-order preference (S159): after the fabricated-sequence and f70v1.12 exchange controls, can any new rule discriminate competing readings on independent information and reject decoys built with the same connections?",
+    "source": "docs/PISTES.md (Après les études 158 à 160)",
+    "date": "2026-12-15",
+    "repo_state": "stopped",
+    "ours": "not",
+    "waves": [],
+    "note": "No ring-order test in our waves.",
+    "centrality": "M"
+  },
+  {
+    "id": "Q06",
+    "section": "pistes",
+    "statement": "General requirement: a new rule should discriminate competing readings on independent information and refuse decoys built with the same connections; a second copy, an unambiguous gloss or a historically documented method could supply an external prediction.",
+    "source": "docs/PISTES.md (block after 158-160)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave7/e4-decisive"
+    ],
+    "note": "E4 ranks decisive observations per family but does not execute them."
+  },
+  {
+    "id": "Q07",
+    "section": "pistes",
+    "statement": "To pass from a single reader inside the correspondence to an original intention, a contemporary testimony attached to this volume is missing; is such a witness obtainable?",
+    "source": "docs/PISTES.md (Après les études 156 et 157)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/a1-anchors",
+      "wave4/a4-people"
+    ],
+    "note": "Documentary chain and people archives mapped; no contemporary intention witness found."
+  },
+  {
+    "id": "Q08",
+    "section": "pistes",
+    "statement": "Line-final comparison (S155): a weaker effect than the one tested remains possible; should the search continue without changing final lengths?",
+    "source": "docs/PISTES.md (Après l'étude 155)",
+    "date": "2026-12-15",
+    "repo_state": "stopped",
+    "ours": "partial",
+    "waves": [
+      "wave2/b6-line-grammar",
+      "wave8/h1-line-filling"
+    ],
+    "note": "Line-final register and packing mechanics measured; no direct continuation of the final-length test."
+  },
+  {
+    "id": "Q09",
+    "section": "pistes",
+    "statement": "After the decipherment stop (S154): which information would justify a restart - a demonstrated-alignment gloss, or a reader that predicts hidden elements without changing rules after each attempt?",
+    "source": "docs/PISTES.md (Après l'étude 154)",
+    "date": "2026-12-15",
+    "repo_state": "stopped",
+    "ours": "partial",
+    "waves": [
+      "wave7/e4-decisive",
+      "wave2/c2-solver"
+    ],
+    "note": "E4 designs decisive tests; C2 tests an unsupervised solver on a known cipher, not the Voynich."
+  },
+  {
+    "id": "Q10",
+    "section": "pistes",
+    "statement": "S153: four groups of three lines have 187 EVA characters; what share of this regularity survives the choice of cuts and units?",
+    "source": "docs/PISTES.md (Après l'étude 153)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q11",
+    "section": "pistes",
+    "statement": "S152: ten double inscriptions and nine isolated signs in 75v/76r suggest a control of another nature; can each inscription be linked to a part of the text?",
+    "source": "docs/PISTES.md (Après l'étude 152)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q12",
+    "section": "pistes",
+    "statement": "S151: can the place where the scribe left space inside a paragraph be predicted from the exact intervals of the line above?",
+    "source": "docs/PISTES.md (Après l'étude 151)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave8/h1-line-filling"
+    ],
+    "note": "H1 tests whether line regularities are packing mechanics; it does not predict individual gaps."
+  },
+  {
+    "id": "Q13",
+    "section": "pistes",
+    "statement": "S150: the eight matches that distinguish two page orders need contact indices between leaves; can known contact marks be recovered on other quires first?",
+    "source": "docs/PISTES.md (Après l'étude 150)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [
+      "wave4/d3-page-order"
+    ],
+    "note": "D3 handles page order, not pigment/contact transfer.",
+    "centrality": "L"
+  },
+  {
+    "id": "Q14",
+    "section": "pistes",
+    "statement": "S149: edge marks would inform the stacking at numbering time; a drawing crossing the parchment fold raises the question of pages worked side by side.",
+    "source": "docs/PISTES.md (Après l'étude 149)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [
+      "wave4/d3-page-order"
+    ],
+    "centrality": "L"
+  },
+  {
+    "id": "Q15",
+    "section": "pistes",
+    "statement": "S148: small strokes under quire marks 1 and 3 need a separate geometric control before any hypothesis about page order.",
+    "source": "docs/PISTES.md (Après l'étude 148)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "Q16",
+    "section": "pistes",
+    "statement": "S147: a repetition imposed by the material manufacture of the book (e.g. a reclame) would give two writings of one passage chosen without their resemblance; can such a pair be found?",
+    "source": "docs/PISTES.md (Après l'étude 147)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "Q17",
+    "section": "pistes",
+    "statement": "S146: an optional substitution between two graphies should leave a precise loss in the replaced graphy; can the space identify the right counterpart among competitors on known witnesses?",
+    "source": "docs/PISTES.md (Après l'étude 146)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q18",
+    "section": "pistes",
+    "statement": "S145: do not reuse the same forms to tune the abbreviation control; the space above a first line varies with where the previous paragraph ends - another prediction on the scribe's gesture.",
+    "source": "docs/PISTES.md (Après l'étude 145)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave8/h1-line-filling"
+    ],
+    "note": "Space/line-filling mechanics tested, not abbreviation expansions."
+  },
+  {
+    "id": "Q19",
+    "section": "pistes",
+    "statement": "S144: respect the abstention on f115r; the two Davis sign expansions require a prediction outside their immediate neighbourhood.",
+    "source": "docs/PISTES.md (Après l'étude 144)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q20",
+    "section": "pistes",
+    "statement": "S143: close the circle-presence association; attributing lines of one folio to different hands offers a separate graphical verification.",
+    "source": "docs/PISTES.md (Après l'étude 143)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave4/d4-scribes"
+    ],
+    "note": "D4 clusters pages by text features into hands; not line-level attribution on one folio."
+  },
+  {
+    "id": "Q21",
+    "section": "pistes",
+    "statement": "S142: another explicit link in the same manual could guide comparison between zodiac sign notices; can one of the eight repeated weights be read?",
+    "source": "docs/PISTES.md (Après l'étude 142)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b2-zodiac"
+    ],
+    "note": "B2 tests zodiac labels/token recurrence, not weights or doses."
+  },
+  {
+    "id": "Q22",
+    "section": "pistes",
+    "statement": "S141: a dose repeated several times in one preparation would give a prediction less dependent on the position of the last word.",
+    "source": "docs/PISTES.md (Après l'étude 141)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q23",
+    "section": "pistes",
+    "statement": "S140: the recipe loses information by construction; deducing a fragment table does not restore a plaintext - what would?",
+    "source": "docs/PISTES.md (Après l'étude 140)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q24",
+    "section": "pistes",
+    "statement": "S139: control the compatibility of all cuts at f56r, counting each sign exactly once.",
+    "source": "docs/PISTES.md (Après l'étude 139)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q25",
+    "section": "pistes",
+    "statement": "S138: keep f41v pending; a vocabulary associated with figures remains possible even for imagined figures.",
+    "source": "docs/PISTES.md (Après l'étude 138)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/b3-labels",
+      "wave4/b4-label-registers"
+    ],
+    "note": "Label registers tested statistically; no figure-word vocabulary established."
+  },
+  {
+    "id": "Q26",
+    "section": "pistes",
+    "statement": "S137: attributing a concept to a row would require verifying its recurrence where the same thing is designated.",
+    "source": "docs/PISTES.md (Après l'étude 137)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave4/b4-label-registers"
+    ],
+    "note": "Register overlap/repetition measured; no concept assignment."
+  },
+  {
+    "id": "Q27",
+    "section": "pistes",
+    "statement": "S136: a table can leave several candidate rows for one form; how can the right row be chosen?",
+    "source": "docs/PISTES.md (Après l'étude 136)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q28",
+    "section": "pistes",
+    "statement": "S135: an earlier anticipation than final position is possible; the bound leaves intact the question of a reading value.",
+    "source": "docs/PISTES.md (Après l'étude 135)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q29",
+    "section": "pistes",
+    "statement": "S134: descender controls would need independent manual landmarks that account for each label's orientation; flipping the prediction sign after observation is not validation.",
+    "source": "docs/PISTES.md (Après l'étude 134)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "Q30",
+    "section": "pistes",
+    "statement": "S133: the test does not evaluate more complex programs; a control program is only worth something if the method recognises it.",
+    "source": "docs/PISTES.md (Après l'étude 133)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/c5-schwartz",
+      "wave5/c7-ciphers",
+      "wave8/h1-line-filling"
+    ],
+    "note": "Our generator batteries include positive controls and calibration."
+  },
+  {
+    "id": "Q31",
+    "section": "pistes",
+    "statement": "S132: explain why ee and dy co-occur less than expected at fixed page and start, integrating available space, length and hand habits before any value hypothesis.",
+    "source": "docs/PISTES.md (Après l'étude 132)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave8/h2-length"
+    ],
+    "note": "H2 conditions adjacency dependence on word lengths."
+  },
+  {
+    "id": "Q32",
+    "section": "pistes",
+    "statement": "S131: glyph spotting without EVA needs a true control for absence of duplicates and an independent annotation of boundaries.",
+    "source": "docs/PISTES.md (Après l'étude 131)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q33",
+    "section": "pistes",
+    "statement": "S130: a rule that treats line ends and predicts elsewhere the reading of ambiguous signs is still needed; an internal rhyme and a last word are not a key.",
+    "source": "docs/PISTES.md (Après l'étude 130)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave2/b6-line-grammar",
+      "wave8/h1-line-filling"
+    ],
+    "note": "Line-position effects measured; no reading rule."
+  },
+  {
+    "id": "Q34",
+    "section": "pistes",
+    "statement": "S129: a reading that supposes inflections must provide an independently verifiable grouping rule before the words are interpreted.",
+    "source": "docs/PISTES.md (Après l'étude 129)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave7/g2-suffix-grammar"
+    ],
+    "note": "Suffix-class transition matrices built; no inflectional grouping rule."
+  },
+  {
+    "id": "Q35",
+    "section": "pistes",
+    "statement": "S128: choices dictated by neighbouring value, position or abbreviation convention escape this proof; the grouping of strokes must be justified independently.",
+    "source": "docs/PISTES.md (Après l'étude 128)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave7/g1-position-dependence"
+    ],
+    "note": "Position effects tested; stroke grouping not."
+  },
+  {
+    "id": "Q36",
+    "section": "pistes",
+    "statement": "S127: the hypothesis imposes verifiable constraints even without knowing the language - can they be stated and tested?",
+    "source": "docs/PISTES.md (Après l'étude 127)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave5/c7-ciphers",
+      "wave6/f0-matrix"
+    ],
+    "note": "Cipher-family constraints compared; not the specific word-order key."
+  },
+  {
+    "id": "Q37",
+    "section": "pistes",
+    "statement": "S126: recover letters of known value from non-parallel texts, then verify them on a sequence without tuning the key on that sequence.",
+    "source": "docs/PISTES.md (Après l'étude 126)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave2/c2-solver"
+    ],
+    "note": "C2 calibrates a solver on a known cipher with an independent LM; no Voynich letters of known value exist."
+  },
+  {
+    "id": "Q38",
+    "section": "pistes",
+    "statement": "S125: which sign repeats and keeps the same value on different words? A test must predict Hebrew controls and homophones.",
+    "source": "docs/PISTES.md (Après l'étude 125)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [
+      "wave2/e3-replication"
+    ],
+    "note": "E3 replicates a Currier A/B discriminant, not sign-value stability; no Hebrew controls.",
+    "centrality": "H"
+  },
+  {
+    "id": "Q39",
+    "section": "pistes",
+    "statement": "S124: separate the length effect from sign repetition and measure what remains, per transcription.",
+    "source": "docs/PISTES.md (Après l'étude 124)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave8/h2-length",
+      "wave8/h3-gc"
+    ],
+    "note": "H2/H3 condition adjacency dependence on length across ZL/IT/GC."
+  },
+  {
+    "id": "Q40",
+    "section": "pistes",
+    "statement": "S122: any other proposed mark must show its trace on the lines and restore reserved elements; frequency resemblance alone is not enough.",
+    "source": "docs/PISTES.md (Après l'étude 122)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave2/e1-bounds",
+      "wave7/g3-positional-null"
+    ],
+    "note": "Reserved permutations and positional nulls used, on our own statistics."
+  },
+  {
+    "id": "Q41",
+    "section": "pistes",
+    "statement": "S120: a true reading under free rearrangement must predict word correspondences without using internal order or choosing direction after the fact.",
+    "source": "docs/PISTES.md (Après l'étude 120)",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "H"
+  },
+  {
+    "id": "Q42",
+    "section": "pistes",
+    "statement": "S118: find the exact 2016 entry to attribute the discrepancy, then predict a passage without choosing its anagrams.",
+    "source": "docs/PISTES.md (Après l'étude 118)",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/e2-lit"
+    ],
+    "note": "E2 surveys 2024-2026 literature, not the 2016 Hebrew-line entry."
+  },
+  {
+    "id": "Q43",
+    "section": "pistes",
+    "statement": "S115: a lead that keeps only lengths, or chooses several conventions after the fact, does not provide a reading.",
+    "source": "docs/PISTES.md (Après l'étude 115)",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave8/h2-length"
+    ],
+    "note": "H2 shows length alone does not explain the adjacency anomaly."
+  },
+  {
+    "id": "Q44",
+    "section": "pistes",
+    "statement": "S112: distinguish the intercalary-cycle and regular-spacing explanations of the red centres of f103r using data external to the colours, predicting positions before choosing them.",
+    "source": "docs/PISTES.md (Après l'étude 112)",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b2-zodiac"
+    ],
+    "note": "B2 tests zodiac month labels and token recurrence, not the red centres."
+  },
+  {
+    "id": "Q45",
+    "section": "pistes",
+    "statement": "After S101: the objective of an independent reading remains open.",
+    "source": "docs/PISTES.md (Reprise après l'étude 101)",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b1-corpus",
+      "wave7/g2-suffix-grammar",
+      "wave6/f0-matrix"
+    ],
+    "note": "Broad programme; no independent reading produced."
+  },
+  {
+    "id": "Q46",
+    "section": "pistes",
+    "statement": "Restart conditions after the S101 stop: an externally identified illustrated model, a datable aligned gloss, or a reader that recovers hidden keys and abstains on adversarial witnesses.",
+    "source": "docs/PISTES.md (Décision antérieure après 101)",
+    "date": "2026-12-14",
+    "repo_state": "stopped",
+    "ours": "partial",
+    "waves": [
+      "wave7/e4-decisive",
+      "wave2/c2-solver"
+    ]
+  },
+  {
+    "id": "Q47",
+    "section": "pistes",
+    "statement": "Restart conditions after the S89 stop: an independent attested correspondence, a material observation predicted differently by two readings, or a blind reader succeeding on real abbreviations.",
+    "source": "docs/PISTES.md (Arrêt précédent après 89)",
+    "date": "2026-12-14",
+    "repo_state": "stopped",
+    "ours": "partial",
+    "waves": [
+      "wave7/e4-decisive",
+      "wave2/c2-solver"
+    ]
+  },
+  {
+    "id": "Q48",
+    "section": "pistes",
+    "statement": "S86-88: two tables compatible with the same examples still give different lengths for one f68r1 inscription; no word has a verified translation.",
+    "source": "docs/PISTES.md (Bilan 86-88)",
+    "date": "2026-12-13",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q49",
+    "section": "pistes",
+    "statement": "Reopening framework after 12 Dec: a new proof, a distinct prediction, and a method that recovers positive controls are required before reviving a stopped lead.",
+    "source": "docs/PISTES.md (Bilan précédent)",
+    "date": "2026-12-12",
+    "repo_state": "stopped",
+    "ours": "partial",
+    "waves": [
+      "wave7/e4-decisive"
+    ],
+    "note": "E4 embodies the design principle; no new proof on the manuscript."
+  },
+  {
+    "id": "Q50",
+    "section": "pistes",
+    "statement": "Drawings and inscriptions: a third admissible occurrence of the same group (okchdy) is needed for an independent prediction.",
+    "source": "docs/PISTES.md (bullet Dessins et inscriptions)",
+    "date": "2026-12-12",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/b3-labels"
+    ],
+    "note": "Label repetition statistics; no third okchdy case."
+  },
+  {
+    "id": "Q51",
+    "section": "pistes",
+    "statement": "Spaces: the junction test lacks sensitivity; the inventory of multiple stems must separate complete series from post-hoc chosen stops.",
+    "source": "docs/PISTES.md (bullet Espaces)",
+    "date": "2026-12-12",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "Q52",
+    "section": "pistes",
+    "statement": "Reading: initials of f106r.45 remain pending; a key-free sheet allows external human evaluation; a new key must state exceptions and predict a passage without adjusting rules.",
+    "source": "docs/PISTES.md (bullet Lecture)",
+    "date": "2026-12-12",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "Q53",
+    "section": "pistes",
+    "statement": "Message-or-generator test: redo it in Italian and other languages with a letter model built on several authors, after checking power on the matched control.",
+    "source": "docs/PISTES.md (Pistes 8-9 déc)",
+    "date": "2026-12-08",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/c4-battery"
+    ],
+    "note": "C4 includes Italian prose among controls; no multi-author model."
+  },
+  {
+    "id": "Q54",
+    "section": "pistes",
+    "statement": "Other word cuts: whole-word and three-piece segmentation remain without power; can a more powerful design test them?",
+    "source": "docs/PISTES.md (Pistes 8-9 déc)",
+    "date": "2026-12-13",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q55",
+    "section": "pistes",
+    "statement": "Transposition residual: fixed orders fail and Latin/Italian anagram scores do not separate the manuscript from a no-message control; what would?",
+    "source": "docs/PISTES.md (Pistes 8-9 déc)",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "addressed",
+    "waves": [
+      "wave5/c7-ciphers"
+    ],
+    "note": "C7 tested transposition (TRANS) among seven pre-registered families."
+  },
+  {
+    "id": "Q56",
+    "section": "pistes",
+    "statement": "Line grids 2-12 columns: written order wins in both directions, but free paths between pages and context-dependent abbreviations are not covered.",
+    "source": "docs/PISTES.md (Pistes 8-9 déc)",
+    "date": "2026-12-12",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave2/b6-line-grammar",
+      "wave7/g1-position-dependence"
+    ],
+    "note": "Line-position structure tested; not free paths across pages."
+  },
+  {
+    "id": "Q57",
+    "section": "pistes",
+    "statement": "The earlier repetition report does not rule out a repertoire with several spellings per word; study 104 bounds only exact copies of precise texts.",
+    "source": "docs/PISTES.md (Pistes 8-9 déc)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "H"
+  },
+  {
+    "id": "Q58",
+    "section": "pistes",
+    "statement": "Still out of reach: quantities or words with no order, or a text with no message; progress would need a passage whose content is known otherwise.",
+    "source": "docs/PISTES.md (Pistes 8-9 déc)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave5/c7-ciphers",
+      "wave6/f0-matrix"
+    ],
+    "note": "C7/F0 test message-free generator families; no passage of known content."
+  },
+  {
+    "id": "Q59",
+    "section": "pistes",
+    "statement": "Words and drawings: measure other pixel traits (green share, drawing size) with the same method that found no word-colour link.",
+    "source": "docs/PISTES.md (Mots et dessins)",
+    "date": "2026-12-09",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave5/d2-ink",
+      "wave6/d6-fullres"
+    ],
+    "note": "Ink/colour proxies measured, not green share or drawing size against words."
+  },
+  {
+    "id": "Q60",
+    "section": "pistes",
+    "statement": "Labels and objects: no link between label form and neighbouring object was found; can a different design test it?",
+    "source": "docs/PISTES.md (Mots et dessins)",
+    "date": "2026-12-10",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/b3-labels",
+      "wave4/b4-label-registers"
+    ],
+    "note": "Label catalogues and register structure, not object association."
+  },
+  {
+    "id": "Q61",
+    "section": "pistes",
+    "statement": "Zodiac: no link between label form and ring of its figure; figure stance varies too little within a page to test.",
+    "source": "docs/PISTES.md (Mots et dessins)",
+    "date": "2026-12-11",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b2-zodiac"
+    ],
+    "note": "B2 tests whether month names are encoded and whether tokens recur across diagrams."
+  },
+  {
+    "id": "Q62",
+    "section": "pistes",
+    "statement": "Fabrication procedure: have the whole set re-read before adding another gesture to the no-message model.",
+    "source": "docs/PISTES.md (Procédé de fabrication)",
+    "date": "2026-12-19",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/c5-schwartz",
+      "wave8/h1-line-filling"
+    ],
+    "note": "Our generator reproductions probe the same territory with independent code."
+  },
+  {
+    "id": "Q63",
+    "section": "pistes",
+    "statement": "Joint segmentation of signs, spaces, abbreviations and phonetic units; BPE variants do not solve the complete problem.",
+    "source": "docs/PISTES.md (Autres pistes)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b1-corpus",
+      "wave7/g2-suffix-grammar"
+    ]
+  },
+  {
+    "id": "Q64",
+    "section": "pistes",
+    "statement": "Larger historical lexicons, other languages, abbreviation-adapted models and bigger search budgets, after proper calibration.",
+    "source": "docs/PISTES.md (Autres pistes)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave2/c2-solver"
+    ]
+  },
+  {
+    "id": "Q65",
+    "section": "pistes",
+    "statement": "Independent palaeography of the discriminating loci, without giving the evaluator the wanted word.",
+    "source": "docs/PISTES.md (Autres pistes)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "Q66",
+    "section": "pistes",
+    "statement": "Complete replication of recent studies when text and code are available, distinguishing a read summary from reproduced results.",
+    "source": "docs/PISTES.md (Autres pistes)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "addressed",
+    "waves": [
+      "wave1/e2-lit",
+      "wave2/e3-replication"
+    ],
+    "note": "E2 reviewed 2024-2026 literature; E3 independently replicated three findings."
+  },
+  {
+    "id": "Q67",
+    "section": "pistes",
+    "statement": "Comparative tests of several no-message generators and several meaningful ciphers under one budget.",
+    "source": "docs/PISTES.md (Autres pistes)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "addressed",
+    "waves": [
+      "wave3/c4-battery",
+      "wave3/c5-schwartz",
+      "wave5/c7-ciphers",
+      "wave8/h1-line-filling"
+    ]
+  },
+  {
+    "id": "Q68",
+    "section": "pistes",
+    "statement": "Analysis of organisation by quire, hand and section, without treating statistical groupings as established languages.",
+    "source": "docs/PISTES.md (Autres pistes)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "addressed",
+    "waves": [
+      "wave4/d4-scribes",
+      "wave3/b5-sections",
+      "wave4/d3-page-order"
+    ]
+  },
+  {
+    "id": "Q69",
+    "section": "pistes",
+    "statement": "Decisive progress: a short stable rule that reads pages not used to choose it, explains variants and copy errors, keeps a coherent grammar over whole passages and obtains external confirmations.",
+    "source": "docs/PISTES.md (Ce qui constituerait un progrès décisif)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave7/e4-decisive"
+    ]
+  },
+  {
+    "id": "B1",
+    "section": "bilan",
+    "statement": "The language remains unknown.",
+    "source": "docs/BILAN.md (Ce qui reste inconnu)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/b5-sections",
+      "wave7/g2-suffix-grammar"
+    ],
+    "note": "Structure measured, no language identified."
+  },
+  {
+    "id": "B2",
+    "section": "bilan",
+    "statement": "The function of the graphic units remains unknown.",
+    "source": "docs/BILAN.md (Ce qui reste inconnu)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b1-corpus",
+      "wave7/g2-suffix-grammar"
+    ]
+  },
+  {
+    "id": "B3",
+    "section": "bilan",
+    "statement": "The linguistic status of the spaces remains unknown.",
+    "source": "docs/BILAN.md (Ce qui reste inconnu)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave1/b1-corpus",
+      "wave2/b6-line-grammar"
+    ]
+  },
+  {
+    "id": "B4",
+    "section": "bilan",
+    "statement": "Whether a recoverable message is present remains unknown.",
+    "source": "docs/BILAN.md (Ce qui reste inconnu)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave5/c7-ciphers",
+      "wave6/f0-matrix",
+      "wave8/h1-line-filling"
+    ],
+    "note": "Hypothesis families constrained; message presence not decided."
+  },
+  {
+    "id": "B5",
+    "section": "bilan",
+    "statement": "The eventual coding mechanism remains unknown.",
+    "source": "docs/BILAN.md (Ce qui reste inconnu)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave5/c7-ciphers",
+      "wave6/f0-matrix"
+    ]
+  },
+  {
+    "id": "B6",
+    "section": "bilan",
+    "statement": "The meaning of the studied words remains unknown.",
+    "source": "docs/BILAN.md (Ce qui reste inconnu)",
+    "date": "2026-12-16",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "H"
+  },
+  {
+    "id": "S01",
+    "section": "suite",
+    "statement": "Legend/paragraph lecture: extend the test to all characters of the neighbourhood, each freely silent, with an algorithm independent of the first, counting complete tables and minimum silent signs, keeping positive controls.",
+    "source": "research/2026-11-18-legendes-et-paragraphes/lecture/SUITE.md",
+    "date": "2026-11-18",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "S02",
+    "section": "suite",
+    "statement": "Phrase/doublets: transfer the Latin proposal before reading its effects elsewhere - project it on the f89r2.22 legend and line, f100v.10 and .16, examine fully covered pairs with local agreement, compare with exact Celsus sequences, then run a constructed control with an artificial substitution and a second IV.12 window.",
+    "source": "research/2026-11-18-phrase-et-doublets/lecture/SUITE.md",
+    "date": "2026-11-18",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave2/c2-solver"
+    ],
+    "note": "C2 is a related solver calibration on a known cipher, not this Celsus transfer."
+  },
+  {
+    "id": "R01",
+    "section": "rapport",
+    "statement": "Initials following circular marks have not been tested; do initials behave like the ring marks?",
+    "source": "research/2026-12-15-le-debut-du-cercle/RAPPORT.md",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "R02",
+    "section": "rapport",
+    "statement": "What would justify treating a Prague-Rome document as a copy: attach the item to the 1639 sending, locate a distinctive sequence in the Voynich, then confirm an independent hidden detail.",
+    "source": "research/2026-12-15-prague-rome/RAPPORT.md",
+    "date": "2026-12-15",
+    "repo_state": "open",
+    "ours": "partial",
+    "waves": [
+      "wave3/a2-kircher",
+      "wave1/a1-anchors"
+    ],
+    "note": "Archive locations and documentary chain mapped; no copy identified."
+  },
+  {
+    "id": "R03",
+    "section": "rapport",
+    "statement": "Baths: if several places can be recognised and their legends localised independently, use two names with documented historical spellings to propose sign values.",
+    "source": "research/2026-11-18-bains-texte-clair/RAPPORT.md",
+    "date": "2026-11-18",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "R04",
+    "section": "rapport",
+    "statement": "Mandrake example: 'root' and 'root bark' should predict different neighbouring words; can a single meaning choose between competing drawings and predict hidden information?",
+    "source": "research/2026-11-18-du-dessin-au-paragraphe/RAPPORT.md",
+    "date": "2026-11-18",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "M"
+  },
+  {
+    "id": "R05",
+    "section": "rapport",
+    "statement": "Zodiac degrees: the two last refusals rest on a single Gemini pair; photos and three readings justify retaining it, but an ambiguity is not excluded - verify it separately.",
+    "source": "research/2026-12-14-degres-et-astres/RAPPORT.md",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "R06",
+    "section": "rapport",
+    "statement": "Why the f46r/f104r word-sharing comparison remains open: two neighbouring lines share word pairs with marked paragraph starts, but the continuations differ; no probability test was proposed.",
+    "source": "research/2026-12-14-mots-entre-deux-livres/RAPPORT.md",
+    "date": "2026-12-14",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  },
+  {
+    "id": "R07",
+    "section": "rapport",
+    "statement": "At f2v.5, does the dark mark above the first group belong to the prose? The two readers included it only after their results were sealed.",
+    "source": "research/2026-11-18-abreviations-scribes/RAPPORT.md",
+    "date": "2026-11-18",
+    "repo_state": "open",
+    "ours": "not",
+    "waves": [],
+    "centrality": "L"
+  }
+]

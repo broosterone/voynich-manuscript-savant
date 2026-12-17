@@ -1,0 +1,13 @@
+# exact <f116v> block of ZL3b-n.txt (line numbers 1-based)
+8499: <f116v>    <! $Q=T $P=X $F=z $B=1 $I=T $H=3 $X=V>
+8500: # page 235
+8501: # has "key-like" sequence
+8502: # has extraneous writing mixed with voynich script
+8503: # eva in < >, approximately:
+8504: # p*clabc* nomon nucor*v
+8505: #
+8506: # + nuchicon oladab<yd> + multo<d> + tc + c<h>vc + porta<d> + n +
+8507: # fix + marix + mocix + vix + ahra + maria +
+8508: <f116v.1,@Lx>     oror.sheey<!valsch vbren so nim gaf mich o>
+8509: #
+8510: # end of file

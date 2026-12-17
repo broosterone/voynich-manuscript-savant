@@ -1,0 +1,48 @@
+[
+  {
+    "url": "https://api.github.com/repos/alxbouchard/voynich-research/issues/comments/7719431484",
+    "html_url": "https://github.com/alxbouchard/voynich-research/pull/8#issuecomment-7719431484",
+    "issue_url": "https://api.github.com/repos/alxbouchard/voynich-research/issues/8",
+    "id": 7719431484,
+    "node_id": "IC_kwDOVcidac8AAAABzB0tPA",
+    "user": {
+      "login": "JF10R",
+      "id": 2191497,
+      "node_id": "MDQ6VXNlcjIxOTE0OTc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2191497?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/JF10R",
+      "html_url": "https://github.com/JF10R",
+      "followers_url": "https://api.github.com/users/JF10R/followers",
+      "following_url": "https://api.github.com/users/JF10R/following{/other_user}",
+      "gists_url": "https://api.github.com/users/JF10R/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/JF10R/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/JF10R/subscriptions",
+      "organizations_url": "https://api.github.com/users/JF10R/orgs",
+      "repos_url": "https://api.github.com/users/JF10R/repos",
+      "events_url": "https://api.github.com/users/JF10R/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/JF10R/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-12-15T01:02:43Z",
+    "updated_at": "2026-12-15T01:02:43Z",
+    "body": "Merci pour la revue : les quatre points sont exacts, corrigés ici et à la source (JF10R/voynich@648004d).\n\n- 58,81 % est une couverture en caractères, pas une proportion de mots.\n- +0,121 bit vient du crible `exp11` sur 25 langues ; le crible de 40 traités est un test distinct.\n- 464–491 paramètres : automates ajustés au Voynich ; 538 pour celui ajusté à `G9`.\n- « rang 20 » était le plafond de troncature. Sans plafond : 57 (ZL B) / 101 (IT B) sur 159, 44–50 pour `G9`, 21 pour la table 24×24, 0 pour les chiffres homophoniques. Le `logBF` écarte donc les chiffres homophoniques mais ne désigne plus `G9` : la formulation est affaiblie en conséquence.\n",
+    "author_association": "NONE",
+    "reactions": {
+      "url": "https://api.github.com/repos/alxbouchard/voynich-research/issues/comments/7719431484/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null
+  }
+]

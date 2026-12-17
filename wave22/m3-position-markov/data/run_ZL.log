@@ -1,0 +1,69 @@
+[04:11:03] ZL: 19976 tokens, 2558 lines, 4512 types
+[04:11:08] observed: sdep 0.1727  NMI3 0.0102  LR_MI 0.0276
+[04:11:08] S3_fixed: generating 200 replicates
+[04:11:31]     S3_fixed: 50/200
+[04:11:54]     S3_fixed: 100/200
+[04:12:17]     S3_fixed: 150/200
+[04:12:40]     S3_fixed: 200/200
+[04:12:40] S3_fixed: sdep -0.0029 [-0.0050, -0.0011]
+[04:12:40] S3_rand: generating 200 replicates
+[04:13:12]     S3_rand: 50/200
+[04:13:37]     S3_rand: 100/200
+[04:14:04]     S3_rand: 150/200
+[04:14:30]     S3_rand: 200/200
+[04:14:30] S3_rand: sdep -0.0027 [-0.0046, -0.0002]
+[04:14:30] S3_sticky: generating 200 replicates
+[04:18:08]     S3_sticky: 50/200
+[04:21:49]     S3_sticky: 100/200
+[04:25:38]     S3_sticky: 150/200
+[04:28:45]     S3_sticky: 200/200
+[04:28:45] S3_sticky: sdep -0.0001 [-0.0005, 0.0003]
+[04:28:45] S5_fixed: generating 200 replicates
+[04:29:11]     S5_fixed: 50/200
+[04:29:37]     S5_fixed: 100/200
+[04:30:02]     S5_fixed: 150/200
+[04:30:26]     S5_fixed: 200/200
+[04:30:26] S5_fixed: sdep -0.0028 [-0.0048, -0.0011]
+[04:30:26] S5_rand: generating 200 replicates
+[04:30:50]     S5_rand: 50/200
+[04:31:14]     S5_rand: 100/200
+[04:31:38]     S5_rand: 150/200
+[04:32:02]     S5_rand: 200/200
+[04:32:02] S5_rand: sdep -0.0027 [-0.0048, -0.0005]
+[04:32:02] S5_sticky: generating 200 replicates
+[04:34:53]     S5_sticky: 50/200
+[04:37:44]     S5_sticky: 100/200
+[04:40:33]     S5_sticky: 150/200
+[04:43:21]     S5_sticky: 200/200
+[04:43:21] S5_sticky: sdep -0.0001 [-0.0004, 0.0002]
+[04:43:21] S8_fixed: generating 200 replicates
+[04:43:45]     S8_fixed: 50/200
+[04:44:09]     S8_fixed: 100/200
+[04:44:33]     S8_fixed: 150/200
+[04:44:57]     S8_fixed: 200/200
+[04:44:57] S8_fixed: sdep -0.0028 [-0.0046, -0.0008]
+[04:44:57] S8_rand: generating 200 replicates
+[04:45:23]     S8_rand: 50/200
+[04:45:48]     S8_rand: 100/200
+[04:46:13]     S8_rand: 150/200
+[04:46:39]     S8_rand: 200/200
+[04:46:39] S8_rand: sdep -0.0026 [-0.0048, -0.0006]
+[04:46:39] S8_sticky: generating 200 replicates
+[04:49:05]     S8_sticky: 50/200
+[04:51:32]     S8_sticky: 100/200
+[04:53:58]     S8_sticky: 150/200
+[04:56:26]     S8_sticky: 200/200
+[04:56:26] S8_sticky: sdep -0.0001 [-0.0005, 0.0003]
+[04:56:26] LAD-1: 200 replicates
+[04:56:37]     LAD-1: 25/200
+[04:56:49]     LAD-1: 50/200
+[04:57:00]     LAD-1: 75/200
+[04:57:11]     LAD-1: 100/200
+[04:57:23]     LAD-1: 125/200
+[04:57:34]     LAD-1: 150/200
+[04:57:46]     LAD-1: 175/200
+[04:57:57]     LAD-1: 200/200
+[04:57:57] LAD-1: sdep 0.1073
+[04:57:57] NC-1: shuffle control
+[04:58:39] NC-1: sdep -0.0011
+[04:58:39] wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave22/m3-position-markov/data/results_ZL.json

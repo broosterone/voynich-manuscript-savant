@@ -1,0 +1,194 @@
+{
+ "ZL": {
+  "A1_physical_lines": {
+   "lines": 3847,
+   "tokens": 33973,
+   "a": 605,
+   "b": 3242,
+   "c": 5471,
+   "d": 24655,
+   "or": 0.8409702958485271,
+   "fisher_p": 0.0001898461769521016,
+   "null_median": 0.942895223434566,
+   "null_q999": 1.075188615534214
+  },
+  "A2_junction_suffix": {
+   "junctions": 3641,
+   "matches": 283,
+   "null_mean": 376.685,
+   "ratio": 0.7512908663737605,
+   "null_mode": "tokens",
+   "p_perm": 1.0
+  },
+  "A2_junction_suffix_finals_null": {
+   "junctions": 3641,
+   "matches": 283,
+   "null_mean": 258.154,
+   "ratio": 1.0962448770888695,
+   "null_mode": "finals",
+   "p_perm": 0.04095904095904096
+  },
+  "A2_junction_suffix_currier_B": {
+   "junctions": 2232,
+   "matches": 186,
+   "null_mean": 259.662,
+   "ratio": 0.7163158259583613,
+   "null_mode": "tokens",
+   "p_perm": 1.0
+  },
+  "A2_junction_suffix_currier_B_finals_null": {
+   "junctions": 2232,
+   "matches": 186,
+   "null_mean": 171.112,
+   "ratio": 1.0870073402216092,
+   "null_mode": "finals",
+   "p_perm": 0.07992007992007992
+  },
+  "A3_char_mi": {
+   "pairs_within": 30091,
+   "pairs_across": 3641,
+   "chars_last": 33,
+   "chars_first": 24,
+   "mi_within": 0.19810785384310695,
+   "mi_across": 0.06153745945541178,
+   "d": 0.13657039438769517,
+   "null_d_median": -0.03673332804350692,
+   "null_d_q99": -0.026632422632321174,
+   "p_perm": 9.999000099990002e-05
+  },
+  "A4_position_profile": {
+   "line_start_vs_rest": {
+    "side": [
+     493,
+     3354
+    ],
+    "other": [
+     5583,
+     24543
+    ],
+    "or": 0.64616566967766,
+    "fisher_p": 1.8215061071574248e-19
+   },
+   "penultimate_vs_nonfinal": {
+    "side": [
+     695,
+     3119
+    ],
+    "other": [
+     5470,
+     24623
+    ],
+    "or": 1.0030511232388857,
+    "fisher_p": 0.9467070072272534
+   },
+   "line_final_vs_nonfinal": {
+    "side": [
+     605,
+     3242
+    ],
+    "other": [
+     5471,
+     24655
+    ],
+    "or": 0.8409702958485271,
+    "fisher_p": 0.0001898461769521016
+   }
+  }
+ },
+ "IT": {
+  "A1_physical_lines": {
+   "lines": 3846,
+   "tokens": 33452,
+   "a": 605,
+   "b": 3241,
+   "c": 5472,
+   "d": 24134,
+   "or": 0.8233027448029722,
+   "fisher_p": 2.63136866187354e-05,
+   "null_median": 0.9364728732177291,
+   "null_q999": 1.0628915522939018
+  },
+  "A2_junction_suffix": {
+   "junctions": 3640,
+   "matches": 283,
+   "null_mean": 393.958,
+   "ratio": 0.7183506871290848,
+   "null_mode": "tokens",
+   "p_perm": 1.0
+  },
+  "A2_junction_suffix_finals_null": {
+   "junctions": 3640,
+   "matches": 283,
+   "null_mean": 262.12,
+   "ratio": 1.0796581718296963,
+   "null_mode": "finals",
+   "p_perm": 0.059940059940059943
+  },
+  "A2_junction_suffix_currier_B": {
+   "junctions": 2231,
+   "matches": 186,
+   "null_mean": 269.263,
+   "ratio": 0.6907744472875962,
+   "null_mode": "tokens",
+   "p_perm": 1.0
+  },
+  "A2_junction_suffix_currier_B_finals_null": {
+   "junctions": 2231,
+   "matches": 186,
+   "null_mean": 173.39,
+   "ratio": 1.072726224119038,
+   "null_mode": "finals",
+   "p_perm": 0.13386613386613386
+  },
+  "A3_char_mi": {
+   "pairs_within": 29571,
+   "pairs_across": 3640,
+   "chars_last": 20,
+   "chars_first": 22,
+   "mi_within": 0.18152089365300011,
+   "mi_across": 0.049423418037700756,
+   "d": 0.13209747561529936,
+   "null_d_median": -0.03166226548422442,
+   "null_d_q99": -0.02254398117959916,
+   "p_perm": 9.999000099990002e-05
+  },
+  "A4_position_profile": {
+   "line_start_vs_rest": {
+    "side": [
+     496,
+     3350
+    ],
+    "other": [
+     5581,
+     24025
+    ],
+    "or": 0.637365047188355,
+    "fisher_p": 9.931381025985729e-21
+   },
+   "penultimate_vs_nonfinal": {
+    "side": [
+     692,
+     3124
+    ],
+    "other": [
+     5470,
+     24106
+    ],
+    "or": 0.9761867197868949,
+    "fisher_p": 0.6100990696817548
+   },
+   "line_final_vs_nonfinal": {
+    "side": [
+     605,
+     3241
+    ],
+    "other": [
+     5472,
+     24134
+    ],
+    "or": 0.8233027448029722,
+    "fisher_p": 2.63136866187354e-05
+   }
+  }
+ }
+}

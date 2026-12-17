@@ -1,0 +1,67 @@
+{
+ "manuscript_ZL": {
+  "multi_classes": 1076,
+  "mean_top_share": 0.6269,
+  "median_top_share": 0.6
+ },
+ "manuscript_IT": {
+  "multi_classes": 1113,
+  "mean_top_share": 0.6332,
+  "median_top_share": 0.6111
+ },
+ "manuscript_GC": {
+  "multi_classes": 902,
+  "mean_top_share": 0.6503,
+  "median_top_share": 0.6667
+ },
+ "plain_Latin": {
+  "multi_classes": 101,
+  "mean_top_share": 0.6578,
+  "median_top_share": 0.6667
+ },
+ "ana1_Latin": {
+  "multi_classes": 2165,
+  "mean_top_share": 0.3456,
+  "median_top_share": 0.3333
+ },
+ "ana2_Latin": {
+  "multi_classes": 2362,
+  "mean_top_share": 0.3879,
+  "median_top_share": 0.5
+ },
+ "ana3_Latin": {
+  "multi_classes": 2161,
+  "mean_top_share": 0.3878,
+  "median_top_share": 0.5
+ },
+ "rand_Latin": {
+  "multi_classes": 1353,
+  "mean_top_share": 0.4772,
+  "median_top_share": 0.5
+ },
+ "plain_Italian": {
+  "multi_classes": 251,
+  "mean_top_share": 0.6579,
+  "median_top_share": 0.6667
+ },
+ "ana1_Italian": {
+  "multi_classes": 1838,
+  "mean_top_share": 0.3765,
+  "median_top_share": 0.4
+ },
+ "ana2_Italian": {
+  "multi_classes": 1831,
+  "mean_top_share": 0.4096,
+  "median_top_share": 0.5
+ },
+ "ana3_Italian": {
+  "multi_classes": 1682,
+  "mean_top_share": 0.4078,
+  "median_top_share": 0.5
+ },
+ "rand_Italian": {
+  "multi_classes": 1394,
+  "mean_top_share": 0.4713,
+  "median_top_share": 0.5
+ }
+}

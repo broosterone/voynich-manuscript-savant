@@ -1,0 +1,154 @@
+{
+  "ZL": {
+    "herbal": {
+      "pages": 129,
+      "tokens": 11467,
+      "tested": 188,
+      "significant": 66
+    },
+    "astronomical": {
+      "pages": 20,
+      "tokens": 2158,
+      "tested": 58,
+      "significant": 6
+    },
+    "cosmological": {
+      "pages": 11,
+      "tokens": 2193,
+      "tested": 66,
+      "significant": 3
+    },
+    "biological": {
+      "pages": 19,
+      "tokens": 6351,
+      "tested": 144,
+      "significant": 50
+    },
+    "pharmaceutical": {
+      "pages": 16,
+      "tokens": 2543,
+      "tested": 81,
+      "significant": 16
+    },
+    "recipes": {
+      "pages": 23,
+      "tokens": 10820,
+      "tested": 197,
+      "significant": 64
+    }
+  },
+  "IT": {
+    "herbal": {
+      "pages": 129,
+      "tokens": 11365,
+      "tested": 180,
+      "significant": 58
+    },
+    "astronomical": {
+      "pages": 20,
+      "tokens": 2136,
+      "tested": 56,
+      "significant": 6
+    },
+    "cosmological": {
+      "pages": 10,
+      "tokens": 1673,
+      "tested": 52,
+      "significant": 0
+    },
+    "biological": {
+      "pages": 19,
+      "tokens": 6356,
+      "tested": 144,
+      "significant": 53
+    },
+    "pharmaceutical": {
+      "pages": 16,
+      "tokens": 2529,
+      "tested": 79,
+      "significant": 14
+    },
+    "recipes": {
+      "pages": 23,
+      "tokens": 10673,
+      "tested": 194,
+      "significant": 57
+    }
+  },
+  "it_replication": {
+    "herbal": {
+      "zl_significant": 66,
+      "found_in_it": 66,
+      "tested_in_it": 61,
+      "same_sign": 61,
+      "replicated": 56
+    },
+    "astronomical": {
+      "zl_significant": 6,
+      "found_in_it": 6,
+      "tested_in_it": 6,
+      "same_sign": 6,
+      "replicated": 5
+    },
+    "cosmological": {
+      "zl_significant": 3,
+      "found_in_it": 3,
+      "tested_in_it": 1,
+      "same_sign": 1,
+      "replicated": 0
+    },
+    "biological": {
+      "zl_significant": 50,
+      "found_in_it": 50,
+      "tested_in_it": 50,
+      "same_sign": 50,
+      "replicated": 50
+    },
+    "pharmaceutical": {
+      "zl_significant": 16,
+      "found_in_it": 16,
+      "tested_in_it": 16,
+      "same_sign": 16,
+      "replicated": 14
+    },
+    "recipes": {
+      "zl_significant": 64,
+      "found_in_it": 64,
+      "tested_in_it": 60,
+      "same_sign": 60,
+      "replicated": 58
+    }
+  },
+  "spearman_delta_ZL_vs_IT": {
+    "herbal": {
+      "n_words": 178,
+      "rho": 0.9841609450132175,
+      "p": 3.534792839977511e-134
+    },
+    "astronomical": {
+      "n_words": 51,
+      "rho": 0.9231674208144796,
+      "p": 5.522842543708146e-22
+    },
+    "cosmological": {
+      "n_words": 50,
+      "rho": 0.8785266648389393,
+      "p": 5.151451438048246e-17
+    },
+    "biological": {
+      "n_words": 138,
+      "rho": 0.9887930080038151,
+      "p": 3.225099533780346e-114
+    },
+    "pharmaceutical": {
+      "n_words": 73,
+      "rho": 0.9733573997239788,
+      "p": 3.7493290350016274e-47
+    },
+    "recipes": {
+      "n_words": 186,
+      "rho": 0.9795909137972666,
+      "p": 3.68559121529229e-130
+    }
+  }
+}

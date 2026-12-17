@@ -1,0 +1,13 @@
+=== ZL ===
+pages: 12 tokens all: 1296 tokens labels: 345
+T1 labels: {'R_obs': 49, 'p_R': 0.9898010198980102, 'M_obs': 4, 'p_M': 1.0, 'ntok': 345}
+T1 all   : {'R_obs': 359, 'p_R': 0.9943005699430058, 'M_obs': 12, 'p_M': 0.5302469753024698, 'ntok': 1296}
+T2 labels: {'J_obs': 0.038461538461538464, 'p': 0.11498850114988501, 'rank_of_mean_pair_J': 14, 'n_pairs': 66, 'pair_J': {'f70v1-f71r': 0.0, 'f71v-f72r1': 0.0769}}
+T2 all   : {'J_obs': 0.07987378859589814, 'p': 0.49795020497950204, 'rank_of_mean_pair_J': 32, 'n_pairs': 66, 'pair_J': {'f70v1-f71r': 0.0552, 'f71v-f72r1': 0.1046}}
+T3       : {'C_obs': 0.6619234497402758, 'p': 0.702029797020298, 'n_tokens_eligible': 8, 'eligible': ['am', 'ar', 'okal', 'okeey', 'okeody', 'oky', 'otal', 'otaly']}
+=== IT ===
+pages: 12 tokens all: 1299 tokens labels: 363
+T1 labels: {'R_obs': 55, 'p_R': 0.9862013798620138, 'M_obs': 5, 'p_M': 0.9477052294770523, 'ntok': 363}
+T1 all   : {'R_obs': 341, 'p_R': 0.9995000499950005, 'M_obs': 10, 'p_M': 1.0, 'ntok': 1299}
+T2 labels: {'J_obs': 0.059841179807146906, 'p': 0.008799120087991202, 'rank_of_mean_pair_J': 5, 'n_pairs': 66, 'pair_J': {'f70v1-f71r': 0.0465, 'f71v-f72r1': 0.0732}}
+T2 all   : {'J_obs': 0.09352550903683368, 'p': 0.0745925407459254, 'rank_of_mean_pair_J': 13, 'n_pairs': 66, 'pair_J': {'f70v1-f71r': 0.0709, 'f71v-f72r1': 0.1161}}

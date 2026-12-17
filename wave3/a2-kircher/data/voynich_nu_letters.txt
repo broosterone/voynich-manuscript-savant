@@ -1,0 +1,425 @@
+ 
+ Voynich MS - 17th Century letters related to the MS 
+ Voynich MS - 17th Century letters related to the MS 
+ Note ! 
+Sometime in 2025 it appeared that all external links to the repository of Kircher carteggio
+scans, that I have been using here, have stopped to work. Clicking on these links will fail.
+I am still considering how to fix that.
+ Introduction 
+From 1912 to 2000, the only known reference to the Voynich MS was the 1665 letter from Johannes Marcus Marci 
+to Athanasius Kircher, which was found in 1911 or 1912 together with the MS. In this letter, Marci refers to 
+a previous owner of the MS, from whom he had inherited it, but unfortunately he does not provide the name
+of this person.
+Wilfrid Voynich already considered in 1921 that 
+this may have been one Georgius Barschius, because this man had left his alchemical library to Marci
+ (1) . 
+In 1998 I noted in Fletcher (1988)
+ (2) , 
+that the Kircher correspondence he had been studying included a letter to Kircher from one Georg Baresch. 
+At that time it was impossible to obtain a copy of this letter, until the year 1999, just before the entire 
+Kircher correspondence was digitised and published. I obtained a transcription of the letter through the kind 
+collaboration of the historians running this digitisation project
+ (3) . 
+This letter was written in 1639, i.e. 26 years before the above-mentioned letter from Marci, and it finally 
+confirmed Voynich's suspicion that Barschius was the earlier owner of the MS.
+Additional letters of interest for the Voynich MS were later found in the same collection after it was completely digitised
+ (4) . 
+Some years later, the Czech historian Josef Smolka told me that he had found a mention of the Voynich MS in 
+an even earlier letter from Athanasius Kircher to the Prague mathematician Theodor Moretus S.J., which has 
+been preserved in Moretus' mathematical diaries.
+Most of these letters are treated in detail at the excellent 
+ >>web
+site of Philip Neal .
+I will not repeat information from that web site here, but include pointers to it. Before going to each letter 
+in more detail, the following overview summarises the letters and their relationship to each other and to 
+the Voynich MS.
+More information about the most important people mentioned in this page may be found in the
+ biographies page .
+ Overview 
+Some time around October 1637
+ (5) ,
+the Prague citizen and (amateur) alchemist Georgius Barschius decided to get help from Athanasius Kircher in Rome, 
+in order to be able to read a MS that he had in his library, which was written in an unintelligible script. 
+He believed that Kircher 
+might be able to help because of Kircher's investigations into the languages of the East, in particular Egyptian. 
+Barschius had copies made of the writing in the MS and had these sent to Kircher by the mathematician 
+Theodor Moretus S.J.. This submission was part of a letter from Moretus to Kircher towards the end of 1637. 
+This letter (we may refer to it as letter 37) has been lost, but we know about its existence from references 
+to it in two other letters that have been preserved (letters
+ 39a 
+and 
+ 39b 
+below). What we may infer about this lost letter is described under those headings.
+In March 1639, Kircher finally responded to Moretus, saying that he had received the mysterious writing, and had 
+not yet been successful in interpreting it. This is letter 
+ 39a 
+described below.
+Six weeks after that (21 April 1639), Barschius wrote to Kircher directly (letter
+ 39b ),
+saying that he heard from Moretus that his earlier submission had reached him. He reiterated his questions and 
+provided some insight into his own ideas. In particular, he wrote that he believed that the MS deals with medicine, 
+and he summarised the illustrations in the MS. The tone of this letter is described by Philip Neal as patronising 
+and self-important. 
+We don't know about any response from Kircher to this letter, but it seems to have prompted him to inquire with 
+Marci about Barschius. We may infer this from at least one letter of Marci to Kircher from 1640, in which Marci 
+includes a positive recommendation of Barschius' character (letter 
+ 40 
+below).
+We have no further correspondence about this topic until 1665, when Marci, already at an advanced age and with 
+his eyesight declining, sends the MS to Kircher with an accompanying letter. This is the well-known 'Marci letter' 
+which is included as letter 
+ 65 
+below. Marci was clearly very eager to know Kircher's opinion, because after sending this letter he had his friend 
+Godefrid Aloys Kinner ask Kircher on two occasions if he had made any progress with his mysterious book (letters 
+ 66 
+and 
+ 67 
+below).
+ Letter 39a: Kircher to Moretus, 12 March 1639 
+Moretus had written to Kircher in 1637, on behalf of Barschius. From a later letter 
+( 39b 
+below) we know that Barschius was 
+prompted by the appearance of Kircher's Prodromus Coptus in 1636,
+and he hoped that Kircher might be able to decipher his mysterious MS. This letter has not been preserved. 
+However, Kircher's response to this letter was discovered by the Czech historian Josef Smolka. Kircher's letter 
+has been glued into one of the scientific notebooks of Th. Moretus, now fol.73 (previously fol.70) of MS VI B 12b 
+of the Czech National Library. This letter was first published, with a discussion, in Smolka and Zandbergen (2010) 
+ (6) .
+In May 2016 I was able to consult the notebook myself, and I obtained permission to show a copy of the letter here 
+(click on the image to see the entire letter).
+Following is a new transcription of the entire letter, made by Philip Neal, which resolves a number of issues 
+with the original transcription published in Smolka and Zandbergen (2010) 
+ (see note 6) .
+R[everen]de P[ate]r in Chr[ist]o
+Pax Chr[ist]i
+E literis R[everentiae] V[estrae] nuper ad me datis (quibus quam medullitus delectatus sum uix dici potest) luculenter 
+sane apparuit; R[everentiam] V[estram] officiosum quoddam mihi belli genus indixisse quo mutua beneficiorum collatione 
+non me vincere tantum, sed et prorsus deuincere, deuincireque sibi uelle uidetur; ego certè in hoc laudabili certamine 
+ultro ipsi herbas porrigo, dum exiguitas mea me superiorem esse non permittit.
+Porrò Obseruationes magneticae, quas literis suis inclusas mihi transmisit, adeo animum meum potenter traxerunt, 
+Vt in unam eandemque cum illa sententiam penitus coaluerim, ingeniorumque 
+ὁμόιωσις
+satis declarat, magneticum quiddam in mundo latere, quo vti omnia heracleotica illa catena, ita et similia ingenia 
+coniungantur cum itaque mecum in omnibus consentiat, certe eae uel hoc capite dignissimae uisae sunt quae cum 
+honorifica nomini[s] sui mentione publici quoque iuris fierent.
+Caeterum libellum nescio quibus steganographicis mysterijs refertum, quem literis suis coniunctum mihi transmisit, 
+obiter examinatum, non tam ingeniosum, quam laboriosum Oedipum requirere comperi; Multas huius farinae scripturas 
+uarijs occasionibus me dissoluisse memini imo et iam circa hanc quoque molientis ingenijque pruritus aliquid tentaret, 
+nisi nimiae urgentissimaeque occupationes ab importuno huiusmodi labore me reuocarent, ubi tamen maius otium, 
+oportuniusque tempus nactus fuero, aliquid, Genio praesertim enthusiasmoque fauente, in ea dissoluanda me tentaturum confido.
+Alterum denique folium quod ipsi ignoto characteris
+ (7) 
+genere scriptum uidebatur illyrico idiomate, charactere quem 
+D. Hieronymi uulgo uocant, impressum sciat; utunturque eodem charactere hic Romae in missalibus alijsque sacris libris 
+illyrico sermone imprimendis. 
+De Mensuris diversorum pedum, quas ipse haud dubie auide exspectat, cum ex Sicilia alijsque locis responsum necdum 
+acceperim, modo sileo; ubi eas recepero, vna cum fusioribus litteris R[everentiae] V [estrae] propediem transmittam.
+Nihil igitur restat nisi ut me R[everentiae] V[estrae] s[anctissimi]s s[acrificii]s et o[rationibu]s commendem.
+Datum Romae 12 Martij 1639.
+Salutem humiliter me veré impertiri ne gravetur R[euerendo] P[atri] Rectori ita et R[euerendo] P[atri] Santino aliijsque 
+notis
+R[everentiae] V[estrae] Seruus in Chr[ist]o
+Athanasius Kircher
+Before going into the interpretation of this letter, it is worth pointing out that this is a response from Kircher to the
+earliest known letter from any Bohemian scientist to Kircher. That (now lost) letter marks the start of a very extensive 
+correspondence between at least 20 different Bohemians and Kircher, spanning 4 decades
+ (8) . 
+Moretus had sent three more letters to Kircher, and probably got one response from Kircher on other topics, before 
+receiving the above response
+ (9) . 
+From these earlier letters we know that the contact between Moretus and Kircher was established by Martinus Santinus S.J., 
+who is also greeted by Kircher in this letter, and who will be mentioned again below. 
+Kircher's response covers three topics: magnetism, a booklet with unintelligble writing, and the various dimensions of 
+the measure 'foot'. The first and third topic recur in other letters between them. The second is the one that primarily 
+interests us, since this almost certainly refers to copies of the text of the Voynich MS that had been sent to Kircher. 
+Following is a translation by Philip Neal
+ (10) 
+of the second part of the letter.
+As for the book filled with some sort of mysterious steganography which you enclosed with your letter, I have looked at 
+it and have concluded that it requires application rather than insight in its solver. I can recall solving many writings 
+of this kind when the occasion presented itself, and the itch of my mind working would have tried out some ideas on it 
+if only many very urgent tasks did not call me away from unsuitable work of this kind. However, when I have more free 
+time and can take advantage of a more suitable moment, I expect I shall try to solve it when the mood and inspiration 
+take me.
+Finally, I can let you know that the other sheet which appeared to be written in the same unknown script is printed in 
+the Illyrian language in the script commonly called St Jerome's, and they use the same script here in Rome to print 
+missals and other holy books in the Illyrian language.
+It is clear that Kircher had looked at the mysterious writing, supposed that it requires effort rather than genius to 
+solve, but he has not been successful. He immediately reminds Moretus that he has solved many such riddles already, and 
+he will come back to it when he feels more like it.
+He then he discusses a second sheet that was sent with the booklet. In the past this has led to some doubts, due to the 
+absence of a reliable translation. With respect to this second sheet, which is printed, Kircher immediately recognises 
+the writing as being "Illyrian [...] commonly called St.Jerome's". This is a reference to the Glagolitic script
+ (11) . 
+Kircher refers to this second sheet as: "appeared to be written in the same unknown script". Since Kircher does 
+not recognise the first writing, while he does recognise the second, we may safely conclude on the one hand that the 
+first writing is not in Glagolitic, and on the other that the suggestion that the two writings are similar must have 
+been made by Moretus and/or Barschius. This first point is also obvious, because if it were Glagolitic, all of 
+Kircher's earlier considerations about this 'riddle' would not make any sense. 
+How certain can we be that this first part is really a transcription of the Voynich MS? We learn a bit more from the 
+following letter, and the question is finally analysed
+ further below .
+ Letter 39b: Barschius to Kircher, 21 April 1639 
+This letter is preserved in the Archives of the Pontificia Università Gregoriana in Rome, shelfmark APUG 557,
+fol. 353. It was originally transcribed by M.J.Gorman, and informally discussed in internet communications. 
+Like the previous letter it was first published in Smolka and Zandbergen (2010)
+ (see note 7) .
+In the following, as for all subsequent letters, transcription, translation and comments are from Philip Neal.
+ >> Transcription .
+ >> Translation .
+ >> Notes .
+ >>IMAGE: recto side of letter .
+ >>IMAGE: verso side of letter .
+ >>IMAGE: wrapper with seal and address 
+To add a few comments in addition to those from Philip Neal cited above: Barschius, who signs his name as 
+M. Georgius Baresch, writes that he already sent a letter 1.5 years before (making it end 1637), and got confirmation 
+from the mathematician Theodor Moretus S.J. that this letter actually reached Rome. His description of the MS is 
+very brief:
+From the pictures of herbs, of which there are a great many in the codex, and of varied images, stars and other 
+things bearing the appearance of chemical symbolism, it is my guess that the whole thing is medical...
+Still, there can be little doubt that he is indeed talking about the Voynich MS ( see also below ).
+He presents his views about the MS
+ (12) , 
+and urges Kircher to translate the unknown writing. For that purpose, he had sent a copy of some of the MS text to Kircher:
+And so I ordered a certain old book to be transcribed in part, with the writing closely imitated...
+Thus, he specifically writes that he had not sent any original parts of the MS, but copies of the text made by someone 
+else than himself. Without the original letter from Moretus, we don't know what form this submission took, e.g. whether 
+any drawings were included, how many pages/sheets were sent, and whether it was presented as a 'book'. 
+Another point of interest is who took this letter to Rome. Barschius writes: 
+Since a clerical individual is setting out for Italy and Rome itself I have seized the occasion to get him to take 
+this letter with him.
+[...]
+(the bearer of this letter will inform you that he saw it with his own eyes). 
+In 1639 Barschius and Marci were already close friends, and Marci was preparing for his trip to Kircher, but Marci 
+does not fit the description of a 'clerical individual'. Other participants to the same journey were Baron 
+Franciscus Sternberg and Fr. Ignatius Roio S.J.. 
+ Letter 40: Marci to Kircher, 12 September 1640 
+This letter is also preserved in the Archives of the Pontificia Università Gregoriana in Rome, shelfmark APUG 557, 
+fol. 127r. Marci's visit to Kircher around the year 1640 was the start of a long friendship, and the two corresponded 
+regularly in the years to come: 37 letters from Marci to Kircher have been preserved, spanning from 1640 to 1665. 
+They are discussed in Fletcher (1972)
+ (13) .
+Marci's first letter to Kircher was sent on 3 August 1640, while still on the way back from Rome to Prague. 
+His second letter was sent from Prague on 12 September, and includes another attachment from Baresch, with a 
+recommendation from Marci ( certe vir optimus ), and indicating that Barschius is only 
+interested in advancing medicine, not in money.
+ >>Transcription .
+ >>Translation .
+ >>Notes .
+ >>IMAGE: recto side of letter .
+ Letter 41: Marci to Kircher, 12 January 1641 
+This third letter from Marci is equally preserved in the Archives of the Pontificia Università Gregoriana 
+in Rome, shelfmark APUG 557, fol. 64r. It just briefly mentions Barschius and Santinus.
+ >>Transcription .
+ >>Translation .
+ >>Notes .
+ >>IMAGE:recto side of letter .
+ >>IMAGE: wrapper with seal and address 
+(possibly, but not necessarily of this letter.)
+ Letter 65: Marci to Kircher, 19 August 1665 
+After the death of Barschius, which must have occurred between 1646 and 1662
+ (14) ,
+Marci inherited (among other items) the Voynich MS from him
+ (see note 1) ,
+and in 1665 he donated it to Kircher
+ (15) . 
+The accompanying letter, now preserved in the Beinecke Library of Yale University (MS 408A), has been discussed 
+already at length in various publications. It is his penultimate letter to Kircher, as far as we know. 
+Both this letter and the last one preserved 
+ (16) 
+were not written by himself, but by a scribe. From the handwriting it is clear that both are from the same scribe, 
+who has not yet been identified. The signature of both letters seems to have been added by Marci himself. 
+It is known that his eyesight detoriorated badly towards the end of his life.
+ >>Transcription .
+ >>Translation .
+ >>Notes .
+ >>IMAGE: recto side of letter 
+ >>IMAGE: verso side of letter 
+Beside the MS itself, Marci sends the attempts by Barschius in translating it, which should demonstrate to Kircher 
+how much he has tried over the years. These notes have not been preserved.
+ Letter 66: Kinner to Kircher, 4 January 1666 
+Both early 1666 and early 1667, Godefrid Aloys Kinner, a friend of Marci, inquires on Marci's behalf whether Kircher 
+has made any progress in translating the mysterious book which Marci had sent the year before. These were written 
+shortly before Marci's death and it is possible that Marci's eyesight prevented him from writing himself. 
+The first letter is preserved in the Archives of the Pontificia Università Gregoriana in Rome, shelfmark 
+APUG 562, fol. 138.
+ >>Transcription .
+ >>Translation .
+ >>Notes .
+ >>IMAGE: recto side of letter .
+ >>IMAGE: verso side of letter .
+ Letter 67: Kinner to Kircher, 5 January 1667 
+This letter is preserved in the Archives of the Pontificia Università Gregoriana in Rome, shelfmark 
+APUG 562, fol. 151.
+ >>Transcription .
+ >>Translation .
+ >>Notes .
+ >>IMAGE: recto side of letter .
+ >>IMAGE: verso side of letter .
+From this letter we learn the interesting detail that the Voynich MS with letter 
+ 65 
+were brought to Rome by the father provincial of Bohemia. In 1665 this was Fr. Daniel Krupsky
+ (17) . 
+ Concluding analysis 
+Let us assess whether we can be certain that all above letters are referring to the Voynich MS. Are the three 
+instances of a book with unintelligible writing (the Voynich MS as we know it, the book sent by Marci to Kircher 
+and the book referred to by Barschius / Moretus) all one and the same? The silence of Kircher about the Voynich MS 
+after 1665 has been seen by several authors as an indication that Kircher never received the book
+ (18) . 
+However, we are helped by the fact that the several letters include clear references to each other, and by the 
+excerpt of Marci (1662)
+ (see note 1) 
+identifying Barschius as at least one person from whom Marci inherited books. The cross-references are visualised 
+in the following figure:
+Blue arrows are references from letters to earlier letters. Green arrows are references in the letters to 
+'a book with unintelligible writing', or naming Barschius. The yellow reference to Barschius means he is referred 
+to, but not explicitly named, while the red arrow means he is the author of the letter in question. 
+That Marci refers to Barschius in letter 
+ 65 
+is beyond reasonable doubt, by the reference in Marci (1662)
+ (see note 1) 
+and the close match between the contents of his letter with that of letter 
+ 39b .
+Letters 39b, 40, 41, 66 and 67 are all preserved together in the Kircher correspondence in the historical archives 
+of the Gregorian University in Rome. Letters 37 and 65 could or should also have been in the same collection but 
+they are not. Letter 65 has clearly always been preserved inside the MS. For a long time its discovery was shrouded
+in mystery, as Voynich never explained where he found the Voynich MS together with the letter. However, this has now
+been resolved, and it was part of a collection of old manuscripts hidden by the Jesuits in 1873
+ (19) . 
+Both this letter and letter 37 were apparently not filed by Kircher in his volumes of correspondence. 
+This is, however, not at all extraordinary. It is known from studies of Kircher's 
+correspondence that many letters are missing from it
+ (20) . 
+Kircher clearly did not file all letters consistently into his bound correspondence.
+From letters 
+ 66 
+and 
+ 67 
+it is definitely certain that Marci had sent a book for translation or decipherment to Kircher. We can safely conclude 
+that he also received it, because the collection in which Voynich found the MS (with the letter) was one hidden by 
+P. Beckx in 1873
+ (see note 19) . 
+This collection included other books and manuscripts owned by Kircher. In particular, before 
+they were hidden, both Kircher's correspondence and the Voynich MS were together in the library of the 
+ Collegium Romanum 
+ (21) . 
+Another concern that has been raised is that the Voynich MS is not listed in the museum catalogue by De Sepi
+ (22) .
+This is not an issue, becuase we know that this catalogue certainly does not list all his books and manuscripts. 
+Equally not listed is Vat.Lat.11698, or another number of manuscripts that trace back to Kircher, and which are still 
+preserved in the National Library of Rome or the archives of the Society of Jesus, equally in Rome
+ (see note 21) . 
+The description of the MS with unintelligible writing found in letter 
+ 39b 
+is a brief but adequate description of the Voynich MS. Some people have wondered about the lack of mention of the 
+conspicuous small naked women in the MS
+ (23) . 
+This is, however, very easy to explain. In Barschius' short description his intention is not to provide a complete 
+description of the MS. His intention is to highlight those points that support his thesis that it is a book 
+concerning medicine.
+From the pictures of herbs, of which there are a great many in the codex, and of varied images, stars and other 
+things bearing the appearance of chemical symbolism, it is my guess that the whole thing is medical...
+The small naked women simply do not (obviously) fall into that category, which explains their omission in this sentence. 
+Apart from that, everything is there: the unintelligle writing, the great many herbs, the stars and the 'other things 
+bearing the appearance of chemical symbolism'.
+The reference in letter 
+ 39b 
+to letter 
+ 39a 
+consists of Barschius mentioning that father Moretus had just confirmed to him that his earlier submission had 
+reached Rome (after having waited for a response for a long time). The timing of the two events (just a few weeks 
+between letters
+ 39a and 39b ) confirm beyond reasonable doubt that these are about the same 
+mysterious writing.
+All other references are clear and plain, and there can be no doubt that all letters refer to the same MS, which 
+we now know as the Voynich MS. 
+ Acknowledgments 
+The letter from Kircher to Moretus is fol.73 of MS VI B 12b of the National Library of the Czech Republic, who 
+own the rights to this image. It is shown here with the kind permission of the library. Further distribution is 
+not allowed.
+I am indebted to M.J. Gorman, then of the Institute and Museum of the History of Science, Florence, for providing 
+the initial Latin transcription of the letter from Barschius. Philip Neal has provided a great service by 
+transcribing a multitude of letters and translating and commenting on many of these. I am especially grateful that 
+he translated the 1639 letter from Kircher to Moretus on my request, with the expert help from Thomas E. Conlon
+ (see note 10) . 
+ Notes 
+ 1 
+ The inheritance by Marci of the alchemical library of Georgius Barschius is mentioned by Marci in his book 
+ Philosophia Vetus Restituta (1662) . The relevant parts are
+ quoted here .
+ This was most probably first discovered by miss Howe, working for Voynich's antiquarian book business,
+ for which see here .
+ 2 
+ See Fletcher (1988) . 
+ 3 
+ Michael John Gorman and Nick Wilding. More details of these events may be found 
+ here . 
+ 4 
+ Primarily by Jorge Stolfi.
+ 5 
+ Barschius writes in his letter of 21 April 1639 that this was 1.5 years earlier.
+ 6 
+ See Smolka and Zandbergen (2010) .
+ This publication is in German and not available online, so relative little known.
+ 7 
+ Philip Neal had characteri , which would be dative, but the letter
+ appears to say characteris , which is genetive and fits better.
+ The word ipsi , while clearly written as such, is a complication.
+ Neal and Conlon translate it as 'same', which would be incorrect in classical Latin, but possibly
+ acceptable usage during the late Renaissance.
+ 8 
+ For more information, see a 
+ >>dedicated page at Philip Neal's site .
+ 9 
+ These letters from Moretus were dated 25 December 1638, 8 January 1639 and 19 February 1639. 
+ He probably received one response from Kircher between the latter two, but it has so far not been found 
+ among Moretus' papers. 
+ 10 
+ Philip acknowledges the important help in translating that he received from Thomas E. Conlon, an 
+ experienced translator of Kircher's works. On Thomas' credentials
+ >>see here .
+ 11 
+ As already mentioned in Smolka and Zandbergen (2010) , later researchers have also 
+ noted some similarity between the Voynich MS writing and the Glagolitic script, e.g. 
+ Bennett (1976) , 
+ 12 
+ For some of my interpretations on Barschius' theories, see also
+ here . 
+ 13 
+ See Fletcher (1972) .
+ 14 
+ See the biography of Barschius .
+ 15 
+ The year was initially reported incorrectly as 1666 in the earliest correspondence of Voynich, 
+ and listed as '1665 (or 1666)' in 
+ Voynich's 1921 paper . This inaccuracy has been propagated through literature. 
+ For a full explanation of this issue,
+ see here .
+ 16 
+ This letter is dated 10 September 1665 and it is preserved in APUG 562 f114. 
+It can (unfortunately NOT) be 
+ >>seen here .
+ 17 
+ From Prinke (2012) .
+ 18 
+ For example Haakman (1991) .
+ 19 
+ This is explained in detail here 
+ and (with additional considerations) here .
+ 20 
+ As explained in Fletcher (1988) , p.139:
+ A further problem with the Gregoriana holdings is that they are incomplete. 
+ We know this not only from internal references in the letters that have survived, 
+ but also from other discrepancies.
+ 21 
+ This is demonstrated in great detail on a
+ page dedicated to the books acquired by Voynich , and the
+ history of the Society of Jesus in Rome .
+ 22 
+ De Sepi (1678) .
+ 23 
+ For example Philip Neal, who presents his own
+ >>interpretation of this point .
+ Copyright René Zandbergen, 2025
+ Comments, questions, suggestions? Your feedback is welcome.
+ Latest update: 04/11/2025

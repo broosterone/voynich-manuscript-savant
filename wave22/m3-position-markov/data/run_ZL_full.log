@@ -1,0 +1,7 @@
+[04:14:19] ZL_full: 34836 tokens, 4103 lines, 7009 types
+[04:14:29] observed: sdep 0.1839  NMI3 0.0107  LR_MI 0.0302
+[04:14:29] S5_rand: generating 100 replicates
+[04:15:15]     S5_rand: 50/100
+[04:16:16]     S5_rand: 100/100
+[04:16:16] S5_rand: sdep -0.0021 [-0.0035, -0.0006]
+[04:16:16] wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave22/m3-position-markov/data/results_ZL_full.json

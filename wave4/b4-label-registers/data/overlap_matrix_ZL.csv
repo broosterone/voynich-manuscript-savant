@@ -1,0 +1,9 @@
+cell,baigneuse|alone,baigneuse|inline,herbal|alone,herbal|inline,pharma|alone,pharma|inline,star|alone,star|inline
+baigneuse|alone,0,2,0,1,4,0,1,0
+baigneuse|inline,2,0,0,1,7,0,1,0
+herbal|alone,0,0,0,2,2,0,2,0
+herbal|inline,1,1,2,0,4,0,2,1
+pharma|alone,4,7,2,4,0,0,9,0
+pharma|inline,0,0,0,0,0,0,0,0
+star|alone,1,1,2,2,9,0,0,0
+star|inline,0,0,0,1,0,0,0,0

@@ -1,0 +1,298 @@
+{
+  "n_tokens": 11500,
+  "lines": 1229,
+  "layout": "ZL_B sampled own lines; every other corpus rewrapped",
+  "pass_ZL_B": 7,
+  "pass_IT_B": 12,
+  "signatures": {
+    "1_immed_rep_ratio": {
+      "values": {
+        "ZL_B": 2.102,
+        "IT_B": 2.278,
+        "LATIN": 0.0,
+        "ITALIAN": 0.414,
+        "NAIBBE": 0.27,
+        "TIMM": 109.8
+      },
+      "range": [
+        0.0,
+        109.8
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    },
+    "2_adj_edit12_excess_pp": {
+      "values": {
+        "ZL_B": 2.9,
+        "IT_B": 2.12,
+        "LATIN": 0.06,
+        "ITALIAN": -3.6,
+        "NAIBBE": -0.15,
+        "TIMM": 20.1
+      },
+      "range": [
+        -3.6,
+        20.1
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    },
+    "3_intra_line_seam_bits": {
+      "values": {
+        "ZL_B": 0.2232,
+        "IT_B": 0.211,
+        "LATIN": 0.0317,
+        "ITALIAN": 0.0726,
+        "NAIBBE": 0.0075,
+        "TIMM": 0.0059
+      },
+      "range": [
+        0.0059,
+        0.0726
+      ],
+      "range_rule": true,
+      "pass_ZL_B": false,
+      "pass_IT_B": false
+    },
+    "4a_post_break_q_after_y": {
+      "values": {
+        "ZL_B": 0.1274,
+        "IT_B": 0.229,
+        "LATIN": 0.0,
+        "ITALIAN": 0.0,
+        "NAIBBE": 0.1261,
+        "TIMM": 0.0222
+      },
+      "range": [
+        0.0,
+        0.1261
+      ],
+      "range_rule": true,
+      "pass_ZL_B": false,
+      "pass_IT_B": false
+    },
+    "4b_pre_break_len_diff": {
+      "values": {
+        "ZL_B": -5.111,
+        "IT_B": -5.154,
+        "LATIN": -6.036,
+        "ITALIAN": -4.637,
+        "NAIBBE": -5.302,
+        "TIMM": -5.671
+      },
+      "range": [
+        -6.036,
+        -4.637
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    },
+    "5_line_start_dys_rate": {
+      "values": {
+        "ZL_B": 0.4528,
+        "IT_B": 0.2365,
+        "LATIN": 0.1536,
+        "ITALIAN": 0.184,
+        "NAIBBE": 0.2476,
+        "TIMM": 0.2184
+      },
+      "range": [
+        0.1536,
+        0.2476
+      ],
+      "range_rule": false,
+      "pass_ZL_B": false,
+      "pass_IT_B": true
+    },
+    "6a_full_line_last_len_diff": {
+      "values": {
+        "ZL_B": -0.418,
+        "IT_B": 0.012,
+        "LATIN": -0.006,
+        "ITALIAN": 0.169,
+        "NAIBBE": 0.031,
+        "TIMM": 0.172
+      },
+      "range": [
+        -0.006,
+        0.172
+      ],
+      "range_rule": false,
+      "pass_ZL_B": false,
+      "pass_IT_B": true
+    },
+    "6b_line_end_m_rate": {
+      "values": {
+        "ZL_B": 0.2003,
+        "IT_B": 0.0268,
+        "LATIN": 0.1625,
+        "ITALIAN": 0.0017,
+        "NAIBBE": 0.0417,
+        "TIMM": 0.0995
+      },
+      "range": [
+        0.0017,
+        0.1625
+      ],
+      "range_rule": false,
+      "pass_ZL_B": false,
+      "pass_IT_B": true
+    },
+    "7_peeled_core_lag1_bits": {
+      "values": {
+        "ZL_B": 0.0316,
+        "IT_B": 0.0228,
+        "LATIN": 0.0085,
+        "ITALIAN": 0.0329,
+        "NAIBBE": 0.0119,
+        "TIMM": 0.0283
+      },
+      "range": [
+        0.0085,
+        0.0329
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    },
+    "8_mean_word_len": {
+      "values": {
+        "ZL_B": 5.102,
+        "IT_B": 5.155,
+        "LATIN": 6.04,
+        "ITALIAN": 4.659,
+        "NAIBBE": 5.302,
+        "TIMM": 5.7
+      },
+      "range": [
+        4.659,
+        6.04
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    },
+    "9_char_cond_entropy_bits": {
+      "values": {
+        "ZL_B": 2.0036,
+        "IT_B": 2.0075,
+        "LATIN": 3.2868,
+        "ITALIAN": 3.1353,
+        "NAIBBE": 2.0947,
+        "TIMM": 3.2346
+      },
+      "range": [
+        2.0947,
+        3.2868
+      ],
+      "range_rule": true,
+      "pass_ZL_B": false,
+      "pass_IT_B": false
+    },
+    "10_type_token_ratio": {
+      "values": {
+        "ZL_B": 0.3258,
+        "IT_B": 0.3282,
+        "LATIN": 0.4341,
+        "ITALIAN": 0.3656,
+        "NAIBBE": 0.3759,
+        "TIMM": 0.6519
+      },
+      "range": [
+        0.3656,
+        0.6519
+      ],
+      "range_rule": true,
+      "pass_ZL_B": false,
+      "pass_IT_B": false
+    },
+    "11_hapax_type_share": {
+      "values": {
+        "ZL_B": 0.6936,
+        "IT_B": 0.6999,
+        "LATIN": 0.7004,
+        "ITALIAN": 0.7308,
+        "NAIBBE": 0.6676,
+        "TIMM": 0.7262
+      },
+      "range": [
+        0.6676,
+        0.7308
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    },
+    "12a_hollow_mid_6_20_share": {
+      "values": {
+        "ZL_B": 0.2325,
+        "IT_B": 0.2456,
+        "LATIN": 0.2036,
+        "ITALIAN": 0.1927,
+        "NAIBBE": 0.1354,
+        "TIMM": 0.088
+      },
+      "range": [
+        0.088,
+        0.2036
+      ],
+      "range_rule": true,
+      "pass_ZL_B": false,
+      "pass_IT_B": false
+    },
+    "12b_core_gt20_share": {
+      "values": {
+        "ZL_B": 0.3606,
+        "IT_B": 0.3366,
+        "LATIN": 0.2107,
+        "ITALIAN": 0.3401,
+        "NAIBBE": 0.3469,
+        "TIMM": 0.0127
+      },
+      "range": [
+        0.0127,
+        0.3469
+      ],
+      "range_rule": false,
+      "pass_ZL_B": false,
+      "pass_IT_B": true
+    },
+    "13_hapax_mid_to_edge_ratio": {
+      "values": {
+        "ZL_B": 0.584,
+        "IT_B": 0.994,
+        "LATIN": 1.017,
+        "ITALIAN": 0.915,
+        "NAIBBE": 0.964,
+        "TIMM": 0.946
+      },
+      "range": [
+        0.915,
+        1.017
+      ],
+      "range_rule": false,
+      "pass_ZL_B": false,
+      "pass_IT_B": true
+    },
+    "14_cross_half_type_exist": {
+      "values": {
+        "ZL_B": 0.3776,
+        "IT_B": 0.3811,
+        "LATIN": 0.4005,
+        "ITALIAN": 0.3572,
+        "NAIBBE": 0.4429,
+        "TIMM": 0.3567
+      },
+      "range": [
+        0.3567,
+        0.4429
+      ],
+      "range_rule": false,
+      "pass_ZL_B": true,
+      "pass_IT_B": true
+    }
+  }
+}

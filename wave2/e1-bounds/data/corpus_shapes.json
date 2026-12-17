@@ -1,0 +1,44 @@
+{
+  "ZL": {
+    "lines": 5352,
+    "words": 38718,
+    "words_ge3": 34073,
+    "pairs": 33366,
+    "glyphs": 32
+  },
+  "IT": {
+    "lines": 5193,
+    "words": 37759,
+    "words_ge3": 33918,
+    "pairs": 32566,
+    "glyphs": 28
+  },
+  "GC": {
+    "lines": 3858,
+    "words": 11279,
+    "words_ge3": 6071,
+    "pairs": 7421,
+    "glyphs": 39
+  },
+  "NAIBBE": {
+    "lines": 2152,
+    "words": 81395,
+    "words_ge3": 76521,
+    "pairs": 79243,
+    "glyphs": 23
+  },
+  "TIMM": {
+    "lines": 5282,
+    "words": 38000,
+    "words_ge3": 33589,
+    "pairs": 32718,
+    "glyphs": 26
+  },
+  "LATIN": {
+    "lines": 2152,
+    "words": 20547,
+    "words_ge3": 17657,
+    "pairs": 18395,
+    "glyphs": 25
+  }
+}

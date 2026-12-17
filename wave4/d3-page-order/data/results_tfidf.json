@@ -1,0 +1,26 @@
+{
+ "ZL": {
+  "gated": true,
+  "n_confoliate": 85,
+  "n_conjoint": 40,
+  "n_facing": 81,
+  "mean_confoliate": 0.18690601332198914,
+  "mean_conjoint": 0.1946718479641117,
+  "mean_facing": 0.13702845992431223,
+  "pages": 203,
+  "diff_conj_minus_facing": 0.05764338803979946,
+  "p_two_sided": 0.029697030296970302
+ },
+ "IT": {
+  "gated": false,
+  "n_confoliate": 85,
+  "n_conjoint": 40,
+  "n_facing": 81,
+  "mean_confoliate": 0.18112077891673697,
+  "mean_conjoint": 0.19049602153936382,
+  "mean_facing": 0.13250806823402705,
+  "pages": 203,
+  "diff_conj_minus_facing": 0.057987953305336765,
+  "p_two_sided": 0.024797520247975203
+ }
+}

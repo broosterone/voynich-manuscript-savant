@@ -1,0 +1,549 @@
+{
+ "orders": 120,
+ "pairs": 20,
+ "runs": 20000,
+ "seed": 20261216,
+ "rows": [
+  {
+   "q": 0.2,
+   "p": 0.0,
+   "p_unique": 0.001,
+   "p_random_tiebreak": 0.059255416666666665,
+   "p_in_argmax": 0.61735,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.4089,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.2,
+   "p": 0.005,
+   "p_unique": 0.00125,
+   "p_random_tiebreak": 0.058208939393939396,
+   "p_in_argmax": 0.73115,
+   "p_T15_given_T14": 0.00965,
+   "tie_T14_T15": 0.4054,
+   "p_T14_given_T15": 0.01165
+  },
+  {
+   "q": 0.2,
+   "p": 0.01,
+   "p_unique": 0.0084,
+   "p_random_tiebreak": 0.055709265873015876,
+   "p_in_argmax": 0.81785,
+   "p_T15_given_T14": 0.015,
+   "tie_T14_T15": 0.41565,
+   "p_T14_given_T15": 0.01605
+  },
+  {
+   "q": 0.2,
+   "p": 0.02,
+   "p_unique": 0.00185,
+   "p_random_tiebreak": 0.05082736111111111,
+   "p_in_argmax": 0.6344,
+   "p_T15_given_T14": 0.0392,
+   "tie_T14_T15": 0.3936,
+   "p_T14_given_T15": 0.0388
+  },
+  {
+   "q": 0.2,
+   "p": 0.05,
+   "p_unique": 0.00505,
+   "p_random_tiebreak": 0.03667259920634921,
+   "p_in_argmax": 0.50065,
+   "p_T15_given_T14": 0.09615,
+   "tie_T14_T15": 0.38135,
+   "p_T14_given_T15": 0.09355
+  },
+  {
+   "q": 0.2,
+   "p": 0.1,
+   "p_unique": 0.0014,
+   "p_random_tiebreak": 0.023650138888888887,
+   "p_in_argmax": 0.2889,
+   "p_T15_given_T14": 0.18455,
+   "tie_T14_T15": 0.34855,
+   "p_T14_given_T15": 0.18245
+  },
+  {
+   "q": 0.3,
+   "p": 0.0,
+   "p_unique": 0.02775,
+   "p_random_tiebreak": 0.10877333333333333,
+   "p_in_argmax": 0.67035,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.2426,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.3,
+   "p": 0.005,
+   "p_unique": 0.0084,
+   "p_random_tiebreak": 0.10492805555555555,
+   "p_in_argmax": 0.76075,
+   "p_T15_given_T14": 0.00715,
+   "tie_T14_T15": 0.23995,
+   "p_T14_given_T15": 0.00845
+  },
+  {
+   "q": 0.3,
+   "p": 0.01,
+   "p_unique": 0.0081,
+   "p_random_tiebreak": 0.10028026785714285,
+   "p_in_argmax": 0.7932,
+   "p_T15_given_T14": 0.00965,
+   "tie_T14_T15": 0.24785,
+   "p_T14_given_T15": 0.0109
+  },
+  {
+   "q": 0.3,
+   "p": 0.02,
+   "p_unique": 0.0239,
+   "p_random_tiebreak": 0.09331890873015873,
+   "p_in_argmax": 0.5667,
+   "p_T15_given_T14": 0.02415,
+   "tie_T14_T15": 0.23935,
+   "p_T14_given_T15": 0.02695
+  },
+  {
+   "q": 0.3,
+   "p": 0.05,
+   "p_unique": 0.00765,
+   "p_random_tiebreak": 0.07381968915343916,
+   "p_in_argmax": 0.57885,
+   "p_T15_given_T14": 0.0617,
+   "tie_T14_T15": 0.2385,
+   "p_T14_given_T15": 0.0645
+  },
+  {
+   "q": 0.3,
+   "p": 0.1,
+   "p_unique": 0.00685,
+   "p_random_tiebreak": 0.05032664682539682,
+   "p_in_argmax": 0.3355,
+   "p_T15_given_T14": 0.108,
+   "tie_T14_T15": 0.2816,
+   "p_T14_given_T15": 0.1103
+  },
+  {
+   "q": 0.4,
+   "p": 0.0,
+   "p_unique": 0.0632,
+   "p_random_tiebreak": 0.17596458333333334,
+   "p_in_argmax": 0.7881,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.1303,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.4,
+   "p": 0.005,
+   "p_unique": 0.02345,
+   "p_random_tiebreak": 0.16637256944444442,
+   "p_in_argmax": 0.79735,
+   "p_T15_given_T14": 0.00255,
+   "tie_T14_T15": 0.133,
+   "p_T14_given_T15": 0.0028
+  },
+  {
+   "q": 0.4,
+   "p": 0.01,
+   "p_unique": 0.0248,
+   "p_random_tiebreak": 0.16452986111111112,
+   "p_in_argmax": 0.6594,
+   "p_T15_given_T14": 0.007,
+   "tie_T14_T15": 0.13545,
+   "p_T14_given_T15": 0.00795
+  },
+  {
+   "q": 0.4,
+   "p": 0.02,
+   "p_unique": 0.0899,
+   "p_random_tiebreak": 0.1541359722222222,
+   "p_in_argmax": 0.68185,
+   "p_T15_given_T14": 0.01095,
+   "tie_T14_T15": 0.1416,
+   "p_T14_given_T15": 0.01045
+  },
+  {
+   "q": 0.4,
+   "p": 0.05,
+   "p_unique": 0.02135,
+   "p_random_tiebreak": 0.12615615830928328,
+   "p_in_argmax": 0.5171,
+   "p_T15_given_T14": 0.04105,
+   "tie_T14_T15": 0.1471,
+   "p_T14_given_T15": 0.0426
+  },
+  {
+   "q": 0.4,
+   "p": 0.1,
+   "p_unique": 0.0467,
+   "p_random_tiebreak": 0.08760599206349207,
+   "p_in_argmax": 0.235,
+   "p_T15_given_T14": 0.0998,
+   "tie_T14_T15": 0.1283,
+   "p_T14_given_T15": 0.1008
+  },
+  {
+   "q": 0.5,
+   "p": 0.0,
+   "p_unique": 0.1224,
+   "p_random_tiebreak": 0.2589866666666667,
+   "p_in_argmax": 0.9358,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0653,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.5,
+   "p": 0.005,
+   "p_unique": 0.0596,
+   "p_random_tiebreak": 0.252650625,
+   "p_in_argmax": 0.6722,
+   "p_T15_given_T14": 0.0028,
+   "tie_T14_T15": 0.06215,
+   "p_T14_given_T15": 0.0029
+  },
+  {
+   "q": 0.5,
+   "p": 0.01,
+   "p_unique": 0.1188,
+   "p_random_tiebreak": 0.24703329365079363,
+   "p_in_argmax": 0.8856,
+   "p_T15_given_T14": 0.00305,
+   "tie_T14_T15": 0.0723,
+   "p_T14_given_T15": 0.0031
+  },
+  {
+   "q": 0.5,
+   "p": 0.02,
+   "p_unique": 0.0627,
+   "p_random_tiebreak": 0.23902311507936505,
+   "p_in_argmax": 0.8023,
+   "p_T15_given_T14": 0.01055,
+   "tie_T14_T15": 0.06525,
+   "p_T14_given_T15": 0.0104
+  },
+  {
+   "q": 0.5,
+   "p": 0.05,
+   "p_unique": 0.05525,
+   "p_random_tiebreak": 0.19810864087301588,
+   "p_in_argmax": 0.76985,
+   "p_T15_given_T14": 0.0143,
+   "tie_T14_T15": 0.0994,
+   "p_T14_given_T15": 0.0153
+  },
+  {
+   "q": 0.5,
+   "p": 0.1,
+   "p_unique": 0.05035,
+   "p_random_tiebreak": 0.1512645183982684,
+   "p_in_argmax": 0.45275,
+   "p_T15_given_T14": 0.0526,
+   "tie_T14_T15": 0.09865,
+   "p_T14_given_T15": 0.0519
+  },
+  {
+   "q": 0.6,
+   "p": 0.0,
+   "p_unique": 0.2175,
+   "p_random_tiebreak": 0.36903166666666665,
+   "p_in_argmax": 0.8791,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0271,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.6,
+   "p": 0.005,
+   "p_unique": 0.21865,
+   "p_random_tiebreak": 0.3615653075396825,
+   "p_in_argmax": 0.68815,
+   "p_T15_given_T14": 0.0011,
+   "tie_T14_T15": 0.02775,
+   "p_T14_given_T15": 0.00105
+  },
+  {
+   "q": 0.6,
+   "p": 0.01,
+   "p_unique": 0.1264,
+   "p_random_tiebreak": 0.35031388888888887,
+   "p_in_argmax": 0.7985,
+   "p_T15_given_T14": 0.00105,
+   "tie_T14_T15": 0.0287,
+   "p_T14_given_T15": 0.00135
+  },
+  {
+   "q": 0.6,
+   "p": 0.02,
+   "p_unique": 0.19945,
+   "p_random_tiebreak": 0.33525310515873014,
+   "p_in_argmax": 0.8435,
+   "p_T15_given_T14": 0.00245,
+   "tie_T14_T15": 0.03695,
+   "p_T14_given_T15": 0.00255
+  },
+  {
+   "q": 0.6,
+   "p": 0.05,
+   "p_unique": 0.23095,
+   "p_random_tiebreak": 0.29537588293650796,
+   "p_in_argmax": 0.44635,
+   "p_T15_given_T14": 0.01745,
+   "tie_T14_T15": 0.03235,
+   "p_T14_given_T15": 0.0171
+  },
+  {
+   "q": 0.6,
+   "p": 0.1,
+   "p_unique": 0.1456,
+   "p_random_tiebreak": 0.2278337328643579,
+   "p_in_argmax": 0.409,
+   "p_T15_given_T14": 0.0305,
+   "tie_T14_T15": 0.0526,
+   "p_T14_given_T15": 0.0294
+  },
+  {
+   "q": 0.7,
+   "p": 0.0,
+   "p_unique": 0.2403,
+   "p_random_tiebreak": 0.4930904166666667,
+   "p_in_argmax": 0.9114,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.00865,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.7,
+   "p": 0.005,
+   "p_unique": 0.43375,
+   "p_random_tiebreak": 0.4819027083333333,
+   "p_in_argmax": 0.59545,
+   "p_T15_given_T14": 0.0008,
+   "tie_T14_T15": 0.00835,
+   "p_T14_given_T15": 0.0006
+  },
+  {
+   "q": 0.7,
+   "p": 0.01,
+   "p_unique": 0.34,
+   "p_random_tiebreak": 0.4782095039682539,
+   "p_in_argmax": 0.7385,
+   "p_T15_given_T14": 0.00015,
+   "tie_T14_T15": 0.01065,
+   "p_T14_given_T15": 0.00025
+  },
+  {
+   "q": 0.7,
+   "p": 0.02,
+   "p_unique": 0.2288,
+   "p_random_tiebreak": 0.45892486111111114,
+   "p_in_argmax": 0.9521,
+   "p_T15_given_T14": 0.00105,
+   "tie_T14_T15": 0.0137,
+   "p_T14_given_T15": 0.0005
+  },
+  {
+   "q": 0.7,
+   "p": 0.05,
+   "p_unique": 0.2869,
+   "p_random_tiebreak": 0.411840505952381,
+   "p_in_argmax": 0.68055,
+   "p_T15_given_T14": 0.0033,
+   "tie_T14_T15": 0.0218,
+   "p_T14_given_T15": 0.00315
+  },
+  {
+   "q": 0.7,
+   "p": 0.1,
+   "p_unique": 0.22495,
+   "p_random_tiebreak": 0.3360932690199234,
+   "p_in_argmax": 0.67425,
+   "p_T15_given_T14": 0.0085,
+   "tie_T14_T15": 0.04105,
+   "p_T14_given_T15": 0.00855
+  },
+  {
+   "q": 0.8,
+   "p": 0.0,
+   "p_unique": 0.51165,
+   "p_random_tiebreak": 0.64062,
+   "p_in_argmax": 0.9001,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.00185,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.8,
+   "p": 0.005,
+   "p_unique": 0.41215,
+   "p_random_tiebreak": 0.6360845833333334,
+   "p_in_argmax": 0.97605,
+   "p_T15_given_T14": 0.00015,
+   "tie_T14_T15": 0.0018,
+   "p_T14_given_T15": 5e-05
+  },
+  {
+   "q": 0.8,
+   "p": 0.01,
+   "p_unique": 0.50335,
+   "p_random_tiebreak": 0.6254401388888889,
+   "p_in_argmax": 0.85935,
+   "p_T15_given_T14": 0.00035,
+   "tie_T14_T15": 0.00165,
+   "p_T14_given_T15": 0.00035
+  },
+  {
+   "q": 0.8,
+   "p": 0.02,
+   "p_unique": 0.3968,
+   "p_random_tiebreak": 0.6067683333333332,
+   "p_in_argmax": 0.8858,
+   "p_T15_given_T14": 0.0007,
+   "tie_T14_T15": 0.0026,
+   "p_T14_given_T15": 0.0005
+  },
+  {
+   "q": 0.8,
+   "p": 0.05,
+   "p_unique": 0.44065,
+   "p_random_tiebreak": 0.5574192236929737,
+   "p_in_argmax": 0.75775,
+   "p_T15_given_T14": 0.0023,
+   "tie_T14_T15": 0.00485,
+   "p_T14_given_T15": 0.0022
+  },
+  {
+   "q": 0.8,
+   "p": 0.1,
+   "p_unique": 0.3144,
+   "p_random_tiebreak": 0.4682989240620491,
+   "p_in_argmax": 0.78705,
+   "p_T15_given_T14": 0.00585,
+   "tie_T14_T15": 0.01075,
+   "p_T14_given_T15": 0.0056
+  },
+  {
+   "q": 0.9,
+   "p": 0.0,
+   "p_unique": 0.6541,
+   "p_random_tiebreak": 0.8092925,
+   "p_in_argmax": 0.97425,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.9,
+   "p": 0.005,
+   "p_unique": 0.6514,
+   "p_random_tiebreak": 0.8034195833333333,
+   "p_in_argmax": 0.97245,
+   "p_T15_given_T14": 5e-05,
+   "tie_T14_T15": 0.0001,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.9,
+   "p": 0.01,
+   "p_unique": 0.64585,
+   "p_random_tiebreak": 0.7945225,
+   "p_in_argmax": 0.9679,
+   "p_T15_given_T14": 0.00015,
+   "tie_T14_T15": 0.0002,
+   "p_T14_given_T15": 5e-05
+  },
+  {
+   "q": 0.9,
+   "p": 0.02,
+   "p_unique": 0.6445,
+   "p_random_tiebreak": 0.785454375,
+   "p_in_argmax": 0.9878,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0007,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 0.9,
+   "p": 0.05,
+   "p_unique": 0.59535,
+   "p_random_tiebreak": 0.7309232855339104,
+   "p_in_argmax": 0.9662,
+   "p_T15_given_T14": 0.0001,
+   "tie_T14_T15": 0.0013,
+   "p_T14_given_T15": 0.0002
+  },
+  {
+   "q": 0.9,
+   "p": 0.1,
+   "p_unique": 0.5318,
+   "p_random_tiebreak": 0.6384127307414807,
+   "p_in_argmax": 0.8616,
+   "p_T15_given_T14": 0.00085,
+   "tie_T14_T15": 0.0038,
+   "p_T14_given_T15": 0.00135
+  },
+  {
+   "q": 1.0,
+   "p": 0.0,
+   "p_unique": 1.0,
+   "p_random_tiebreak": 1.0,
+   "p_in_argmax": 1.0,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 1.0,
+   "p": 0.005,
+   "p_unique": 0.995,
+   "p_random_tiebreak": 0.9960749999999998,
+   "p_in_argmax": 1.0,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 1.0,
+   "p": 0.01,
+   "p_unique": 0.98655,
+   "p_random_tiebreak": 0.9896933333333334,
+   "p_in_argmax": 1.0,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 1.0,
+   "p": 0.02,
+   "p_unique": 0.97165,
+   "p_random_tiebreak": 0.9792604761904762,
+   "p_in_argmax": 1.0,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 1.0,
+   "p": 0.05,
+   "p_unique": 0.9116,
+   "p_random_tiebreak": 0.9400678571428572,
+   "p_in_argmax": 1.0,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 0.0,
+   "p_T14_given_T15": 0.0
+  },
+  {
+   "q": 1.0,
+   "p": 0.1,
+   "p_unique": 0.7612,
+   "p_random_tiebreak": 0.8418443300653594,
+   "p_in_argmax": 1.0,
+   "p_T15_given_T14": 0.0,
+   "tie_T14_T15": 5e-05,
+   "p_T14_given_T15": 0.0
+  }
+ ],
+ "min_q_for_95_at_p001": 1.0
+}

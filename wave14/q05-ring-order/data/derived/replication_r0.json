@@ -1,0 +1,34 @@
+{
+ "ZL_joined": {
+  "wins": 32,
+  "ties": 0,
+  "n": 41,
+  "reference_wins": 32,
+  "reference_ties": 0,
+  "match": true
+ },
+ "ZL_split": {
+  "wins": 38,
+  "ties": 0,
+  "n": 41,
+  "reference_wins": 38,
+  "reference_ties": 0,
+  "match": true
+ },
+ "IT_joined": {
+  "wins": 36,
+  "ties": 0,
+  "n": 41,
+  "reference_wins": 36,
+  "reference_ties": 0,
+  "match": true
+ },
+ "IT_split": {
+  "wins": 36,
+  "ties": 0,
+  "n": 41,
+  "reference_wins": 36,
+  "reference_ties": 0,
+  "match": true
+ }
+}

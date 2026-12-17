@@ -1,0 +1,147 @@
+{
+  "target_bits": 0.18,
+  "tolerance_bits": 0.02,
+  "formal_cross_family_mdl_bits_available": false,
+  "full_profile_winners": [],
+  "validated_scalar_matches": [
+    "template-chain"
+  ],
+  "unconfirmed_scalar_candidates": [
+    "bch-K28"
+  ],
+  "rows": [
+    {
+      "id": "natural-language-prose",
+      "family": "Natural-language prose",
+      "variant": "Caesar / Gutenberg 218 plaintext reference",
+      "sdep_bits": 0.0319,
+      "absolute_distance_from_target": 0.1481,
+      "scalar_status": "outside tolerance",
+      "full_profile_status": "fails S_dep, F4, F7b, h2; F5 not reported in M5",
+      "explanatory_eligible": false,
+      "native_complexity": "One Latin reference corpus (20,547 words, 2,152 lines); no fitted natural-language generator or grammar/lexicon code length was measured.",
+      "source": "wave22/m5-context-cipher/REPORT.md; wave22/m4-abbreviations/PRE-REGISTRATION.md"
+    },
+    {
+      "id": "verbose-naibbe",
+      "family": "Verbose cipher",
+      "variant": "Naibbe reference",
+      "sdep_bits": 0.0043,
+      "absolute_distance_from_target": 0.1757,
+      "scalar_status": "outside tolerance",
+      "full_profile_status": "not a full-profile hit; only S_dep reference available here",
+      "explanatory_eligible": false,
+      "native_complexity": "Generator/codebook cost not recomputed in M6.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "verbose-timm",
+      "family": "Verbose cipher",
+      "variant": "Timm-style reference",
+      "sdep_bits": 0.0055,
+      "absolute_distance_from_target": 0.1745,
+      "scalar_status": "outside tolerance",
+      "full_profile_status": "not a full-profile hit; only S_dep reference available here",
+      "explanatory_eligible": false,
+      "native_complexity": "Generator/codebook cost not recomputed in M6.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "simple-homophonic",
+      "family": "Verbose cipher",
+      "variant": "M5 simple homophonic baseline",
+      "sdep_bits": null,
+      "absolute_distance_from_target": null,
+      "scalar_status": "not assessed",
+      "full_profile_status": "never reaches S_dep target",
+      "explanatory_eligible": false,
+      "native_complexity": "Key sizes K=24\u2013384; no homophonic key in the tested range breaks the data-processing bound.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "bch-K28",
+      "family": "Verbose cipher",
+      "variant": "M5 bigram-conditioned homophonic (BCH), greedy path K=28",
+      "sdep_bits": 0.1772,
+      "absolute_distance_from_target": 0.002799999999999997,
+      "scalar_status": "nominal match; validation incomplete",
+      "full_profile_status": "nominally within M6 \u00b10.02 target, but only a 199-shuffle path point; not 999-confirmed",
+      "explanatory_eligible": false,
+      "native_complexity": "28 glyph-key entries on the reported greedy path (24 base entries plus 4 refinements); also requires the context-class rule and Latin stream assumptions.",
+      "source": "wave22/m5-context-cipher/REPORT.md and PRE-REGISTRATION.md"
+    },
+    {
+      "id": "bch-K29",
+      "family": "Verbose cipher",
+      "variant": "M5 BCH first >=0.18 crossing, remeasured K=29",
+      "sdep_bits": 0.2418,
+      "absolute_distance_from_target": 0.061799999999999994,
+      "scalar_status": "outside tolerance",
+      "full_profile_status": "misses M6 \u00b10.02 target by overshoot and fails h2/F7b full-profile criteria",
+      "explanatory_eligible": false,
+      "native_complexity": "29 glyph-key entries (24 base plus 5 refinements), reversible context-dependent mapping; key-size metric is not total MDL bits.",
+      "source": "wave22/m5-context-cipher/REPORT.md"
+    },
+    {
+      "id": "template-independent",
+      "family": "Template grammar",
+      "variant": "M2 TPL-MARG / TPL-COND / TPL-POS",
+      "sdep_bits": 0,
+      "absolute_distance_from_target": 0.18,
+      "scalar_status": "outside tolerance",
+      "full_profile_status": "position NMI close to observed 0.0107, but S_dep near zero and h2 too high",
+      "explanatory_eligible": false,
+      "native_complexity": "29 onsets, 31 suffix classes, 2,101 stems, 476 templates, and fitted stem/template distributions; TPL-POS has position-conditioned distributions.",
+      "source": "wave22/m2-template-grammar/REPORT.md"
+    },
+    {
+      "id": "template-chain",
+      "family": "Template grammar",
+      "variant": "M2 TPL-CHAIN trained on observed template transitions (ceiling)",
+      "sdep_bits": 0.189,
+      "absolute_distance_from_target": 0.009000000000000008,
+      "scalar_status": "within tolerance",
+      "full_profile_status": "scalar match; fails h2 and position-pattern coordinates; full-profile not met",
+      "explanatory_eligible": false,
+      "native_complexity": "476 observed template states; empirical first-order transition table with thousands of counts (up to 476\u00d7476=226,576 possible cells), trained on the evaluated ZL corpus; explicitly a ceiling.",
+      "source": "wave22/m2-template-grammar/REPORT.md"
+    },
+    {
+      "id": "position-markov",
+      "family": "Position Markov",
+      "variant": "M3 S5 position-state Markov, full-size ZL sensitivity",
+      "sdep_bits": -0.002141,
+      "absolute_distance_from_target": 0.182141,
+      "scalar_status": "outside tolerance",
+      "full_profile_status": "position NMI reproduced, S_dep near zero; primary 20k ZL S5 outcome missing",
+      "explanatory_eligible": false,
+      "native_complexity": "5 position states; 7,009-word vocabulary, so at most about 35,045 state-word emission weights plus a small constrained transition matrix; estimated from ZL.",
+      "source": "wave22/m3-position-markov/PRE-REGISTRATION.md; data/results_ZL_full.json; data/run_ZL.log"
+    },
+    {
+      "id": "abbreviation",
+      "family": "Abbreviation",
+      "variant": "M4 documented Latin abbreviation rules + re-expansion",
+      "sdep_bits": null,
+      "absolute_distance_from_target": null,
+      "scalar_status": "not assessed",
+      "full_profile_status": "not assessed; M4 run produced no valid S_dep output",
+      "explanatory_eligible": false,
+      "native_complexity": "17 ordered rewrite rules (6 whole-form, 8 suffix, 2 prefix, 1 suspension), 9 special marks and a fixed-alphabet re-expansion scheme; abbreviation applications were tallied but outcome was not measured.",
+      "source": "wave22/m4-abbreviations/PRE-REGISTRATION.md; data/run_CAESAR.log; data/rule_applications.csv"
+    },
+    {
+      "id": "sandhi",
+      "family": "Sandhi",
+      "variant": "M1 documented shape-merging M2; maximal-merge sensitivity",
+      "sdep_bits": 0.065,
+      "absolute_distance_from_target": 0.11499999999999999,
+      "scalar_status": "upper bound below target",
+      "full_profile_status": "upper bound <0.09 registered half-target; observed M2 contribution is negative",
+      "explanatory_eligible": false,
+      "native_complexity": "Four non-identical shape-compatible core pairs plus merge operation (and identical-pair controls); only 5 core-S events in ZL/IT, structurally underpowered.",
+      "source": "wave22/m1-boundary-ligatures/REPORT.md"
+    }
+  ],
+  "verdict": "No full-profile MDL winner; native complexity units and held-out residual code lengths are not comparable in the available reports."
+}

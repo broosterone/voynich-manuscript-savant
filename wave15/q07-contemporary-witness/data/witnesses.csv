@@ -1,0 +1,24 @@
+id,element,location,attachment,identified,date_class,date_early,date_evidence,grade,content_class,intention,first_hand,source
+V01,quire signatures,MS408 lower right corner verso (sometimes recto),on-volume,na,TU,1450,production marks described by Beinecke; undated,A,K0,no,na,Beinecke pre1600 record; A1
+V02,f116v four-line note,f116v,on-volume,na,T0,1430,palaeographic 15th-c. Gothic hand (Pal.Germ.647 1445-1460 parallel; RZ 1430-1450),B,K3,no,na,A3; ZL comments; voynich.nu q20
+V03,f17r top note,f17r top margin,on-volume,na,TU,1400,unread ("mull*av alhor lucz hev vellome o"),-,K3,no,na,ZL comments
+V04,f66r German note (der musdel/musmel),f66r lower left (ZL block f66v),on-volume,na,TU,1450,German article der secure; script undated here,-,K3,no,na,A3; ZL comments
+V05,zodiac month names,f70v2-f73v centres,on-volume,na,T2,1500,later hand than main text; northern French possible,B,K4,no,na,A3
+V06,f57v Saturn symbol,f57v lower right,on-volume,na,TU,1450,symbol,-,K2,no,na,ZL comments
+V07,f86v3 circle divided in 3 + extraneous writing,f86v3,on-volume,na,TU,1450,symbol/extraneous writing,-,K2,no,na,ZL comments
+V08,key-like sign sequences,f1r f49v f57v f58r f66r f76r f116v,on-volume,na,TU,1450,sign sequences partly in Voynich script,-,K2,no,na,ZL comments
+V09,f1r Tepenec signature + number 19,f1r bottom,on-volume,na,T3,1608,nobility 1608; death 1622; mark itself,D mark / A date,K1,no,na,A1; Beinecke; ZL comments
+V10,f1r erased inscription under UV (Tepenec),f1r,on-volume,na,T3,1608,same as V09; visible under ultra-violet,D,K1,no,na,Beinecke pre1600 record
+V11,s. xvi foliation (Arabic numerals),upper right corner each leaf,on-volume,na,T2,1500,"foliation s. xvi"; Dee attribution A/S (Watson),A/S,K1,no,na,Beinecke pre1600 record
+V12,binding s. xviii-xix + vellum case + early paper pastedowns,binding,on-volume,na,T4,1700,Beinecke description,D,K0,no,na,Beinecke pre1600 record
+V13,Marci letter MS408A (folder A),dossier with volume,dossier,na,T3,1665,dated 19 Aug 1665 or 1666,D,K6,yes,no (second-hand: Rudolf II/600 ducats via Mnisovsky d. 1644),A1; LIVRE_ET_INTERPRETE; Beinecke
+V14,"essais" of previous owner mentioned by Marci,dossier (missing),dossier,na,TU,1600,not located; Zandbergen thinks not preserved,-,K6,unknown,unknown,LIVRE_ET_INTERPRETE; prague-rome
+V15,Baresch to Kircher 1637 (lost),Rome?,correspondence,na,T3,1637,second half 1637 reconstructed from 1639 letter,A,K6,no,na,A1; prague-rome
+V16,Baresch to Kircher 1639-04-27,APUG 557 f.353,correspondence,na,T3,1639,dated 27 Apr (EMLO) or 21 Apr (voynich.nu),D,K6,no,na,prague-rome; LECTURE_353V
+V17,Kircher to Moretus 1639-03-12,NK Prague VI B 12b f.73,correspondence,na,T3,1639,dated,D,K6,no,na,A1
+V18,Marci to Kircher 1640-09-12,APUG 557 f.127r,correspondence,na,T3,1640,dated,D,K6,no,na,prague-rome
+V19,Kinner to Kircher 1666-01-04 and 1667-01-05,APUG 562 f.138 and f.151,correspondence,na,T3,1666,dated,D,K6,no,na,A1
+V20,Marci Philosophia Vetus Restituta 1662 p.280,printed book,record,na,T3,1662,printed statement on Baresch library,A,K6,no,na,A1
+V21,Beinecke catalogue provenance paragraph,Yale,record,na,T4,1900,modern compilation,-,K5,yes,no (modern inference),Beinecke pre1600 record
+V22,Yale IIIF manifest metadata,Yale,record,na,T4,1900,modern catalogue,-,K5,yes,no (modern),shared manifest.json
+V23,Arthur Dee note quoted by Browne (hieroglyphic book),external,external,no,T3,1600,quoted later; reports Dee in Bohemia 1582-86,S,K6,no,na,Beinecke pre1600 record

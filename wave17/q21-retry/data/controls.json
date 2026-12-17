@@ -1,0 +1,10 @@
+{
+ "page": "f71r",
+ "tokens": 90,
+ "injection_h1": 100,
+ "injection_h2": 100,
+ "decoy_h1": 0,
+ "decoy_h2": 1,
+ "recode_group_preserved": 100,
+ "recode_continuous": 100
+}

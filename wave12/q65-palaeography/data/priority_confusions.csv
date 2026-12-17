@@ -1,0 +1,133 @@
+glyph_1,glyph_2,count,share_of_substitutions,cumulative_share,examples
+a,o,490,0.2605,0.2605,f100r.13.7:deeomchol/deeamshol; f100r.15.6:dareu/dorean; f100r.22.7:aseso/oreso; f100v.18.0:tachso/tocheo; f100v.20.4:saraloaly/soraloaly
+r,s,235,0.1249,0.3854,f100r.22.7:aseso/oreso; f101r.4.16:dairin/daisin; f101r.6.15:rar/sar; f101v.28.8:qkar/qkos; f102r1.16.6:doeoear/doeoeas
+ch,e,128,0.068,0.4535,f100r.14.9:ykeeeo/ykecho; f100r.24.5:sheey/chol; f100v.19.4:keody/kchody; f102v1.22.0:ykeeody/ykchody; f102v2.19.0:deeeo/dcheo
+k,t,100,0.0532,0.5066,f101r.3.3:qokol/qotol; f101r.9.24:rcheky/chety; f101v.28.2:etchey/ekchey; f102r2.18.0:otol/okol; f102v1.7.7:qokeody/qoteody
+o,y,86,0.0457,0.5524,f101r.3.4:shey/sheo; f101v.20.15:qykeod/qokeod; f101v.23.0:yaiin/oaiin; f101v.25.15:eteeos/eteeys; f102r2.16.4:qotchy/qotcho
+ch,sh,61,0.0324,0.5848,f100r.13.7:deeomchol/deeamshol; f100v.17.1:sholkcheol/cholkcheol; f101r.1.1:sheol/cheol; f101r.6.11:cheeckhey/sheeckhey; f102v1.10.4:sheey/cheey
+e,o,58,0.0308,0.6156,f100r.24.5:sheey/chol; f102r2.17.9:choky/cheky; f102v2.20.0:qokeor/qekeor; f102v2.31.6:ykeear/ykoear; f103v.8.4:chekoal/chekeeal
+a,y,52,0.0276,0.6433,f101r.3.8:ctheey/ctheea; f101r.4.14:dateody/doteoda; f101r.8.21:shey/shea; f101v.8.0:otoly/otala; f102v1.22.5:chsey/chsea
+g,m,47,0.025,0.6683,f106v.29.10:cheog/cheom; f107v.25.11:rag/ram; f111r.42.11:kag/lkam; f111v.43.10:chotag/chotam; f112v.47.1:aig/aim
+e,h,38,0.0202,0.6885,f101v.22.8:ykhey/ykeey; f101v.22.15:qockhhey/qockheey; f102r2.19.7:qkhody/qkeody; f103v.37.7:qcphey/qcphhy; f104v.3.5:ockhey/ockhhy
+n,r,31,0.0165,0.7049,f101v.22.17:shoytolaiin/ytolaiir; f101v.27.14:soiin/saiir; f107r.43.8:chotaiir/chotaiin; f108v.51.5:air/charain; f111v.6.9:oteedaiin/ar
+a,i,26,0.0138,0.7188,f101r.2.22:oiiin/aiin; f103v.1.9:qoteiir/qotear; f104v.13.10:cheitaiin/chataiin; f112v.9.2:aiin/iiin; f112v.17.1:chear/cheeir
+c,e,24,0.0128,0.7315,f103r.35.0:qokecar/qokeear; f107r.8.9:okiroley/okirolcy; f107v.13.7:shocky/shoeky; f11v.4.1:chololcr/chololer; f23v.2.0:qotcotor/qoteotor
+f,p,23,0.0122,0.7438,f103v.27.0:fcheody/pcheody; f107v.23.5:opchain/ofchain; f113r.13.0:polchor/folchor; f17v.1.2:pchy/fchy; f27v.1.0:pochof/fochof
+a,e,23,0.0122,0.756,f105r.3.1:qoden/qodan; f108v.11.11:deedy/dady; f111r.2.4:qaal/qeeal; f111r.42.1:qokal/qokeel; f111v.32.11:cheey/char
+e,s,22,0.0117,0.7677,f100v.18.0:tachso/tocheo; f101r.1.21:chey/chsm; f103r.7.2:shs/she; f115v.38.3:loedy/losdy; f1v.7.2:choees/choeee
+l,r,21,0.0112,0.7788,f105v.33.12:dar/dal; f106r.45.7:al/olkair; f107r.12.2:chol/lor; f108v.9.1:dar/dal; f111v.33.1:sheeil/qoair
+ch,h,19,0.0101,0.7889,f102r2.11.11:cthhhy/cthchy; f103v.31.7:qekchy/qckhhy; f104v.14.0:ytohedy/ytchedy; f111r.4.9:chctchy/chcthhy; f111r.51.7:char/ihar
+s,sh,19,0.0101,0.799,f111r.46.5:okeeshey/okeeesey; f113r.43.1:sheeod/cseeod; f50r.6.1:shear/ssear; f53r.5.0:oksh/okes; f68r1.14.0:otshey/otcsey
+e,i,17,0.009,0.8081,f102v2.30.1:odiy/odey; f106v.30.3:oeesysarx/oinysarx; f114v.36.1:oidal/oedal; f24v.3.2:oesearies/oesearees; f30r.11.5:soeeb/soiin
+e,sh,16,0.0085,0.8166,f101v.22.0:ksear/kshar; f102r2.9.7:sheey/seeey; f102v2.31.4:sheshe/shesee; f103r.16.2:shdaiin/sedaiin; f103r.33.10:shedy/seedy
+ckh,cth,15,0.008,0.8246,f102v1.8.3:ctheol/ckheol; f115r.23.6:checthy/checkhy; f18r.1.7:octhor/ockhor; f24v.10.1:ctheod/ckheod; f31v.2.1:ockhey/octhey
+b,n,14,0.0074,0.832,f14r.12.0:oeeeb/oeeen; f20r.5.3:cheeeb/cheeen; f22r.6.2:ctheeb/ctheen; f23v.11.6:cheeb/cheen; f29v.9.6:ykeeb/ykchn
+l,y,13,0.0069,0.8389,f100r.24.5:sheey/chol; f108v.41.7:chy/chl; f111v.37.4:shalky/shalkl; f66r.59.2:shcthy/dalal; f67r2.59.0:ytchodly/ytchodyy
+q,y,11,0.0058,0.8448,f101v.24.3:ykhol/qkhol; f102r2.20.5:ykeea/qkeeod; f105r.32.3:qkair/ykair; f114r.39.5:qcho/ycho; f37v.19.1:qkaiin/ykoiin
+d,g,11,0.0058,0.8506,f108v.22.8:cheeegaiin/cheeedaiin; f112r.16.7:amchg/amchd; f112v.24.5:eeedeeg/eeedeed; f113v.29.12:aralg/arald; f26r.3.6:dal/gal
+ckh,h,9,0.0048,0.8554,f100r.23.10:chkhhy/cckhhy; f102v1.19.6:oroikhey/orockhey; f18r.11.2:chckhol/chekhol; f20v.6.3:cheoikhy/cheockhy; f33r.1.5:qofoikhdy/qofockhdy
+ch,s,8,0.0043,0.8596,f101r.4.10:chol/csol; f108r.18.10:chedl/csedly; f108r.43.9:cheam/cseam; f55v.7.5:ch/cs; f67v1.18.0:keechey/kchcsey
+ckh,k,8,0.0043,0.8639,f103v.31.7:qekchy/qckhhy; f115v.34.9:chckhy/cheky; f2v.5.3:chckom/chckhoy; f54r.6.7:qkchol/qckheol; f6r.1.6:chck/chckh
+cth,h,8,0.0043,0.8682,f115v.17.3:racthy/raithy; f15r.14.4:ithar/cthar; f53v.9.0:octheody/theody; f6r.4.4:choithy/chocthy; f6v.18.2:ithor/cthor
+r,y,7,0.0037,0.8719,f102v2.33.9:ky/okar; f108v.51.4:char/sheedy; f111v.32.11:cheey/char; f18r.3.2:or/chckhy; f67v1.23.2:olokeey/chokeear
+ckh,e,7,0.0037,0.8756,f105r.5.6:aiiroekey/aiisockhy; f31r.2.6:shekeey/shckhey; f31v.10.8:ckhey/ekeey; f3v.8.3:chckhol/chekeol; f46v.9.2:checkedy/checkhdy
+d,j,7,0.0037,0.8793,f105r.31.4:aiijy/aiidy; f105r.32.10:ajam/adam; f106r.4.4:arojy/arody; f6r.11.1:olchaj/olchad; f6v.4.6:jajy/dady
+e,y,7,0.0037,0.883,f114r.30.3:lkeedy/lkeede; f34r.2.4:octhedy/octhede; f43v.1.10:opolde/poldy; f57r.1.8:eodam/yodam; f67v2.6.1:olalade/oralady
+d,e,7,0.0037,0.8868,f115r.38.10:shedy/sheey; f116r.1.3:qoteey/otalshedy; f26r.9.1:dchdy/geedy; f67v1.16.0:chockhey/chockhdy; f67v1.19.2:oekeey/oekaody
+d,l,7,0.0037,0.8905,f46r.10.6:adoldy/aloldy; f50r.8.6:shedain/shelain; f67r2.68.0:oepchod/oepchol; f88r.7.7:chcthol/chckhod; f89r2.6.5:cheal/cheyd
+n,u,6,0.0032,0.8937,f100r.15.6:dareu/dorean; f100v.19.7:du/dan; f108v.16.10:teedu/teedan; f11v.4.7:tu/tan; f35v.6.2:chkcheeu/chkcheean
+n,o,6,0.0032,0.8969,f101r.1.11:aiin/olo; f50r.10.3:darin/dario; f51r.6.2:chokaiin/ykcho; f53v.4.4:daiio/daiin; f78r.26.7:anl/aol
+l,o,6,0.0032,0.9001,f104v.43.3:lkeey/okeey; f108r.5.4:okchecf/lkedshedy; f108v.26.5:dlaiin/doaiin; f57r.8.2:ochedy/lchedy; f57v.12.0:okeely/okchoy
+a,ch,6,0.0032,0.9032,f113r.9.7:aky/chky; f113v.21.10:aithar/aithchr; f22r.11.8:dchchy/dachy; f31v.1.9:dkchrar/dkarar; f34r.6.5:fas/fchs
+d,m,5,0.0027,0.9059,f101v.20.5:odam/omam; f23v.4.6:dar/mar; f48r.6.11:daldy/dalmy; f55r.11.4:okam/okad; f68v3.9.3:okolmom/okoldam
+l,m,5,0.0027,0.9086,f103r.3.13:chal/chym; f107v.5.10:aiiil/aiim; f111r.4.13:am/al; f86v5.20.9:ytaiiil/ytaiim; f93r.11.3:odam/sodal
+cph,h,5,0.0027,0.9112,f104r.5.6:chedaiphy/chedacphy; f24r.19.4:otacphy/otaiphy; f26r.1.8:chephdy/chofochcphdy; f44r.1.1:oraiphy/oracphy; f53v.1.3:epho/cpho
+cth,e,5,0.0027,0.9139,f104r.32.1:qocth/qoete; f114r.17.5:oeted/octhd; f24r.6.1:cthor/eteor; f26r.3.2:cthedy/eteeda; f96v.4.3:cteeodody/ctheodody
+n,s,5,0.0027,0.9165,f106v.30.3:oeesysarx/oinysarx; f114r.33.9:odaiis/odain; f38v.7.6:dain/dais; f67v1.19.0:pchodaiin/pchodais; f67v2.17.0:qokoaiin/qokoaiis
+cfh,cph,5,0.0027,0.9192,f115r.35.10:chcphy/chcfhy; f66r.53.5:chcpheor/chcfheor; f67v2.8.1:cphey/cfhey; f68r1.12.0:chocfhy/chocphy; f8r.18.1:cfhaiin/cphaiin
+d,s,5,0.0027,0.9219,f1r.5.0:sair/dair; f48v.11.7:sary/dary; f53v.11.3:sheod/sheos; f76r.26.13:dy/sy; f95r2.7.6:okeedy/okeesy
+m,r,5,0.0027,0.9245,f24r.11.2:okeem/okeer; f68v1.10.1:sam/sar; f6r.3.7:dam/dar; f86v6.8.10:dar/dam; f8r.21.1:saim/sair
+d,k,5,0.0027,0.9272,f51r.6.1:daiin/chokaiin; f55v.7.1:ykain/daiin; f66r.67.8:dair/kair; f68r3.15.0:chky/chdy; f89v2.13.0:dykaran/dydariin
+d,o,5,0.0027,0.9298,f67r2.34.0:ofar/dfar; f81r.14.2:or/sheedy; f84v.35.5:tol/shedy; f85r1.29.12:okam/dkam; f8r.8.0:dcho/ocho
+i,o,4,0.0021,0.932,f100r.22.2:fchod/daiin; f101r.1.11:aiin/olo; f115v.24.3:soin/saiin; f67v1.25.3:daiiin/doiir
+m,y,4,0.0021,0.9341,f101r.1.21:chey/chsm; f113v.1.11:chsom/chsamoky; f2v.5.3:chckom/chckhoy; f86v6.2.11:lray/lram
+g,y,4,0.0021,0.9362,f101v.14.0:dytolg/dytoly; f24v.1.1:chocfhey/chocfhhg; f67r1.2.2:qoekeey/qoekshg; f90v2.7.9:chog/choy
+a,d,4,0.0021,0.9383,f102r2.20.5:ykeea/qkeeod; f108v.51.4:char/sheedy; f41r.3.1:say/yekedy; f67r2.6.0:dchetay/dchetdy
+cth,t,4,0.0021,0.9405,f111r.4.9:chctchy/chcthhy; f44v.8.5:cthy/cty; f51r.4.1:ctes/cthes; f85r1.18.4:chctahy/chcthihy
+c,ch,4,0.0021,0.9426,f113r.31.10:cky/chky; f13r.8.3:kchky/kccky; f27v.3.4:dcar/dchir; f8r.15.4:kccs/kchs
+e,t,4,0.0021,0.9447,f35r.8.0:qokeey/qotchy; f41r.5.5:keedy/tchdy; f48v.2.3:ykeedy/ytchdy; f84v.35.5:tol/shedy
+s,y,3,0.0016,0.9463,f105r.11.7:fchos/chy; f68r3.3.0:tochedy/toees; f89r2.26.9:ycheary/ycheas
+l,n,3,0.0016,0.9479,f105v.9.11:ail/ain; f68v1.5.1:arany/araly; f86v5.4.5:sail/sain
+ch,l,3,0.0016,0.9495,f107r.12.2:chol/lor; f67v1.23.2:olokeey/chokeear; f84r.46.0:dchedy/doledy
+a,r,3,0.0016,0.9511,f108v.31.9:okeea/okeeor; f24v.6.2:cfarsa/cfarasr; f82r.25.2:sheeal/sheeerl
+ch,o,3,0.0016,0.9527,f111r.20.2:lchedy/loedy; f67v1.20.3:olcheeg/oloesdr; f90v2.2.7:qokchas/qokoor
+n,y,3,0.0016,0.9543,f111r.35.4:aiy/ain; f86v6.20.0:pdaiiiy/pdaiin; f95r2.8.1:y/kaiin
+ch,i,2,0.0011,0.9553,f100r.22.2:fchod/daiin; f51r.6.2:chokaiin/ykcho
+i,l,2,0.0011,0.9564,f101r.1.11:aiin/olo; f69r.18.0:dair/dalr
+ch,k,2,0.0011,0.9575,f101r.2.5:kol/chol; f108r.43.4:kechy/ched
+k,p,2,0.0011,0.9585,f105r.17.7:qokchedy/qopchedy; f58r.37.3:chykaldy/chypaldy
+p,t,2,0.0011,0.9596,f106v.32.0:polos/tolos; f107r.45.0:podky/todky
+i,t,2,0.0011,0.9607,f108r.31.5:qoiiedy/qotedy; f69r.3.1:aiin/ctar
+d,y,2,0.0011,0.9617,f108r.43.4:kechy/ched; f89v2.9.0:ychey/yched
+i,m,2,0.0011,0.9628,f111r.24.11:ainai/aim; f89r1.20.8:chtaii/chtaem
+l,s,2,0.0011,0.9638,f111v.6.10:as/al; f83v.11.1:shedal/shedas
+d,r,2,0.0011,0.9649,f115v.1.5:qotar/qotad; f68v3.17.0:roar/doar
+cph,cth,2,0.0011,0.966,f115v.32.6:chcphedy/chcthedy; f54v.14.1:cphey/cthey
+e,r,2,0.0011,0.967,f116r.35.9:qorar/qoear; f43r.4.6:she/ar
+e,l,2,0.0011,0.9681,f16r.2.1:otey/otly; f68v3.8.2:qoekeey/qolkeey
+j,m,2,0.0011,0.9692,f24r.17.3:cthoj/cthom; f88r.10.8:cheojam/cheomam
+k,o,2,0.0011,0.9702,f24v.14.1:cheeodam/cheekdam; f31r.4.3:lo/lk
+e,k,2,0.0011,0.9713,f66r.59.1:cheky/shetey; f99r.16.4:sheol/kol
+a,c,2,0.0011,0.9724,f68v1.3.1:apeeety/cpchety; f69r.3.1:aiin/ctar
+a,f,1,0.0005,0.9729,f100r.22.2:fchod/daiin
+d,n,1,0.0005,0.9734,f100r.22.2:fchod/daiin
+c,k,1,0.0005,0.974,f100r.23.10:chkhhy/cckhhy
+cfh,ckh,1,0.0005,0.9745,f102r1.13.6:sheofolckhhy/folcfhhy
+m,z,1,0.0005,0.975,f102r2.2.1:azg/amg
+cfh,h,1,0.0005,0.9755,f103r.16.6:shcfhedy/shefhedy
+a,u,1,0.0005,0.9761,f105v.11.6:chckhodu/chckhoda
+f,k,1,0.0005,0.9766,f107r.49.2:aikhy/aifhy
+d,p,1,0.0005,0.9771,f108r.1.4:opar/todashx
+r,x,1,0.0005,0.9777,f108r.1.4:opar/todashx
+c,d,1,0.0005,0.9782,f108r.5.4:okchecf/lkedshedy
+f,y,1,0.0005,0.9787,f108r.5.4:okchecf/lkedshedy
+q,sh,1,0.0005,0.9793,f111v.33.1:sheeil/qoair
+h,sh,1,0.0005,0.9798,f113r.21.7:lshor/lohor
+o,sh,1,0.0005,0.9803,f116r.2.0:shain/oain
+c,s,1,0.0005,0.9809,f18r.1.1:darodcf/darodsf
+ckh,o,1,0.0005,0.9814,f18r.3.2:or/chckhy
+o,s,1,0.0005,0.9819,f1r.4.0:soiin/ooiin
+f,l,1,0.0005,0.9825,f23v.2.2:okchaldy/okchafdy
+ch,p,1,0.0005,0.983,f26r.1.8:chephdy/chofochcphdy
+h,s,1,0.0005,0.9835,f26r.5.0:saiin/haiin
+cth,o,1,0.0005,0.9841,f2r.2.5:cto/cth
+a,h,1,0.0005,0.9846,f34r.10.4:chefalchhs/chefalas
+ckh,cph,1,0.0005,0.9851,f39r.8.8:chckhy/chcphy
+k,y,1,0.0005,0.9856,f41r.3.2:qokedy/ychdy
+a,sh,1,0.0005,0.9862,f43r.4.6:she/ar
+i,s,1,0.0005,0.9867,f46v.2.0:ytair/ytasr
+ckh,i,1,0.0005,0.9872,f53r.6.2:ocki/ockh
+o,t,1,0.0005,0.9878,f53v.9.0:octheody/theody
+c,r,1,0.0005,0.9883,f57v.10.0:arkaldy/ackaldy
+m,n,1,0.0005,0.9888,f58v.16.0:ykam/ykaiin
+l,sh,1,0.0005,0.9894,f66r.59.2:shcthy/dalal
+a,cth,1,0.0005,0.9899,f66r.59.2:shcthy/dalal
+a,g,1,0.0005,0.9904,f67r2.35.1:giin/daiin
+g,l,1,0.0005,0.991,f67r2.43.3:qsg/yrl
+g,r,1,0.0005,0.9915,f67v1.20.3:olcheeg/oloesdr
+i,r,1,0.0005,0.992,f67v2.15.2:okolaim/okolarm
+a,m,1,0.0005,0.9926,f70r2.2.7:al/ykemy
+sh,y,1,0.0005,0.9931,f70r2.10.0:shokal/yokal
+k,r,1,0.0005,0.9936,f75r.4.7:ok/or
+c,y,1,0.0005,0.9942,f75r.42.2:qokeedy/c
+l,q,1,0.0005,0.9947,f78r.21.0:lchedy/qchedy
+t,y,1,0.0005,0.9952,f80r.1.0:toroly/yoraly
+c,i,1,0.0005,0.9957,f82r.16.10:racty/raity
+cph,p,1,0.0005,0.9963,f83r.13.7:qcphhedy/qpchedy
+i,n,1,0.0005,0.9968,f83r.30.4:saii/sairn
+ch,d,1,0.0005,0.9973,f84r.43.5:okeedy/okechy
+l,x,1,0.0005,0.9979,f85r1.12.9:dlar/dxar
+b,s,1,0.0005,0.9984,f88r.11.3:cheeb/chees
+cph,e,1,0.0005,0.9989,f89r1.19.3:cheocphy/cheoepey
+cph,o,1,0.0005,0.9995,f89r1.27.0:ydcpody/ydcphdy
+o,q,1,0.0005,1.0,f93v.7.2:qkcheey/okcheey

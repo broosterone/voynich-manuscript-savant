@@ -1,0 +1,154 @@
+{
+  "ink_rederived": {
+    "total": 51,
+    "returned": 34,
+    "reference_missing": 0,
+    "precise": 29,
+    "coverage": 0.6666666666666666,
+    "accuracy": 0.8529411764705882,
+    "rho": 0.7429775,
+    "mae": 6.6706,
+    "passed": false
+  },
+  "ink_matches_published": true,
+  "ink_no_flipped_label": {
+    "total": 50,
+    "returned": 33,
+    "reference_missing": 0,
+    "precise": 28,
+    "coverage": 0.66,
+    "accuracy": 0.8484848484848485,
+    "rho": 0.7448929,
+    "mae": 6.797,
+    "passed": false
+  },
+  "ink_flipped_label_invalid": {
+    "total": 51,
+    "returned": 33,
+    "reference_missing": 0,
+    "precise": 28,
+    "coverage": 0.6470588235294118,
+    "accuracy": 0.8484848484848485,
+    "rho": 0.7448929,
+    "mae": 6.797,
+    "passed": false
+  },
+  "without_mismatch_rederived": {
+    "total": 50,
+    "returned": 33,
+    "reference_missing": 0,
+    "precise": 28,
+    "coverage": 0.66,
+    "accuracy": 0.8484848484848485,
+    "rho": 0.7448929,
+    "mae": 6.797,
+    "passed": false
+  },
+  "without_mismatch_matches": true,
+  "alignment": {
+    "n": 51,
+    "zero": 50,
+    "over10": 1,
+    "max_diff": 102,
+    "max_loc": "f72r1.9.w1"
+  },
+  "accuracy_over_total": 0.5686274509803921,
+  "non_returned": {
+    "n": 17,
+    "spread_gt_12": 7,
+    "fewer_than_2_votes": 10,
+    "other": 0
+  },
+  "signs": {
+    "truth_negative": 14,
+    "truth_zero": 0,
+    "truth_positive": 37,
+    "estimate_negative": 10,
+    "estimate_positive": 23,
+    "opposite_signs": 4
+  },
+  "posthoc_sign_choice": {
+    "n": 34,
+    "within8": 30,
+    "frac": 0.8823529411764706,
+    "mean_abs_err": 5.920588235294117
+  },
+  "original_within8": {
+    "n": 34,
+    "within8": 29,
+    "mean_abs_err": 6.670588235294118
+  },
+  "context": {
+    "pairs": 160,
+    "blocks": 28,
+    "score": 123,
+    "accuracy": 0.384375,
+    "whole": 0.46875,
+    "right": 59,
+    "ties": 5,
+    "wrong": 96,
+    "published": {
+      "accuracy": 0.384375,
+      "block_p": 0.9799,
+      "blocks": 28,
+      "pairs": 160,
+      "pairs_p": 0.9865,
+      "passed": false,
+      "right": 59,
+      "ties": 5,
+      "whole": 0.46875,
+      "wrong": 96
+    },
+    "p_forward_pairs": 0.9865,
+    "p_forward_blocks": 0.9799,
+    "p_reverse_pairs_approx": 0.013499999999999956,
+    "p_reverse_blocks_approx": 0.020100000000000007,
+    "two_sided_pairs_illustrative": 0.026999999999999913,
+    "two_sided_blocks_illustrative": 0.040200000000000014,
+    "threshold_accuracy": 0.6,
+    "threshold_whole": 0.55,
+    "threshold_p": 0.025
+  },
+  "text_controls": {
+    "known": [
+      [
+        "Modern - French - Literary - NT.txt",
+        0.825
+      ],
+      [
+        "Historical - Spanish - Literary - NT - S",
+        0.9
+      ],
+      [
+        "Modern - Italian - Literary - NT.txt",
+        0.921875
+      ]
+    ],
+    "signal_pass": 100,
+    "signal_n": 100,
+    "null_pass": 5,
+    "null_n": 100
+  },
+  "studyD": {
+    "ain_n": 15,
+    "aiin_n": 36,
+    "ain_median": -1.0,
+    "aiin_median": 10.0,
+    "ain_mean": 0.006666666666666643,
+    "aiin_mean": 13.855555555555554,
+    "U": 444.5,
+    "p_asymptotic": 0.0003193897205074393,
+    "p_montecarlo": 0.00279,
+    "mc_draws": 200000,
+    "rank_biserial": 0.6462962962962964,
+    "spearman_truth_vs_eva_length": {
+      "rho": 0.28053223553368006,
+      "p": 0.04615503565306128
+    },
+    "page_pairs": {
+      "n_pages": 4,
+      "aiin_gt_ain": 4.0,
+      "p": 0.125
+    }
+  }
+}

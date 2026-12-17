@@ -1,0 +1,99 @@
+{
+ "label": "zl",
+ "real": {
+  "n": 6,
+  "max_len": 15,
+  "hist": {
+   "13-19": 1,
+   "8-9": 5
+  }
+ },
+ "reclame_hits": [],
+ "top": [
+  {
+   "i": 10285,
+   "j": 10302,
+   "L": 15,
+   "page_i": "f57v",
+   "page_j": "f57v",
+   "line_i": 2,
+   "line_j": 2,
+   "quire_i": 8,
+   "quire_j": 8,
+   "distance": 17,
+   "cls": "same-line"
+  },
+  {
+   "i": 10301,
+   "j": 10318,
+   "L": 9,
+   "page_i": "f57v",
+   "page_j": "f57v",
+   "line_i": 2,
+   "line_j": 2,
+   "quire_i": 8,
+   "quire_j": 8,
+   "distance": 17,
+   "cls": "same-line"
+  },
+  {
+   "i": 10301,
+   "j": 10335,
+   "L": 9,
+   "page_i": "f57v",
+   "page_j": "f57v",
+   "line_i": 2,
+   "line_j": 2,
+   "quire_i": 8,
+   "quire_j": 8,
+   "distance": 34,
+   "cls": "same-line"
+  },
+  {
+   "i": 10285,
+   "j": 10319,
+   "L": 8,
+   "page_i": "f57v",
+   "page_j": "f57v",
+   "line_i": 2,
+   "line_j": 2,
+   "quire_i": 8,
+   "quire_j": 8,
+   "distance": 34,
+   "cls": "same-line"
+  },
+  {
+   "i": 10285,
+   "j": 10336,
+   "L": 8,
+   "page_i": "f57v",
+   "page_j": "f57v",
+   "line_i": 2,
+   "line_j": 2,
+   "quire_i": 8,
+   "quire_j": 8,
+   "distance": 51,
+   "cls": "same-line"
+  },
+  {
+   "i": 10311,
+   "j": 10345,
+   "L": 8,
+   "page_i": "f57v",
+   "page_j": "f57v",
+   "line_i": 2,
+   "line_j": 2,
+   "quire_i": 8,
+   "quire_j": 8,
+   "distance": 34,
+   "cls": "same-line"
+  }
+ ],
+ "shuffle": {
+  "n": 200,
+  "max_len_p95": 0,
+  "max_len_median": 0,
+  "count_p95": 0,
+  "count_median": 0
+ }
+}

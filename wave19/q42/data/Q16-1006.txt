@@ -1,0 +1,684 @@
+Decoding Anagrammed Texts Written in an Unknown Language and Script
+
+
+                                        Bradley Hauer and Grzegorz Kondrak
+                                           Department of Computing Science
+                                                 University of Alberta
+                                                  Edmonton, Canada
+                                       {bmhauer,gkondrak}@ualberta.ca
+
+
+
+
+                            Abstract                                      phering the manuscript is the lack of knowledge of
+                                                                          what language it represents.
+        Algorithmic decipherment is a prime exam-                            Identification of the underlying language has been
+        ple of a truly unsupervised problem. The first                    crucial for the decipherment of ancient scripts, in-
+        step in the decipherment process is the iden-
+                                                                          cluding Egyptian hieroglyphics (Coptic), Linear B
+        tification of the encrypted language. We pro-
+        pose three methods for determining the source                     (Greek), and Mayan glyphs (Ch’olti’). On the other
+        language of a document enciphered with a                          hand, the languages of many undeciphered scripts,
+        monoalphabetic substitution cipher. The best                      such as Linear A, the Indus script, and the Phaistos
+        method achieves 97% accuracy on 380 lan-                          Disc, remain unknown (Robinson, 2002). Even the
+        guages. We then present an approach to de-                        order of characters within text may be in doubt; in
+        coding anagrammed substitution ciphers, in                        Egyptian hieroglyphic inscriptions, for instance, the
+        which the letters within words have been ar-                      symbols were sometimes rearranged within a word
+        bitrarily transposed. It obtains the average de-
+                                                                          in order to create a more elegant inscription (Singh,
+        cryption word accuracy of 93% on a set of 50
+        ciphertexts in 5 languages. Finally, we report                    2011). Another complicating factor is the omission
+        the results on the Voynich manuscript, an un-                     of vowels in some writing systems.
+        solved fifteenth century cipher, which suggest                       Applications of ciphertext language identification
+        Hebrew as the language of the document.                           extend beyond secret ciphers and ancient scripts.
+                                                                          Nagy et al. (1987) frame optical character recogni-
+                                                                          tion as a decipherment task. Knight et al. (2006)
+1       Introduction
+                                                                          note that for some languages, such as Hindi, there
+The Voynich manuscript is a medieval codex1 con-                          exist many different and incompatible encoding
+sisting of 240 pages written in a unique script, which                    schemes for digital storage of text; the task of an-
+has been referred to as the world’s most important                        alyzing such an arbitrary encoding scheme can be
+unsolved cipher (Schmeh, 2013). The type of ci-                           viewed as a decipherment of a substitution cipher in
+pher that was used to generate the text is unknown;                       an unknown language. Similarly, the unsupervised
+a number of theories have been proposed, includ-                          derivation of transliteration mappings between dif-
+ing substitution and transposition ciphers, an abjad                      ferent writing scripts lends itself to a cipher formu-
+(a writing system in which vowels are not written),                       lation (Ravi and Knight, 2009).
+steganography, semi-random schemes, and an elab-                             The Voynich manuscript is written in an unknown
+orate hoax. However, the biggest obstacle to deci-                        script that encodes an unknown language, which is
+    1
+                                                                          the most challenging type of a decipherment prob-
+     The manuscript was radiocarbon dated to 1404-1438
+AD in the Arizona Accelerator Mass Spectrometry Labo-
+                                                                          lem (Robinson, 2002, p. 46). Inspired by the mys-
+ratory (http://www.arizona.edu/crack-voynich-code, accessed               tery of both the Voynich manuscript and the un-
+Nov. 20, 2015).                                                           deciphered ancient scripts, we develop a series of
+
+                                                                   75
+
+          Transactions of the Association for Computational Linguistics, vol. 4, pp. 75–86, 2016. Action Editor: Regina Barzilay.
+                                              Submission batch: 12/2015; Published 4/2016.
+                        c 2016 Association for Computational Linguistics. Distributed under a CC-BY 4.0 license.
+algorithms for the purpose of decrypting unknown
+alphabetic scripts representing unknown languages.
+We assume that symbols in scripts which contain no
+more than a few dozen unique characters roughly
+correspond to phonemes of a language, and model
+them as monoalphabetic substitution ciphers. We              Figure 1: A sample from the Voynich manuscript.
+further allow that an unknown transposition scheme
+could have been applied to the enciphered text,
+resulting in arbitrary scrambling of letters within
+words (anagramming). Finally, we consider the pos-           Numerous languages have been proposed to un-
+sibility that the underlying script is an abjad, in       derlie the VMS. The properties and the dating of the
+which only consonants are explicitly represented.         manuscript imply Latin and Italian as potential can-
+   Our decryption system is composed of three steps.      didates. On the basis of the analysis of the character
+The first task is to identify the language of a cipher-   frequency distribution, Jaskiewicz (2011) identifies
+text, by comparing it to samples representing known       five most probable languages, which include Mol-
+languages. The second task is to map each symbol          davian and Thai. Reddy and Knight (2011) discover
+of the ciphertext to the corresponding letter in the      an excellent match between the VMS and Quranic
+identified language. The third task is to decode the      Arabic in the distribution of word lengths, as well as
+resulting anagrams into readable text, which may in-      a similarity to Chinese Pinyin in the predictability of
+volve the recovery of unwritten vowels.                   letters given the preceding letter.
+   The paper is structured as follows. We discuss re-       It has been suggested previously that some ana-
+lated work in Section 2. In Section 3, we propose         gramming scheme may alter the sequence order of
+three methods for the source language identification      characters within words in the VMS. Tiltman (1968)
+of texts enciphered with a monoalphabetic substitu-       observes that each symbol behaves as if it had its
+tion cipher. In Section 4, we present and evaluate our    own place in an “order of precedence” within words.
+approach to the decryption of texts composed of en-       Rugg (2004) notes the apparent similarity of the
+ciphered anagrams. In Section 5, we apply our new         VMS to a text in which each word has been replaced
+techniques to the Voynich manuscript. Section 6           by an alphabetically ordered anagram (alphagram).
+concludes the paper.                                      Reddy and Knight (2011) show that the letter se-
+                                                          quences are generally more predictable than in nat-
+2   Related Work                                          ural languages.
+In this section, we review particularly relevant prior       Some researchers have argued that the VMS may
+work on the Voynich manuscript, and on algorithmic        be an elaborate hoax created to only appear as a
+decipherment in general.                                  meaningful text. Rugg (2004) suggests a tabular
+                                                          method, similar to the sixteenth century technique
+2.1 Voynich Manuscript
+                                                          of the Cardan grille, although recent dating of the
+Since the discovery of the Voynich manuscript             manuscript to the fifteenth century provides evi-
+(henceforth referred to as the VMS), there have been      dence to the contrary. Schinner (2007) uses analy-
+a number of decipherments claims. Newbold and             sis of random walk techniques and textual statistics
+Kent (1928) proposed an interpretation based on mi-       to support the hoax hypothesis. On the other hand,
+croscopic details in the text, which was subsequently     Landini (2001) identifies in the VMS language-like
+refuted by Manly (1931). Other claimed decipher-          statistical properties, such as Zipf’s law, which were
+ments by Feely (1943) and Strong (1945) have also         only discovered in the last century. Similarly, Mon-
+been refuted (Tiltman, 1968). A detailed study of         temurro and Zanette (2013) use information theo-
+the manuscript by d’Imperio (1978) details various        retic techniques to find long-range relationships be-
+other proposed solutions and the arguments against        tween words and sections of the manuscript, as well
+them.                                                     as between the text and the figures in the VMS.
+
+                                                     76
+2.2 Algorithmic Decipherment                             which are represented by short sample texts. The
+A monoalphabetic substitution cipher is a well-          methods are based on:
+known method of enciphering a plaintext by con-
+                                                           1. relative character frequencies,
+verting it into a ciphertext of the same length using
+a 1-to-1 mapping of symbols. Knight et al. (2006)          2. patterns of repeated symbols within words,
+propose a method for deciphering substitution ci-
+phers which is based on Viterbi decoding with map-         3. the outcome of a trial decipherment.
+ping probabilities computed with the expectation-
+maximization (EM) algorithm. The method cor-             3.1   Character Frequency
+rectly deciphers 90% of symbols in a 400-letter ci-      An intuitive way of guessing the source language
+phertext when a trigram character language model         of a ciphertext is by character frequency analysis.
+is used. They apply their method to ciphertext           The key observation is that the relative frequencies
+language identification using 80 different language      of symbols in the text are unchanged after encipher-
+samples, and report successful outcomes on three ci-     ment with a 1-to-1 substitution cipher. The idea is to
+phers that represent English, Spanish, and a Spanish     order the ciphertext symbols by frequency, normal-
+abjad, respectively.                                     ize these frequencies to create a probability distri-
+   Ravi and Knight (2008) present a more complex         bution, and choose the closest matching distribution
+but slower method for solving substitution ciphers,      from the set of candidate languages.
+which incorporates constraints that model the 1-to-1        More formally, let PT be a discrete probability
+property of the key. The objective function is again     distribution where PT (i) is the probability of a ran-
+the probability of the decipherment relative to an n-    domly selected symbol in a text T being the ith most
+gram character language model. A solution is found       frequent symbol. We define the distance between
+by optimally solving an integer linear program.          two texts U and V to be the Bhattacharyya (1943)
+   Knight et al. (2011) describe a successful deci-      distance between the probability distributions PU
+pherment of an eighteenth century text known as          and PV :
+the Copiale Cipher. Language identification was the                               Xp
+first step of the process. The EM-based method of                d(U, V ) = − ln         PU (i) · PV (i)
+Knight et al. (2006) identified German as the most                                  i
+likely candidate among over 40 candidate charac-
+                                                         The advantages of this distance metric include its
+ter language models. The more accurate method
+                                                         symmetry, and the ability to account for events that
+of Ravi and Knight (2008) was presumably either
+                                                         have a zero probability (in this case, due to different
+too slow or too brittle for this purpose. The cipher
+                                                         alphabet sizes). The language of the closest sample
+was eventually broken using a combination of man-
+                                                         text to the ciphertext is considered to be the most
+ual and algorithmic techniques.
+                                                         likely source language. This method is not only fast
+   Hauer et al. (2014) present an approach to solv-
+                                                         but also robust against letter reordering and the lack
+ing monoalphabetic substitution ciphers which is
+                                                         of word boundaries.
+more accurate than other algorithms proposed for
+this task, including Knight et al. (2006), Ravi and      3.2   Decomposition Pattern Frequency
+Knight (2008), and Norvig (2009). We provide a
+                                                         Our second method expands on the character fre-
+detailed description of the method in Section 4.1.
+                                                         quency method by incorporating the notion of de-
+3   Source Language Identification                       composition patterns. This method uses multiple oc-
+                                                         currences of individual symbols within a word as a
+In this section, we propose and evaluate three meth-     clue to the language of the ciphertext. For example,
+ods for determining the source language of a docu-       the word seems contains two instances of ‘s’ and ‘e’,
+ment enciphered with a monoalphabetic substitution       and one instance of ‘m’. We are interested in captur-
+cipher. We frame it as a classification task, with the   ing the relative frequency of such patterns in texts,
+classes corresponding to the candidate languages,        independent of the symbols used.
+
+                                                    77
+   Formally, we define a function f that maps a            1: kmax ← InitialKey
+word to an ordered n-tuple (t1 , t2 , . . . tn ), where    2: for m iterations do
+ti ≥ tj if i < j. Each ti is the number of oc-             3:     k ← kmax
+currences of the ith most frequent character in the        4:     S ← best swaps for k
+word. For example, f (seems) = (2, 2, 1), while            5:     for each {c1 , c2 } ∈ S do
+f (beams) = (1, 1, 1, 1, 1). We refer to the resulting     6:         k 0 ← k(c1 ↔c2 )
+tuple as the decomposition pattern of the word. The        7:         if p(k 0 ) > p(kmax ) then kmax ← k 0
+decomposition pattern is unaffected by monoalpha-          8:     if kmax = k then return kmax
+betic letter substitution or anagramming. As with the      9: return kmax
+character frequency method, we define the distance
+between two texts as the Bhattacharyya distance be-             Figure 2: Greedy-swap decipherment algorithm.
+tween their decomposition pattern distributions, and
+classify the language of a ciphertext as the language     it is incorporated in the current key; otherwise, the
+of the nearest sample text.                               algorithm terminates. The total number of iterations
+   It is worth noting that this method requires word      is bounded by m, which is set to 5 times the size
+separators to be preserved in the ciphertext. In fact,    of the alphabet. After the initial run, the algorithm
+the effectiveness of the method comes partly from         is restarted 20 times with a randomly generated ini-
+capturing the distribution of word lengths in a text.     tial key, which often results in a better decipherment.
+On the other hand, the decomposition patterns are         All parameters were established on a development
+independent of the ordering of characters within          set.
+words. We will take advantage of this property in
+Section 4.                                                3.4    Evaluation
+3.3 Trial Decipherment                                    We now directly evaluate the three methods de-
+                                                          scribed above by applying them to a set of cipher-
+The final method that we present involves decipher-
+                                                          texts from different languages. We adapted the
+ing the document in question into each candidate
+                                                          dataset created by Emerson et al. (2014) from the
+language. The decipherment is performed with a
+                                                          text of the Universal Declaration of Human Rights
+fast greedy-swap algorithm, which is related to the
+                                                          (UDHR) in 380 languages.2 The average length of
+algorithms of Ravi and Knight (2008) and Norvig
+                                                          the texts is 1710 words and 11073 characters. We
+(2009). It attempts to find the key that maximizes the
+                                                          divided the text in each language into 66% train-
+probability of the decipherment according to a bi-
+                                                          ing, 17% development, and 17% test. The training
+gram character language model derived from a sam-
+                                                          part was used to derive character bigram models for
+ple document in a given language. The decipher-
+                                                          each language. The development and test parts were
+ment with the highest probability indicates the most
+                                                          separately enciphered with a random substitution ci-
+likely plaintext language of the document.
+                                                          pher.
+   The greedy-swap algorithm is shown in Figure 2.
+The initial key is created by pairing the ciphertext         Table 1 shows the results of the language identifi-
+and plaintext symbols in the order of decreasing fre-     cation methods on both the development and the test
+quency, with null symbols appended to the shorter         set. We report the average top-1 accuracy on the task
+of the two alphabets. The algorithm repeatedly at-        of identifying the source language of 380 enciphered
+tempts to improve the current key k by considering        test samples. The differences between methods are
+the “best” swaps of ciphertext symbol pairs within        statistically significant according to McNemar’s test
+the key (if the key is viewed as a permutation of         with p < 0.0001. The random baseline of 0.3% in-
+the alphabet, such a swap is a transposition). The        dicates the difficulty of the task. The “oracle” de-
+best swaps are defined as those that involve a sym-       cipherment assumes a perfect decipherment of the
+bol occurring among the 10 least common bigrams           text, which effectively reduces the task to standard
+in the decipherment induced by the current key. If           2
+                                                               Eight languages from the original set were excluded be-
+any such swap yields a more probable decipherment,        cause of formatting issues.
+
+
+                                                     78
+       Method                      Dev     Test            4     Anagram Decryption
+       Random Selection             0.3     0.3
+       Jaskiewicz (2011)           54.2    47.6            In this section, we address the challenging task of
+       Character Frequency         72.4    67.9            deciphering a text in an unknown language written
+       Decomposition Pattern       90.5    85.5            using an unknown script, and in which the letters
+       Trial Decipherment          94.2    97.1            within words have been randomly scrambled. The
+       Oracle Decipherment         98.2    98.4            task is designed to emulate the decipherment prob-
+                                                           lem posed by the VMS, with the assumption that
+Table 1: Language identification accuracy (in % correct)   its unusual ordering of characters within words re-
+on ciphers representing 380 languages.                     flects some kind of a transposition cipher. We re-
+                                                           strict the source language to be one of the candi-
+                                                           date languages for which we have sample texts; we
+language identification.                                   model an unknown script with a substitution cipher;
+   All three of our methods perform well, with the         and we impose no constraints on the letter transposi-
+accuracy gains reflecting their increasing complex-        tion method. The encipherment process is illustrated
+ity. Between the two character frequency methods,          in Figure 3. The goal in this instance is to recover the
+our approach based on Bhattacharyya distance is            plaintext in (a) given the ciphertext in (c) without the
+significantly more accurate than the method of Jask-       knowledge of the plaintext language. We also con-
+iewicz (2011), which uses a specially-designed dis-        sider an additional encipherment step that removes
+tribution distance function. The decomposition pat-        all vowels from the plaintext.
+tern method makes many fewer errors, with the cor-            Our solution is composed of a sequence of three
+rect language ranked second in roughly half of those       modules that address the following tasks: language
+cases. Trial decipherment yields the best results,         identification, script decipherment, and anagram de-
+which are close to the upper bound for the character       coding. For the first task we use the decomposition
+bigram probability approach to language identifica-        pattern frequency method described in Section 3.2,
+tion. The average decipherment error rate into the         which is applicable to anagrammed ciphers. After
+correct language is only 2.5%. In 4 out of 11 identi-      identifying the plaintext language, we proceed to re-
+fication errors made on the test set, the error rate is    verse the substitution cipher using a heuristic search
+above the average; the other 7 errors involve closely      algorithm guided by a combination of word and
+related languages, such as Serbian and Bosnian.            character language models. Finally, we unscramble
+   The trial decipherment approach is much slower          the anagrammed words into readable text by fram-
+than the frequency distribution methods, requiring         ing the decoding as a tagging task, which is effi-
+roughly one hour of CPU time in order to classify          ciently solved with a Viterbi decoder. Our modular
+each ciphertext. More complex decipherment algo-           approach makes it easy to perform different levels of
+rithms are even slower, which precludes their appli-       analysis on unsolved ciphers.
+cation to this test set. Our re-implementations of
+                                                           4.1    Script Decipherment
+the dynamic programming algorithm of Knight et al.
+(2006), and the integer programming solver of Ravi         For the decipherment step, we adapt the state-of-the-
+and Knight (2008) average 53 and 7000 seconds of           art solver of Hauer et al. (2014). In this section, we
+CPU time, respectively, to solve a single 256 charac-      describe the three main components of the solver:
+ter cipher, compared to 2.6 seconds with our greedy-       key scoring, key mutation, and tree search. This is
+swap method. The dynamic programming algorithm             followed by the summary of modifications that make
+improves decipherment accuracy over our method             the method work on anagrams.
+by only 4% on a benchmark set of 50 ciphers of 256            The scoring component evaluates the fitness of
+characters. We conclude that our greedy-swap al-           each key by computing the smoothed probability
+gorithm strikes the right balance between accuracy         of the resulting decipherment with both character-
+and speed required for the task of cipher language         level and word-level language models. The word-
+identification.                                            level models promote decipherments that contain
+
+                                                      79
+ (a)   organized compositions through improvisational music into genres
+ (b)   fyovicstu dfnrfecpcfie pbyfzob cnryfgcevpcfivm nzecd cipf otiyte
+ (c)   otvfusyci cpifenfercfd bopbfzy fgyiemcpfcvrcnv nczed fpic etotyi
+ (d)   adegiknor ciimnooopsst ghhortu aaiiilmnooprstv cimsu inot eegnrs
+ (e)   adegiknor compositions through aaiiilmnooprstv music into greens
+Figure 3: An example of the encryption and decryption process: (a) plaintext; (b) after applying a substitution cipher;
+(c) ciphertext after random anagramming; (d) after substitution decipherment (in the alphagram representation); (e)
+final decipherment after anagram decoding (errors are underlined).
+
+
+in-vocabulary words and high-probability word n-             because all these words map to the (2, 1, 1, 1) pat-
+grams, while the character level models allow for            tern. Internally, we represent all words as alpha-
+the incorporation of out-of-vocabulary words.                grams, in which letters are reshuffled into the alpha-
+   The key mutation component crucially depends              betical order (Figure 3d). In order to handle the in-
+on the notion of pattern equivalence between char-           creased ambiguity, we use a letter-frequency heuris-
+acter strings. Two strings are pattern-equivalent if         tic to select the most likely mapping of letters within
+they share the same pattern of repeated letters. For         an n-gram. The trigram language models over both
+example, MZXCX is pattern-equivalent with there              words and characters are derived by converting each
+and bases. but not with otter. For each word uni-            word in the training corpus into its alphagram. On
+gram, bigram, and trigram in the ciphertext, a list of       a benchmark set of 50 ciphers of length 256, the av-
+the most frequent pattern equivalent n-grams from            erage error rate of the modified solver is 2.6%, with
+the training corpus is compiled. The solver repeat-          only a small increase in time and space usage.
+edly attempts to improve the current key through
+a series of transpositions, so that a given cipher n-        4.2   Anagram Decoder
+gram maps to a pattern-equivalent n-gram from the            The output of the script decipherment step is gener-
+provided language sample. The number of substi-              ally unreadable (see Figure 3d). The words might
+tutions for a given n-gram is limited to the k most          be composed of the right letters but their order is
+promising candidates, where k is a parameter opti-           unlikely to be correct. We proceed to decode the
+mized on a development set.                                  sequence of anagrams by framing it as a simple hid-
+   The key mutation procedure generates a tree               den Markov model, in which the hidden states corre-
+structure, which is searched for the best-scoring de-        spond to plaintext words, and the observed sequence
+cipherment using a version of beam search. The root          is composed of their anagrams. Without loss of gen-
+of the tree contains the initial key, which is gener-        erality, we convert anagrams into alphagrams, so
+ated according to simple frequency analysis (i.e., by        that the emission probabilities are always equal to
+mapping the n-th most common ciphertext character            1. Any alphagrams that correspond to unseen words
+to the n-th most common character in the corpus).            are replaced with a single ‘unknown’ type. We then
+New tree leaves are spawned by modifying the keys            use a modified Viterbi decoder to determine the most
+of current leaves, while ensuring that each node in          likely word sequence according to a word trigram
+the tree has a unique key. At the end of computa-            language model, which is derived from the train-
+tion, the key with the highest score is returned as the      ing corpus, and smoothed using deleted interpola-
+solution.                                                    tion (Jelinek and Mercer, 1980).
+   In our anagram adaptation, we relax the definition
+of pattern equivalence to include strings that have          4.3   Vowel Recovery
+the same decomposition pattern, as defined in Sec-           Many writing systems, including Arabic and He-
+tion 3.2. Under the new definition, the order of the         brew, are abjads that do not explicitly represent vow-
+letters within a word has no effect on pattern equiv-        els. Reddy and Knight (2011) provide evidence that
+alence. For example, MZXCX is equivalent not only            the VMS may encode an abjad. The removal of
+with there and bases, but also with three and otter,         vowels represents a substantial loss of information,
+
+                                                       80
+and appears to dramatically increase the difficulty of                   Step 2    Step 3    Both    Ceiling
+solving a cipher.                                           English       99.5      98.2     97.7     98.7
+   In order to apply our system to abjads, we re-           Bulgarian     97.0      94.7     91.9     95.3
+move all vowels in the corpora prior to deriving the        German        97.3      90.6     88.7     91.8
+language models used by the script decipherment             Greek         95.7      96.6     92.7     97.2
+step. We assume the ability to partition the plaintext      Spanish       99.1      98.0     97.1     99.0
+symbols into disjoint sets of vowels and consonants         Average       97.7      95.7     93.8     96.5
+for each candidate language. The anagram decoder
+                                                         Table 2: Word accuracy on the anagram decryption task.
+is trained to recover complete in-vocabulary words
+from sequences of anagrams containing only conso-
+nants. At test time, we remove the vowels from the
+                                                            The results in Table 2 show that our system is able
+input to the decipherment step of the pipeline. In
+                                                         to effectively break the anagrammed ciphers in all
+contrast with Knight et al. (2006), our approach is
+                                                         five languages. For Step 2 (script decipherment), we
+able not only to attack abjad ciphers, but also to re-
+                                                         count as correct all word tokens that contain the right
+store the vowels, producing fully readable text.
+                                                         characters, disregarding their order. Step 3 (ana-
+4.4 Evaluation                                           gram decoding) is evaluated under the assumption
+                                                         that it has received a perfect decipherment from Step
+In order to test our anagram decryption pipeline on
+                                                         2. On average, the accuracy of each individual step
+out-of-domain ciphertexts, the corpora for deriving
+                                                         exceeds 95%. The values in the column denoted as
+language models need to be much larger than the
+                                                         Both are the actual results of the pipeline composed
+UDHR samples used in the previous section. We
+                                                         of Steps 2 and 3. Our system correctly recovers
+selected five diverse European languages from Eu-
+                                                         93.8% of word tokens, which corresponds to over
+roparl (Koehn, 2005): English, Bulgarian, German,
+                                                         97% of the in-vocabulary words within the test files,
+Greek, and Spanish. The corresponding corpora
+                                                         The percentage of the in-vocabulary words, which
+contain about 50 million words each, with the excep-
+                                                         are shown in the Ceiling column, constitute the ef-
+tion of Bulgarian which has only 9 million words.
+                                                         fective accuracy limits for each language.
+We remove punctuation and numbers, and lowercase
+all text.                                                   The errors fall into three categories, as illustrated
+    We test on texts extracted from Wikipedia articles   in Figure 3e. Step 2 introduces decipherment errors
+on art, Earth, Europe, film, history, language, music,   (e.g., deciphering ‘s’ as ‘k’ instead of ‘z’ in “orga-
+science, technology, and Wikipedia. The texts are        nized”), which typically preclude the word from be-
+first enciphered using a substitution cipher, and then   ing recovered in the next step. A decoding error in
+anagrammed (Figure 3a-c). Each of the five lan-          Step 3 may occur when an alphagram corresponds
+guages is represented by 10 ciphertexts, which are       to multiple words (e.g. “greens” instead of “gen-
+decrypted independently. In order to keep the run-       res”), although most such ambiguities are resolved
+ning time reasonable, the length of the ciphertexts is   correctly. However, the majority of errors are caused
+set to 500 characters.                                   by out-of-vocabulary (OOV) words in the plaintext
+    The first step is language identification. Our de-   (e.g., “improvisational”). Since the decoder can only
+composition pattern method, which is resistant to        produce words found in the training corpus, an OOV
+both anagramming and substitution, correctly iden-       word almost always results in an error. The German
+tifies the source language of 49 out of 50 cipher-       ciphers stand out as having the largest percentage of
+texts. The lone exception is the German article on       OOV words (8.2%), which may be attributed to fre-
+technology, for which German is the second ranked        quent compounding.
+language after Greek. This error could be easily de-       Table 3 shows the results of the analogous exper-
+tected by noticing that most of the Greek words “de-     iments on abjads (Section 4.3). Surprisingly, the
+ciphered” by the subsequent steps are out of vocab-      removal of vowels from the plaintext actually im-
+ulary. We proceed to evaluate the following steps        proves the average decipherment step accuracy to
+assuming that the source language is known.              99%. This is due not only to the reduced number of
+
+                                                    81
+                  Step 2    Step 3     Both    Ceiling                Language      Text       Words      Characters
+    English        99.9      84.6      84.5     98.7                  English       Bible     804,875     4,097,508
+    Bulgarian      99.1      71.1      70.4     95.0                  Italian       Bible     758,854     4,246,663
+    German         98.5      73.7      72.9     91.8                  Latin         Bible     650,232     4,150,533
+    Greek          97.7      65.4      63.6     97.0                  Hebrew        Tanach    309,934     1,562,591
+    Spanish        99.8      73.7      73.3     99.0                  Arabic        Quran      78,245       411,082
+    Average        99.0      73.8      73.1     96.4
+                                                                                Table 4: Language corpora.
+Table 3: Word accuracy on the abjad anagram decryption
+task.
+                                                               5.2      Source Language
+distinct symbols, but also to the fewer possible ana-          In this section, we present the results of our cipher-
+gramming permutations in the shortened words. On               text language identification methods from Section 3
+the other hand, the loss of vowel information makes            on the VMS text.
+the anagram decoding step much harder. However,                   The closest language according to the letter fre-
+more than three quarters of in-vocabulary tokens are           quency method is Mazatec, a native American lan-
+still correctly recovered, including the original vow-         guage from southern Mexico. Since the VMS was
+els.3 In general, this is sufficient for a human reader        created before the voyage of Columbus, a New
+to understand the meaning of the document, and de-             World language is an unlikely candidate. The top
+duce the remaining words.                                      ten languages also include Mozarabic (3), Italian (8),
+                                                               and Ladino (10), all of which are plausible guesses.
+5   Voynich Experiments                                        However, the experiments in Section 3.4 demon-
+                                                               strate that the frequency analysis is much less reli-
+In this section, we present the results of our experi-
+                                                               able than the other two methods.
+ments on the VMS. We attempt to identify the source
+                                                                  The top-ranking languages according to the de-
+language with the methods described in Section 3;
+                                                               composition pattern method are Hebrew, Malay (in
+we quantify the similarity of the Voynich words to
+                                                               Arabic script), Standard Arabic, and Amharic, in
+alphagrams; and we apply our anagram decryption
+                                                               this order. We note that three of these belong to
+algorithm from Section 4 to the text.
+                                                               the Semitic family. The similarity of decomposition
+5.1 Data                                                       patterns between Hebrew and the VMS is striking.
+Unless otherwise noted, the VMS text used in                   The Bhattacharyya distance between the respective
+our experiments corresponds to 43 pages of the                 distributions is 0.020, compared to 0.048 for the
+manuscript in the “type B” handwriting (VMS-B),                second-ranking Malay. The histogram in Figure 4
+investigated by Reddy and Knight (2011), which                 shows Hebrew as a single outlier in the leftmost bin.
+we obtained directly from the authors. It con-                 In fact, Hebrew is closer to a sample of the VMS
+tains 17,597 words and 95,465 characters, tran-                of a similar length than to any of the remaining 379
+scribed into 35 characters of the Currier alphabet             UDHR samples.
+(d’Imperio, 1978).                                                The ranking produced by the the trial decipher-
+   For the comparison experiments, we selected                 ment method is sensitive to parameter changes; how-
+five languages shown in Table 4, which have                    ever, the two languages that consistently appear near
+been suggested in the past as the language of the              the top of the list are Hebrew and Esperanto. The
+VMS (Kennedy and Churchill, 2006). Consider-                   high rank of Hebrew corroborates the outcome of the
+ing the age of the manuscript, we attempt to use               decomposition pattern method. Being a relatively
+corpora that correspond to older versions of the               recent creation, Esperanto itself can be excluded as
+languages, including King James Bible, Bibbia di               the ciphertext language, but its high score is remark-
+Gerusalemme, and Vulgate.                                      able in view of the well-known theory that the VMS
+                                                               text represents a constructed language.4 We hypoth-
+   3
+     The differences in the Ceiling numbers between Tables 2
+                                                                  4
+and 3 are due to words that are composed entirely of vowels.          The theory was first presented in the form of an ana-
+
+
+                                                         82
+                                                                In order to quantify how strongly the words in
+                                                             a language resemble alphagrams, we first need to
+                                                             identify the order of the alphabet that minimizes
+                                                             the total alphagram distance of a representative text
+                                                             sample. The decision version of this problem is NP-
+                                                             complete, which can be demonstrated by a reduc-
+                                                             tion from the path variant of the traveling salesman
+                                                             problem. Instead, we find an approximate solution
+Figure 4: Histogram of distances between the VMS and         with the following greedy search algorithm. Starting
+samples of 380 other languages, as determined by the de-
+                                                             from an initial order in which the letters first occur
+composition pattern method. The single outlier on the left
+is Hebrew.                                                   in the text, we repeatedly consider all possible new
+                                                             positions for a letter within the current order, and
+                                                             choose the one that yields the lowest total alphagram
+esize that the extreme morphological regularity of           distance of the text. This process is repeated until no
+Esperanto (e.g., all plural nouns contain the bigram         better order is found for 10 iterations, with 100 ran-
+‘oj’) yields an unusual bigram character language            dom restarts.
+model which fits the repetitive nature of the VMS               When applied to a random sample of 10,000 word
+words.                                                       tokens from the VMS, our algorithm yields the or-
+   In summary, while there is no complete agree-             der 4BZOVPEFSXQYWC28ARUTIJ3*GHK69MDLN5,
+ment between the three methods about the most                which corresponds to the average alphagram dis-
+likely underlying source language, there appears to          tance of 0.996 (i.e., slightly less than one pair of let-
+be a strong statistical support for Hebrew from the          ters per word). The corresponding result on English
+two most accurate methods, one of which is robust            is jzbqwxcpathofvurimslkengdy, with an
+against anagramming. In addition, the language is            average alphagram distance of 2.454. Note that the
+a plausible candidate on historical grounds, being           letters at the beginning of the sequence tend to have
+widely-used for writing in the Middle Ages. In fact,         low frequency, while the ones at the end occur in
+a number of cipher techniques, including anagram-            popular morphological suffixes, such as −ed and
+ming, can be traced to the Jewish Cabala (Kennedy            −ly. For example, the beginning of the first arti-
+and Churchill, 2006).                                        cle of the UDHR with the letters transposed to fol-
+5.3 Alphagrams                                               low this order becomes: “All ahumn biseng are born
+                                                             free and qaule in tiingdy and thrisg.”
+In this section, we quantify the peculiarity of the             To estimate how close the solution produced by
+VMS lexicon by modeling the words as alphagrams.             our greedy algorithm is to the actual optimal solu-
+We introduce the notion of the alphagram distance,           tion, we also calculate a lower bound for the total
+and compute it for the VMS and for natural language          alphagram distance
+samples.                                                                      P with any character order. The
+                                                             lower bound is x,y min(bxy , byx ), where bxy is the
+   We define a word’s alphagram distance with re-            number of times character x occurs before character
+spect to an ordering of the alphabet as the number of        y within words in the text.
+letter pairs that are in the wrong order. For example,          Figure 5 shows the average alphagram distances
+with respect to the QWERTY keyboard order, the               for the VMS and five comparison languages, each
+word rye has an alphagram distance of 2 because it           represented by a random sample of 10,000 word to-
+contains two letter pairs that violate the order: (r, e)     kens which exclude single-letter words. The Ex-
+and (y, e). A word is an alphagram if and only if its        pected values correspond to a completely random
+alphagram distance is zero. The maximum alpha-               intra-word letter order. The Lexicographic values
+gram distance for a word of length n is equal to the         correspond to the standard alphabetic order in each
+number of its distinct letter pairs.                         language. The actual minimum alphagram distance
+gram (Friedman and Friedman, 1959). See also a more recent   is between the Lower Bound and the Computed Min-
+proposal by Balandin and Averyanov (2014).                   imum obtained by our greedy algorithm.
+
+                                                       83
+                                                          tically correct or semantically consistent. This is
+                                                          expected because our system is designed for pure
+                                                          monoalphabetic substitution ciphers. If the VMS
+                                                          indeed represents one of the five languages, the
+                                                          amount of noise inherent in the orthography and the
+                                                          transcription would prevent the system from pro-
+                                                          ducing a correct decipherment. For example, in a
+                                                          hypothetical non-standard orthography of Hebrew,
+                                                          some prepositions or determiners could be written
+                                                          as separate one-letter words, or a single phoneme
+                                                          could have two different representations. In addi-
+                                                          tion, because of the age of the manuscript and the
+                                                          variety of its hand-writing styles, any transcription
+                                                          requires a great deal of guesswork regarding the
+     Figure 5: Average word alphagram distances.
+                                                          separation of individual words into distinct symbols
+                                                          (Figure 1). Finally, the decipherments necessarily
+   The results in Figure 5 show that while the ex-        reflect the corpora that underlie the language model,
+pected alphagram distance for the VMS falls within        which may correspond to a different domain and his-
+the range exhibited by natural languages, its mini-       torical period.
+mum alphagram distance is exceptionally low. In              Nevertheless, it is interesting to take a closer look
+absolute terms, the VMS minimum is less than half         at specific examples of the system output. The first
+the corresponding number for Hebrew. In relative          line of the VMS (VAS92 9FAE AR APAM ZOE
+terms, the ratio of the expected distance to the min-     ZOR9 QOR92 9 FOR ZOE89) is deciphered into
+imum distance is below 2 for any of the five lan-         Hebrew as ‫ איש אליו לביחו ו עלי אנשיו‬N‫ועשה לה הכה‬
+guages, but above 4 for the VMS. These results sug-       ‫המצות‬.5 According to a native speaker of the lan-
+gest that, if the VMS encodes a natural language          guage, this is not quite a coherent sentence. How-
+text, the letters within the words may have been re-      ever, after making a couple of spelling corrections,
+ordered during the encryption process.                    Google Translate is able to convert it into passable
+                                                          English: “She made recommendations to the priest,
+5.4 Decipherment Experiments                              man of the house and me and people.” 6
+In this section, we discuss the results of applying our      Even though the input ciphertext is certainly too
+anagram decryption system described in Section 4 to       noisy to result in a fluent output, the system might
+the VMS text.                                             still manage to correctly decrypt individual words
+   We decipher each of the first 10 pages of the          in a longer passage. In order to limit the influence
+VMS-B using the five language models derived from         of context in the decipherment, we restrict the word
+the corpora described in Section 5.1. The pages con-      language model to unigrams, and apply our sys-
+tain between 292 and 556 words, 3726 in total. Fig-       tem to the first 72 words (241 characters)7 from the
+ure 6 shows the average percentage of in-vocabulary       “Herbal” section of the VMS, which contains draw-
+words in the 10 decipherments. The percentage is          ings of plants. An inspection of the output reveals
+significantly higher for Hebrew than for the other        several words that would not be out of place in a me-
+languages, which suggests a better match with the         dieval herbal, such as ‫‘ הצר‬narrow’, ‫‘ איכר‬farmer’,
+VMS. Although the abjad versions of English, Ital-        ‫‘ אור‬light’, ‫‘ אויר‬air’, ‫‘ אׁש‬fire’.
+ian, and Latin yield similar levels of in-vocabulary         The results presented in this section could be in-
+words, their distances to the VMS language accord-        terpreted either as tantalizing clues for Hebrew as
+ing to the decomposition pattern method are 0.159,           5
+                                                                Hebrew is written from right to left.
+0.176, and 0.245 respectively, well above Hebrew’s           6
+                                                                https://translate.google.com/ (accessed Nov. 20, 2015).
+0.020.                                                        7
+                                                                The length of the passage was chosen to match the number
+   None of the decipherments appear to be syntac-         of symbols in the Phaistos Disc inscription.
+
+
+                                                     84
+                                                                 which could lead to the development of methods to
+                                                                 handle more complex ciphers. Finally, the anagram
+                                                                 decoding task could be extended to account for the
+                                                                 transposition of words within lines, in addition to the
+                                                                 transposition of symbols within words.
+
+                                                                 Acknowledgements
+                                                                 We thank Prof. Moshe Koppel for the assessment of
+                                                                 the Hebrew examples. We thank the reviewers for
+Figure 6: Average percentage of in-vocabulary words in           their comments and suggestions.
+the decipherments of the first ten pages of the VMS.
+                                                                   This research was supported by the Natural Sci-
+                                                                 ences and Engineering Research Council of Canada,
+the source language of the VMS, or simply as ar-                 and by Alberta Innovates – Technology Futures and
+tifacts of the combinatorial power of anagramming                Alberta Innovation & Advanced Education.
+and language models. We note that the VMS deci-
+pherment claims in the past have typically been lim-
+                                                                 References
+ited to short passages, without ever producing a full
+solution. In any case, the output of an algorithmic              Arcady Balandin and Sergey Averyanov. 2014. The
+decipherment of a noisy input can only be a starting                Voynich manuscript: New approaches to deciphering
+point for scholars that are well-versed in the given                via a constructed logical language.
+language and historical period.                                  A. Bhattacharyya. 1943. On a measure of divergence be-
+                                                                    tween two statistical populations defined by their prob-
+                                                                    ability distributions. Bull. Calcutta Math. Soc., 35:99–
+6       Conclusion
+                                                                    109.
+We have presented a multi-stage system for solv-                 Mary E. d’Imperio. 1978. The Voynich manuscript: An
+ing ciphers that combine monoalphabetic letter sub-                 elegant enigma. Technical report, DTIC Document.
+stitution and unconstrained intra-word letter trans-             Guy Emerson, Liling Tan, Susanne Fertmann, Alexis
+                                                                    Palmer, and Michaela Regneri. 2014. Seedling:
+position to encode messages in an unknown lan-
+                                                                    Building and using a seed corpus for the human lan-
+guage.8 We have evaluated three methods of cipher-                  guage project. In Workshop on the Use of Computa-
+text language identification that are based on letter               tional Methods in the Study of Endangered Languages,
+frequency, decomposition patterns, and trial deci-                  pages 77–85.
+pherment, respectively. We have demonstrated that                Joseph Martin Feely. 1943. Roger Bacon’s Cypher. The
+our language-independent approach can effectively                   Right Key Found. Rochester, NY.
+break anagrammed substitution ciphers, even when                 William F. Friedman and Elizebeth S. Friedman. 1959.
+vowels are removed from the input. The application                  Acrostics, anagrams, and Chaucer. Philological Quar-
+of our methods to the Voynich manuscript suggests                   terly, 38(1):1–20.
+that it may represent Hebrew, or another abjad script,           Bradley Hauer, Ryan Hayward, and Grzegorz Kondrak.
+                                                                    2014. Solving substitution ciphers with combined lan-
+with the letters rearranged to follow a fixed order.
+                                                                    guage models. In COLING, pages 2314–2325.
+   There are several possible directions for the future
+                                                                 Grzegorz Jaskiewicz. 2011. Analysis of letter frequency
+work. The pipeline approach presented in this pa-                   distribution in the Voynich manuscript. In Interna-
+per might be outperformed by a unified generative                   tional Workshop on Concurrency, Specification and
+model. The techniques could be made more resis-                     Programming (CS&P’11), pages 250–261.
+tant to noise; for example, by softening the emission            Frederick Jelinek and Robert L. Mercer. 1980. Inter-
+model in the anagram decoding phase. It would also                  polated estimation of Markov source parameters from
+be interesting to jointly identify both the language                sparse data. Pattern recognition in practice.
+and the type of the cipher (Nuhn and Knight, 2014),              Gerry Kennedy and Rob Churchill. 2006. The Voynich
+                                                                    manuscript: The mysterious code that has defied inter-
+    8
+        Software at https://www.cs.ualberta.ca/˜kondrak/.           pretation for centuries. Inner Traditions/Bear & Co.
+
+
+                                                            85
+Kevin Knight, Anish Nair, Nishit Rathod, and Kenji Ya-        Monte Porzio Catone, Italy. Cryptologia, 37(3):193–
+  mada. 2006. Unsupervised analysis for decipherment          203.
+  problems. In COLING/ACL, pages 499–506.                   Simon Singh. 2011. The code book: The science of
+Kevin Knight, Beáta Megyesi, and Christiane Schaefer.        secrecy from ancient Egypt to quantum cryptography.
+  2011. The Copiale cipher. In 4th Workshop on Build-         Anchor.
+  ing and Using Comparable Corpora: Comparable              Leonell C Strong. 1945. Anthony Askham, the author
+  Corpora and the Web, pages 2–9.                             of the Voynich manuscript. Science, 101(2633):608–
+Philipp Koehn. 2005. Europarl: A parallel corpus for sta-     609.
+  tistical machine translation. In MT Summit, volume 5,     John Tiltman. 1968. The Voynich Manuscript, The Most
+  pages 79–86.                                                Mysterious Manuscript in the World. Baltimore Bib-
+Gabriel Landini. 2001. Evidence of linguistic struc-          liophiles.
+  ture in the Voynich manuscript using spectral analysis.
+  Cryptologia, 25(4):275–295.
+John Matthews Manly. 1931. Roger Bacon and the
+  Voynich MS. Speculum, 6(03):345–391.
+Marcelo A. Montemurro and Damián H. Zanette. 2013.
+  Keywords and co-occurrence patterns in the Voynich
+  manuscript: An information-theoretic analysis. PloS
+  one, 8(6):e66344.
+George Nagy, Sharad Seth, and Kent Einspahr. 1987.
+  Decoding substitution ciphers by means of word
+  matching with application to OCR. IEEE Transac-
+  tions on Pattern Analysis and Machine Intelligence,
+  9(5):710–715.
+William Romaine Newbold and Roland Grubb Kent.
+  1928. The Cipher of Roger Bacon. University of
+  Pennsylvania Press.
+Peter Norvig. 2009. Natural language corpus data. In
+  Toby Segaran and Jeff Hammerbacher, editors, Beau-
+  tiful data: The stories behind elegant data solutions.
+  O’Reilly.
+Malte Nuhn and Kevin Knight. 2014. Cipher type detec-
+  tion. In EMNLP, pages 1769–1773.
+Sujith Ravi and Kevin Knight. 2008. Attacking deci-
+  pherment problems optimally with low-order n-gram
+  models. In EMNLP, pages 812–819.
+Sujith Ravi and Kevin Knight. 2009. Learning phoneme
+  mappings for transliteration without parallel data. In
+  NAACL, pages 37–45.
+Sravana Reddy and Kevin Knight. 2011. What we know
+  about the Voynich manuscript. In 5th ACL-HLT Work-
+  shop on Language Technology for Cultural Heritage,
+  Social Sciences, and Humanities, pages 78–86.
+Andrew Robinson. 2002. Lost languages: The enigma
+  of the world’s undeciphered scripts. McGraw-Hill.
+Gordon Rugg. 2004. An elegant hoax? A possible
+  solution to the Voynich manuscript. Cryptologia,
+  28(1):31–46.
+Andreas Schinner. 2007. The Voynich manuscript: Evi-
+  dence of the hoax hypothesis. Cryptologia, 31(2):95–
+  107.
+Klaus Schmeh.         2013.      A milestone in Voyn-
+  ich manuscript research: Voynich 100 conference in
+
+
+                                                       86
+

@@ -1,0 +1,34 @@
+{
+  "n_routes": 22,
+  "status_counts": {
+    "BND": 2,
+    "MIS": 5,
+    "NAR": 9,
+    "NEG": 4,
+    "STP": 2
+  },
+  "capable_of_I": 10,
+  "available": 0,
+  "unt_runnable": 0,
+  "verdict": "NEGATIVE_BLOCKED",
+  "capable_routes": {
+    "T1": "STP",
+    "T2": "NAR",
+    "T3": "BND",
+    "T9": "BND",
+    "X1": "MIS",
+    "X3": "STP",
+    "X4": "MIS",
+    "X5": "MIS",
+    "X6": "MIS",
+    "X7": "MIS"
+  },
+  "sanity_control_renamed_test": {
+    "n_train_tokens": 17467,
+    "n_test_tokens": 17396,
+    "token_cov": 0.0,
+    "type_cov": 0.0,
+    "bigram_cov": 0.0,
+    "char4_cov": 0.0
+  }
+}

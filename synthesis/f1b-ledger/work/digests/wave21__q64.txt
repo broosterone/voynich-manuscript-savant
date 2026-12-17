@@ -1,0 +1,7 @@
+=== wave21/q64/REPORT.md ===
+TITLE: Q64 - Resource scaling after calibration: larger lexicons, other languages, abbreviation models, bigger budgets
+PRE-REG-FILE: True
+RESULTS-EXCERPT: Held-out split, identical metrics and evaluator as C2: | ID | token acc | char acc | LM score | atoms | |---|---|---|---|---| | R1 replicate | 0.0355 | 0.2278 | -30,580 | 315 | | R2 big budget | **0.0620** | 0.2382 | -30,423 | 315 | | R3 oracle LM | 0.0215 | 0.2306 | -29,543 | 315 | | R4 oracle + big | 0.0537 | 0.2397 | -29,248 | 315 | | R5 merges 600 | 0.0168 | 0.2286 | -27,171 | 612 | | P1 oracle mapping (control) | **0.7111** | 0.7825 | - | 315 | R1 reproduces the published C2 metrics exactly (0.035485, 0.227793), so the pipeline is deterministic.
+PREREG-LINES: Folder: `wave21/q64/`. Pre-registration: `PRE-REGISTRATION.md` | A power control P1 was pre-registered to check that the metric can reach the | ## Reading against the pre-registered decision table | - **R2 and R5 are negative, and R3 and R4 are negative.** By the pre-registered
+CTRL-LINES: same EM reaches 0.052 token accuracy; the marginal-frequency control reaches | 0.021). The Naibbe control has 23 letters and a median of 18 distinct glyph | A power control P1 was pre-registered to check that the metric can reach the | and is a control, not a solver.
+REPL-LINES: | R1 | 300 / 3 / 5 | Cicero (12,280 words) | replication of the published negative | | | R1 replicate | 0.0355 | 0.2278 | -30,580 | 315 |

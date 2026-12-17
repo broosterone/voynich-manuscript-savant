@@ -1,0 +1,137 @@
+{
+ "NEG:inject": {
+  "condition": "NEG",
+  "arm": "inject",
+  "n": 20,
+  "detected": 0,
+  "z_median": -0.566,
+  "z_min": -0.611,
+  "z_max": -0.521
+ },
+ "SPLICE-10:inject": {
+  "condition": "SPLICE-10",
+  "arm": "inject",
+  "n": 20,
+  "detected": 20,
+  "z_median": 5.874,
+  "z_min": 5.597,
+  "z_max": 6.019
+ },
+ "SPLICE-2:inject": {
+  "condition": "SPLICE-2",
+  "arm": "inject",
+  "n": 20,
+  "detected": 20,
+  "z_median": 3.113,
+  "z_min": 2.387,
+  "z_max": 3.791
+ },
+ "SPLICE-0.5:inject": {
+  "condition": "SPLICE-0.5",
+  "arm": "inject",
+  "n": 20,
+  "detected": 0,
+  "z_median": 0.501,
+  "z_min": 0.342,
+  "z_max": 1.221
+ },
+ "SPLICE-EDIT20:inject": {
+  "condition": "SPLICE-EDIT20",
+  "arm": "inject",
+  "n": 20,
+  "detected": 20,
+  "z_median": 4.137,
+  "z_min": 3.611,
+  "z_max": 4.778
+ },
+ "SPLICE-EDIT50:inject": {
+  "condition": "SPLICE-EDIT50",
+  "arm": "inject",
+  "n": 20,
+  "detected": 0,
+  "z_median": 0.316,
+  "z_min": -1.01,
+  "z_max": 1.338
+ },
+ "SPLICE-FARPAIR:inject": {
+  "condition": "SPLICE-FARPAIR",
+  "arm": "inject",
+  "n": 20,
+  "detected": 0,
+  "z_median": -1.36,
+  "z_min": -2.504,
+  "z_max": -0.204
+ },
+ "SPLICE-TWOLINE:inject": {
+  "condition": "SPLICE-TWOLINE",
+  "arm": "inject",
+  "n": 20,
+  "detected": 0,
+  "z_median": -0.007,
+  "z_min": -1.345,
+  "z_max": 1.618
+ },
+ "WHOLEWORD-10:inject": {
+  "condition": "WHOLEWORD-10",
+  "arm": "inject",
+  "n": 20,
+  "detected": 0,
+  "z_median": -0.301,
+  "z_min": -1.581,
+  "z_max": 1.472
+ },
+ "TIMM:as-is": {
+  "condition": "TIMM",
+  "arm": "as-is",
+  "n": 20,
+  "detected": 0,
+  "z_median": -0.066,
+  "z_min": -2.115,
+  "z_max": 1.142
+ },
+ "TIMM:splice-10": {
+  "condition": "TIMM",
+  "arm": "splice-10",
+  "n": 20,
+  "detected": 20,
+  "z_median": 5.669,
+  "z_min": 5.376,
+  "z_max": 5.915
+ },
+ "SCHWARTZ:as-is": {
+  "condition": "SCHWARTZ",
+  "arm": "as-is",
+  "n": 20,
+  "detected": 0,
+  "z_median": -0.763,
+  "z_min": -1.972,
+  "z_max": 1.032
+ },
+ "SCHWARTZ:splice-10": {
+  "condition": "SCHWARTZ",
+  "arm": "splice-10",
+  "n": 20,
+  "detected": 20,
+  "z_median": 5.52,
+  "z_min": 4.962,
+  "z_max": 5.843
+ },
+ "LFCUT:as-is": {
+  "condition": "LFCUT",
+  "arm": "as-is",
+  "n": 20,
+  "detected": 0,
+  "z_median": 0.337,
+  "z_min": -1.298,
+  "z_max": 1.627
+ },
+ "LFCUT:splice-10": {
+  "condition": "LFCUT",
+  "arm": "splice-10",
+  "n": 20,
+  "detected": 20,
+  "z_median": 5.266,
+  "z_min": 4.94,
+  "z_max": 5.662
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "ZL": {
+  "total_occurrences": 803,
+  "pages": 42,
+  "mixed_pages": 17,
+  "by_kind": {
+   "star": {
+    "n": 86,
+    "pages": 4,
+    "multi_char": 82,
+    "mean_len": 5.77,
+    "unique": 85
+   },
+   "zodiac": {
+    "n": 350,
+    "pages": 12,
+    "multi_char": 348,
+    "mean_len": 5.65,
+    "unique": 286
+   },
+   "nymph": {
+    "n": 65,
+    "pages": 8,
+    "multi_char": 65,
+    "mean_len": 5.12,
+    "unique": 61
+   },
+   "tube": {
+    "n": 55,
+    "pages": 10,
+    "multi_char": 53,
+    "mean_len": 5.76,
+    "unique": 53
+   },
+   "container": {
+    "n": 40,
+    "pages": 12,
+    "multi_char": 40,
+    "mean_len": 7.0,
+    "unique": 40
+   },
+   "fragment": {
+    "n": 207,
+    "pages": 15,
+    "multi_char": 205,
+    "mean_len": 5.73,
+    "unique": 196
+   }
+  },
+  "mixed_by_contrast": {
+   "container_fragment": 11,
+   "nymph_tube": 6
+  },
+  "fin_r": {
+   "container": {
+    "n": 40,
+    "final_r": 0,
+    "rate": 0.0
+   },
+   "fragment": {
+    "n": 207,
+    "final_r": 32,
+    "rate": 0.155
+   },
+   "star": {
+    "n": 86,
+    "final_r": 21,
+    "rate": 0.244
+   },
+   "nymph": {
+    "n": 65,
+    "final_r": 9,
+    "rate": 0.138
+   },
+   "tube": {
+    "n": 55,
+    "final_r": 4,
+    "rate": 0.073
+   },
+   "zodiac": {
+    "n": 350,
+    "final_r": 43,
+    "rate": 0.123
+   }
+  }
+ },
+ "IT": {
+  "total_occurrences": 823,
+  "pages": 42,
+  "mixed_pages": 17,
+  "by_kind": {
+   "star": {
+    "n": 82,
+    "pages": 4,
+    "multi_char": 80,
+    "mean_len": 6.11,
+    "unique": 81
+   },
+   "zodiac": {
+    "n": 367,
+    "pages": 12,
+    "multi_char": 365,
+    "mean_len": 5.38,
+    "unique": 297
+   },
+   "nymph": {
+    "n": 68,
+    "pages": 8,
+    "multi_char": 68,
+    "mean_len": 4.91,
+    "unique": 63
+   },
+   "tube": {
+    "n": 54,
+    "pages": 10,
+    "multi_char": 54,
+    "mean_len": 5.83,
+    "unique": 51
+   },
+   "container": {
+    "n": 40,
+    "pages": 12,
+    "multi_char": 39,
+    "mean_len": 6.38,
+    "unique": 40
+   },
+   "fragment": {
+    "n": 212,
+    "pages": 15,
+    "multi_char": 212,
+    "mean_len": 5.6,
+    "unique": 195
+   }
+  },
+  "mixed_by_contrast": {
+   "container_fragment": 11,
+   "nymph_tube": 6
+  },
+  "fin_r": {
+   "container": {
+    "n": 40,
+    "final_r": 1,
+    "rate": 0.025
+   },
+   "fragment": {
+    "n": 212,
+    "final_r": 32,
+    "rate": 0.151
+   },
+   "star": {
+    "n": 82,
+    "final_r": 20,
+    "rate": 0.244
+   },
+   "nymph": {
+    "n": 68,
+    "final_r": 9,
+    "rate": 0.132
+   },
+   "tube": {
+    "n": 54,
+    "final_r": 2,
+    "rate": 0.037
+   },
+   "zodiac": {
+    "n": 367,
+    "final_r": 47,
+    "rate": 0.128
+   }
+  }
+ }
+}

@@ -1,0 +1,1469 @@
+Archivio Storico della Pontificia Università Gregoriana Collections:
+            Fondo Curia (FC)
+            Archivio Storico della Pontificia Università Gregoriana (APUG)
+            Adiuncta (FC? APUG?)
+Microfilmed Manuscripts in the Vatican Film Library, Special Collections, Saint Louis University
+
+This finding guide has been compiled from direct examination of the microfilms in comparison with Lowrie J. Daly, "Selected MSS from the Fondo Curia,
+Archivum Pontificiae Universitatis Gregorianae," Manuscripta 25 (1981): 89-106, and with online records of the Archivio Storico della Pontificia Università
+Gregoriana contained in "Censimento dei manoscritti delle biblioteche italiane" (MANUS): https://manus.iccu.sbn.it//opac_SchedaBiblioteca.php?ID=168.
+
+
+Revised: 2020-09-24
+
+FONDO       FONDO VFL        VFL     MANUS      AUTHOR NAME            TITLE OF WORK                                               EXTENT       MS DATE       SUBJECT        NOTES
+DESIG.      NO.   ROLL       ROLL    CNMD
+                  NO.        POS.    REF.
+
+
+FC          16        2361   01      104242     Melendez, Jacobus, SJ, Commentarius in Methaphysicam Aristotelis                   iv+172 ff.   1614          Philosophy
+                                                c. 1550-1650
+FC          17        2361   02      161635     Caruso, Iacobus, SJ, c. Institutionum Imperialium Liber Primus et Secundus;        196 ff.      1651          Canon and
+                                                1650-1700               Prima Legum cunabula enucleata ex veteribus Codicibus                                 Civil Law
+                                                                        Mandante Imperatore Christianissimo nostro Iustiniano
+FC          17        2361   03      161635     Caruso, Iacobus, SJ, c. Institutionum Imperialium Liber Primus et Secundus         196 ff.      1651          Canon and
+                                                1650-1700                                                                                                     Civil Law
+FC          23        2361   04      161903     Anon.                   Tractatus de arte discendi, libri quattuor                 135 ff.      1701-1800     Humanities,
+                                                                                                                                                              History
+FC          33        2361   05      162176     Sanz, Emmanuel, SJ,    Scholastes armatus contra omnes Fidei inimiocs. Tractatus 262 ff.        1601-1700     Dogmatic
+                                                1646-1719              theologicus de Fide in tres partes divisus                                             Theology
+FC          34        2361   01      162187     Espinola, S.           Praxis sacrorum affectum ad usum meditantium              95 ff.         1601-1700     Ascetical
+                                                                                                                                                              Theology
+FC          40        2362   03      165129     Anon.                  Avvisi intorno alle meditazioni                             194 ff.      1701-1800     Ascetical
+                                                                                                                                                              Theology
+FC          42        2361   07      162335     Mas y Rubì, Alejandro De la situacion de la tierra                                 108 ff.      1701-1800     Mathematics,
+                                                Mateo, SJ, 1749-1764                                                                                          Sciences,
+                                                                                                                                                              Medicine
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                             EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       42    2362   01     162335   Mas y Rubì, Alejandro De la situacion de la tierra                               108 ff.   1701-1800 Mathematics,
+                                      Mateo, SJ, 1749-1764                                                                                 Sciences,
+                                                                                                                                           Medicine
+FC       48    2362   02     105547   Cujas, Jacques, 1522- Questiones iuris civilis                                   151 ff.   1551-1600 Canon and
+                                      1590                                                                                                 Civil Law
+FC       54    2362   04     104271   Ribeyro, Francisco, SJ, Cursus physici. Lucubrationes ad physicam naturalem.     88 ff.    1668-1714 Philosophy
+                                      1652-1714               Tractatus primus De Continuo, et Infinito.
+FC       55    2362   05     162395   De Mari, Agostino, SJ In libros physicorum Aristotelis                           262 ff.   1601-1700 Philosophy
+FC       58    2362   06     162407   Anon.                   Logicae pars prima Theoretica. De humani intellectu      71 ff.    1701-1800 Philosophy
+                                                              operationibus et facultatibus
+FC       64    2362   07     162446   Gordon, James, SJ,      Controversia quaedam circa Sacramenta Ecclesiae [I]      156 ff.   1572-1573 Dogmatic
+                                      1541-1620                                                                                            Theology
+FC       64    2363   01     162446   Gordon, James, SJ,      Controversia quaedam circa sacramenta Ecclesiae [II]     156 ff.   1572-1573 Dogmatic
+                                      1541-1620                                                                                            Theology
+FC       70    2363   02     162448   Anon.                   Minute de lettere, sermoni etc.                          205 ff.   1670-1690 Varia
+FC       80    2363   03     162828   Mercurian, Everard,     Exhortationes ad Novitios et Ars formandi Novitium in    136 ff.   1751-1755 Ascetical
+                                      SJ, 1514-1580           Religione                                                                    Theology
+FC       86    2363   04     162836   Anon.                   In duos libros de generatione et corruptione quaestione; 131 ff.   1701-1800 Philosophy
+                                                              In universam artis philosophiam commentaria prima pars.
+                                                              Expositio in octo libris phisicorum seu de phisica
+FC       90    2363   05     162886   Menniti, Pietro, c.     Aristotelis physica secundum mentem Scoti                196 ff.   1670      Philosophy
+                                      1650-1750
+FC       90    2363   05     162886   Horn, Georg, 1620-      Introductio ad universalem historiam ex libro Georgii    249 ff.   1670      Humanities,
+                                      1670                    Hornii 1665                                                                  History
+FC       93    2363   06     162863   Santorini, Josephus, Physica                                                     292 ff.   1768      Philosophy
+                                      SJ, c. 1750-1800
+FC       453   2363   07     104249   Gottifredi,             Summa una cum quaestionibus in universam Aristotelis     309 ff.   1628      Philosophy
+                                      Alessandro, SJ, 1595- logicam [I]
+                                      1652
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                EXTENT     MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       453   2364   01     104249   Gottifredi,           Summa una cum quaestionibus in universam Aristotelis          309 ff.    1628      Philosophy
+                                      Alessandro, SJ, 1595- logicam [II]
+                                      1652
+FC       454   2364   02     177235   Anon.                 Compendio di matematica                                       73 ff.     1801-1900 Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       457   2364   03     177253   Anon.                  Disputationes in Aristotelis Physicam                        206 ff.    1701-1800 Philosophy
+FC       458   2365   02     178111   Baldigiani, Antonio,   In libros Aristotelis. Logica [I]                            i f.+388             Philosophy
+                                      SJ, 1647-1711                                                                       pp.
+FC       458   2365   03     178111   Baldigiani, Antonio,   In libros Aristotelis. Logica [II]                           i f.+421             Philosophy
+                                      SJ, 1647-1711                                                                       pp.
+FC       460   2364   05     177637   Ghezzi, Giovanni       In Aristotelis Logicam Introductio                           119 ff.    1694      Philosophy
+                                      Giacomo, SJ, d. 1737
+FC       467   2364   07     177240   Anon.                  Trattato di Logica [I]                                       295 ff.    1601-1700 Philosophy
+FC       467   2365   01     177240   Anon.                  Trattato di Logica [II]                                      295 ff.    1601-1700 Philosophy
+FC       471   2364   06     177238   Anon.                  Breve Istruzione Per un'Anima desiderosa di conseguire la    54 ff.               Ascetical
+                                                             Perfezione Cristiana                                                              Theology
+FC       476   2364   04     178000   D'Divadio, Carlos      Geometria speculatiba Practica                               267 ff.    1690      Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       478   2365   04     178002   Organtini, Domenico   Instituzioni di Prosa data da Domenico Organtini              72 ff.     1795      Humanities,
+                                                            Professore di Umanità ne le Scuole del Collegio Romano.                            History
+                                                            L'Anno 1795
+FC       497   2365   05     179459   Thomas, Leo, c. 1650- Incipit tractatus de ecclesia quae duabus componetur          206 ff.    1670-1700 Dogmatic
+                                      1750                  disputationibus, De censuris in communi, et al.                                    Theology
+FC       499   2365   06     179431   Gongora, José, SJ,    Scholasticae controversiae de ortu et interitu, Anima et      154 ff.    1725      Philosophy
+                                      1612-1666             Metaphysica opus
+FC       501   2365   07     177304   Anon.                 Breve Notatzione di alcuni Precetti Rettorici Divisa in due   24 ff.               Humanities,
+                                                            Parti                                                                              History
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                              EXTENT    MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       511   2365   08     104274   Eudaemon-Joannes,      Logica [I]                                                 911 pp.   1596-1615 Philosophy
+                                      Andreas, SJ, 1566-
+                                      1625
+FC       511   2366   01     104274   Eudaemon-Joannes,      Logica [II]                                                911 pp.   1596-1615 Philosophy
+                                      Andreas, SJ, 1566-
+                                      1625
+FC       540   2366   02     180151   Spinola, Fabio         Propositiones                                              52 ff.               Philosophy   Daly records author as
+                                      Ambrogio, SJ, 1593-                                                                                                 "Spinola, Fabio
+                                      1671                                                                                                                Ambrogio." MANUS
+                                                                                                                                                          records as anon.
+FC       541   2366   03     180367   Raymundus,               Directiones episcopales, quibus Episcopi se suosque      254 ff.   1601-1700 Ascetical
+                                      Vincentius, SJ, c. 1650- subditos recte moderandus practice instituuntur; Index                       Theology
+                                      1700                     directionum et capitum; Index Rerum Magis Notabilium;
+                                                               Responsiones ad ea quae Censor obicit num scilicet
+                                                               expediat mandari typis opuscolum
+FC       547   2366   04     104314   Tucci, Stefano, SJ,    De Deo optimo maximo ex philosophiae principiis          645 ff.     1597       Philosophy
+                                      1540-1597              adversus haereticorum ac gentium atheismos Liber Primus
+                                                             [I]
+FC       547   2367   01     104314   Tucci, Stefano, SJ,    De Deo optimo maximo ex philosophiae principiis                      1597       Philosophy
+                                      1540-1597              adversus haereticorum ac gentium atheismos Liber Primus
+                                                             [II]
+FC       547   2367   06     105730   Tucci, Stefano, SJ,    De Deo optimo maximo ex philosophiae principiis          377 ff.     1597       Philosophy
+                                      1540-1597              adversus Atheismos haereticorum ac gentium Liber Tertius
+                                                             [I]
+FC       547   2368   01     105730   Tucci, Stefano, SJ,    De Deo optimo maximo ex philosophiae principiis                      1597       Philosophy
+                                      1540-1597              adversus Atheismos haereticorum ac gentium Liber Tertius
+                                                             [II]
+FC       549   2367   03     177356   Anon.                  In civilium Institutionum introductio                    51 ff.                 Canon and
+                                                                                                                                             Civil Law
+FC       550   2367   04     177361   Anon.                  Praecepta seu rudimenta logicae                            176 ff.              Philosophy
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                             EXTENT       MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       555   2367   05     104276   Eudaemon-Joannes,        Quaestiones in Libros Aristotelis. De Generatione et      438 ff.      1599      Philosophy
+                                      Andreas, SJ, 1566-       Corruptione in Libros de Anima in Libros Metaphysicos
+                                      1625
+FC       572   2368   02     180275   Barros, Constantino      Tractatus Physici Pars tertia de affectionibus corporum   114cc.,      1701-1800 Philosophy
+                                      de, SJ                   materialium                                               224 pp.
+FC       577   2368   03     104277   Spinola, Fabio           Quaestiones in universam Aristotelis logicam              iv+346 ff.   1624      Philosophy
+                                      Ambrogio, SJ, 1593-
+                                      1671
+FC       577   2368   04     104278   Spinola, Fabio           Quaestiones in VIII libros Physicorum                     273 ff.      1625      Philosophy
+                                      Ambrogio, SJ, 1593-
+                                      1671
+FC       584   2367   02     180352   Martínez, Nicolas, SJ,   De ultimo Fine hominis et Actibus humanis                 156 ff.      1659-1675 Philosophy
+                                      1617-1676
+FC       593   2369   04     177404   Anon.                    In libros de arte Rhetorica Aristotelis                   160 ff.                Humanities,
+                                                                                                                                                History
+FC       609   2368   05     182598   Soria, Rodrigo de        In Fen 4-am libri l-i Canonis Avicennae…1607; Medicatio   410 ff.      1607-1608 Mathematics,
+                                                               quae fit cum medicinis; In Fen Primam Libri quarti                               Sciences,
+                                                               Canonis Avicennae disputationes de febri(bu)s A.D.D.                             Medicine
+                                                               Sorea an. 1608 [I]
+FC       609   2368   05     182598   Fernandez, Juan, SJ,     De medicamentis mixtis                                    169-243 ff. 1607-1608 Mathematics,
+                                      1538-1595                                                                                                Sciences,
+                                                                                                                                               Medicine
+FC       609   2369   01     182598   Soria, Rodrigo de        In Fen 4-am libri l-i Canonis Avicennae…1607; Medicatio   410 ff.     1607-1608 Mathematics,
+                                                               quae fit cum medicinis; In Fen Primam Libri quarti                              Sciences,
+                                                               Canonis Avicennae disputationes de febri(bu)s A.D.D.                            Medicine
+                                                               Sorea an. 1608 [II]
+FC       615   2369   05     182548   Anon.                    Trattato di matematica - in spagnolo                      146 ff.      1701-1800 Mathematics,
+                                                                                                                                                Sciences,
+                                                                                                                                                Medicine
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                          EXTENT     MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       620   2369   06     n.a.     Vitelleschi, Muzio, SJ, In libros Metaphysicaorum Aristotelis Disputationes              1591       Philosophy
+                                      1563-1645
+FC       630   2369   02     182637   Ramirez, Benedetto, In universam Aristotelis Logicam disputationes et         221 ff.    1694       Philosophy
+                                      SJ, d. 1718             quaestiones
+FC       631   2369   03     182638   Bartolucci, Giovanni Liber primus Physicae generalis traditae in Gregoriano   382 ff.    1745       Philosophy
+                                      Paolo, SJ, d. 1764      Lyceo
+FC       639   2709   01     165485   Maldonado, Juan, SJ, De Sacramentis...et de fine mundi                        320 ff.    1601-1699 Dogmatic
+                                      1533-1583                                                                                          Theology
+FC       642   2709   02     104320   Vazquez de Padilla,     De poenitentia                                        272 ff.    1575-1625 Dogmatic
+                                      Miguel, SJ, 1559-1624                                                                              Theology
+
+FC       652   2709   03     182582   Lazzari, Pietro, SJ,   Institutiones Historiae Ecclesiasticae [I]             159 ff.,   1701-1800 Humanities,
+                                      1710-1789                                                                     144 ff.,             History
+                                                                                                                    192 ff.,
+                                                                                                                    220 ff.,
+                                                                                                                    156 ff.,
+                                                                                                                    136 ff.
+FC       652   2710   03     182582   Lazzari, Pietro, SJ,   Institutiones Historiae Ecclesiasticae [II]            159 ff.,   1701-1800 Humanities,
+                                      1710-1789                                                                     144 ff.,             History
+                                                                                                                    192 ff.,
+                                                                                                                    220 ff.,
+                                                                                                                    156 ff.,
+                                                                                                                    136 ff.
+FC       660   2710   04     182680   Mazio, Giacomo, SJ,    Institutiones Metaphysicae                             358 ff.               Philosophy
+                                      1800-1851
+FC       661   2710   05     184885   Lampugnani,            In Aristotelem Physicam disputationes [I]              i+502+i ff., 1638     Philosophy
+                                      Giacomo, SJ, 1597-                                                            1009 pp.
+                                      1654
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME               TITLE OF WORK                                                EXTENT     MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       661   2711   01     184885   Lampugnani,               In Aristotelem Physicam disputationes [II]                   i+502+i ff., 1638    Philosophy
+                                      Giacomo, SJ, 1597-                                                                     1009 pp.
+                                      1654
+FC       664   2711   02     182538   Anon.                     Tractatus geometriae                                         29 ff.               Mathematics,
+                                                                                                                                                  Sciences,
+                                                                                                                                                  Medicine
+FC       670   2711   03     182601   Anon.                     Compendium Praxis Orationis Mentalis                         156 ff.    1551-1600 Ascetical
+                                                                                                                                                  Theology
+FC       675   2711   04     182654   Escalante, Martín, SJ,    In duos libros de generatione et corruptione                 335 ff.    1625      Philosophy
+                                      d. 1657
+FC       681   2711   06     n.a.     Martínez, Nicolas, SJ,    Metaphysica, Institutionum oratoriarum Liber, Mecanice                  1728      Philosophy
+                                      1617-1676                 institutiones elementares
+FC       683   2711   05     104280   Alvarado, Juan, SJ, d.    Annotationes in summulas Villalpandis; expositio in        vi+158 ff.   1610-1611 Philosophy
+                                      1648                      universam Aristotelis dialecticam; expositio in librum
+                                                                quinque vocum Porfirii, in libros Categoriarum Aristotelis
+                                                                et in Aristotelis libros de posteriori resolutione
+
+FC       686   2711   07     182581   Brivio, Giuseppe          Logica Aristotelica [I]                                      308 ff.,   1703      Philosophy
+                                      Sforza, SJ, 1666-1703                                                                  615 pp.
+FC       686   2712   01     182581   Brivio, Giuseppe          Logica Aristotelica [II]                                     308 ff.    1703      Philosophy
+                                      Sforza, SJ, 1666-1703
+FC       688   2712   02     182572   Ghezzi, Nicola, SJ,       Disputationes logicae                                        261 ff.              Philosophy
+                                      1683-1766
+FC       689   2712   03     182573   Elizalde, Miguel de, SJ   Tractatus de essentia et attributis                          123 ff.    1619-1678 Philosophy
+FC       690   2712   04     104281   Carosi, Placido, OSB,     Index Quaestionum; In libros Aristotelis. Physica; In libros 139 ff.    c. 1550-  Philosophy
+                                      c. 1550-1650              Aristotelis. De caelo; Expositio in Secundi librum Caelo                1650
+                                                                Domini
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                              EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       691   2712   05     182694   Montini, Camellus        In Universam Aristotelis Logicam commentaria et            176 ff.   1601-1700 Philosophy     Daly records author as
+                                      Paulus, OSB              quaestiones                                                                                   "Montini, Camellus
+                                                                                                                                                             Paulus." MANUS records
+                                                                                                                                                             as anon.
+FC       692   2712   06     182542   Gorgo, Ioanne            Universae Philosophiae Tractatus, qui tres in partes       272 ff.   1742      Philosophy     Daly records author
+                                      Antonio, SJ, 1715-       dividitur, nempe in Logicam, Physicam et Metaphysicam                                         "Gorgo, Ioanne Antonio."
+                                      1773                                                                                                                   MANUS records as anon.
+FC       701   2712   07     182527   Anon.                    Pars tertia physicae, quae dicitur Metaphysica [I]         298 ff.   1601-1700 Philosophy
+FC       701   2713   01     182527   Anon.                    Pars tertia physicae, quae dicitur Metaphysica [II]        298 ff.   1601-1700 Philosophy
+FC       713   2713   02     104282   Eudaemon-Joannes,        De Coelo et Mundo                                          363 ff.   1596-1615 Philosophy
+                                      Andreas, SJ, 1566-
+                                      1625
+FC       720   2713   03     182531   Anon.                    Institutiones logicae                                      191 ff.             Philosophy
+FC       729   2713   04     104254   Anon.                    Disputationes de physica                                   415 ff.   1701      Philosophy
+FC       737   2714   02     182641   Anon.                    Institutiones civiles                                      356 ff.   1601-1700 Canon and
+                                                                                                                                              Civil Law
+FC       739   2714   03     184709   Ortega, Miguel, SJ, d.   Primus tomus in sec. se. D. T. in argumentum de fide cuius 241 ff.   1601-1700 Dogmatic
+                                      1596                     quaestionem primam                                                             Theology
+FC       742   2714   04     182697   Anon.                    Phisicus tractatus                                         65 ff.              Mathematics,
+                                                                                                                                              Sciences,
+                                                                                                                                              Medicine
+FC       744   2714   05     182698   Anon.                    Commentaria in VI. Librum phisicorum                                           Philosophy
+FC       745   2717   02     184850   Pane, Benedicto, SJ      Eptitomen [sic] ad usum episcoporum examinandorum          64 ff.    1803      Dogmatic
+                                                               depromptum ex universae theologiae tractatibus                                 Theology
+FC       751   2717   03     184877   Fonseca, José da, SJ     Philosphiae Realis pars secunda. Metaphysica               229 ff.   1763      Philosophy
+FC       760   2717   05     182681   Anon.                    Metaphysica                                                153 ff.   1732      Philosophy
+FC       763   2717   04     182687   Anon.                    Logica                                                     42 ff.              Philosophy
+FC       770   2717   06     185106   Anon.                    Parallelo de la Virtud y vicio. Exordio                    245 ff.   1694-1748 Ascetical
+                                                                                                                                              Theology
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                     EXTENT    MS DATE   SUBJECT      NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       777   2717   07     104230   Anon.                  Directorium Variorum pro Exercitiis Spiritualibus                 66 ff.    1550-1600 Ascetical
+                                                                                                                                                   Theology
+FC       779   2717   08     104283   Anon.                  In libros Aristotelis. Physica [V-VIII]; In libros Aristotelis.                       Philosophy
+                                                             De caelo
+FC       783   2717   09     185081   Ramírez de Oviedo,     Catecismo                                                         212 ff.   1551-1600 Ascetical
+                                      Juan, SJ, 1521-1586                                                                                          Theology
+FC       785   2716   03     185162   Anon.                  Logica et Metaphysica                                      386 ff.          1778      Philosophy
+FC       786   2714   07     185115   Anon.                  Facultates concessae a Pio V. Maiori poenitentiario; Breve 125 ff.                    Canon and
+                                                             Urbani VIII 2 anni 1634, 22 Septembris; Compendium                                    Civil Law
+                                                             facultatum Maioris Poenitentiarii iuxta praesentem
+                                                             statum…; Facultates poenitentiariorum minorum
+                                                             secundum reformationem Cardinalis Sanctae Severinae...
+                                                             et al.
+FC       788   3548   07     185168   Bozzoli, Giuseppe, SJ, Logica                                                            347 ff.   1761      Philosophy   Daly and title frame
+                                      1724-1783                                                                                                                 record fondo no. as
+                                                                                                                                                                "288." MANUS records as
+                                                                                                                                                                788.
+FC       788   3549   04     185173   Gaetani, Ignazio, SJ, b. Philosophia Moralis                                             190 ff.   1763      Philosophy   Daly and title frame
+                                      1720                                                                                                                      record fondo no. as
+                                                                                                                                                                "288." MANUS records as
+                                                                                                                                                                788.
+FC       788                 185169   Bozzoli, Giuseppe, SJ, Physica Particularis et physicae generalis pars prima             181 ff.   1762      Philosophy   Daly and title frame
+                                      1724-1783                                                                                                                 record fondo no. as
+                                                                                                                                                                "288." MANUS records as
+                                                                                                                                                                788.
+FC       788                 185170   Bozzoli, Giuseppe, SJ, Phisicae generalis secunda pars                                   361 ff.   1762      Philosophy   Daly and title frame
+                                      1724-1783                                                                                                                 record fondo no. as
+                                                                                                                                                                "288." MANUS records as
+                                                                                                                                                                788.
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME           TITLE OF WORK                                           EXTENT    MS DATE     SUBJECT      NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       788                 185173   Bozzoli, Giuseppe, SJ, Metaphysica                                            322 ff.   1763        Philosophy   Daly and title frame
+                                      1724-1783                                                                                                        record fondo no. as
+                                                                                                                                                       "288." MANUS records as
+                                                                                                                                                       788.
+FC       802   2716   02     165007   Giustiniani, Agostino, Disputationes in Secundam Secundae Thomae Aquinatis    333 ff.     1587-1588 Dogmatic
+                                      SJ, 1551-1590                                                                                       Theology
+FC       802   2716   02     165007   Azor, Juan, SJ, 1536- De Justitia et Jure Tractationes                        335-383 ff. 1587-1588 Dogmatic
+                                      1603                                                                                                Theology
+FC       802   2716   02     165007   Giustiniani, Agostino, Disputationes in Secundam Secundae Thomae Aquinatis…   333 ff.     1587-1588 Canon and
+                                      SJ, 1551-1590                                                                                       Civil Law
+FC       802   2716   02     165007   Azor, Juan, SJ, 1536- De Justitia et Jure Tractationes                        335-383 ff. 1587-1588 Canon and
+                                      1603                                                                                                Civil Law
+FC       819   2715   03     185185   Alamanni, Angelo, SJ, Metaphysica [I]                                         499 ff.     1680      Philosophy
+                                      1637-1710
+FC       819   3548   01     185185   Alamanni, Angelo, SJ, Metaphysica [II]                                                  1680        Philosophy
+                                      1637-1710
+FC       822   3548   02     185252   Anon.                  De cambio                                              141 ff.             Varia
+FC       827   3548   03     185216   Montalvo, Juan de, SJ, De Voluntate Dei                                       169 ff.   1640      Dogmatic
+                                      1572-1639                                                                                         Theology
+FC       830   3548   04     104284   David, José, SJ        Meteora                                                830 ff.   1578      Philosophy
+FC       834   3548   05     114091   Suarez, Francisco, SJ, Compedium disputationum...De censuris et al.           260 ff.   1601-1625 Canon and
+                                      1548-1617                                                                                         Civil Law
+FC       834   3548   06     102927   Suarez, Francisco, SJ, Compendium Primi Voluminis De Religione                254 ff.   1613-1619 Ascetical
+                                      1548-1617                                                                                         Theology
+FC       841   2715   02     161608   Martini, Lorenzo, SJ, P. Perez de vitiis et peccatis                          226 ff.   1642      Dogmatic
+                                      1608-1681                                                                                         Theology
+FC       841   2715   02     161608   Casiglio, Antonio, SJ, De Eucharistia Disputationes                           318 ff.   1642      Dogmatic
+                                      1588-1670                                                                                         Theology
+FC       841   2715   02     161608   Pérez, Antonio, SJ,    De Vitijs & Peccatis & de Gratia Disputationes         226 ff.   1642      Dogmatic
+                                      1599-1649                                                                                         Theology
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                               EXTENT    MS DATE     SUBJECT       NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       861   3551   01     185209   Orsini, Giulio, SJ,      Utilissime meditationi                                      492 ff.               Ascetical
+                                      1574-1620                                                                                                  Theology
+FC       865   3551   02     185207   Anon.                    Annotationes in manuale Navarri. Summa theologiae de        98 ff.                Dogmatic
+                                                               Sacramentis in genere                                                             Theology
+FC       866   3551   03     185215   Walter, Balthasar, SJ,   Incipit liber de reformatione animae ad imaginem Dei        185 ff.   1601-1700   Ascetical
+                                      d. 1726                                                                                                    Theology
+FC       869   3551   04     185204   Anon.                    Summula peccatorum                                          184 ff.   1701-1800   Ascetical
+                                                                                                                                                 Theology
+FC       870   3551   05     185200   Anon.                    Sermoni                                                     110 ff.   1601-1700   Ascetical
+                                                                                                                                                 Theology
+FC       871   3551   06     185199   Anon.                    Propositioni Christianae, morali, e civili subalternate a   667 ff.   1701-1800   Humanities,
+                                                               Dio, con le quali s'intendon, e praticano le cose etiam                           History
+                                                               politiche senza offender la propria coscienza [I]
+FC       871   3554   01     185199   Anon.                    Propositioni Christianae, morali, e civili subalternate a   667 ff.   1701-1800 Humanities,
+                                                               Dio, con le quali s'intendon, e praticano le cose etiam                         History
+                                                               politiche senza offender la propria coscienza [II]
+FC       872   3554   02     185201   Anon.                    Volersi accoppiare...nel presente libro le dimostrazioni    166 ff.   1701-1800 Dogmatic
+                                                               dell'immortalità degli animi umani, e le prove intorno                          Theology
+                                                               all'articolo della divinità di Gesù Cristo...
+FC       876   3554   03     185166   Nadal, Jerónimo, SJ,     Meditatione in Evangelia [I]                                294 ff.   1593      Ascetical
+                                      1507-1580                                                                                                Theology
+FC       876   3555   03     185166   Nadal, Jerónimo, SJ,     Meditatione in Evangelia [II]                               294 ff.   1593      Ascetical
+                                      1507-1580                                                                                                Theology
+FC       880   3555   04     176829   Panici, Giovanni         In Aristotelis Methaphisicam                                179 ff.   1691-1725 Philosophy
+                                      Giacomo, SJ, 1657-
+                                      1716
+FC       881   3555   05     185210   Anon.                    Arte di curare un'anima e condurla alla perfettione         118 ff.   1701-1800 Ascetical
+                                                               christiana                                                                      Theology
+FC       882   3550   01     185214   Martínez, Nicolas, SJ,   Tractatus logicae [II]                                      217 ff.   1643      Philosophy
+                                      1617-1676
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                                EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       882   3555   06     185214   Martínez, Nicolas, SJ, Tractatus logicae [I]                                         217 ff.   1643      Philosophy
+                                      1617-1676
+FC       886   3550   02     104257   Ledesma, Diego de, SJ, Compendium sacramentorum et casuum conscientiae               67 ff.    1560-1625 Dogmatic
+                                      1524-1575                                                                                                Theology
+FC       890   3552   01     185230   Ferrarini, Antonio, SJ, Scritti di matematica, fisica, geometria, astronomia.        719 ff.             Mathematics,
+                                      1788-1859                                                                                                Sciences,
+                                                                                                                                               Medicine
+FC       893   3550   03     185243   Anon.                   Les entretiens delicieux et profitables, a toute sorte de    162 ff.   1701-1800 Ascetical
+                                                              personnes                                                                        Theology
+FC       896   3550   04     185240   Anon.                   Sacrae meditatio                                             176 ff.   1601-1700 Ascetical
+                                                                                                                                               Theology
+FC       897   3550   05     185251   Gordon, James, SJ,      De Sacramentis in particulari                                298 ff.   1575      Dogmatic
+                                      1541-1620                                                                                                Theology
+FC       898   3550   06     185248   Anon.                   Elementi di matematica                                       213 ff.   1801-1900 Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       900   3552   02     185256   Anon.                   Philosophiae pars secunda moralis sive ethica;               187 ff.             Philosophy
+                                                              Metaphysica liber primus
+FC       905   3552   03     185300   Anon.                   Primerios y Mas Universales principios de pensar;            71 ff.    1770      Philosophy
+                                                              Primeros principios de pensar en que estriva a lo natural la
+                                                              mole varia e immensa de todos nuestros conocimientos
+
+FC       911   3552   04     185258   Anon.                   Controversiae De Invocat Sanct, Consiliis Evangelicis        156 ff.   1578      Dogmatic
+                                                              Coelibatu Sacerd. [I]                                                            Theology
+FC       911   3553   01     185258   Anon.                   Controversiae De Invocat Sanct, Consiliis Evangelicis        156 ff.   1578      Dogmatic
+                                                              Coelibatu Sacerd. [II]                                                           Theology
+FC       912   3553   02     185257   Anon.                   Viaggio al mondo Cartesiano                                  107 ff.             Varia
+FC       914   3553   03     185302   Attimis, Tristano d',   Logica; De divina praescentia                                250 pp.   1743      Philosophy
+                                      SJ, 1707-1748
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME               TITLE OF WORK                                                  EXTENT      MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       915   3553   04     185259   Anon.                     Tractatus cosmographicus                                       105 ff.     1601-1700 Mathematics,
+                                                                                                                                                     Sciences,
+                                                                                                                                                     Medicine
+FC       916   3553   05     185305   Anon.                     Regole della Congregazione della SS. Concezione e S. Luigi     20 ff.      1757      Ascetical
+                                                                                                                                                     Theology
+FC       921   3553   06     185307   Anon.                     Lectiones phisicae et chimicae                                 176 ff.     1801-1900 Mathematics,
+                                                                                                                                                     Sciences,
+                                                                                                                                                     Medicine
+FC       927   3553   07     185270   Blois, Louis de, OSB,     Instituzione spirituale...Con l'Appendice del P. Giovanni      140 ff.     1601-1700 Ascetical
+                                      1506-1566                 Taulero dell'Ordine dei Predicatori                                                  Theology
+FC       931   3553   08     115601   Gagliardi, Achille, SJ,   In Libellum exercitiorum P. Ignatij                            250 ff.     1501-1600 Ascetical
+                                      1539-1607                                                                                                      Theology
+FC       932   3553   09     228697   Anon.                     Trattato della sfera armillare. In quante parti si divide      99 ff.                Mathematics,
+                                                                l'Europa. Notizie geografiche sopra l'Italia.Poesie. De arte                         Sciences,
+                                                                rethorica.                                                                           Medicine
+FC       934   3553   10     104258   Acquaviva, Claudio,       Commentaria in universam logicam Aristotelis                   v+236 ff.   1573      Philosophy
+                                      SJ, 1543-1615
+FC       935   3553   11     185275   Santurini, Andrea, SJ, Logica, Phisica et Metaphisica                                    319 ff.     1761-1763 Philosophy
+                                      c. 1750-1800
+FC       937   3556   02     185333   Giordani, Vincenzo,    Logicae Maioris                                                   293 ff.     1750      Philosophy
+                                      SJ, c. 1750
+FC       940   3556   03     185294   Anon.                  In Mathematicas scientias introductio                             74 ff.                Mathematics,
+                                                                                                                                                     Sciences,
+                                                                                                                                                     Medicine
+FC       942   3556   04     185297   Mello Breyner, Luiz de Resumos das Historias de Portugal, Sagrada, do Egypto,            20 ff.      1822      Humanities,
+                                                             Romana e Grega                                                                          History
+FC       945   3556   05     185310   Anon.                  Della tribulazione                                                188 ff.               Ascetical
+                                                                                                                                                     Theology
+FC       948   3556   06     185313   Anon.                     De christianae religionis Sacramentis Dogmatice adversus 110 ff.                     Dogmatic
+                                                                Heterodoxus controversiae                                                            Theology
+FONDO    FONDO VFL    VFL    MANUS    AUTHOR NAME               TITLE OF WORK                                                 EXTENT      MS DATE     SUBJECT       NOTES
+DESIG.   NO.   ROLL   ROLL   CNMD
+               NO.    POS.   REF.
+
+
+FC       949   3556   07     185323   Di Giovanni, Antonio,     Relazioni della Casa di San Marco de Chierici minori di       61 ff.      1649        Humanities,
+                                      c. 1650                   Palermo                                                                               History
+FC       950   3556   08     185318   Castellani, Giacomo,      Tractatus novus de Canonizatione Sanctorum                    65 ff.                  Dogmatic
+                                      SJ, d. 1558                                                                                                     Theology
+FC       952   3556   09     185324   Anon.                     Liber primus Institutionum Fla. Justiniani Caesaris           116 ff.     1635        Philosophy
+                                                                Proemium; Lib. secundus Institutionum; Institutionum
+                                                                civilium breve Compendium cum aliquibus
+                                                                adnotationibus; Flores ab Institutionibus Canonicis [I]
+FC       952   3557   01     185324   Anon.                     Liber primus Institutionum Fla. Justiniani Caesaris           116 ff.     1635        Philosophy
+                                                                Proemium; Lib. secundus Institutionum; Institutionum
+                                                                civilium breve Compendium cum aliquibus
+                                                                adnotationibus; Flores ab Institutionibus Canonicis [II]
+FC       954   3557   02     104285   Daniello, Bernardino, La Georgica di Virgilio Tradotta in Versi sciolti da              72 ff.      1550-1600 Humanities,     Daly records author as
+                                      d. 1565               Bernardino Daniello Napolitano                                                          History         "Daniello, Bernardino (d.
+                                                                                                                                                                    1565)." MANUS records
+                                                                                                                                                                    author as Vergilius Maro,
+                                                                                                                                                                    Publius," and lists
+                                                                                                                                                                    Bernardino as translator.
+
+
+FC       960   3557   03     160800   Gagliardi, Achille, SJ,   De instituto Societatis                                       113 ff.     1559-1650 Ascetical
+                                      1539-1607                                                                                                     Theology
+FC       962   3557   04     185316   Anon.                     La Fisica e l'Etica, e la Teologia dell'Amore. Proemio.       178 ff.               Philosophy
+FC       973   3557   05     115514   Gagliardi, Achille, SJ,   Breve Compendio Intorno alla Perfetione Christiana Dove 65 ff.            1650-1725 Ascetical
+                                      1539-1607                 si vede una prattica mirabile per unire l'Anima con Dio;                            Theology
+                                                                Breve Exercitio da pratticarsi la Mattina alzatosi da letto e
+                                                                la sera prima di colcarsi
+FC       973   3557   05     115514   Abati Olivieri, Fabio,    Copia cavata dalla notitia di Monsignor Olivieri mandata                  1650-1725
+                                      1658-1738                 da Roma à Donna Giulia sua Madre.
+FC       973   3557   05     115514   Tomasi, Carlo, SJ,        L'Oratione di Quiete                                          69-85 ff.   1650-1725 Ascetical
+                                      1614-1675                                                                                                     Theology
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                EXTENT    MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       981    3557   07     185347   De Paul, Vincent,      Massime e Detti memorabili di S. Vincenzo de Paoli della     81 ff.    1581-1660 Ascetical
+                                       1581-1660              Congregazione della Missione e delle Figlie della                                Theology
+                                                              Carità...1819
+FC       985    3558   01     185351   Anon.                  Altera Peculiaris Philosophia seu Physicae pars secunda id   138 ff.   1701-1800 Philosophy
+                                                              est Physica Particularis. In Physicam Prolusio.
+FC       987    3558   02     185353   Anon.                  Disciplinarum Metaphysicarum elementa Mathematicum           79 ff.    1701-1800 Philosophy
+                                                              in morem ordinata
+FC       991    3558   03     185356   Vigitello, Giuseppe    Raccolte di alcune memorie del Quaresimale del 1837          37 ff.    1837       Ascetical
+                                       Maria, SJ, 1799-1859                                                                                     Theology
+FC       996    3558   04     185372   Anon.                    Pars altera Metaphysica id est Pneumatologia Anno          31 ff.               Philosophy
+                                                               Domini
+FC       999    3557   06     185376   Amaya, Sebastitião de, Dias de exercicios Postos em praxi e ordem facil pera        445 ff.   1651      Ascetical
+                                       SJ                      sepodere tomar cada                                                             Theology
+FC       1001   3558   05     115513   Gagliardi, Achille, SJ, In libellum exercitiorum Patris Ignatij                     65 ff.    1501-1600 Ascetical
+                                       1539-1607                                                                                               Theology
+FC       1004   3558   06     185405   Anon.                   In Rubricas C. de edendo                                    90 ff.              Varia
+FC       1006   3558   07     104286   Eudaemon-Joannes, Quaestiones in Libros Aristotelis De Physico Auditu; De                     1598      Philosophy
+                                       Andreas, SJ, 1566-      Caelo et Mundo
+                                       1625
+FC       1008   3558   08     185407   Paez, Diego, SJ, 1537- de Auctoritate Concilio; Tractatus de auctoritate            383 ff.   1573-1574 Dogmatic
+                                       1582                    Conciliorum; Quaestio An quae traduntur in P.a. 2ae                             Theology
+                                                               pertineant ad Theologiam scholasticam et sint necessaria
+                                                               [I]
+FC       1008   3559   01     185407   Paez, Diego, SJ, 1537- de Auctoritate Concilio; Tractatus de auctoritate            383 ff.   1573-1574 Dogmatic
+                                       1582                   Conciliorum; Quaestio An quae traduntur in P.a. 2ae                              Theology
+                                                              pertineant ad Theologiam scholasticam et sint necessaria
+                                                              [II]
+FC       1011   3559   02     185404   Anon.                  Excursio animistica pro anima in communi, illius             184 ff.   1601-1700 Philosophy
+                                                              speciebus, potentiis et habitibus
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                             EXTENT      MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1017   3559   03     185427   Anon.                    Sermoni e panegirici anonimi in spagnolo                              1721-1739 Ascetical
+                                                                                                                                                Theology
+FC       1019   3559   04     185410   Giattini, Giovanni       Triennium Philosophicum                                   i+248 ff.             Philosophy
+                                       Battista, SJ, 1601-
+                                       1672
+FC       1020   3560   03     185411   Anon.                    Esercizio quotidiano per la mattina                       38 ff.      1801-1900 Ascetical
+                                                                                                                                                Theology
+FC       1021   3559   05     185412   Anon.                    Metaphisices compendium. Precipua, quo ad ejus            139 ff.               Philosophy
+                                                                probabilitatem. Dubia complectens. [I]
+FC       1021   3560   01     185412   Anon.                    Metaphisices compendium. Precipua, quo ad ejus            139 ff.               Philosophy
+                                                                probabilitatem. Dubia complectens. [II]
+FC       1022   3560   02     152577   Gaetani, Ignazio, SJ, b. Philosophiae naturalis                                    153-396 ff. 1760      Philosophy
+                                       1720
+FC       1022   3560   02     152577   Gaetani, Ignazio, SJ, b. De Physico Peripateticorum Systh. e Dissertatio Physica   1-146 ff.   1760      Philosophy
+                                       1720
+FC       1039   3560   04     185432   Tonti, Michelangelo, De potestate Papae                                            233 ff.     1601-1700 Dogmatic
+                                       1566-1622                                                                                                Theology
+FC       1042   3560   05     185417   Favre, Pierre, SJ, 1506- Memoriale quoddam bonorum desideriorum et                 253 ff.     1551-1600 Ascetical
+                                       1546                     quarumdam bonarum cogitationum                                                  Theology
+FC       1043   3561   01     185416   Anon.                    Rhetorica institutio                                      185 ff.     1601-1700 Humanities,
+                                                                                                                                                History
+FC       1050   3561   02     185415   Anon.                    Tractatus de arte oratoria                                217 ff.     1551-1600 Ascetical
+                                                                                                                                                Theology
+FC       1053   3561   03     102930   Anon.                    Synopsis, Seu Examen Confessariorium et al.               136 ff.     1651-1700 Ascetical
+                                                                                                                                                Theology
+FC       1055   3561   04     104231   Anon.                    Miscellanea Ascetica                                      49 ff.                Ascetical
+                                                                                                                                                Theology
+FC       1059   3561   05     185442   Maggi, Filippo, SJ, d.   Libro di volgari di Gio. Ricci                            58 ff.      1683      Mathematics,
+                                       1712                                                                                                     Sciences,
+                                                                                                                                                Medicine
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                             EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1065   3562   02     185445   Anon.                   Trattato di Logica e Metaphisica                          194 ff.             Philosophy
+FC       1068   3562   01     185466   Anon.                   Annotazioni sopra il quadripartito di Tolomeo             162 ff.   1701-1800 Mathematics,
+                                                                                                                                             Sciences,
+                                                                                                                                             Medicine
+FC       1073   3562   03     185481   Anon.                   Nozioni elementari di geografia ad uso delle scuole       158 ff.   1801-1900 Mathematics,
+                                                               reggimentali d'Italia                                                         Sciences,
+                                                                                                                                             Medicine
+FC       1074   3562   04     185485   Anon.                   Valentina Canonisationis Beati Paschalis Baylon Ordinis   120 ff.             Humanities,
+                                                               Discalceatorum                                                                History
+FC       1081   3562   05     185478   Anon.                   Prolegomena in universam physicam                         129 ff.             Philosophy
+FC       1082   3562   06     185488   Clarisius, Giovanni     De recta addiscendae Philosophiae ratione Apologetica     57 ff.    1651      Philosophy
+                                       Antonio, SJ             Dissertatio
+FC       1085   3562   07     185484   Laínez, Diego, SJ,      Tractatus brevis circa Mercatorum frequentiora negotia,   67 ff.    1530-1665 Varia
+                                       1512-1565               sive de Cambio et usura p. R. P. Jacobum Laynez
+                                                               compositus [I]
+FC       1085   3563   01     185484   Laínez, Diego, SJ,      Tractatus brevis circa Mercatorum frequentiora negotia,   67 ff.    1530-1665 Varia
+                                       1512-1565               sive de Cambio et usura p. R. P. Jacobum Laynez
+                                                               compositus [II]
+FC       1086   3563   02     185482   Carpani, Giuseppe       Logica                                                    234 ff.   1716      Philosophy
+                                       Enrico, SJ, 1683-1762
+
+FC       1091   3563   03     185501   Scaramelli, Joannes     Direttorio mistico [I]                                    342 ff.             Ascetical
+                                       Baptista, SJ, 1687-                                                                                   Theology
+                                       1752
+FC       1091   3564   01     185501   Scaramelli, Joannes     Direttorio mistico [II]                                   342 ff.             Ascetical
+                                       Baptista, SJ, 1687-                                                                                   Theology
+                                       1752
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME               TITLE OF WORK                                               EXTENT    MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1092   3564   03     185516   Pallavicino, Nicola  Complures selecti et precelebres Loci Scripturae Sacrae          522 ff.              Dogmatic     Daly record author as
+                                       Maria, SJ, 1621-1692 tum Veteris tum Novi Testamenti, De decem praeceptis,                                 Theology     "Pallavicino, Nicola
+                                                            Tractatio de Sacramentis et al. [I]                                                                Maria." MANUS records
+                                                                                                                                                               author as anon.
+FC       1092   3565   01     185516   Pallavicino, Nicola  Complures selecti et precelebres Loci Scripturae Sacrae          522 ff.              Dogmatic     Daly record author as
+                                       Maria, SJ, 1621-1692 tum Veteris tum Novi Testamenti, De decem praeceptis,                                 Theology     "Pallavicino, Nicola
+                                                            Tractatio de Sacramentis et al. [II]                                                               Maria." MANUS records
+                                                                                                                                                               author as anon.
+FC       1093   3564   02     176980   Panici, Giovanni          In libros Aristoletelis. Physica                            415 ff.   1695-1705 Philosophy
+                                       Giacomo, SJ, 1657-
+                                       1716
+FC       1095   3565   02     104287   Pontano, Girolamo,        Lectiones in librum VIII Physicorum                         142 ff.   1551-1600 Philosophy
+                                       SJ, fl. 1597
+FC       1099   3565   03     186347   Tarlatini, Antonio, SJ,   Oratorio della Pietà [I]                                    294 ff.   1642-1652 Ascetical
+                                       1597-1665                                                                                                 Theology
+FC       1099   3566   01     186347   Tarlatini, Antonio, SJ,   Oratorio della Pietà [II]                                   294 ff.   1642-1652 Ascetical
+                                       1597-1665                                                                                                 Theology
+FC       1112   3566   05     185554   Ballrecht, Elias de       Grammatica seu manuductio ad linguam germanicam             75 ff.    1677      Humanities,
+                                                                                                                                                 History
+FC       1131   3566   04     185588   Sà, Manuel de, SJ,        Aphorismi Emmanuelis Sa postremae editionis                 195 ff.   1601-1700 Dogmatic
+                                       1528-1596                                                                                                 Theology
+FC       1132   3566   06     102905   Acquaviva, Claudio,       Varii essercitii...da meditare circa diverse materie [I]    80 ff.    1601-1700 Ascetical
+                                       SJ, 1543-1615                                                                                             Theology
+FC       1132   3567   01     102905   Acquaviva, Claudio,       Varii essercitii...da meditare circa diverse materie [II]   80 ff.    1601-1700 Ascetical
+                                       SJ, 1543-1615                                                                                             Theology
+FC       1137   3567   02     185582   Alloza, Juan de, SJ,      Affectus et amor erga D. Josephum, excellentiae et virtutes 205 ff.   1601-1700 Ascetical
+                                       1597-1666                 illius; Praxis devotionis gloriosissimi Patriarchae D.                          Theology
+                                                                 Josephi; Officium parvum de S. Joseph Virginis sponso
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                  EXTENT    MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1139   3567   04     104233   Polanco, Juan          Directorium exercitiorum spiritualium tradendorum ad           251 ff.   1551-1600 Ascetical
+                                       Alfonso, SJ, 1517-     usum ipsius instructoris accommodatum                                              Theology
+                                       1576
+FC       1144   3567   03     185626   Anon.                  De zelo animarum et Christo Crucifixo pro electione et al.               1601-1700 Ascetical
+                                                                                                                                                 Theology
+FC       1152   3566   02     185528   Cuneo, Giuseppe        Institutiones philosophicae                                    387 ff.             Philosophy    Daly records author as
+                                                                                                                                                               "Cuneo, Giuseppe."
+                                                                                                                                                               MANUS records as anon.
+FC       1156   3566   03     185525   Anon.                  Theologia naturalis accedit tractatus de religione             70 ff.    1701-1800 Philosophy
+                                                              Catholica
+FC       1157   3567   05     185523   Anon.                  Trattato dell'Amor di Dio                                      195 ff.   1601-1700 Ascetical
+                                                                                                                                                 Theology
+FC       1159   3568   01     104333   Clavius, Christoph, SJ, Epitome de la Aritmetica practica                             104 ff.   1680      Mathematics,
+                                       1538-1612                                                                                                 Sciences,
+                                                                                                                                                 Medicine
+FC       1162   3568   02     185541   Pinamonti, Giovanni Il direttore                                                      378 ff.   1751-1850 Ascetical    Daly records author as
+                                       Pietro, SJ, 1632-1703                                                                                     Theology     "Pinamonti, Giovanni
+                                                                                                                                                              Pietro." MANUS records
+                                                                                                                                                              as anon.
+FC       1165   3568   04     171348   Vieira, Antonio, SJ,   De regno Christi iesu Clavis Prophetarum Verum [I]             327 ff.   1699      Ascetical
+                                       1608-1697                                                                                                 Theology
+FC       1165   3569   01     171348   Vieira, Antonio, SJ,   De regno Christi iesu Clavis Prophetarum Verum [II]            327 ff.   1699      Ascetical
+                                       1608-1697                                                                                                 Theology
+FC       1165   3570   01     171673   Vieira, Antonio, SJ,   Clavis Prophetarum Verum                                       457 ff.   1650-1700 Ascetical
+                                       1608-1697                                                                                                 Theology
+FC       1166   3568   03     185577   Semery, André, SJ,     Breve difesa della vera religione contro il grosso volume di 104 ff.     1601-1700 Dogmatic
+                                       1630-1717              Giacomo Picenino apologista de' pretesi riformatori e                              Theology
+                                                              riformati
+FC       1174   3570   02     185614   Fabrini, Giovanni      Saggio di riflessioni appartenenti alla Morale, alla Giustizia 198 ff.   1750-1800 Dogmatic
+                                       Antonio                e al Commercio                                                                     Theology
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                                EXTENT    MS DATE     SUBJECT     NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1175   3570   03     185534   Anon.                   Tractatus de Sacramentis                                     327 ff.     1601-1700 Dogmatic
+                                                                                                                                                  Theology
+FC       1182   3570   04     168713   Pallavicino, Nicola      Armeria Sacra                                               i+205+I ff. 1676-1700 Ascetical
+                                       Maria, SJ, 1621-1692                                                                                       Theology
+FC       1184   3571   02     185596   Caprini, Giovanni        La vera oratione di quiete e la contemplatione così         216 ff.     1701-1800 Ascetical
+                                       Antonio, SJ, 1614-       aquistata come infusa spiegare                                                    Theology
+                                       1694
+FC       1185   3571   03     104259   Maldonado, Juan, SJ, Annotationes in quartum librum Sententiarum                     372 ff.   1601-1699 Dogmatic
+                                       1533-1583                                                                                                Theology
+FC       1188   3572   01     104288   Pontano, Girolamo, In libros Aristotelis. De generatione et corruptione              279 ff.   1551-1600 Philosophy
+                                       SJ, fl. 1597
+FC       1189   3572   02     185666   Santi, Leone, SJ, 1585- Disputata fusius perstringentur summatim, ut phytagorica 270 ff.       1701-1800 Philosophy
+                                       1652                     unitatis primae per numeros investigatio resumitur et
+                                                                inculcatur. Caput 164. [I]
+FC       1189   3573   01     185666   Santi, Leone, SJ, 1585- Ex altero superstitionis genere colligitur Deum esse. Caput 195 ff.    1701-1800 Philosophy
+                                       1652                     92. [II]
+FC       1193   3573   02     185660   Novelli, Alfonso, SJ     Elementa Philosophiae                                       264 ff.   1790      Philosophy
+FC       1198   3574   01     185682   Nagui, Antonio Maria, Miscellanea predicabile. Prediche, Canonica, Teologia          655 ff.   1701-1800 Dogmatic
+                                       SJ, 1666-1746            Morale, Versi, Carte, Varia, etc. [I]                                           Theology
+FC       1198   3575   01     185682   Nagui, Antonio Maria, Miscellanea predicabile. Prediche, Canonica, Teologia          655 ff.   1701-1800 Dogmatic
+                                       SJ, 1666-1746            Morale, Versi, Carte, Varia, etc. [II]                                          Theology
+FC       1198   3576   02     185654   Fortis, Luigi, SJ, 1748- Theologia naturalis, Psychologia et de rebus physicis [I]   488 ff.   1701-1800 Philosophy
+                                       1829
+FC       1198   3577   01     185654   Fortis, Luigi, SJ, 1748- Theologia naturalis, Psychologia et de rebus physicis [II]  488 ff.   1701-1800 Philosophy
+                                       1829
+FC       1198   3583   01     185654   Fortis, Luigi, SJ, 1748- Theologia naturalis, Psychologia et de rebus physicis [III] 488 ff.   1701-1800 Philosophy
+                                       1829
+FC       1199   3575   02     185662   Benedictis, Pompeius Il peccatore emendato                                           103 ff.   1701-1800 Ascetical
+                                       de, SJ, d. 1715                                                                                          Theology
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                               EXTENT    MS DATE   SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1207   3575   03     185690   Anon.                    De Planctu et Consolatione Ecclesiae. Meditationes Cordis 177 ff.     1806      Ascetical
+                                                                tempori opportunae ex sacris Scripturarum eloquis                               Theology
+                                                                phrasibusque contextae
+FC       1208   3575   04     185693   Brenna, Luigi, SJ,       Logicam et Metaphysicam                                   256 ff.     1770      Philosophy
+                                       1737-1812
+FC       1209   3576   01     185695   Anon.                   Metaphysicae et logicae cursus                               240 ff.   1601-1700 Philosophy
+FC       1214   3577   02     104290   Casiglio, Antonio, SJ, In octo libros Aristotelis disputationes                      558 ff.   1629      Philosophy
+                                       1588-1670
+FC       1218   3577   03     186454   Di Paola, S. Francesco, In octo Aristotelis libros physicorum disputationes          371 ff.   1701-1800 Philosophy   Daly records author as
+                                       SJ                                                                                                                    "Di Paola, S. Francesco."
+                                                                                                                                                             MANUS records as anon.
+FC       1222   3577   04     104291   Anon.                    Commentarius in Aristotelis ... Organum [I]                 208 ff.   1615      Philosophy
+FC       1222   3578   01     104291   Anon.                    Commentarius in Aristotelis ... Organum [II]                208 ff.   1615      Philosophy
+FC       1227   3778   02     188505   Baldelli, Nicola, SJ,    Disputationes de vitiis et peccatis                         175 ff.   1601-1700 Dogmatic
+                                       1573-1655                                                                                                Theology
+FC       1228   3578   03     188494   Everbroeck, Cornelius    Ethica                                                      83 ff.    1701-1800 Philosophy
+                                       van, SJ, 1784-1863
+FC       1229   3578   04     104292   Anon.                    In duos libros Aristotelis de generatione et corruptione,   296 ff.   1551-1650 Philosophy
+                                                                sive de ortu et interitu
+FC       1231   3578   05     186463   Anon.                    Physica generalis                                           121 ff.   1601-1700 Philosophy
+FC       1232   3578   06     104293   Alciati, Terenzio, SJ,   Logica tradita in Collegio Romano a die tertia Novembris    404 ff.   1602-1603 Philosophy
+                                       1570-1651                anni 1602 usque ad diem septimam Septembris 1603
+FC       1236   3578   07     186467   Anon.                    De Romano Pontifice; De Erroribus Jansenianis legittime     200 ff.   1740-1758 Dogmatic
+                                                                ab Ecclesia damnatis; Disputatio III. Chronologica [I]                          Theology
+FC       1236   3579   01     186467   Anon.                    De Romano Pontifice; De Erroribus Jansenianis legittime     200 ff.   1740-1758 Dogmatic
+                                                                ab Ecclesia damnatis; Disputatio III. Chronologica [II]                         Theology
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME           TITLE OF WORK                                                 EXTENT    MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1245   3579   02     185841   Soria, Rodrigo de     Commentarii ac disputationes super Fen primam libri                     1606-1609 Mathematics,
+                                                             primi canonis Avicennae. Traditi a sapientissimo Dno                              Sciences,
+                                                             Doctore Roderico de Soria Pripariae Cathedrae                                     Medicine
+                                                             moderatoris praestantissimi in hac Salmaticensi Academia
+                                                             anno 1609.; Commentaria in Fen secunduam Canonis
+                                                             Avicennae libri primi. Tradita a sapientissimo D. D.
+                                                             Roderico de Soria Hujus nostrae aetatis Philosopho et
+                                                             medico praestantissimo. Anno Dni. 1606
+FC       1246   3579   03     185846   Bruni, Arcangelo,     Tractatus de sanctis Ecclesiae Conciliis; Tractatus de        242 ff.   1735-1767 Dogmatic
+                                       OFM, c. 1650-1700     ecclesiastica Hierarchia, et Sacris ecclesiae ordinationibus;                     Theology
+                                                             De Romano Pontifice
+FC       1248   3579   04     104260   Torre, Mario della,   In universam Aristotelis dialecticam perlucida expositio                1695       Philosophy
+                                       OFM
+FC       1251   3579   05     227889   Vaux, Leonardus de    Unica Ecclesia [I]                                                                Dogmatic
+                                                                                                                                               Theology
+FC       1251   3580   01     227889   Vaux, Leonardus de    Unica Ecclesia [II]                                                               Dogmatic
+                                                                                                                                               Theology
+FC       1255   3580   02     186225   Anon.                 Tractatus de quadrante geometrico                             22 ff.    1701-1800 Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       1259   3580   03     104295   Zucchi, Nicola, SJ,   Tractatus philosophiae                                        516 ff.   1606-1630 Philosophy
+                                       1586-1670
+FC       1260   3580   04     114234   Eudaemon-Joannes,     De Romani Pontificis in omnes Ecclesiam a Deo instituta       69 ff.    1596-1615 Dogmatic
+                                       Andreas, SJ, 1566-    Potestate                                                                         Theology
+                                       1625
+FC       1266   3580   05     186228   Anon.                 Exhortationes                                                 242 ff.   1601-1700 Ascetical
+                                                                                                                                               Theology
+FC       1270   3580   06     104296   Eudaemon-Joannes,     Institutae castigationis huius ratio                          281 ff.   1617-1625 Dogmatic
+                                       Andreas, SJ, 1566-                                                                                      Theology
+                                       1625
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                             EXTENT        MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1274   3580   07     186453   Anon.                    Miscellanea di trattati di filosofia [I]                  149 ff.       1551-1600 Philosophy
+FC       1274   3581   01     186453   Anon.                    Miscellanea di trattati di filosofia [II]                 149 ff.       1551-1600 Philosophy
+FC       1277   3581   02     187744   Bertolini, Nicola, SJ,   Metaphysica [bound with In Libros artis de anima]         275 pp.       1693      Philosophy    Daly: Bound with "In
+                                       d. 1739                                                                                                                  Libros artis de anima."
+                                                                                                                                                                Present in MS. Not
+                                                                                                                                                                recorded in MANUS.
+FC       1278   3581   03     187783   Bertolini, Nicola, SJ,   Logica                                                    493 pp.       1691       Philosophy
+                                       d. 1739
+FC       1281   3581   04     188823   Cecotti, Giovanni        Expositio eorum quae in peregendis exercitiis tractanda   68 ff.        1614      Ascetical
+                                       Battista, 1554-1639      sunt                                                                              Theology
+FC       1283   3581   05     104261   Boldonius, Flavius       De sui inspectione                                        34 ff.        1601-1700 Ascetical
+                                                                                                                                                  Theology
+FC       1284   3581   06     189363   Bruni, Petrus M., SJ     Corone di fiori spirituali, cioè pratiche virtuose        33 ff.        1783      Ascetical
+                                                                                                                                                  Theology
+FC       1286   3581   07     196967   Herice, Valentinus de, Tractatus de Scientia Dei de qua Sanctus Thomas 1.a p.e     482 ff.       1601-1700 Dogmatic
+                                       SJ, 1571-1626          q.e 14; Commentaria et disputationes in questionem                                  Theology
+                                                              23.m 1.ae partis de Prouidentia et Predestinatione;
+                                                              Disputationes in quaestionem de ineffabili Trinitatis
+                                                              mysterio [I]
+FC       1286   3582   01     196967   Herice, Valentinus de, Tractatus de Scientia Dei de qua Sanctus Thomas 1.a p.e     482 ff.       1601-1700 Dogmatic
+                                       SJ, 1571-1626          q.e 14; Commentaria et disputationes in questionem                                  Theology
+                                                              23.m 1.ae partis de Prouidentia et Predestinatione;
+                                                              Disputationes in quaestionem de ineffabili Trinitatis
+                                                              mysterio [II]
+FC       1290   3582   02     104262   Alvarado, Juan, SJ, d.   Expositio in octo Phisicorum libros Aristotelis           i+191 ff.     1611       Philosophy
+                                       1648
+FC       1291   3582   03     197065   Risi, SJ                 Methodus Orandi, Meditandi, et Contemplandi Divina        i + 526 ff.   1601-1700 Ascetical
+                                                                Opera, Verba, et Miracula Vitae Domini Christi                                    Theology
+FC       1292   3582   04     189368   Anon.                    Quaestiones de universalibus                              223 ff.       1701-1800 Philosophy
+FC       1293   3583   02     189370   Anon.                    Trattato di fisica                                        154 ff.       1701-1800 Philosophy
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                           EXTENT     MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1298   3583   03     189373   Anon.                   Directorium mysticum [I]                                436 ff.    1601-1700 Ascetical
+                                                                                                                                            Theology
+FC       1298   3586   01     189373   Anon.                   Directorium mysticum [II]                               436 ff.    1601-1700 Ascetical
+                                                                                                                                            Theology
+FC       1299   3582   05     197069   Palma, Luis de la, SJ   Practica y breue declaracion del camino espiritual      174 ff.    1601-1700 Ascetical
+                                       1559-1641                                                                                            Theology
+FC       1300   3586   02     57772    Requeno y Vives,        Storia della Morale                                     122 ff.    1807      Philosophy
+                                       Vicente, SJ, 1743-
+                                       1811
+FC       1303   3586   03     197070   Scarpellini, Carlo,     Le attioni di Monsig.re Tomaso Lolli                    297 ff.    1701-1800 Varia
+                                       CRM
+FC       1304   3585   01     189469   Palma, Lorenzo, SJ,     Appunti scolastici                                                 1859      Mathematics,
+                                       1831-1859                                                                                            Sciences,
+                                                                                                                                            Medicine
+FC       1310   3585   02     189487   Fortis, Luigi, SJ, 1748- Questo libro contiene materie metafisiche                         1801-1850 Philosophy
+                                       1829
+FC       1316   3585   03     197074   Poveda, P., SJ           De iure naturae et gentium                                        1676-1689 Canon and
+                                                                                                                                            Civil Law
+FC       1318   3588   04     188787   Llull, Ramón, 1232-     Excerpta ex Clavicula Rhaymundi Lull                    72 ff.     1680      Mathematics, Manus records author as
+                                       1315                                                                                                 Sciences,    Raymond Llull. Daly
+                                                                                                                                            Medicine     records as anon.
+FC       1320   3584   01     197076   Anon.                   La filosofia moderna al tribunale della ragion [II]                1793      Philosophy
+FC       1320   3585   04     197076   Anon.                   La filosofia moderna al tribunale della ragion [I]      214 ff.    1793      Philosophy
+FC       1322   3584   02     197077   Briccialdi, Dominico    Triennium philosophicum ... Annus Primus Logicam        408 ff.    1704      Philosophy
+                                       Antonio, SJ, 1664-      continens
+                                       1733
+FC       1330   3584   03     197083   Anon.                   Appunti scolastici di autori latini                     307 ff.    1701-1800 Humanities,
+                                                                                                                                            History
+FC       1335   3584   04     197111   Anon.                   Miscellany: writings on metaphysics, mathematics, and   1232 ff.   1806-1807 Philosophy
+                                                               legal materials [I]
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                              EXTENT      MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1335   3587   01     197111   Anon.                   Miscellany: writings on metaphysics, mathematics, and      1232 ff.    1806-1807 Philosophy
+                                                               legal materials [II]
+FC       1335   3587   02     n.a.     Saccheri, Jerome, SJ,   Mathematical materials                                                           Mathematics,
+                                       1667-1733                                                                                                Sciences,
+                                                                                                                                                Medicine
+FC       1335   3587   02     197111   Anon.                   Aritmeticae, Algebrae, Geometriae elementa; Appunti di     87 ff.      1806-1807 Mathematics,
+                                                               geometria                                                                        Sciences,
+                                                                                                                                                Medicine
+FC       1338   3589   01     197105   Anon.                   Selva poetica                                              414 ff.     1601-1700 Humanities,
+                                                                                                                                                History
+FC       1342   3589   02     197107   Anon.                    Tractatus logicae                                         337 ff.     1601-1700 Philosophy
+FC       1344   2588   01     197108   Tellin, Ignaz, SJ, 1623- Tertia Pars Philosophiae Peripateticae traditae;          291 ff.     1660      Philosophy
+                                       1699                     Quaestiones in libros Aristotelis de Anima [II]
+FC       1344   2589   03     197108   Tellin, Ignaz, SJ, 1623- Tertia Pars Philosophiae Peripateticae traditae;          291 ff.     1660      Philosophy
+                                       1699                     Quaestiones in libros Aristotelis de Anima [I]
+FC       1347   3588   02     104264   Bompiani, Ludovico, Disputationes Physicae                                         i+335 ff.             Philosophy
+                                       SJ, d. 1679
+FC       1359   3588   03     193911   Anon.                    Trattado de Cozinda en qe se insina a temperar algun      110 ff.     1701-1900 Varia
+                                                                guizados
+FC       1361   3591   03     193912   Anon.                    Un gruppo di diversi corrispondenze e opinioni                                  Dogmatic
+                                                                concernenti p. Molina Luis, corrispondenze…; Risposte del                       Theology
+                                                                p. Molina; Un gruppo di carte (quaderni e fogli sciolti)
+                                                                proposizioni da esaminare e censure; Tractatus de
+                                                                testamentis et al.
+FC       1379   3591   04     195089   Requeno y Vives,        Fisica ossia della scienza della natura                    124 ff.     1801-1900 Mathematics,
+                                       Vicente, SJ, 1743-                                                                                       Sciences,
+                                       1811                                                                                                     Medicine
+FC       1381   3588   05     195261   Anon.                   Appunti di anatomia                                        95 ff.      1701-1800 Mathematics,
+                                                                                                                                                Sciences,
+                                                                                                                                                Medicine
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                   EXTENT    MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1383   3588   06     195349   Anon.                  De Christi Ecclesia Dissertatio                                 76 ff.    1601-1800 Dogmatic
+                                                                                                                                                  Theology
+FC       1388   3588   07     196914   Anon.                  Tre inganni intorno alla morte; Gradi di perfezione             38 ff.    1701-1800 Ascetical
+                                                              secondo gli Evangelisti; Se troviamo un amico                                       Theology
+FC       1390   3591   02     198291   Briccialdi, Pietro     Regola delle monache salesiane                                  52 ff.    1701-1770 Ascetical
+                                       Antonio, SJ                                                                                                Theology
+FC       1396   3588   08     196641   Pérez, Antonio, SJ,    Disputationes in octo libros physicorum                         263 ff.   1601-1700 Philosophy
+                                       1599-1649
+FC       1397   3588   09     196959   Pacetti, Camillo       Scritti del P. Camillo Ignazio Pacetti [I]                      23 ff.    1701-1800 Ascetical      Only Pacetti's work
+                                       Ignazio, SJ, 1697-                                                                                         Theology       microfilmed -- no other
+                                       1754                                                                                                                      authors from this codex
+                                                                                                                                                                 included.
+FC       1397   3590   01     196959   Pacetti, Camillo       Scritti del P. Camillo Ignazio Pacetti [II]                     23 ff.    1701-1800 Ascetical      Only Pacetti's work
+                                       Ignazio, SJ, 1697-                                                                                         Theology       microfilmed -- no other
+                                       1754                                                                                                                      authors from this codex
+                                                                                                                                                                 included.
+FC       1399   3590   02     196684   Anon.                  Tractatus trigonometricus                                       30 ff.    1701-1800 Mathematics,
+                                                                                                                                                  Sciences,
+                                                                                                                                                  Medicine
+FC       1406   3590   03     197613   Anon.                  Meditazioni ed esami pratici per li giorni in cui si osserva il 75 ff.    1701-1800 Ascetical
+                                                              ritiro                                                                              Theology
+FC       1412   3590   04     197619   Anon.                  In Mathesim prolegomena                                         114 ff.   1701-1800 Mathematics,
+                                                                                                                                                  Sciences,
+                                                                                                                                                  Medicine
+FC       1413   3590   05     197649   Iadertino, Octavio,      De Immac. Conc.                                               260 ff.   1701-1800 Dogmatic
+                                       OFM                                                                                                        Theology
+FC       1415   3590   06     197664   Elizalde, Miguel de, SJ, Opus posthumum Patris Michaelis de Elizalde de Recta          171 ff.   1678-1700 Dogmatic
+                                       1619-1678                doctrina morum ab accusationibus et obiectionibus                                 Theology
+                                                                vindicatum [I]
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                               EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1415   3590   06     197665   Elizalde, Miguel de, SJ, Opus posthumum Patris Michaelis de Elizalde de Recta       168 ff.   1678-1700 Dogmatic
+                                       1619-1678                doctrina morum ab accusationibus et obiectionibus                              Theology
+                                                                vindicatum [II]
+FC       1415   3590   06     197666   Elizalde, Miguel de, SJ, Opus posthumum Patris Michaelis de Elizalde de Recta       327 ff.   1678-1700 Dogmatic
+                                       1619-1678                doctrina morum ab accusationibus et obiectionibus                              Theology
+                                                                vindicatum [III]
+FC       1415   3590   06     197668   Elizalde, Miguel de, SJ, Opus posthumum Patris Michaelis de Elizalde de Recta       221 ff.   1678-1700 Dogmatic
+                                       1619-1678                doctrina morum ab accusationibus et obiectionibus                              Theology
+                                                                vindicatum [IV]
+FC       1416   3591   05     197621   Anon.                    Apologia del Cristianesimo                                 268 ff.   1701-1800 Dogmatic
+                                                                                                                                               Theology
+FC       1417   3592   02     197622   Anon.                   Regole di computisteria                                     160 ff.   1701-1800 Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       1419   3592   03     188788   Brunacci, Domenico,     Esame sopra i consigli del Cuore                            251 ff.   1601-1700 Ascetical
+                                       SJ, d. 1695                                                                                             Theology
+FC       1424   3590   07     197933   Mazio, Giacomo, SJ,     Institutiones ethicae                                       168 ff.             Philosophy
+                                       1800-1851
+FC       1430   3590   08     197644   Weber, Martino, SJ      Logica sive philosophia rationalis                          281 ff.   1712-1713 Philosophy     Daly records author as
+                                                                                                                                                              "Weber, Martino."
+                                                                                                                                                              MANUS records as anon.
+FC       1431   3590   09     171390   Ribera, Francisco de,   Tractatus varij circa legis naturam, seu externam regulam   230 ff.   1628      Canon and
+                                       SJ, c. 1530-1591        humanarum actionum; Super primam secundae S.                                    Civil Law
+                                                               Thomae a questione 90 usque ad 108 [I]
+FC       1431   3591   01     171390   Ribera, Francisco de,   Tractatus varij circa legis naturam, seu externam regulam   230 ff.   1628      Canon and
+                                       SJ, c. 1530-1591        humanarum actionum; Super primam secundae S.                                    Civil Law
+                                                               Thomae a questione 90 usque ad 108 [II]
+FC       1435   3592   04     n.a.     Anon.                   Miscellany: various philosophical writings; some legal                          Philosophy
+                                                               materials [I]
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                                   EXTENT    MS DATE     SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1435   3594   01     n.a.     Anon.                    Miscellany: various philosophical writings; some legal                                Philosophy
+                                                                materials [II]
+FC       1436   3594   02     222620   Anon.                    Miscellany: mathematica, philosophica et alia [I]                                     Philosophy
+FC       1436   3595   01     222620   Anon.                    Miscellany: mathematica, philosophica et alia [II]                                    Philosophy
+FC       1437   3595   02     197852   Anon.                    Prediche; Sermoni Firenze; Prediche dei secc. XVI ex. e XVII 285 ff.      1593; 1630; Ascetical
+                                                                [I]                                                                       1587-1642 Theology
+
+FC       1437   3596   01     197852   Anon.                    Prediche; Sermoni Firenze; Prediche dei secc. XVI ex. e XVII 285 ff.      1593; 1630; Ascetical
+                                                                [II]                                                                      1587-1642 Theology
+
+FC       1439   3596   02     227942   Anon.                    Miscellany: theological, philosophical, mathematical                                  Philosophy
+                                                                writings and one small dramatic writing [I]
+FC       1439   3597   01     227943   Anon.                    Miscellany: theological, philosophical, mathematical                                  Philosophy
+                                                                writings and one small dramatic writing [II]
+FC       1499   3597   02     104338   Tuccio, Stefano, SJ      De Statu evangelicae perfectionis [I]                           380 ff.   1588-1625 Ascetical
+                                                                                                                                                    Theology
+FC       1499   3598   01     104338   Tuccio, Stefano, SJ      De Statu evangelicae perfectionis [II]                          380 ff.   1588-1625 Ascetical
+                                                                                                                                                    Theology
+FC       1501   3598   02     227974   ab Apricale, Vicentius, Institutiones philsophica eccleticorum methodo                   371 ff.   1700-1799 Philosophy
+                                       OC                      conscripta: Logica et metaphisica nec non physica,
+                                                               geometria ac mathematica cum rethorica
+FC       1503   3598   03     198946   Anon.                   Ristretto delle istruzioni sugli Esercizi di S. Ignazio, date in 46 ff.    1701-1800 Ascetical
+                                                               occasione                                                                            Theology
+FC       1507   3598   04     198977   Anon.                   Ars artium sive evangelica philosophia moralis, divina et                  1601-1700 Ascetical
+                                                               politica civitatis sanctorum in mundo a Christo formatae                             Theology
+                                                               [I]
+FC       1507   3599   01     198977   Anon.                   Ars artium sive evangelica philosophia moralis, divina et                  1601-1700 Ascetical
+                                                               politica civitatis sanctorum in mundo a Christo formatae                             Theology
+                                                               [II]
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                           EXTENT      MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1513   3599   02     198979   De Mari, Agostino, SJ, Physica                                                   317 ff.     1682       Philosophy
+                                       c. 1650-1700
+FC       1520   3599   03     199566   Sotomajor, José        Meditazioni degl'esercizii spirituali                     58 ff.      1601-1700 Ascetical
+                                       Maria, SJ, 1647-1719                                                                                   Theology
+FC       1525   3599   04     199014   Migliacci              Vita d'una Serva di Dio Diretta dal P. Migliacci [I]                  1701-1800 Ascetical
+                                                                                                                                              Theology
+FC       1525   3600   01     199014   Magliacci                Vita d'una Serva di Dio Diretta dal P. Migliacci [II]               1701-1800 Ascetical
+                                                                                                                                              Theology
+FC       1526   3600   02     198940   Anon.                    Quaestiones philosophicae et physicae                   367 ff.     1601-1700 Philosophy
+FC       1528   3600   03     198954   Anon.                    Tractatus de universa philosophia                       147 ff.     1726-1825 Philosophy
+FC       1531   3600   04     198943   Anon.                    Disputationes in universam Aristotelis Physicam juxta   166 ff.     1693      Philosophy
+                                                                genuinam mentem Angelici Doctoris Diui Thomae
+                                                                Aquinatis resolutae
+FC       1532   3600   05     198955   Anon.                    De physico auditu [I]                                   253 ff.     1601-1700 Philosophy
+FC       1532   7135   01     198955   Anon.                    De physico auditu [II]                                  253 ff.     1601-1700 Philosophy
+FC       1535   7135   02     199041   Alvares, Manuel, SJ,     De octo partium orationis constructione liber           83 ff.      1601-1700 Humanities,
+                                       1526-1582                                                                                              History
+FC       1546   7135   03     199377   Escalante, Martín, SJ,   In libros Aristotelis. De anima                         119 ff.     1626-1627 Philosophy
+                                       d. 1657
+FC       1547   7135   04     n.a.     Anon.                    Logica sive Ars Cogitazdi, Psycologia Rationalis et                 1856       Philosophy
+                                                                Cosmologia necnon Naturalis Theologia
+FC       1549   7135   05     188791   Caeiro, Francisco, SJ,   Cursus Philosophici                                     152 ff.     1705       Philosophy
+                                       1669-1721
+FC       1550   7137   02     198961   Anon.                 Expositiones in Cartesium                                  156 ff.     1801-1900 Philosophy
+FC       1557   7137   03     198962   Anon.                 Logica                                                     109 ff.     1701-1800 Philosophy
+FC       1558   7137   04     104266   Suarez, Francisco, SJ,Prolegomenon. N. 11. De Scientia, quam Deus habet          50 ff.      1601-1700 Dogmatic
+                                       1548-1617             deliberis actibus sub conditione futuris prius ratione,                          Theology
+                                                             quam absolute futura cognoscat
+FC       1563   7135   06     104267   Perpinyà, Pedro Juan, De artibus rethoricae, oratoriae, eloquentiae et alia      i+117 ff.   1601-1700 Humanities,
+                                       SJ, 1530-1566                                                                                          History
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                                  EXTENT       MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1564   7135   07     199056   Wautyer, Pierre, SJ    Contemplatio ad amorem Dei excitandum siue diligendi            156 ff.      1601-1700 Ascetical
+                                                              causa                                                                                  Theology
+FC       1573   7137   05     199062   Serughi, Vincenzo, SJ, Philosophia moralis universa [I]                                222 ff.      1632      Philosophy
+                                       d. 1643
+FC       1573   7138   01     199062   Serughi, Vincenzo, SJ, Philosophia moralis universa [II]                               222 ff.      1632       Philosophy
+                                       d. 1643
+FC       1578   7135   08     199067   Anon.                  Geometriae, Planimetriae, Stereometriae compendium              107 ff.      1601-1700 Mathematics,
+                                                                                                                                                     Sciences,
+                                                                                                                                                     Medicine
+FC       1582   7135   09     199069   Anon.                   In octo libros Aristotelis de phisico auditu Controversia [I] 295 ff.       1601-1700 Philosophy
+
+FC       1582   7136   01     199069   Anon.                   In octo libros Aristotelis de phisico auditu Controversia [II] 295 ff.      1601-1700 Philosophy
+
+FC       1586   7136   02     104297   Eudaemon-Joannes,       In libros Aristotelis De Phisico auditu                        i+1-389 ff. 1596-1615 Philosophy
+                                       Andreas, SJ, 1566-
+                                       1625
+FC       1587   7136   03     199075   Perinaldi,              Institutiones Philosophicae                                    220 ff.      1850       Philosophy
+                                       Bartholomaei a S.
+                                       Catharina, SJ
+FC       1591   7136   04     199092   Anon.                   Orazioni e panegirici                                          49 ff.       1601-1700 Ascetical
+                                                                                                                                                     Theology
+FC       1592   7136   05     104268   Spinola, Fabio          In libros Aristotelis. Metaphysica                             iii+39 ff.   1627      Philosophy
+                                       Ambrogio, SJ, 1593-
+                                       1671
+FC       1594   7136   06     114249   Eudaemon-Joannes,       Philopater Alithosius Graecis que ubique terrarumm sunt i+91 ff.            1551-1600 Ascetical
+                                       Andreas, SJ, 1566-      salutem in Domino; De regula fidei                                                    Theology
+                                       1625
+FC       1606   7138   02     199164   Izquierdo, Sebastian,   Consideraçiones dos quatro novissimos do homem Morte 207 ff.                1601-1700 Ascetical
+                                       SJ, 1601-1681           Juizo Inferno e Gloria                                                                Theology
+FC       1613   7138   03     199268   Anon.                   Della essenza e dei principi della Etica filosofica  89 ff.                 1701-1800 Philosophy
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                              EXTENT    MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1617   7138   04     199271   Manni, Giovanni        Annotationi Historiche, Didascaliche, Ascetiche e          201 ff.   1751-1850 Ascetical
+                                       Battista, SJ, 1606-    Prattiche sopra gl'esercizii spirituali del S.P. Ignazio                       Theology
+                                       1682
+FC       1618   7140   02     198941   Acquaviva, Rodolfo,    Graecorum fabulae [I]                                      378 ff.   1701-1800 Humanities,
+                                       SJ, 1658-1729                                                                                         History
+FC       1618   7140   03     198947   Acquaviva, Rodolfo,    Graecorum fabulae [II]                                     251 ff.   1701-1800 Humanities,
+                                       SJ, 1658-1729                                                                                         History
+FC       1619   7140   04     199355   Ulloa, Juan de, SJ,    Prolegomena philosophica [I]                               255 ff.   1651-1700 Philosophy
+                                       1639-1724
+FC       1619   7141   01     199355   Ulloa, Juan de, SJ,    Prolegomena philosophica [II]                                        1651-1700 Philosophy
+                                       1639-1724
+FC       1620   7141   02     227896   Gaulli Bacicci,        Studio di Matematica fatto da Alessandro Gaulli Bacicci    322 ff.             Mathematics,
+                                       Alexander              nella sua gioventu…                                                            Sciences,
+                                                                                                                                             Medicine
+FC       1629   7138   05     199453   Nadal, Jerónimo, SJ,   Orationis observationes manuscriptae                       247 ff.   1601-1700 Ascetical
+                                       1507-1580                                                                                             Theology
+FC       1637   7141   03     199460   Anon.                  Instructiones metaphysicae                                 128 ff.   1701-1800 Philosophy
+FC       1650   7138   06     199002   Angeletti, Andrea,     Commentaria una cum quaestionibus in quattuor libros       147 ff.   1601-1700 Philosophy
+                                       Carm, d. 1678          Aristotelis de coelo et mundo
+FC       1651   7138   07     216436   Poveda, Antonio, SJ    Physicae libri duo [I]                                     246 ff.   1601-1700 Philosophy     Daly records author as
+                                                                                                                                                            "Poveda, Antonio, SJ."
+                                                                                                                                                            MANUS records as anon.
+FC       1651   7138   07     216436   Anon.                  Physicae libri duos                                        246 ff.   1601-1700, Philosophy
+                                                                                                                                   1630-1758
+FC       1651   7138   07     227982   Anon.                  Miscellany: writings about mathematics, physics, and       246 ff.   1601-1700, Philosophy
+                                                              logic [I]                                                            1630-1758
+FC       1651   7139   01     216436   Poveda, Antonio, SJ    Physicae libri duo [II]                                    246 ff.   1601-1700 Philosophy     Daly records author as
+                                                                                                                                                            "Poveda, Antonio, SJ."
+                                                                                                                                                            MANUS records as anon.
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                             EXTENT     MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1651   7139   01     227982   Anon.                    Miscellany: writings about mathematics, physics, and                 1601-1700, Philosophy
+                                                                logic [II]                                                           1630-1758
+FC       1668   7136   07     n.a.     Borelli, Onorato,        Ascetica                                                                        Ascetical
+                                       Carm                                                                                                     Theology
+FC       1676   7141   04     204296   Anon.                    Lezioni di phisica teorico-sperimentale [I]               1057 ff.   1805-1810 Mathematics,
+                                                                                                                                                Sciences,
+                                                                                                                                                Medicine
+FC       1676   7142   01     204296   Anon.                    Lezioni di phisica teorico-sperimentale [II]              1057 ff.   1805-1810 Mathematics,
+                                                                                                                                                Sciences,
+                                                                                                                                                Medicine
+FC       1676   7143   01     204296   Anon.                    Lezioni di phisica teorico-sperimentale [IV]              1057 ff.   1805-1810 Mathematics,
+                                                                                                                                                Sciences,
+                                                                                                                                                Medicine
+FC       1676   7144   01     204296   Anon.                    Lezioni di phisica teorico-sperimentale [III]             1057 ff.   1805-1810 Mathematics,
+                                                                                                                                                Sciences,
+                                                                                                                                                Medicine
+FC       1701   7139   02     227987   McLovis                  Metaphysica                                                                     Philosophy
+FC       1703   7139   03     227988   Suarez, Francisco, SJ,   De correctione fraterna, de renunciatione, de revelatione 117 ff.    1589-1590 Ascetical
+                                       1548-1617                complicis in confessione, de judicandi forma; Summa                             Theology
+                                                                omnium quae in hoc compendiolo de denunciatione et
+                                                                inquisitione occultorum continentur
+FC       1704   7139   04     204322   Anon.                    Physica Scotii                                            142 ff.    1701-1800 Philosophy
+FC       1708   7143   02     104298   Pontano, Girolamo, Lectiones in libros De interpretatione                          149 ff.    1551-1600 Philosophy
+                                       SJ, fl. 1597
+FC       1710   7139   05     104299   Valla, Paolo, SJ, 1561- Commentaria in libros Meteororum                           369 ff.    1601-1650 Philosophy
+                                       1622
+FC       1715   7139   06     177299   Figliucci, Vincenzo, SJ, Elementa Euclidis et praefationes in laudem               122 ff.    1594-1595 Mathematics,
+                                       1566-1622                Mathematicarum scientiarum habitae… et al. [I]                                 Sciences,
+                                                                                                                                               Medicine
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                              EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1715   7140   01     177299   Figliucci, Vincenzo, SJ, Elementa Euclidis et praefationes in laudem                122 ff.   1594-1595 Mathematics,
+                                       1566-1622                Mathematicarum scientiarum habitae… et al. [II]                                Sciences,
+                                                                                                                                               Medicine
+FC       1716   7143   03     228110   Van Streyp, Philippus Iuris criminalis praelectiones, quas in Sapientiae                      1808      Canon and
+                                                             Gymnasio                                                                          Civil Law
+FC       1717   7143   04     222632   Idiaquez, Francisco   Pratiche spirituali ad uso de' fratelli novizi della       174 ff.      1760      Ascetical
+                                       Javier, SJ, 1711-1790 Compagnia di Gesù del Noviziato di Villagarzia; Addizionin                        Theology
+                                                             ed avvertenze del N.P.S. Ignazio
+FC       1718   7145   04     204337   Anon.                 Metafisica spirituale, per cui s'indirizza l'intelletto al              1701-1800 Ascetical
+                                                             conoscimento e la volontà all'amore di Dio                                        Theology
+FC       1719   7143   05     204348   Anon.                 Trattato di matematica e geometria                         131 ff.      1701-1800 Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       1721   7143   06     228112   Notari, Joannes          Physica                                                    166 ff.   1735      Philosophy
+                                       Baptista, SJ
+FC       1721   7143   06     228114   Notari, Joannes          Naturalis Philosophiae                                     224 ff.             Philosophy
+                                       Baptista, SJ
+FC       1724   7143   07     198611   Fuente Hurtado,          Tractatio scholastica de usu scientiae medicae [I]         144 ff.   1648-1700 Dogmatic
+                                       Diego de la, SJ, 1615-                                                                                  Theology
+                                       1688
+FC       1724   7145   01     198611   Fuente Hurtado,          Tractatio scholastica de usu scientiae medicae [II]        144 ff.   1648-1700 Dogmatic
+                                       Diego de la, SJ, 1615-                                                                                  Theology
+                                       1688
+FC       1730   7145   02     228116   Anon.                    Esercizi spirituali. Meditazioni; De Sacramento            221 ff.             Ascetical
+                                                                poenitatentiae; Lectione fatta nella…di Genn. 1683 nella                       Theology
+                                                                Catd di Citone. Spiegazione sopra il preambulo alla.
+FC       1731   7145   05     228117   Anon.                    Tractatus de usuris; Breuis compilatio Distinctionum       219 ff.             Dogmatic
+                                                                Gratiani [I]                                                                   Theology
+FC       1731   7146   01     228117   Anon.                    Tractatus de usuris; Breuis compilatio Distinctionum       219 ff.             Dogmatic
+                                                                Gratiani [II]                                                                  Theology
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                         EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1732   7145   03     198610   Gagliardi, Achille, SJ, In libello exercitiorum Patris Ignatii Praefatio       61 ff.              Ascetical
+                                       1539-1607                                                                                          Theology
+FC       1735   7146   02     173652   Lacunza Díaz, Manuel, Adventus Messiae Cum gloria, Et Maiestate [I]            477 ff.   1816      Ascetical
+                                       SJ, 1731-1801                                                                                      Theology
+
+FC       1735   7147   01     173652   Lacunza Díaz, Manuel, Adventus Messiae Cum gloria, Et Maiestate [II]           477 ff.   1816      Ascetical
+                                       SJ, 1731-1801                                                                                      Theology
+
+FC       1736   7147   02     198779   Covi, Vincent, SJ, c.    Miscellanea philosophiae                              359 ff.   1744-1761 Philosophy
+                                       1750-1800
+FC       1737   7147   03     228119   Anon.                    Casus Conscientiae                                    30 ff.              Dogmatic
+                                                                                                                                          Theology
+FC       1738   7147   04     199099   Flexeder, Sebastian, SJ Pars Prima Philosophiae Aristotelicae                            1717-1718 Philosophy
+                                       1683-1752
+FC       1741   7148   01     210067   Gotschalcki, Joannes Mineralogia                                               44 ff.    1750      Mathematics,
+                                                                                                                                          Sciences,
+                                                                                                                                          Medicine
+FC       1745   7148   02     210065   Hacki, Jan Franciszek, Statera Justitiae quam iudicium cum responsione de      43 ff.    1688      Dogmatic
+                                       SJ, 1637-1696          scrutatore veritatis nomine Calvino - Reformatorum male                     Theology
+                                                              formatum expenditur, ac in melius reformatu
+FC       1755   7148   03     228127   Anon.                  Appunti scolastici di matematica et al.                 341 ff.             Mathematics,
+                                                                                                                                          Sciences,
+                                                                                                                                          Medicine
+FC       1757   7149   01     203182   Fabretti, Stefano, SJ,   Miscellanea ascetica                                  507 ff.   1701-1800 Ascetical
+                                       d. 1754                                                                                            Theology
+FC       1761   7149   02     228129   Lorenzini                De oratione jaculatoria                               30 ff.              Ascetical
+                                                                                                                                          Theology
+FC       1762   7149   03     228130   Veneroni, D. de          Grammatica Italica in compendium reducta              59 ff.              Humanities,
+                                                                                                                                          History
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                EXTENT    MS DATE    SUBJECT      NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1763   7149   04     228132   Pastorini, Mgr.        Storia generale della Chiesa Cristiana [I]                   108 ff.             Humanities,
+                                                                                                                                               History
+FC       1764   7150   01     228132   Pastorini, Mgr.        Storia generale della Chiesa Cristiana [II]                  108 ff.             Humanities,
+                                                                                                                                               History
+FC       1768   7150   02     228136   Anon.                   Trattati filosofici vari. [I]                                                   Philosophy
+FC       1768   7151   01     228136   Anon.                   Trattati filosofici vari. [II]                                                  Philosophy
+FC       1769   7151   02     209938   Anon.                   De Ecclesia...; De Romano Pontifice...; De Ss.rum Patrum    496 ff.   1701-1800 Dogmatic
+                                                               et Conciliorum auctoritate...; De Conciliis eorumque                            Theology
+                                                               Auctoritate… [I]
+FC       1769   7152   01     209938   Anon.                   De Ecclesia...; De Romano Pontifice...; De Ss.rum Patrum    496 ff.   1701-1800 Dogmatic
+                                                               et Conciliorum auctoritate...; De Conciliis eorumque                            Theology
+                                                               Auctoritate… [II]
+FC       1770   7152   02     228137   Panizzoni, Aloysius, SJ Metaphysica [I]                                             173 ff.   1770       Philosophy
+
+FC       1770   7153   01     228137   Panizzoni, Aloysius, SJ Metaphysica [II]                                            173 ff.   1770       Philosophy
+
+FC       1778   7153   02     104269   Cano, Melchor, OP,     Incipit liber 4° Magistri sententiarum Pariter et Questio    162 ff.   1545-1600 Dogmatic
+                                       1509-1560              60. 2. Partis S. tho. A Doctissimo Pariter et patre                              Theology
+                                                              Reverendissimo sacrae theologiae magistro melchiore
+                                                              Cano.
+FC       1780   7153   03     210709   Anon.                  Prediche in spagnolo                                         610 ff.   1569-1596 Ascetical
+                                                                                                                                               Theology
+FC       1783   7153   04     205945   Anon.                  Direttione per l'oratione mentale attiva et ordinaria        48 ff.    1701-1800 Ascetical
+                                                                                                                                               Theology
+FC       1784   7154   02     228141   Agostini, Marcello, SJ, Della Humiltà                                                                   Ascetical
+                                       d. 1646                                                                                                 Theology
+FC       1784   7154   02     228141   Agostini, Marcello, SJ, Della Humiltà; Del disprezzo del mondo seconda ruota                  1701-1800 Ascetical
+                                       d. 1646                 della Sacra Quadriga; Della Ubedienza, quarta ruota della                       Theology
+                                                               Sacra Quadriga
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                                EXTENT    MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1785   7154   03     205946   Anon.                  Epitome historiae universalis                                226 ff.   1701-1800 Humanities,
+                                                                                                                                               History
+FC       1786   7154   04     228142   Hacki, Jan Franciszek, Statera Justitiae quam iudicium cum responsione de        43 ff.       1688      Dogmatic
+                                       SJ, 1637-1696          scrutatore veritatis nomine Calvino - Reformatorum male                          Theology
+                                                              formatum expenditur, ac in melius reformatu
+FC       1787   7154   05     198852   Franceschetti,         Breve spiegazione della geografia ad uso dei principianti 211 ff.      1701-1900 Mathematics,
+                                       Stefano, SJ, c. 1750   dello studio della medesima. [I]                                                 Sciences,
+                                                                                                                                               Medicine
+FC       1787   7155   01     198852   Franceschetti,         Breve spiegazione della geografia ad uso dei principianti    211 ff.   1701-1900 Mathematics,
+                                       Stefano, SJ, c. 1750   dello studio della medesima. [II]                                                Sciences,
+                                                                                                                                               Medicine
+FC       1789   7155   02     228143   Menichini, Sebastiano Estratto degli Atti fatti de Sebastiano Menichini contro Li             1703      Varia
+                                                             Mastri dell'Universita di Ferrara…per ogni bottega a
+                                                             Mastro per reintegrazione di spese dal Med-o fatte per il
+                                                             nuouo Statuto
+FC       1794   7155   03     210064   Hernandez, Gaspar, SJ, Incipit tractatus de statu et officio cardinalium sanctae 538 ff.      1574      Canon and
+                                       1528-1575              Romanae Ecclesiae                                                                Civil Law
+FC       1795   7155   04     104340   Tucci, Stefano, SJ,    Institutio Sacerdotis De sacramentis Ecclesiae [I]        166 ff.      1575-1625 Dogmatic
+                                       1540-1597                                                                                               Theology
+FC       1795   7156   01     199380   Moren, Peter           Scribebat haec Petrus Moron ad consolandos et iuuandos 226 ff.         1601-1700 Ascetical      Daly records author as
+                                                              eos qui in extremis laborant                                                     Theology       "Moren, Peter." MANUS
+                                                                                                                                                              records as anon.
+FC       1795   7156   01     104340   Tucci, Stefano, SJ,     Institutio Sacerdotis De sacramentis Ecclesiae [II]        166 ff.    1575-1625 Dogmatic
+                                       1540-1597                                                                                               Theology
+FC       1805   7156   02     199074   Cattaneo, Glicerius, SJ Logica; Methaphysica idest Institutiones de ente in genere 183 ff.    1767-1768 Philosophy
+                                                               ac de Spiritibus; Prima Geometriae tum planae, cum
+                                                               solidae
+FC       1808   7156   03     228149   Requeno y Vives,        Metafisica                                                 101 ff.    1701-1800 Philosophy
+                                       Vicente, SJ, 1743-
+                                       1811
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME             TITLE OF WORK                                               EXTENT     MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1809   7156   04     228150   Anon.                   Phisica: Lectio proemialis. De Physicae Notione et          268 ff.               Philosophy
+                                                               Divisione [I]
+FC       1809   7157   01     228150   Anon.                   Phisica: Lectio proemialis. De Physicae Notione et          268 ff.               Philosophy
+                                                               Divisione [II]
+FC       1813   7157   02     205951   Anon.                   Fundamentum                                                 50 ff.     1701-1800 Ascetical
+                                                                                                                                                Theology
+FC       1836   7157   03     205957   Anon.                   Storia d'Italia dalla distruzione dell'Impero occidentale   21 ff.     1819      Humanities,
+                                                                                                                                                History
+FC       1878   7157   04     228168   Secchi, Giampietro,     Precetti sull'arte rettorica                                20 ff.     1801-1900 Humanities,
+                                       SJ, 1798-1856                                                                                            History
+FC       1887   7157   05     228171   Anon.                   Explanatio formularum dynamicae                                                  Ascetical
+                                                                                                                                                Theology
+FC       1893   7157   06     31246    Alberti, Alberto de, SJ, De predicatione Verbi Dei; De modo predicandi [I]          755 ff.,   1630-1676 Ascetical
+                                       1593-1676                                                                           915 ff.              Theology
+FC       1893   7158   01     31246    Alberti, Alberto de, SJ, De predicatione Verbi Dei; De modo predicandi [II]         755 ff.,   1630-1676 Ascetical
+                                       1593-1676                                                                           915 ff.              Theology
+FC       1893   7158   02     31246    Alberti, Alberto de, SJ, De predicatione Verbi Dei; De modo predicandi [III]        755 ff.,   1630-1676 Ascetical
+                                       1593-1676                                                                           915 ff.              Theology
+FC       1893   7163   01     31246    Alberti, Alberto de, SJ, De predicatione Verbi Dei; De modo predicandi [IV]         755 ff.,   1630-1676 Ascetical
+                                       1593-1676                                                                           915 ff.              Theology
+FC       1896   7163   02     228175   Albarez                  Prediche in spagnolo                                                  1737-1770 Ascetical      Daly records author as
+                                                                                                                                                Theology       "Albarez." MS agrees.
+                                                                                                                                                               MANUS records as anon.
+FC       1903   7162   01     210702   Anon.                   Appunti di scienze naturali; Fisica de statica fluidorum;   694 ff.    1600-1801 Mathematics,
+                                                               Physicae pars tertia de corporibus et de variis mondani                          Sciences,
+                                                               systematis hypothesibus. Hypothesis Ptolemaica,                                  Medicine
+                                                               Tyconica, Copernicana… et al. [II]
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME            TITLE OF WORK                                               EXTENT    MS DATE    SUBJECT       NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1903   7163   03     210702   Anon.                  Appunti di scienze naturali; Fisica de statica fluidorum;   694 ff.   1600-1801 Mathematics,
+                                                              Physicae pars tertia de corporibus et de variis mondani                         Sciences,
+                                                              systematis hypothesibus. Hypothesis Ptolemaica,                                 Medicine
+                                                              Tyconica, Copernicana… et al. [I]
+FC       1925   7162   02     210044   Anon.                  In Philosophiam universam prolusio                          122 ff.   1801-1900 Philosophy
+FC       1945   7162   03     210039   Anon.                  Institutiones Metaphysicae                                  193 ff.   1701-1900 Philosophy
+FC       1946   7162   04     167741   Pallavicino, Nicola    La providenza difesa                                        117 ff.   1651-1700 Dogmatic
+                                       Maria, SJ, 1621-1692                                                                                   Theology
+FC       1951   7161   01     210057   Zecchinelli, Michael   Doctrinae Aristotelis de Republica Summarium [II]           240 ff.   1801-1900 Philosophy
+                                       Dominicus, SJ
+FC       1951   7162   05     210057   Zecchinelli, Michael   Doctrinae Aristotelis de Republica Summarium [I]            240 ff.   1801-1900 Philosophy
+                                       Dominicus, SJ
+FC       1953   7161   02     162475   Zavarroni, Francesco   Cursus philosophicus                                        250 ff.   1701-1800 Philosophy
+FC       1958   7161   03     n.a.     Barbiano, Jean         Censurae                                                                        Varia
+FC       1973   7159   01     238683   Astete, Gaspar, SJ,    Dottrina cristiana con la sua brieve dichiarazione in forma 220 ff.   1701-1800 Ascetical      Daly records author as
+                                       1537-1601              d'un dialogo                                                                    Theology       "Astete, Gasparo, SJ,
+                                                                                                                                                             1537-1601." MANUS
+                                                                                                                                                             records as anon.
+FC       1987   7159   02     228202   Ottonelli, Giovanni    Tratto sulla Predicazione; Alcune descrittioni composte                          Ascetical
+                                       Domenico, SJ           dal P. Domenico Gio. Ottonelli et usate da lui nelle                             Theology
+                                                              prediche…
+FC       1987   7159   03     228203   Anon.                  Esempio di S. Ignazio...l'anno 1749; Esempio di S.          121 ff.   1718-1760 Ascetical
+                                                              Francesco Xaverio; Esempio di S. Ignazio 1721; Esempio di                       Theology
+                                                              S. Ignazio 1733; Esempio di S. Ignazio detto…l'anno 1748
+                                                              replicato nel 1753; Esempio di S. Ignazio l'Anno 1759;
+                                                              Esempio di S. Ignazio l'Anno 1758; Esempio di S. Ignazio...
+                                                              1760; Due fasc. contenenti lezioni... sulla Scrittura Sacra
+                                                              in data 1718, altro 1719
+FC       1992   7159   04     228210   Anon.                  Institutiones logicae                                       53 ff.    1789       Philosophy
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME           TITLE OF WORK                                                 EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       1998   7159   05     0000217 Anon.                  Miscellany: ascetical and philosophical writings in Italian                       Philosophy
+                              261                            and Latin [I]
+
+FC       1998   7160   01     228215   Anon.                 Miscellany: ascetical and philosophical writings in Italian                       Philosophy
+                                                             and Latin [II]
+FC       2001   7160   02     199379   Delgado, Miguel, SJ   Prediche [I]                                                  177 ff.   1759-1767 Ascetical
+                                                                                                                                               Theology
+FC       2001   7164   01     199379   Delgado, Miguel, SJ   Prediche [II]                                                 177 ff.   1759-1767 Ascetical
+                                                                                                                                               Theology
+FC       2012   7164   03     228233   Anon.                 Ascetica varia                                                                    Ascetical
+                                                                                                                                               Theology
+FC       2020   7164   03     228236   Anon.                 Lettera rivolta…datata Pekino 27.2.1720                                 1720      Humanities,
+                                                                                                                                               History
+FC       2024   7164   04     228240   Anon.                 Vita spiritualis                                              37 ff.              Ascetical
+                                                                                                                                               Theology
+FC       2051   7164   05     n.a.     Anon.                 De Terremotu et al.                                                               Mathematics,
+                                                                                                                                               Sciences,
+                                                                                                                                               Medicine
+FC       2052   7164   06     n.a.     Anon.                 Physica et mathematica [I]                                                        Philosophy
+FC       2052   7166   01     n.a.     Anon.                 Physica et mathematica [II]                                                       Philosophy
+FC       2065   7166   02     228269   Anon.                 Le tre giornate di cammino de figliuoli di Dio                380 ff.             Ascetical
+                                                             pellegrinnaggio di tutta la vita dell'uomo; Catechismi e                          Theology
+                                                             meditazioni ascetiche [I]
+FC       2065   7166   03     228269   Anon.                 Le tre giornate di cammino de figliuoli di Dio                380 ff.             Ascetical
+                                                             pellegrinnaggio di tutta la vita dell'uomo; Catechismi e                          Theology
+                                                             meditazioni ascetiche [II]
+FC       2075   7166   04     228279   Scarpatet, Jaspar     De structura corporis humani sive anathomia; Propositio       58 ff.    1774      Mathematics,
+                                                             utrum scientia possit esse simul cum opinione et fide                             Sciences,
+                                                                                                                                               Medicine
+FC       2095   7166   05     228299   Anon.                 Logica e Onthologia                                           73 ff.    1807      Philosophy
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                                EXTENT        MS DATE   SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       2097   7166   06     228301   Anon.                    Trattato ristretto di fisica chimica per Principianti        106 ff.                 Mathematics,
+                                                                Farmacisti                                                                           Sciences,
+                                                                                                                                                     Medicine
+FC       2108   7166   07     188212   Faure, Giovanni          Dubitationes Theologicae                                     98 ff.        1840      Dogmatic
+                                       Battista, SJ, 1702-                                                                                           Theology
+                                       1779
+FC       2111   7166   08     228315   Anon.                    Ideae Platonis                                               43 ff.                  Philosophy
+FC       2125   7166   09     203179   Fabretti, Stefano, SJ,   Miscellanea ascetica [I]                                     297 ff.       1751-1850 Ascetical
+                                       d. 1754                                                                                                       Theology
+FC       2125   7167   01     203179   Fabretti, Stefano, SJ,   Miscellanea ascetica [II]                                    297 ff.       1751-1850 Ascetical
+                                       d. 1754                                                                                                       Theology
+FC       2129   7167   02     228327   Anon.                    Logica: Disputatio proemialis de natura et Obiecto           351 ff.                 Philosophy
+                                                                physicae
+FC       2136   7167   03     198307   Briccialdi, Dominico     Triennium philosophicum ... Annus secundus                   496 ff.       1700-1770 Philosophy
+                                       Antonio, SJ, 1664-
+                                       1733
+FC       2139   7167   04     228332   Anon.                    De electricismo Dissertatio secunda                          634 pp.                 Mathematics,
+                                                                                                                                                     Sciences,
+                                                                                                                                                     Medicine
+FC       2141   7168   01     228334   Anon.                    De certa mundi perfectione constituenda, Philosophiae        24 ff., 356             Philosophy
+                                                                dubitationes; Philosophia naturalis integritati suae         ff., 24 ff.
+                                                                restituta; De iura naturae
+FC       2144   7168   02     199006   Estevenz, Manuel, SJ     Liber tertius physicorum [I]                                 223 ff.       1701-1800 Philosophy
+FC       2144   7169   01     199006   Estevenz, Manuel, SJ     Liber tertius physicorum [II]                                223 ff.       1701-1800 Philosophy
+FC       2152   7169   02     228337   Anon.                    Trattato del calendario e de computo eccl. In latino                                 Mathematics,
+                                                                                                                                                     Sciences,
+                                                                                                                                                     Medicine
+FC       2157   7169   03     228341   Anon.                    Delle disposizioni interiori che deve avere un Religioso nel 66 ff.                  Ascetical
+                                                                tempo della sua malattia per prepararsi ad una morte                                 Theology
+                                                                cristiana che si dimanda nella chiesa la morte dei Giusti
+FONDO    FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                                 EXTENT       MS DATE    SUBJECT        NOTES
+DESIG.   NO.   ROLL    ROLL   CNMD
+               NO.     POS.   REF.
+
+
+FC       2158   7169   04     185136   Vega, Emmanuel, SJ,      Prediche e spiegazioni del Vangelo                            425 ff.      1601-1700 Ascetical
+                                       1540-1608                                                                                                     Theology
+FC       2161   7169   05     222656   Marini, Giovanni         Ad primum librum physicorum disputatio                        402 ff.      1651-1700 Philosophy
+                                       Filippo de, SJ, 1608-
+                                       1682
+FC       2171   7169   06     228349   Anon.                    Tractatus de physica [I]                                                             Philosophy
+FC       2171   7170   01     228349   Anon.                    Tractatus de physica [II]                                                            Philosophy
+FC       2177   7170   02     228351   Gori, Jules, SJ, 1686-   Tractatus de causis; Tractatus de Ente; In libros Aristotelis 330 ff.      1601-1700 Philosophy
+                                       1764                     de ortu et interitu et de anima
+FC       2180   7170   03     104270   Loyola, Ignatius         Esercitij di S. Ignatio                                       i+63+i ff.   1601-1699 Ascetical       Daly records author as
+                                                                                                                                                     Theology        "Loyola, Ignatius."
+                                                                                                                                                                     MANUS records as anon.
+FC       2182   7170   04     228354   Anon.                    Compendium Astronomiae                                                     c. 1650    Mathematics,
+                                                                                                                                                      Sciences,
+                                                                                                                                                      Medicine
+FC       2194   7170   05     228360   Rutka, Theophilus, SJ    Defensio Sanctae Orthodoxiae Orientalis Ecclesiae in          83 ff.                  Dogmatic
+                                                                materia de Processione Spiritus Sancti contra Haereticos                              Theology
+                                                                processionem Spiritus Sancti a Filio Dei negantes… [I]
+FC       2194   7171   01     228360   Rutka, Theophilus, SJ    Defensio Sanctae Orthodoxiae Orientalis Ecclesiae in          83 ff.                  Dogmatic
+                                                                materia de Processione Spiritus Sancti contra Haereticos                              Theology
+                                                                processionem Spiritus Sancti a Filio Dei negantes… [II]
+FC       2201   7171   03     228376   Anon.                    Appunti di geometria                                          144 ff.                 Mathematics,
+                                                                                                                                                      Sciences,
+                                                                                                                                                      Medicine
+FC       2202   7171   02     228377   Rutka, Theophilus, SJ    Defensio Sanctae Orthodoxiae Orientalis Ecclesiae in                       1676       Dogmatic
+                                                                materia de Processione Spiritus Sancti contra Haereticos                              Theology
+                                                                processionem Spiritus Sancti a Filio Dei negantes…
+FC       2204   7171   04     228379   Anon.                    Note di fisica, matematica, in diversi quaderni …in           116 ff.                 Philosophy
+                                                                spagnolo
+FONDO      FONDO VFL     VFL    MANUS    AUTHOR NAME              TITLE OF WORK                                             EXTENT    MS DATE   SUBJECT        NOTES
+DESIG.     NO.   ROLL    ROLL   CNMD
+                 NO.     POS.   REF.
+
+
+FC         2209   7171   05     198382   Cicconi, Tito, SJ, 1779- Philosophicae Institutiones seu Philosophia, Logicam   144 ff.      1818      Philosophy
+                                         1846                     atque Metaphysicam complectens
+FC         2213   7171   06     228383   Silvestri, c. 1750-      Historia philosophicae elementa                                               Philosophy
+                                         1800
+FC         2221   7171   07     227905   Gaudentius, de Monte Docilitate uberrimus ac emolumento tractatus ex logicae 182 ff.         1690      Philosophy     Daly records author as
+                                         Nero, OFM                Physicaeque Scoti subtilibus uisceribus haustus, Artis                                       "Podio, Franciscus de."
+                                                                  sectatoris semitae                                                                           MANUS records author as
+                                                                                                                                                               "Gaudentius, de Monte
+                                                                                                                                                               Nero, OFM."
+FC         2231   7171   08     228392   Anon.                    Institutiones Philosophicae                               187 ff.             Philosophy
+FC         2232   7171   09     228394   Anon.                    Disputatio de mundo et coelo                                                  Philosophy
+FC         2240   7171   10     228402   Anon.                    Quaestio proemialis Art. 1… [I]                           373 pp.   1659      Philosophy
+FC         2240   7172   01     228402   Anon.                    Quaestio proemialis Art. 1… [II]                          373 pp.   1659      Philosophy
+FC         2241   7172   02     228403   Anon.                    Tractatus de philosophia - In universam Philosophiam      341 ff              Philosophy
+                                                                  prolegomena
+FC         2242   7172   03     228404   Anon.                    Introductio ad philosophiam historicam de nomine                              Philosophy
+FC         2251   7172   04     227908   Fa, Raymundus, SJ        Philosophia ecclectica, rationalis et experimentalis ad   136 ff.   1769      Philosophy
+                                                                  theologiam
+APUG       557    3550   07     223571   Kircher, Athanasius,     Corrispondenza                                                                Mathematics,
+                                         SJ, 1602-1680                                                                                          Sciences,
+                                                                                                                                                Medicine
+APUG       562    3550   08     223571   Kircher, Athanasius,     Corrispondenza                                                                Mathematics,
+                                         SJ, 1602-1680                                                                                          Sciences,
+                                                                                                                                                Medicine
+APUG       987    2714   06     n.a.     Anon.                    Conclave Iulii III Pont. Max. De infirmitate obitu et                         Humanities,
+                                                                  exequiis Pauli III et creatione Iulii III… [I]                                History
+APUG       987    2717   01     n.a.     Anon.                    Conclave Iulii III Pont. Max. De infirmitate obitu et                         Humanities,
+                                                                  exequiis Pauli III et creatione Iulii III… [II]                               History
+Adiuncta   2      7172   05     n.a.     Guarini, Ignatius, SJ,   Philosophiae Pars Secunda, seu Disputationes de Physica             1706      Philosophy
+                                         1676-1748                [I]
+FONDO      FONDO VFL    VFL    MANUS   AUTHOR NAME              TITLE OF WORK                                                EXTENT   MS DATE   SUBJECT      NOTES
+DESIG.     NO.   ROLL   ROLL   CNMD
+                 NO.    POS.   REF.
+
+
+Adiuncta   2     7173   01     n.a.    Guarini, Ignatius, SJ,   Philosophiae Pars Secunda, seu Disputationes de Physica               1706      Philosophy
+                                       1676-1748                [II]
+Adiuncta   6     7173   02     n.a.    Casiglio, Antonio, SJ,   In universam Aristotelis Logicam Disputationes, In Tres               1629      Philosophy
+                                       1588-1670                Libros Arostotelis de Anima Quaestiones [I]
+Adiuncta   6     7174   01     n.a.    Casiglio, Antonio, SJ,   In universam Aristotelis Logicam Disputationes, In Tres               1629      Philosophy
+                                       1588-1670                Libros Arostotelis de Anima Quaestiones [II]
+Adiuncta   9     7174   02     n.a.    Anon.                    De Physica                                                                      Philosophy
+Adiuncta   17    7174   03     n.a.    Anon.                    Physica                                                                         Philosophy
+Adiuncta   31    7174   04     n.a.    Anon.                    De Aristotelis generatione et corruptione [I]                                   Philosophy
+Adiuncta   31    7175   01     n.a.    Anon.                    De Aristotelis generatione et corruptione [II]                                  Philosophy
+Adiuncta   32    7175   02     n.a.    Anon.                    Philosophie Aristotelis, Pars Tertia                                            Philosophy
+Adiuncta   34    7175   03     n.a.    Anon.                    Ariamna Philosophica in Laberynto Auriferae Artis introire            1706      Philosophy
+                                                                voluntibus ad Lapidem Philosophorum compnendum per
+                                                                dicta Philosophorum rectam viam demonstrat. Liber
+                                                                Secundus continet Incogniti Auctoris Scripta
+
+Adiuncta   35    7175   04     n.a.    Anon.                 Psycologia et Philosophia Moralis                                                  Philosophy
+Adiuncta   43    7175   05     n.a.    Anon.                 De Anima, De Physica                                                               Philosophy
+Adiuncta   61    7175   06     n.a.    Joannes Franciscus a Cursus Philosophicus                                                      1730      Philosophy
+                                       Lugduno
+Adiuncta   78    7175   07     n.a.    Macherentius,         Ascetica                                                                           Ascetical
+                                       Theoderic, SJ, 1540-                                                                                     Theology
+                                       1610
+Adiuncta   94    7175   08     n.a.    Correa, Thomas, 1706- Physica. Tomus II                                                                  Philosophy
+                                       1770
+

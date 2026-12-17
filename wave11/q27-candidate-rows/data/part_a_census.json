@@ -1,0 +1,14 @@
+{
+  "admissible_occurrences": 29420,
+  "admissible_types": 2790,
+  "multi_row_occurrences": 9155,
+  "multi_row_occurrence_share": 0.3111828687967369,
+  "multi_row_types": 375,
+  "multi_row_type_share": 0.13440860215053763,
+  "occ_weighted_mean_map_share": 0.9797656203905408,
+  "occ_weighted_mean_effective_rows": 1.068395321529684,
+  "occ_share_map_share_ge_0.9": 0.9434738273283481,
+  "occurrences_with_tied_map": 0,
+  "unique_two_reading_cut_types": 5980,
+  "unique_cut_with_multiple_rows": 40
+}

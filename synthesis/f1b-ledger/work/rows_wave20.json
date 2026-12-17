@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 20,
+  "id": "Q49",
+  "question": "What reopens a stopped lead?",
+  "metric": "power of the junction test at 10% true cuts",
+  "value": "3.2% (vs 88% at 50%) → R3 fails for spaces; the three 12-Dec leads stay closed",
+  "control": "R1/R2/R3 shown independent with exact examples; positive and negative control ledger",
+  "gain": "only the repo's one real reopening case passes the gate",
+  "source": "wave20/q49/REPORT.md"
+ },
+ {
+  "wave": 20,
+  "id": "Q50",
+  "question": "Is there a third admissible occurrence of okchdy?",
+  "metric": "admissible occurrences",
+  "value": "2 (the two known windows f78r.2, f83v.34); 27 exact tokens ZL / 20 IT",
+  "control": "A1-A4 criteria; base rate conduit+opening 22/60 windows = 0.367",
+  "gain": "BLOCKED",
+  "source": "wave20/q50/REPORT.md"
+ },
+ {
+  "wave": 20,
+  "id": "Q53",
+  "question": "Does a multi-author Italian model read the matched witness?",
+  "metric": "% exact words among read words",
+  "value": "51.5% Italian (same author) vs 93.2% Latin (published 93.1%)",
+  "control": "2×2 design: two plaintexts × two models; equal held-out cross-entropy 2.56 bits",
+  "gain": "cannot close positively; solver/segmentation must change",
+  "source": "wave20/q53/REPORT.md"
+ },
+ {
+  "wave": 20,
+  "id": "Q56",
+  "question": "Do free paths between pages or context-dependent abbreviations exist?",
+  "metric": "order-2 gain (bits)",
+  "value": "Voynich 0.195 vs Latin 0.420; written order wins for EVA chars and standard graphemes; 22/22 imposed grids on Latin; 0 grids accepted on Timm",
+  "control": "Latin control; Timm; synthetic interleaving control (cannot detect known interleaving)",
+  "gain": "structural: 205/207 pages start a paragraph, 1 page break interrupts one → no textual thread between pages",
+  "source": "wave20/q56/REPORT.md"
+ },
+ {
+  "wave": 20,
+  "id": "Q58",
+  "question": "Can order-free content or message-free text be distinguished?",
+  "metric": "order-free statistics invariant under word shuffle",
+  "value": "7 invariant (max deviation 3.6e-15; F6 8e-4); 3 order statistics collapse (F4 0.184 → −0.002)",
+  "control": "10 corpora; word-bigram generator without message reproduces F4 (0.179 vs 0.184) but not position structure (0.0004 vs 0.0147)",
+  "gain": "closed as an identifiability limit",
+  "source": "wave20/q58/REPORT.md"
+ },
+ {
+  "wave": 20,
+  "id": "Q59",
+  "question": "Are words linked to green share or drawing size?",
+  "metric": "words linked beyond chance",
+  "value": "none (both traits); classifier no better than trait frequency",
+  "control": "exact replication of the original blue/red study; Currier language control +0.674 bits (p=0.002) reproduces Codex +0.67",
+  "gain": "closed for both traits",
+  "source": "wave20/q59/REPORT.md"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 4,
+  "id": "A4",
+  "question": "Who were the people around the manuscript, and what archives hold their papers?",
+  "metric": "archive pointers delivered (evidence grades)",
+  "value": "25 pointers: 5 direct (D), 16 archival (A), 3 A/S, 1 secondary (S)",
+  "control": "negative controls on domain names; expected-empty NKP author search",
+  "gain": "",
+  "source": "wave4/a4-people/REPORT.md"
+ },
+ {
+  "wave": 4,
+  "id": "B4",
+  "question": "Do the same-section label registers share tokens more than chance?",
+  "metric": "token overlap O_within vs null",
+  "value": "ZL 4 vs null mean 13.62 [9, 18] (p=0.0001); IT 7 vs 12.51 [8, 17] (p=0.0092)",
+  "control": "label-shuffle null; known-answer self-tests",
+  "gain": "far BELOW chance (p=0.0001)",
+  "source": "wave4/b4-label-registers/REPORT.md"
+ },
+ {
+  "wave": 4,
+  "id": "B7",
+  "question": "Are paragraph-initial words special?",
+  "metric": "gallows-initial share, paragraph-initial vs continuation",
+  "value": "82.2% vs 8.7% (608/740)",
+  "control": "bootstrap null OR mean 3.03 (q95 3.32)",
+  "gain": "OR 48.5 [38.7-59.9]; IT OR 45.9 [36.9-58.1]",
+  "source": "wave4/b7-paragraphs/REPORT.md"
+ },
+ {
+  "wave": 4,
+  "id": "C6",
+  "question": "Do the three strongest text findings survive other transcriptions and page orders?",
+  "metric": "IT/GC replication of F1 line-end register, F2 within-line dep, F3 section vocab",
+  "value": "F1 V 0.1130→0.1217 (IT)→0.1039 (GC); F2 0.1805→0.1657→0.2063 bits; F3 183→189→199 significant",
+  "control": "within-line shuffle max ~0.02; Latin prose control reproduced to 3rd decimal",
+  "gain": "3/3 robust",
+  "source": "wave4/c6-robustness/REPORT.md"
+ },
+ {
+  "wave": 4,
+  "id": "D3",
+  "question": "Does the Layfield-Davis singulion page order change order-dependent measurements?",
+  "metric": "page-order effect vs permutation bound",
+  "value": "support criterion S2 below q95 → not supported",
+  "control": "arbitrary page-order permutations",
+  "gain": "effect < 1 bound SD",
+  "source": "wave4/d3-page-order/REPORT.md"
+ },
+ {
+  "wave": 4,
+  "id": "D4",
+  "question": "Do text features recover the scribal hands?",
+  "metric": "adjusted Rand index (GMM) vs Currier A/B and vs Davis 5 hands",
+  "value": "k=2: ARI 0.857 vs Currier; k=6: 0.294; split-half 0.441 (< 0.50 threshold)",
+  "control": "permutation null 1,000; token-resampling null; cross-transcription ARI 0.979 (k=2)",
+  "gain": "",
+  "source": "wave4/d4-scribes/REPORT.md"
+ }
+]

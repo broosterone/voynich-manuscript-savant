@@ -1,0 +1,9 @@
+{
+  "source": "/home/one/.openclaw/workspace/tmp/voynich-2026-12-16/f76v.jpg",
+  "components_kept": 5691,
+  "component_core_depth_median": 0.3926,
+  "component_core_depth_sd_robust": 0.082,
+  "component_core_depth_sd_plain": 0.0735,
+  "median_within_component_se": 0.011,
+  "note": "upper bound: Yale JPEG at moderate resolution, compressed; fresh 1200 ppi scans should have lower noise"
+}

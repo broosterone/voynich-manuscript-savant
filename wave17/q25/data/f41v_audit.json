@@ -1,0 +1,54 @@
+{
+ "views_120": {
+  "n": 120
+ },
+ "transfer_faces": 118,
+ "both_scored_all_views": 61,
+ "leaf_classes_all_views": {
+  "S": 60,
+  "D": 1
+ },
+ "tip_classes_all_views": {
+  "N": 51,
+  "U": 10
+ },
+ "D_faces_all_views": [
+  [
+   "f36r",
+   "D",
+   "N"
+  ],
+  [
+   "f41v",
+   "D",
+   "-"
+  ]
+ ],
+ "f41v": [
+  [
+   "f41v",
+   "D",
+   "-",
+   "-"
+  ]
+ ],
+ "primary_62": {
+  "n": 62,
+  "cells": {
+   "DU": 0,
+   "DN": 0,
+   "D-": 1,
+   "SU": 6,
+   "SN": 24,
+   "S-": 20,
+   "-U": 1,
+   "-N": 7,
+   "--": 3
+  },
+  "both_scored": 30,
+  "leaf_D_both": 0,
+  "leaf_S_both": 30,
+  "tip_U_both": 6,
+  "tip_N_both": 24
+ }
+}

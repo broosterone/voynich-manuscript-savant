@@ -1,0 +1,15 @@
+[04:14:19] LATIN: 19983 tokens, 2072 lines, 5593 types
+[04:14:24] observed: sdep 0.0309  NMI3 0.0039  LR_MI 0.0001
+[04:14:24] S5_fixed: generating 200 replicates
+[04:14:51]     S5_fixed: 50/200
+[04:15:16]     S5_fixed: 100/200
+[04:15:54]     S5_fixed: 150/200
+[04:16:22]     S5_fixed: 200/200
+[04:16:22] S5_fixed: sdep -0.0060 [-0.0081, -0.0043]
+[04:16:22] S5_rand: generating 200 replicates
+[04:16:49]     S5_rand: 50/200
+[04:17:14]     S5_rand: 100/200
+[04:17:40]     S5_rand: 150/200
+[04:18:10]     S5_rand: 200/200
+[04:18:10] S5_rand: sdep -0.0056 [-0.0076, -0.0038]
+[04:18:10] wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave22/m3-position-markov/data/results_LATIN.json

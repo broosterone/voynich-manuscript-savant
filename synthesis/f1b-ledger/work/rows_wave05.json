@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 5,
+  "id": "A5",
+  "question": "What archive requests should be sent, and are the packets correct?",
+  "metric": "packet validation checks",
+  "value": "39 checks, 0 failures (PASS); MSI covers 10/213 canvases (4.7%), 203 without",
+  "control": "independent check register (V1-V4)",
+  "gain": "",
+  "source": "wave5/a5-archive-packets/REPORT.md"
+ },
+ {
+  "wave": 5,
+  "id": "B8",
+  "question": "Is adjacent-word dependence class-driven and local, or formulaic?",
+  "metric": "cross-validated gain G (bits/word) of suffix-class model",
+  "value": "ZL 0.046; IT 0.032",
+  "control": "LATIN 0.443; TIMM 0.148; NAIBBE 0.046; shuffled 0.000",
+  "gain": "C = 2.66 (ZL) / 3.25 (IT) → class-driven",
+  "source": "wave5/b8-neighbors/REPORT.md"
+ },
+ {
+  "wave": 5,
+  "id": "B9",
+  "question": "Does a paragraph's initial word depend on the previous paragraph's final word?",
+  "metric": "M_letter excess and NMI excess",
+  "value": "+0.0125 bits, NMI +0.0047 (p=0.230; all Holm p=1.0)",
+  "control": "Latin control DOES detect chaining; TIMM generator; 95th pct null 0.1499 vs obs 0.1375",
+  "gain": "threshold 0.02 missed by 4×",
+  "source": "wave5/b9-paragraph-chain/REPORT.md"
+ },
+ {
+  "wave": 5,
+  "id": "C7",
+  "question": "Which cipher/generator family reproduces the Voynich anomaly profile?",
+  "metric": "position NMI F7b ZL vs best family",
+  "value": "ZL 0.0226; IT 0.0243; best family NAIBBE 0.0019; Latin control 0.0012",
+  "control": "Latin, homophonic, nomenclator, Vigenère, transposition, Naibbe, Timm, Rugg",
+  "gain": "12× below ZL for best family; no family ≥3/4 criteria",
+  "source": "wave5/c7-ciphers/REPORT.md"
+ },
+ {
+  "wave": 5,
+  "id": "D2",
+  "question": "Are there ink/pigment anomalies visible in the Yale scans?",
+  "metric": "pre-registered outlier calls surviving control",
+  "value": "17 stage-1 calls, 15 retracted; 40v retouch hit not trusted (positive control missed)",
+  "control": "repeat-derivative noise floor; synthetic retouch positive control; paper-region negative control",
+  "gain": "",
+  "source": "wave5/d2-ink/REPORT.md"
+ },
+ {
+  "wave": 5,
+  "id": "D5",
+  "question": "Can a calligrapher pilot detect quill refill points, and is study 161's fade rule sound?",
+  "metric": "rank-1 boundary hit rate (simulation)",
+  "value": "R1 0.72 vs R2 0.58 at sigma=0.05, J=0.20 (chance 0.14)",
+  "control": "real-page noise bound sigma; pre-controls C0-C4",
+  "gain": "E1 threshold 20/72: exact type-I 0.0021, power 0.7",
+  "source": "wave5/d5-pen-pilot/REPORT.md"
+ }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "section": "herbal",
+  "canvas_index": 6,
+  "label": "3r"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 15,
+  "label": "7v"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 24,
+  "label": "13r"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 33,
+  "label": "17v"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 42,
+  "label": "22r"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 51,
+  "label": "26v"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 61,
+  "label": "31v"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 70,
+  "label": "36r"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 79,
+  "label": "40v"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 88,
+  "label": "45r"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 97,
+  "label": "49v"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 106,
+  "label": "54r"
+ },
+ {
+  "section": "herbal",
+  "canvas_index": 115,
+  "label": "58v"
+ },
+ {
+  "section": "astronomical",
+  "canvas_index": 120,
+  "label": "67r"
+ },
+ {
+  "section": "astronomical",
+  "canvas_index": 121,
+  "label": "67v"
+ },
+ {
+  "section": "astronomical",
+  "canvas_index": 122,
+  "label": "68r"
+ },
+ {
+  "section": "astronomical",
+  "canvas_index": 123,
+  "label": "68v"
+ },
+ {
+  "section": "astronomical",
+  "canvas_index": 124,
+  "label": "69r"
+ },
+ {
+  "section": "zodiac",
+  "canvas_index": 128,
+  "label": "71r"
+ },
+ {
+  "section": "zodiac",
+  "canvas_index": 132,
+  "label": "73r"
+ },
+ {
+  "section": "zodiac",
+  "canvas_index": 133,
+  "label": "73v"
+ },
+ {
+  "section": "balneological",
+  "canvas_index": 135,
+  "label": "75v"
+ },
+ {
+  "section": "balneological",
+  "canvas_index": 139,
+  "label": "77v"
+ },
+ {
+  "section": "balneological",
+  "canvas_index": 142,
+  "label": "79r"
+ },
+ {
+  "section": "balneological",
+  "canvas_index": 145,
+  "label": "80v"
+ },
+ {
+  "section": "balneological",
+  "canvas_index": 149,
+  "label": "82v"
+ },
+ {
+  "section": "balneological",
+  "canvas_index": 152,
+  "label": "84r"
+ },
+ {
+  "section": "pharmaceutical",
+  "canvas_index": 159,
+  "label": "87v"
+ },
+ {
+  "section": "pharmaceutical",
+  "canvas_index": 164,
+  "label": "90r"
+ },
+ {
+  "section": "pharmaceutical",
+  "canvas_index": 167,
+  "label": "93v"
+ },
+ {
+  "section": "pharmaceutical",
+  "canvas_index": 171,
+  "label": "95v"
+ },
+ {
+  "section": "pharmaceutical",
+  "canvas_index": 173,
+  "label": "96v"
+ },
+ {
+  "section": "pharmaceutical",
+  "canvas_index": 175,
+  "label": "99v"
+ },
+ {
+  "section": "recipes",
+  "canvas_index": 184,
+  "label": "104r"
+ },
+ {
+  "section": "recipes",
+  "canvas_index": 188,
+  "label": "106r"
+ },
+ {
+  "section": "recipes",
+  "canvas_index": 192,
+  "label": "108r"
+ },
+ {
+  "section": "recipes",
+  "canvas_index": 196,
+  "label": "112r"
+ },
+ {
+  "section": "recipes",
+  "canvas_index": 200,
+  "label": "114r"
+ },
+ {
+  "section": "recipes",
+  "canvas_index": 204,
+  "label": "116r"
+ },
+ {
+  "section": "rosettes-foldout",
+  "canvas_index": 157,
+  "label": "85v and 86r",
+  "foldout": true
+ }
+]

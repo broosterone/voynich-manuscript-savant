@@ -1,0 +1,203 @@
+{
+  "n_alt_constructs": 676,
+  "n_alt_types": 165,
+  "top_alt": [
+    {
+      "construct": "o:a",
+      "count": 95,
+      "left": "o",
+      "right": "a"
+    },
+    {
+      "construct": "s:r",
+      "count": 57,
+      "left": "s",
+      "right": "r"
+    },
+    {
+      "construct": "a:o",
+      "count": 52,
+      "left": "a",
+      "right": "o"
+    },
+    {
+      "construct": "r:s",
+      "count": 36,
+      "left": "r",
+      "right": "s"
+    },
+    {
+      "construct": "o:y",
+      "count": 23,
+      "left": "o",
+      "right": "y"
+    },
+    {
+      "construct": "y:o",
+      "count": 19,
+      "left": "y",
+      "right": "o"
+    },
+    {
+      "construct": "ch:ee",
+      "count": 14,
+      "left": "ch",
+      "right": "ee"
+    },
+    {
+      "construct": "g:m",
+      "count": 14,
+      "left": "g",
+      "right": "m"
+    },
+    {
+      "construct": "a:y",
+      "count": 12,
+      "left": "a",
+      "right": "y"
+    },
+    {
+      "construct": "ee:ch",
+      "count": 11,
+      "left": "ee",
+      "right": "ch"
+    },
+    {
+      "construct": "y:?",
+      "count": 9,
+      "left": "y",
+      "right": "?"
+    },
+    {
+      "construct": "t:k",
+      "count": 9,
+      "left": "t",
+      "right": "k"
+    },
+    {
+      "construct": "y:a",
+      "count": 8,
+      "left": "y",
+      "right": "a"
+    },
+    {
+      "construct": "ee:a",
+      "count": 8,
+      "left": "ee",
+      "right": "a"
+    },
+    {
+      "construct": "o:?",
+      "count": 7,
+      "left": "o",
+      "right": "?"
+    }
+  ],
+  "pages_with_alt": 185,
+  "top_pages_alt": [
+    [
+      "f111v",
+      14
+    ],
+    [
+      "f41r",
+      13
+    ],
+    [
+      "f76r",
+      11
+    ],
+    [
+      "f108v",
+      11
+    ],
+    [
+      "f112v",
+      11
+    ],
+    [
+      "f112r",
+      10
+    ],
+    [
+      "f114r",
+      10
+    ],
+    [
+      "f51r",
+      9
+    ],
+    [
+      "f58r",
+      9
+    ],
+    [
+      "f58v",
+      9
+    ]
+  ],
+  "n_unc_constructs": 397,
+  "n_unc_types": 104,
+  "top_unc": [
+    [
+      "ikh",
+      32
+    ],
+    [
+      "cthh",
+      26
+    ],
+    [
+      "ith",
+      24
+    ],
+    [
+      "ckhh",
+      24
+    ],
+    [
+      "ch'",
+      22
+    ],
+    [
+      "ck",
+      21
+    ],
+    [
+      "ct",
+      17
+    ],
+    [
+      "oh",
+      11
+    ],
+    [
+      "cto",
+      10
+    ],
+    [
+      "cphh",
+      9
+    ],
+    [
+      "c@132;h",
+      9
+    ],
+    [
+      "c@133;h",
+      9
+    ],
+    [
+      "i'h",
+      8
+    ],
+    [
+      "cty",
+      8
+    ],
+    [
+      "kh",
+      7
+    ]
+  ]
+}

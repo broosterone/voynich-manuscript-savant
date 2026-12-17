@@ -1,0 +1,1956 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>f116v wiki project</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="alternate" type="application/rss+xml" title="Latest Threads (RSS 2.0)" href="https://www.voynich.ninja/syndication.php" />
+<link rel="alternate" type="application/atom+xml" title="Latest Threads (Atom 1.0)" href="https://www.voynich.ninja/syndication.php?type=atom1.0" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<script type="text/javascript" src="https://www.voynich.ninja/jscripts/jquery.js?ver=1823"></script>
+<script type="text/javascript" src="https://www.voynich.ninja/jscripts/jquery.plugins.min.js?ver=1821"></script>
+<script type="text/javascript" src="https://www.voynich.ninja/jscripts/general.js?ver=1827"></script>
+
+<link type="text/css" rel="stylesheet" href="https://www.voynich.ninja/cache/themes/theme7/css3.min.css?t=1790812902" />
+<link type="text/css" rel="stylesheet" href="https://www.voynich.ninja/cache/themes/theme7/star_ratings.min.css?t=1790812902" />
+<link type="text/css" rel="stylesheet" href="https://www.voynich.ninja/cache/themes/theme7/showthread.min.css?t=1790812902" />
+<link type="text/css" rel="stylesheet" href="https://www.voynich.ninja/cache/themes/theme7/global.min.css?t=1791784854" />
+<link type="text/css" rel="stylesheet" href="https://www.voynich.ninja/cache/themes/theme7/thankyoulike.min.css?t=1790812902" />
+
+<script type="text/javascript">
+<!--
+	lang.unknown_error = "An unknown error has occurred.";
+	lang.confirm_title = "Please Confirm";
+	lang.expcol_collapse = "[-]";
+	lang.expcol_expand = "[+]";
+	lang.select2_match = "One result is available, press enter to select it.";
+	lang.select2_matches = "{1} results are available, use up and down arrow keys to navigate.";
+	lang.select2_nomatches = "No matches found";
+	lang.select2_inputtooshort_single = "Please enter one or more character";
+	lang.select2_inputtooshort_plural = "Please enter {1} or more characters";
+	lang.select2_inputtoolong_single = "Please delete one character";
+	lang.select2_inputtoolong_plural = "Please delete {1} characters";
+	lang.select2_selectiontoobig_single = "You can only select one item";
+	lang.select2_selectiontoobig_plural = "You can only select {1} items";
+	lang.select2_loadmore = "Loading more results&hellip;";
+	lang.select2_searching = "Searching&hellip;";
+
+	var templates = {
+		modal: '<div class=\"modal\">\
+	<div style=\"overflow-y: auto; max-height: 400px;\">\
+		<table border=\"0\" cellspacing=\"0\" cellpadding=\"5\" class=\"tborder\">\
+			<tr>\
+				<td class=\"thead\"><strong>__title__</strong></td>\
+			</tr>\
+			<tr>\
+				<td class=\"trow1\">__message__</td>\
+			</tr>\
+			<tr>\
+				<td class=\"tfoot\">\
+					<div style=\"text-align: center\" class=\"modal_buttons\">__buttons__</div>\
+				</td>\
+			</tr>\
+		</table>\
+	</div>\
+</div>',
+		modal_button: '<input type=\"submit\" class=\"button\" value=\"__title__\"/>&nbsp;'
+	};
+
+	var cookieDomain = ".voynich.ninja";
+	var cookiePath = "/";
+	var cookiePrefix = "";
+	var cookieSecureFlag = "1";
+	var deleteevent_confirm = "Are you sure you want to delete this event?";
+	var removeattach_confirm = "Are you sure you want to remove the selected attachment from this post?";
+	var loading_text = 'Loading. <br />Please Wait&hellip;';
+	var saving_changes = 'Saving changes&hellip;';
+	var use_xmlhttprequest = "1";
+	var my_post_key = "9f3e1d0579f9ccd373a8ed6de5514bbe";
+	var rootpath = "https://www.voynich.ninja";
+	var imagepath = "https://www.voynich.ninja/images";
+  	var yes_confirm = "Yes";
+	var no_confirm = "No";
+	var MyBBEditor = null;
+	var spinner_image = "https://www.voynich.ninja/images/spinner.gif";
+	var spinner = "<img src='" + spinner_image +"' alt='' />";
+	var modal_zindex = 9999;
+// -->
+</script>
+<script>
+(function () {
+ 'use strict';
+ function init() {
+  var nav = document.querySelector('.rr-nav details');
+  if(nav){
+   var media=window.matchMedia('(max-width:760px)');
+   function size(){nav.open=!media.matches;}
+   size();if(media.addEventListener)media.addEventListener('change',size);else media.addListener(size);
+  }
+  var posts=document.getElementById('posts');
+  function decorate(){
+   document.querySelectorAll('.rr-post').forEach(function(post){
+    var details=post.querySelector('.rr-member-details');
+    var thanks=details && details.querySelector('.rr-thanks-received');
+    var summary=post.querySelector('.rr-summary');
+    if(thanks && summary && !summary.querySelector('.rr-summary-thanks')){
+     var item=document.createElement('span');item.className='rr-summary-thanks';
+     item.textContent=thanks.textContent.trim();summary.appendChild(item);
+    }
+    var uid=Number(post.getAttribute('data-rr-author'));
+    var starter=posts && Number(posts.getAttribute('data-rr-starter'));
+    if(uid>0 && starter>0 && uid===starter && !post.querySelector('.rr-creator-badge')){
+     var badge=document.createElement('span');badge.className='rr-creator-badge';badge.textContent='Thread creator';
+     var name=post.querySelector('.author_information');if(name)name.appendChild(badge);
+    }
+   });
+  }
+  decorate();
+  if(posts){var queued=false;new MutationObserver(function(){if(!queued){queued=true;requestAnimationFrame(function(){queued=false;decorate();});}}).observe(posts,{childList:true,subtree:true});}
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+
+</script>
+
+<link rel="canonical" href="https://www.voynich.ninja/thread-710.html" />
+<script type="text/javascript">
+<!--
+	var quickdelete_confirm = "Are you sure you want to delete this post?";
+	var quickrestore_confirm = "Are you sure you want to restore this post?";
+	var allowEditReason = "1";
+	var thread_deleted = "0";
+	var visible_replies = "15";
+	lang.save_changes = "Save Changes";
+	lang.cancel_edit = "Cancel Edit";
+	lang.quick_edit_update_error = "There was an error editing your reply:";
+	lang.quick_reply_post_error = "There was an error posting your reply:";
+	lang.quick_delete_error = "There was an error deleting your reply:";
+	lang.quick_delete_success = "The post was deleted successfully.";
+	lang.quick_delete_thread_success = "The thread was deleted successfully.";
+	lang.quick_restore_error = "There was an error restoring your reply:";
+	lang.quick_restore_success = "The post was restored successfully.";
+	lang.editreason = "Edit Reason";
+	lang.post_deleted_error = "You can not perform this action to a deleted post.";
+	lang.softdelete_thread = "Soft Delete Thread";
+	lang.restore_thread = "Restore Thread";
+// -->
+</script>
+<!-- jeditable (jquery) -->
+<script type="text/javascript" src="https://www.voynich.ninja/jscripts/report.js?ver=1820"></script>
+<script src="https://www.voynich.ninja/jscripts/jeditable/jeditable.min.js"></script>
+<script type="text/javascript" src="https://www.voynich.ninja/jscripts/thread.js?ver=1838"></script>
+<!--<script type="text/javascript" src="https://www.voynich.ninja/jscripts/thankyoulike.min.js"></script>-->
+<script type="text/javascript">
+<!--
+//	var tylEnabled = "1";
+//	var tylDisplayGrowl = "1";
+//	var tylCollapsible = "1";
+//	var tylUser = "0";
+//	var tylSend = "Added Thank You to this post";
+//	var tylRemove = "Removed Thank You from this post";
+// -->
+</script>
+<!-- start: FastQuote -->
+<script>window.FastQuoteConfig = {"formName":"quick_reply_form","fieldName":"message"};</script>
+<script src="jscripts/fastQuote.js?v=20261021-2"></script>
+<!-- end: FastQuote -->
+<script type="text/javascript" src="https://www.voynich.ninja/jscripts/thankyoulike.min.js?ver=30309"></script>
+<script type="text/javascript">
+<!--
+	var tylEnabled = "1";
+	var tylDisplayGrowl = "1";
+	var tylCollapsible = "1";
+	var tylCollDefault = "closed";
+	var tylUser = "0";
+	var tylSend = "Added Thank You to this post";
+	var tylRemove = "Removed Thank You from this post";
+// -->
+</script>
+<style>.rr-nav-links a.rr-connections:before{display:none}.rr-nav-links a.rr-connections{display:flex;align-items:center;gap:8px}@media(min-width:1200px){.rr-nav-links{grid-template-columns:repeat(5,max-content)}}</style></head>
+<body>
+	
+	
+<style>.rr-nav-links a.rr-curated:before{display:none}</style>
+<style>@font-face {
+  font-family: Eva; /* set name */
+  src: url(/fonts/eva1-webfont.woff); /* url of the font */
+}
+	@font-face {
+  font-family: Voynich; /* set name */
+  src: url(/fonts/voynich.woff); /* url of the font */
+}
+</style>
+<div id="container">
+		<a name="top" id="top"></a>
+		<div id="header">
+			<div id="logo">
+				<div class="wrapper">
+					<a href="https://www.voynich.ninja/index.php"><img class="rr-logo" width="300" height="100" src="https://www.voynich.ninja/images/voynich-reading-room/logo-300.png" srcset="https://www.voynich.ninja/images/voynich-reading-room/logo-600.png 2x, https://www.voynich.ninja/images/voynich-reading-room/logo-900.png 3x" alt="The Voynich Ninja" title="The Voynich Ninja" /></a>
+					
+				</div>
+			</div>
+			<nav class="rr-nav" aria-label="Main navigation"><div class="wrapper"><details open><summary>Forums &amp; research tools</summary><ul class="rr-nav-links"><li><a href="https://www.voynich.ninja/index.php">Forums</a></li>
+					
+						<li><a href="https://www.voynich.ninja/blogview/default.cfm" class="blogs">Blogosphere reader</a></li>
+						<li ><a href="https://www.voynich.ninja/browser/default.cfm">Folio browser</a></li>
+						<li ><a href="https://www.voynich.ninja/extractor/overview.cfm" target="_blank">Image extractor</a></li >
+						
+<li><a href="https://www.voynich.ninja/portal.php" class="portal">Portal</a></li>
+
+						
+						<li><a class="rr-curated" href="https://www.voynich.ninja/forum-57.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-7-4-7 4V3z"/></svg>Curated threads</a></li>
+						
+<li><a href="https://www.voynich.ninja/search.php" class="search">Search</a></li>
+
+						
+						
+						<li><a href="https://www.voynich.ninja/misc.php?action=help" class="help">Help</a></li>
+					<li><a class="rr-connections" href="https://www.voynich.ninja/connections.php"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 6h6M7.5 9l3 6m6-6-3 6"/></svg>Connections</a></li></ul></details></div></nav>
+<div id="panel">
+				<div class="upper">
+					<div class="wrapper">
+						
+						<form action="https://www.voynich.ninja/search.php">
+						<fieldset id="search">
+							<input name="keywords" type="text" class="textbox" />
+							<input value="Search" type="submit" class="button" />
+							<input type="hidden" name="action" value="do_search" />
+							<input type="hidden" name="postthread" value="1" />
+						</fieldset>
+						</form>
+
+						
+						<!-- Continuation of div(class="upper") as opened in the header template -->
+						<span class="welcome">Hello There, Guest! <a href="https://www.voynich.ninja/member.php?action=login" onclick="$('#quick_login').modal({ fadeDuration: 250, keepelement: true, zIndex: (typeof modal_zindex !== 'undefined' ? modal_zindex : 9999) }); return false;" class="login">Login</a> <a href="https://www.voynich.ninja/member.php?action=register" class="register">Register</a></span>
+					</div>
+				</div>
+				<div class="modal" id="quick_login" style="display: none;">
+					<form method="post" action="https://www.voynich.ninja/member.php">
+						<input name="action" type="hidden" value="do_login" />
+						<input name="url" type="hidden" value="" />
+						<input name="quick_login" type="hidden" value="1" />
+						<input name="my_post_key" type="hidden" value="9f3e1d0579f9ccd373a8ed6de5514bbe" />
+						<table width="100%" cellspacing="0" cellpadding="5" border="0" class="tborder">
+							<tr>
+								<td class="thead" colspan="2"><strong>Login</strong></td>
+							</tr>
+							
+<tr>
+	<td class="trow1" width="25%"><strong>Username/Email:</strong></td>
+	<td class="trow1"><input name="quick_username" id="quick_login_username" type="text" value="" class="textbox initial_focus" /></td>
+</tr>
+<tr>
+	<td class="trow2"><strong>Password:</strong></td>
+	<td class="trow2">
+		<input name="quick_password" id="quick_login_password" type="password" value="" class="textbox" /><br />
+		<a href="https://www.voynich.ninja/member.php?action=lostpw" class="lost_password">Lost Password?</a>
+	</td>
+</tr>
+<tr>
+	<td class="trow1">&nbsp;</td>
+	<td class="trow1 remember_me">
+		<input name="quick_remember" id="quick_login_remember" type="checkbox" value="yes" class="checkbox" checked="checked" />
+		<label for="quick_login_remember">Remember me</label>
+	</td>
+</tr>
+<tr>
+	<td class="trow2" colspan="2">
+		<div align="center"><input name="submit" type="submit" class="button" value="Login" /></div>
+	</td>
+</tr>
+
+						</table>
+					</form>
+				</div>
+				<script type="text/javascript">
+					$("#quick_login input[name='url']").val($(location).attr('href'));
+				</script>
+
+					<!-- </div> in header_welcomeblock_member and header_welcomeblock_guest -->
+				<!-- </div> in header_welcomeblock_member and header_welcomeblock_guest -->
+			</div>
+		</div>
+		<div id="content">
+			<div class="wrapper">
+				
+				
+				
+				
+				
+				 <!-- BAM -->
+
+<style>
+	.bam_announcement.yellow {
+		background: #FFF6BF;
+		border: 1px solid #FFD324;
+	}
+
+	.bam_announcement.green {
+		background: #D6ECA6;
+		border: 1px solid #8DC93E;
+	}
+
+	.bam_announcement.blue {
+		background: #ADCBE7;
+		border: 1px solid #0F5C8E;
+	}
+
+	.bam_announcement.red {
+		background: #FBE3E4;
+		border: 1px solid #A5161A;
+	}
+
+	.bam_announcement {
+		-moz-border-radius: 5px;
+		-webkit-border-radius: 5px;
+		border-radius: 5px; 
+		text-align: center;
+		margin: 10px auto;
+		padding: 8px 12px;
+		background: #EBEBEB;
+		color: #000000;
+		border: 1px solid #ADADAD;
+	}
+
+	.bam_date {
+		color: #636161;
+		font-size: 0.78em;
+		margin-left: 6px;
+	}	
+
+	/* Insert Custom CSS Here */
+</style>
+<div class="bam_announcements"></div>
+<!-- /BAM --> 
+				
+
+<div class="navigation">
+
+<a href="https://www.voynich.ninja/index.php">The Voynich Ninja</a>
+&rsaquo;
+
+
+<a href="forum-27.html">Voynich Research</a>
+&rsaquo;
+
+
+<a href="forum-45-page-5.html">Marginalia</a>
+ <img src="https://www.voynich.ninja/images/arrow_down.png" alt="v" title="" class="pagination_breadcrumb_link" id="breadcrumb_multipage" />
+<div id="breadcrumb_multipage_popup" class="pagination pagination_breadcrumb" style="display: none;">
+
+<a href="forum-45-page-4.html" class="pagination_previous">&laquo; Previous</a>
+
+<a href="forum-45.html" class="pagination_page">1</a>
+
+<a href="forum-45-page-2.html" class="pagination_page">2</a>
+
+<a href="forum-45-page-3.html" class="pagination_page">3</a>
+
+<a href="forum-45-page-4.html" class="pagination_page">4</a>
+
+ <a href="forum-45-page-5.html" class="pagination_current">5</a>
+
+</div>
+<script type="text/javascript">
+// <!--
+	if(use_xmlhttprequest == "1")
+	{
+		$("#breadcrumb_multipage").popupMenu();
+	}
+// -->
+</script>
+
+
+
+<br /><img src="https://www.voynich.ninja/images/nav_bit.png" alt="" />
+
+<span class="active">f116v wiki project</span>
+
+</div>
+
+				<br />
+<style>
+.rr-appearance{position:fixed;right:16px;bottom:16px;z-index:150;font:13px/1.5 system-ui,sans-serif;color:#193b54}.rr-appearance>summary{cursor:pointer;list-style:none;border:1px solid #bec6ca;border-radius:20px;background:#fff;padding:8px 14px;box-shadow:0 2px 10px #0002}.rr-appearance>summary::-webkit-details-marker{display:none}.rr-appearance-panel{position:absolute;right:0;bottom:46px;width:270px;max-height:70vh;overflow:auto;background:#fff;border:1px solid #bec6ca;border-radius:8px;padding:16px;box-shadow:0 4px 24px #0003}.rr-appearance-panel h2{font:600 17px/1.4 system-ui;margin:0 0 12px}.rr-appearance-panel label{display:block;margin:10px 0 3px}.rr-appearance-panel select{width:100%;font:13px system-ui;padding:7px}.rr-appearance-panel button{margin-top:14px;padding:7px 12px;cursor:pointer}.rr-appearance-panel p{font-size:11px;margin:12px 0 0;color:#657078}
+html{--rr-reading-size:16px;--rr-reading-weight:400;--rr-reading-leading:1.8}
+.post .post_body{font-size:var(--rr-reading-size);font-weight:var(--rr-reading-weight);line-height:var(--rr-reading-leading)}
+html[data-rr-density=compact] .post{margin-bottom:7px}html[data-rr-density=compact] .post .post_author{padding:5px 12px;gap:3px 8px}html[data-rr-density=compact] .post .post_content{padding:8px 12px}html[data-rr-density=compact] .post .post_body{padding:8px 0}html[data-rr-density=compact] .post .post_body p{margin:5px 0}html[data-rr-density=compact] .post .post_head{padding-bottom:5px}html[data-rr-density=compact] .post .signature{margin-top:6px;padding-top:5px}html[data-rr-density=compact] blockquote{padding:8px 12px;margin:8px 0}html[data-rr-density=compact] .post .post_controls:not(.tyllist){padding:2px 8px}html[data-rr-density=compact] .trow1,html[data-rr-density=compact] .trow2{padding:7px 10px}html[data-rr-density=compact] #content{padding-top:12px}html[data-rr-density=compact] .rr-welcome{padding:12px 20px;margin-bottom:12px}html[data-rr-density=compact] .rr-forum-context{margin-bottom:10px}
+html[data-rr-night=true]{color-scheme:dark;--rr-ink:#c5dcef;--rr-paper:#171c22;--rr-line:#3a444e;--rr-muted:#b1bac3}
+html[data-rr-night=true] body,html[data-rr-night=true] #container{background:#171c22;color:#dde3e8}
+html[data-rr-night=true] #header,html[data-rr-night=true] #logo,html[data-rr-night=true] #header>.rr-nav,html[data-rr-night=true] .rr-reading-bar,html[data-rr-night=true] #panel .upper,html[data-rr-night=true] #panel .lower{background:#202831;color:#dde3e8;border-color:#3a444e}
+html[data-rr-night=true] #logo img,html[data-rr-night=true] .rr-reading-logo img{background:#faf9f5;border-radius:4px}
+html[data-rr-night=true] .tborder,html[data-rr-night=true] .trow1,html[data-rr-night=true] .trow2,html[data-rr-night=true] .post,html[data-rr-night=true] .rr-rules{background:#20262e;color:#dde3e8;border-color:#3a444e}
+html[data-rr-night=true] .post .post_author,html[data-rr-night=true] .post .post_controls,html[data-rr-night=true] .tcat,html[data-rr-night=true] .tfoot,html[data-rr-night=true] blockquote,html[data-rr-night=true] .rr-welcome,html[data-rr-night=true] #content>.wrapper:has(>.rr-welcome)>.navigation{background:#29323c;color:#dce3e9;border-color:#46515d}
+html[data-rr-night=true] .thead,html[data-rr-night=true] .rr-rules>summary{background:#243e53;color:#f0f5f8}
+html[data-rr-night=true] #panel a,html[data-rr-night=true] .rr-nav .rr-nav-links a,html[data-rr-night=true] .postbit_buttons>a,html[data-rr-night=true] .rr-member-details summary,html[data-rr-night=true] .author_information>.smalltext,html[data-rr-night=true] .rr-welcome p,html[data-rr-night=true] .tcat a{color:#c5dcef}
+html[data-rr-night=true] .post_body a[href],html[data-rr-night=true] .signature a[href],html[data-rr-night=true] .rr-rules-content a[href]{color:#88c9ff}
+html[data-rr-night=true] input.textbox,html[data-rr-night=true] textarea,html[data-rr-night=true] select,html[data-rr-night=true] .rr-appearance-panel,html[data-rr-night=true] .rr-appearance>summary{background:#222c36;color:#e2eaf0;border-color:#65717d}
+html[data-rr-night=true] .rr-appearance-panel p{color:#b1bac3}html[data-rr-night=true] .rr-ai-warning{background:#392c28;color:#f0d9ce}html[data-rr-night=true] .rr-ai-warning h2{color:#ffc3a6}
+@media(max-width:760px){.rr-appearance{right:10px;bottom:10px}.rr-appearance-panel{width:260px}}
+@media print{.rr-appearance{display:none}}
+</style>
+<script>
+(function(){'use strict';var key='voynich-reading-preferences',prefs={mode:'device',density:'comfortable',size:'normal',weight:'normal'},root=document.documentElement,media=window.matchMedia('(prefers-color-scheme: dark)');
+try{var saved=JSON.parse(localStorage.getItem(key)||'{}');Object.keys(prefs).forEach(function(k){if(typeof saved[k]==='string')prefs[k]=saved[k];});}catch(e){}
+function apply(){root.dataset.rrNight=String(prefs.mode==='night'||(prefs.mode==='device'&&media.matches));root.dataset.rrDensity=prefs.density;root.dataset.rrSize=prefs.size;var size={small:14,normal:16,large:18,xlarge:20}[prefs.size]||16;if(prefs.density==='compact')size-=2;root.style.setProperty('--rr-reading-size',Math.max(12,size)+'px');root.style.setProperty('--rr-reading-weight',prefs.weight==='heavier'?'500':'400');root.style.setProperty('--rr-reading-leading',prefs.density==='compact'?'1.4':'1.8');}apply();if(media.addEventListener)media.addEventListener('change',apply);
+function init(){if(document.querySelector('.rr-appearance'))return;var menu=document.createElement('details');menu.className='rr-appearance';menu.innerHTML='<summary>Appearance</summary><div class="rr-appearance-panel"><h2>Reading preferences</h2><label for="rr-colour">Colour</label><select id="rr-colour" data-pref="mode"><option value="light">Light</option><option value="night">Night</option><option value="device">Follow device</option></select><label for="rr-density">Layout</label><select id="rr-density" data-pref="density"><option value="comfortable">Comfortable</option><option value="compact">Compact — smaller text, less space</option></select><label for="rr-size">Text size</label><select id="rr-size" data-pref="size"><option value="small">Smaller</option><option value="normal">Normal</option><option value="large">Larger</option><option value="xlarge">Extra large</option></select><label for="rr-weight">Text weight</label><select id="rr-weight" data-pref="weight"><option value="normal">Normal</option><option value="heavier">Heavier</option></select><button type="button">Reset preferences</button><p>Saved in this browser. Text settings apply to post content.</p></div>';document.body.appendChild(menu);
+function sync(){menu.querySelectorAll('select').forEach(function(s){s.value=prefs[s.dataset.pref];});}sync();menu.addEventListener('change',function(e){if(!e.target.dataset.pref)return;prefs[e.target.dataset.pref]=e.target.value;apply();try{localStorage.setItem(key,JSON.stringify(prefs));}catch(e){}});menu.querySelector('button').addEventListener('click',function(){prefs={mode:'device',density:'comfortable',size:'normal',weight:'normal'};apply();sync();try{localStorage.removeItem(key);}catch(e){}});document.addEventListener('keydown',function(e){if(e.key==='Escape'){menu.open=false;}});document.addEventListener('click',function(e){if(!menu.contains(e.target))menu.open=false;});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+</script>
+<style>
+html[data-rr-night=true] #panel .upper a:link,html[data-rr-night=true] #panel .upper a:visited,html[data-rr-night=true] #panel .lower a:link,html[data-rr-night=true] #panel .lower a:visited,html[data-rr-night=true] .navigation .active,html[data-rr-night=true] .post .post_head,html[data-rr-night=true] .post .post_head .post_date,html[data-rr-night=true] .post .post_head .post_date span,html[data-rr-night=true] .post .post_author .author_information>.smalltext,html[data-rr-night=true] .post_meta,html[data-rr-night=true] .post .signature,html[data-rr-night=true] .rr-forum-meta{color:#bbc9d5}
+html[data-rr-night=true] .postbit_buttons>a:link,html[data-rr-night=true] .postbit_buttons>a:visited,html[data-rr-night=true] #footer .upper a:link,html[data-rr-night=true] #footer .lower a:link{color:#c5dcef}html[data-rr-night=true] .rr-nav .rr-nav-links a:hover,html[data-rr-night=true] .postbit_buttons>a:hover,html[data-rr-night=true] .post .post_author .rr-member-details>summary:hover{background:#364453;color:#fff}html[data-rr-night=true] .post .post_body a[href]:link,html[data-rr-night=true] .post .post_body a[href]:visited{color:#88c9ff}
+</style>
+<script>
+(function(){'use strict';var catalogue={"fly leaf":{"id":"1006075","label":"fly leaf","next":"1006076"},"f1r":{"id":"1006076","label":"f1r","next":"1006077"},"f1v":{"id":"1006077","label":"f1v","next":"1006078"},"f2r":{"id":"1006078","label":"f2r","next":"1006079"},"f2v":{"id":"1006079","label":"f2v","next":"1006080"},"f3r":{"id":"1006080","label":"f3r","next":"1006081"},"f3v":{"id":"1006081","label":"f3v","next":"1006082"},"f4r":{"id":"1006082","label":"f4r","next":"1006083"},"f4v":{"id":"1006083","label":"f4v","next":"1006084"},"f5r":{"id":"1006084","label":"f5r","next":"1006085"},"f5v":{"id":"1006085","label":"f5v","next":"1006086"},"f6r":{"id":"1006086","label":"f6r","next":"1006087"},"f6v":{"id":"1006087","label":"f6v","next":"1006088"},"f7r":{"id":"1006088","label":"f7r","next":"1006089"},"f7v":{"id":"1006089","label":"f7v","next":"1006090"},"f8r":{"id":"1006090","label":"f8r","next":"1006091"},"f8v":{"id":"1006091","label":"f8v","next":"1006092"},"f9r":{"id":"1006092","label":"f9r","next":"1006093"},"f9v":{"id":"1006093","label":"f9v","next":"1006094"},"f10r":{"id":"1006094","label":"f10r","next":"1006095"},"f10v":{"id":"1006095","label":"f10v","next":"1006096"},"f11r":{"id":"1006096","label":"f11r","next":"1006097"},"f11v":{"id":"1006097","label":"f11v","next":"1006098"},"f13r":{"id":"1006098","label":"f13r","next":"1006099"},"f13v":{"id":"1006099","label":"f13v","next":"1006100"},"f14r":{"id":"1006100","label":"f14r","next":"1006101"},"f14v":{"id":"1006101","label":"f14v","next":"1006102"},"f15r":{"id":"1006102","label":"f15r","next":"1006103"},"f15v":{"id":"1006103","label":"f15v","next":"1006104"},"f16r":{"id":"1006104","label":"f16r","next":"1006105"},"f16v":{"id":"1006105","label":"f16v","next":"1006106"},"f17r":{"id":"1006106","label":"f17r","next":"1006107"},"f17v":{"id":"1006107","label":"f17v","next":"1006108"},"f18r":{"id":"1006108","label":"f18r","next":"1006109"},"f18v":{"id":"1006109","label":"f18v","next":"1006110"},"f19r":{"id":"1006110","label":"f19r","next":"1006111"},"f19v":{"id":"1006111","label":"f19v","next":"1006112"},"f20r":{"id":"1006112","label":"f20r","next":"1006113"},"f20v":{"id":"1006113","label":"f20v","next":"1006114"},"f21r":{"id":"1006114","label":"f21r","next":"1006115"},"f21v":{"id":"1006115","label":"f21v","next":"1006116"},"f22r":{"id":"1006116","label":"f22r","next":"1006117"},"f22v":{"id":"1006117","label":"f22v","next":"1006118"},"f23r":{"id":"1006118","label":"f23r","next":"1006119"},"f23v":{"id":"1006119","label":"f23v","next":"1006120"},"f24r":{"id":"1006120","label":"f24r","next":"1006121"},"f24v":{"id":"1006121","label":"f24v","next":"1006122"},"f25r":{"id":"1006122","label":"f25r","next":"1006123"},"f25v":{"id":"1006123","label":"f25v","next":"1006124"},"f26r":{"id":"1006124","label":"f26r","next":"1006125"},"f26v":{"id":"1006125","label":"f26v","next":"1006126"},"f27r":{"id":"1006126","label":"f27r","next":"1006127"},"f27v":{"id":"1006127","label":"f27v","next":"1006128"},"f28r":{"id":"1006128","label":"f28r","next":"1006129"},"f28v":{"id":"1006129","label":"f28v","next":"1006130"},"f29r":{"id":"1006130","label":"f29r","next":"1006131"},"f29v":{"id":"1006131","label":"f29v","next":"1006132"},"f30r":{"id":"1006132","label":"f30r","next":"1006133"},"f30v":{"id":"1006133","label":"f30v","next":"1006134"},"f31r":{"id":"1006134","label":"f31r","next":"1006135"},"f31v":{"id":"1006135","label":"f31v","next":"1006136"},"f32r":{"id":"1006136","label":"f32r","next":"1006137"},"f32v":{"id":"1006137","label":"f32v","next":"1006138"},"f33r":{"id":"1006138","label":"f33r","next":"1006139"},"f33v":{"id":"1006139","label":"f33v","next":"1006140"},"f34r":{"id":"1006140","label":"f34r","next":"1006141"},"f34v":{"id":"1006141","label":"f34v","next":"1006142"},"f35r":{"id":"1006142","label":"f35r","next":"1006143"},"f35v":{"id":"1006143","label":"f35v","next":"1006144"},"f36r":{"id":"1006144","label":"f36r","next":"1006145"},"f36v":{"id":"1006145","label":"f36v","next":"1006146"},"f37r":{"id":"1006146","label":"f37r","next":"1006147"},"f37v":{"id":"1006147","label":"f37v","next":"1006148"},"f38r":{"id":"1006148","label":"f38r","next":"1006149"},"f38v":{"id":"1006149","label":"f38v","next":"1006150"},"f39r":{"id":"1006150","label":"f39r","next":"1006151"},"f39v":{"id":"1006151","label":"f39v","next":"1006152"},"f40r":{"id":"1006152","label":"f40r","next":"1006153"},"f40v":{"id":"1006153","label":"f40v","next":"1006154"},"f41r":{"id":"1006154","label":"f41r","next":"1006155"},"f41v":{"id":"1006155","label":"f41v","next":"1006156"},"f42r":{"id":"1006156","label":"f42r","next":"1006157"},"f42v":{"id":"1006157","label":"f42v","next":"1006158"},"f43r":{"id":"1006158","label":"f43r","next":"1006159"},"f43v":{"id":"1006159","label":"f43v","next":"1006160"},"f44r":{"id":"1006160","label":"f44r","next":"1006161"},"f44v":{"id":"1006161","label":"f44v","next":"1006162"},"f45r":{"id":"1006162","label":"f45r","next":"1006163"},"f45v":{"id":"1006163","label":"f45v","next":"1006164"},"f46r":{"id":"1006164","label":"f46r","next":"1006165"},"f46v":{"id":"1006165","label":"f46v","next":"1006166"},"f47r":{"id":"1006166","label":"f47r","next":"1006167"},"f47v":{"id":"1006167","label":"f47v","next":"1006168"},"f48r":{"id":"1006168","label":"f48r","next":"1006169"},"f48v":{"id":"1006169","label":"f48v","next":"1006170"},"f49r":{"id":"1006170","label":"f49r","next":"1006171"},"f49v":{"id":"1006171","label":"f49v","next":"1006172"},"f50r":{"id":"1006172","label":"f50r","next":"1006173"},"f50v":{"id":"1006173","label":"f50v","next":"1006174"},"f51r":{"id":"1006174","label":"f51r","next":"1006175"},"f51v":{"id":"1006175","label":"f51v","next":"1006176"},"f52r":{"id":"1006176","label":"f52r","next":"1006177"},"f52v":{"id":"1006177","label":"f52v","next":"1006178"},"f53r":{"id":"1006178","label":"f53r","next":"1006179"},"f53v":{"id":"1006179","label":"f53v","next":"1006180"},"f54r":{"id":"1006180","label":"f54r","next":"1006181"},"f54v":{"id":"1006181","label":"f54v","next":"1006182"},"f55r":{"id":"1006182","label":"f55r","next":"1006183"},"f55v":{"id":"1006183","label":"f55v","next":"1006184"},"f56r":{"id":"1006184","label":"f56r","next":"1006185"},"f56v":{"id":"1006185","label":"f56v","next":"1006186"},"f57r":{"id":"1006186","label":"f57r","next":"1006187"},"f57v":{"id":"1006187","label":"f57v","next":"1006188"},"f58r":{"id":"1006188","label":"f58r","next":"1006189"},"f58v":{"id":"1006189","label":"f58v","next":"1006190"},"f65r":{"id":"1006190","label":"f65r","next":"1006191"},"f65v":{"id":"1006191","label":"f65v","next":"1006192"},"f66r":{"id":"1006192","label":"f66r","next":"1006193"},"f66v":{"id":"1006193","label":"f66v","next":"1006194"},"f67r1-2":{"id":"1006194","label":"f67r1-2","next":"1006195"},"f67r1":{"id":"1006194","label":"f67r1-2","next":"1006195"},"f67r2":{"id":"1006194","label":"f67r1-2","next":"1006195"},"f67v1-2":{"id":"1006195","label":"f67v1-2","next":"1006196"},"f67v1":{"id":"1006195","label":"f67v1-2","next":"1006196"},"f67v2":{"id":"1006195","label":"f67v1-2","next":"1006196"},"f68v2-3":{"id":"1006196","label":"f68v2-3","next":"1006197"},"f68v2":{"id":"1006196","label":"f68v2-3","next":"1006197"},"f68v3":{"id":"1006196","label":"f68v2-3","next":"1006197"},"f68v1":{"id":"1006197","label":"f68v1","next":"1006198"},"f69r":{"id":"1006198","label":"f69r","next":"1006199"},"f69v-70r2":{"id":"1006199","label":"f69v-70r2","next":"1006200"},"f69v":{"id":"1006199","label":"f69v-70r2","next":"1006200"},"f70v2":{"id":"1006200","label":"f70v2","next":"1006201"},"f70v1":{"id":"1006201","label":"f70v1","next":"1006202"},"f71r":{"id":"1006202","label":"f71r","next":"1006203"},"f71v-r3":{"id":"1006203","label":"f71v-r3","next":"1006204"},"f71v":{"id":"1006203","label":"f71v-r3","next":"1006204"},"f72v2-3":{"id":"1006204","label":"f72v2-3","next":"1006205"},"f72v2":{"id":"1006204","label":"f72v2-3","next":"1006205"},"f72v3":{"id":"1006204","label":"f72v2-3","next":"1006205"},"f72v1":{"id":"1006205","label":"f72v1","next":"1006206"},"f73r":{"id":"1006206","label":"f73r","next":"1006207"},"f73v":{"id":"1006207","label":"f73v","next":"1006208"},"f75r":{"id":"1006208","label":"f75r","next":"1006209"},"f75v":{"id":"1006209","label":"f75v","next":"1006210"},"f76r":{"id":"1006210","label":"f76r","next":"1006211"},"f76v":{"id":"1006211","label":"f76v","next":"1006212"},"f77r":{"id":"1006212","label":"f77r","next":"1006213"},"f77v":{"id":"1006213","label":"f77v","next":"1006214"},"f78r":{"id":"1006214","label":"f78r","next":"1006215"},"f78v":{"id":"1006215","label":"f78v","next":"1006216"},"f79r":{"id":"1006216","label":"f79r","next":"1006217"},"f79v":{"id":"1006217","label":"f79v","next":"1006218"},"f80r":{"id":"1006218","label":"f80r","next":"1006219"},"f80v":{"id":"1006219","label":"f80v","next":"1006220"},"f81r":{"id":"1006220","label":"f81r","next":"1006221"},"f81v":{"id":"1006221","label":"f81v","next":"1006222"},"f82r":{"id":"1006222","label":"f82r","next":"1006223"},"f82v":{"id":"1006223","label":"f82v","next":"1006224"},"f83r":{"id":"1006224","label":"f83r","next":"1006225"},"f83v":{"id":"1006225","label":"f83v","next":"1006226"},"f84r":{"id":"1006226","label":"f84r","next":"1006227"},"f84v":{"id":"1006227","label":"f84v","next":"1006228"},"f85r1":{"id":"1006228","label":"f85r1","next":"1006229"},"f85r2-f86v6":{"id":"1006229","label":"f85r2-f86v6","next":"1006230"},"f85r2":{"id":"1006229","label":"f85r2-f86v6","next":"1006230"},"f86v6":{"id":"1006229","label":"f85r2-f86v6","next":"1006230"},"f86v3-5":{"id":"1006230","label":"f86v3-5","next":"1006231"},"f86v3":{"id":"1006230","label":"f86v3-5","next":"1006231"},"f86v4":{"id":"1006230","label":"f86v3-5","next":"1006231"},"f86v5":{"id":"1006230","label":"f86v3-5","next":"1006231"},"f86-ins-ros":{"id":"1006231","label":"f86-ins-ros","next":"1006232"},"f87r":{"id":"1006232","label":"f87r","next":"087"},"f87v":{"id":"087","label":"f87v","next":"1037112"},"f88r":{"id":"1037112","label":"f88r","next":"1006233"},"f88v-r2":{"id":"1006233","label":"f88v-r2","next":"1006234"},"f88v":{"id":"1006233","label":"f88v-r2","next":"1006234"},"f89v2":{"id":"1006234","label":"f89v2","next":"1006235"},"f89v1-90r2":{"id":"1006235","label":"f89v1-90r2","next":"1006236"},"f89v1":{"id":"1006235","label":"f89v1-90r2","next":"1006236"},"f90v2":{"id":"1006236","label":"f90v2","next":"1006237"},"f90v1":{"id":"1006237","label":"f90v1","next":"1006238"},"f93r":{"id":"1006238","label":"f93r","next":"1006239"},"f93v":{"id":"1006239","label":"f93v","next":"1006240"},"f94r":{"id":"1006240","label":"f94r","next":"1006241"},"f94v-95r2":{"id":"1006241","label":"f94v-95r2","next":"1006242"},"f94v":{"id":"1006241","label":"f94v-95r2","next":"1006242"},"f95v2":{"id":"1006242","label":"f95v2","next":"1006243"},"f95v1":{"id":"1006243","label":"f95v1","next":"1006244"},"f96r":{"id":"1006244","label":"f96r","next":"1006245"},"f96v":{"id":"1006245","label":"f96v","next":"1006246"},"f99r":{"id":"1006246","label":"f99r","next":"1006247"},"f99v":{"id":"1006247","label":"f99v","next":"1006248"},"f100r":{"id":"1006248","label":"f100r","next":"1006249"},"f100v-101r2":{"id":"1006249","label":"f100v-101r2","next":"1006250"},"f100v":{"id":"1006249","label":"f100v-101r2","next":"1006250"},"f101v2":{"id":"1006250","label":"f101v2","next":"1006251"},"f101v1-102r2":{"id":"1006251","label":"f101v1-102r2","next":"1006252"},"f101v1":{"id":"1006251","label":"f101v1-102r2","next":"1006252"},"f102v2":{"id":"1006252","label":"f102v2","next":"1006253"},"f102v1":{"id":"1006253","label":"f102v1","next":"1006254"},"f103r":{"id":"1006254","label":"f103r","next":"1006255"},"f103v":{"id":"1006255","label":"f103v","next":"1006256"},"f104r":{"id":"1006256","label":"f104r","next":"1006257"},"f104v":{"id":"1006257","label":"f104v","next":"1006258"},"f105r":{"id":"1006258","label":"f105r","next":"1006259"},"f105v":{"id":"1006259","label":"f105v","next":"1006260"},"f106r":{"id":"1006260","label":"f106r","next":"1006261"},"f106v":{"id":"1006261","label":"f106v","next":"1006262"},"f107r":{"id":"1006262","label":"f107r","next":"1006263"},"f107v":{"id":"1006263","label":"f107v","next":"1006264"},"f108r":{"id":"1006264","label":"f108r","next":"1006265"},"f108v":{"id":"1006265","label":"f108v","next":"1006266"},"f111r":{"id":"1006266","label":"f111r","next":"1006267"},"f111v":{"id":"1006267","label":"f111v","next":"1006268"},"f112r":{"id":"1006268","label":"f112r","next":"1006269"},"f112v":{"id":"1006269","label":"f112v","next":"1006270"},"f113r":{"id":"1006270","label":"f113r","next":"1006271"},"f113v":{"id":"1006271","label":"f113v","next":"1006272"},"f114r":{"id":"1006272","label":"f114r","next":"1006273"},"f114v":{"id":"1006273","label":"f114v","next":"1006274"},"f115r":{"id":"1006274","label":"f115r","next":"1006275"},"f115v":{"id":"1006275","label":"f115v","next":"1006276"},"f116r":{"id":"1006276","label":"f116r","next":"1006277"},"f116v":{"id":"1006277","label":"f116v","next":"1006277"}};
+function linkify(root){root.querySelectorAll('a[title^="Click to see folio "]').forEach(function(a){var match=(a.getAttribute('href')||'').match(/^https?:\/\/(?:www\.)?jasondavies\.com\/voynich\/#(f\d+[rv]\d*)$/i);if(!match)return;var entry=catalogue[match[1].toLowerCase()];if(!entry)return;a.href='/browser/default.cfm?v='+encodeURIComponent(entry.id)+'&r='+encodeURIComponent(entry.next);a.classList.add('rr-folio-link');a.title='Open '+entry.label+' in the Folio browser (new tab)';a.rel='noopener';});var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[],node;while((node=walker.nextNode())){if(node.parentElement&&!node.parentElement.closest('a,script,style,textarea,input,code,pre,.codeblock,[contenteditable]'))nodes.push(node);}
+nodes.forEach(function(text){var value=text.nodeValue,rx=/\bf\d{1,3}[rv](?:\d+(?:-\d+)?)?\b/gi,match,last=0,frag=document.createDocumentFragment(),changed=false;
+while((match=rx.exec(value))){var key=match[0].toLowerCase(),entry=catalogue[key];if(!entry)continue;var start=match.index,end=start+match[0].length;
+var token=value.slice(0,start).split(/\s/).pop()+value.slice(start).split(/\s/)[0];if(/:\/\/|www\.|@/i.test(token)||/[\w/]/.test(value[start-1]||'')||/[\w/]/.test(value[end]||''))continue;
+frag.appendChild(document.createTextNode(value.slice(last,start)));var a=document.createElement('a');a.className='rr-folio-link';a.href='/browser/default.cfm?v='+encodeURIComponent(entry.id)+'&r='+encodeURIComponent(entry.next);a.target='_blank';a.rel='noopener';a.title='Open '+entry.label+' in the Folio browser (new tab)';a.textContent=match[0];frag.appendChild(a);last=end;changed=true;}
+if(changed){frag.appendChild(document.createTextNode(value.slice(last)));text.replaceWith(frag);}});}
+function init(){var posts=document.getElementById('content');if(!posts)return;function scan(){posts.querySelectorAll('.post_body').forEach(linkify);}scan();var pending=false;var observer=new MutationObserver(function(){if(!pending){pending=true;requestAnimationFrame(function(){pending=false;observer.disconnect();scan();observer.observe(posts,{childList:true,subtree:true});});}});observer.observe(posts,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+</script>
+<style>
+.rr-cite-button{font:12px/16px system-ui,sans-serif;color:#52616b;background:transparent;border:1px solid transparent;border-radius:5px;padding:7px 8px;min-height:32px;cursor:pointer}.rr-cite-button:hover{background:#eeeadf;border-color:#dfdace}.rr-cite-dialog{width:620px;max-width:calc(100vw - 32px);border:1px solid #bec6ca;border-radius:8px;padding:24px;color:#273640;background:#fff}.rr-cite-dialog::backdrop{background:#0007}.rr-cite-dialog h2{margin:0 0 10px;font:600 21px system-ui}.rr-cite-dialog textarea{width:100%;min-height:150px;font:14px/1.6 system-ui;margin:10px 0}.rr-cite-actions{display:flex;gap:10px;justify-content:flex-end}.rr-cite-actions button{padding:8px 14px;cursor:pointer}.rr-cite-status{font-size:13px;min-height:20px}html[data-rr-night=true] .rr-cite-dialog{background:#222c36;color:#e2eaf0}html[data-rr-night=true] .rr-cite-button{color:#c5dcef}
+</style>
+<script>
+(function(){'use strict';function init(){var posts=document.getElementById('posts');if(!posts)return;
+var dialog=document.createElement('dialog');dialog.className='rr-cite-dialog';dialog.setAttribute('aria-labelledby','rr-cite-title');dialog.innerHTML='<h2 id="rr-cite-title">Cite this post</h2><label for="rr-cite-text">Copy this reference into your notes or bibliography.</label><textarea id="rr-cite-text" readonly></textarea><div class="rr-cite-status" role="status"></div><div class="rr-cite-actions"><button type="button" class="rr-cite-copy">Copy citation</button><button type="button" class="rr-cite-close">Close</button></div>';document.body.appendChild(dialog);var field=dialog.querySelector('textarea'),status=dialog.querySelector('[role=status]');
+dialog.querySelector('.rr-cite-close').addEventListener('click',function(){dialog.close();});dialog.querySelector('.rr-cite-copy').addEventListener('click',function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(field.value).then(function(){status.textContent='Citation copied.';},fallback);}else fallback();});function fallback(){field.focus();field.select();status.textContent='Select Copy from your device menu, or press Ctrl+C (Command+C on Mac).';}
+function decorate(){posts.querySelectorAll('.post').forEach(function(post){var controls=post.querySelector('.post_management_buttons'),link=post.querySelector('.post_head a[href*="#pid"]');if(!controls||!link||controls.querySelector('.rr-cite-button'))return;var button=document.createElement('button');button.type='button';button.className='rr-cite-button';button.textContent='Cite this post';button.addEventListener('click',function(){var author=post.querySelector('.author_information .largetext');var dateNode=post.querySelector('.post_date');var date=dateNode?[].filter.call(dateNode.childNodes,function(n){return n.nodeType===3;}).map(function(n){return n.textContent;}).join('').trim():'';var fast=post.querySelector('.postbit_fastquote'),raw=fast&&fast.getAttribute('onclick'),stamp=raw&&raw.match(/addquote\(['"]\d+['"],\s*['"](\d+)['"]/);if(stamp){date=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}).format(new Date(Number(stamp[1])*1000))+' UTC';}else if(dateNode){var precise=dateNode.querySelector('[title]');if(precise)date=precise.title;}
+field.value=(author?author.textContent.trim():'Unknown author')+'. ('+date+'). '+document.title+'. The Voynich Ninja, post '+link.textContent.trim()+'. '+link.href;status.textContent='';dialog.showModal();field.focus();field.select();});controls.appendChild(button);});}decorate();var observer=new MutationObserver(function(){observer.disconnect();decorate();observer.observe(posts,{childList:true,subtree:true});});observer.observe(posts,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+</script>
+<style id="rr-member-feedback">
+/* Member feedback, thread 6186 page 2: night contrast and genuinely compact pages. */
+html[data-rr-night=true] #logo .rr-logo,
+html[data-rr-night=true] .rr-reading-logo img {
+  background:transparent;
+  border-radius:0;
+  /* Keep green/brown hues while lifting the manuscript lettering for dark paper. */
+  filter:invert(1) hue-rotate(180deg);
+  mix-blend-mode:lighten;
+}
+html[data-rr-night=true] .codeblock {
+  background:#18212a;
+  color:#e2eaf0;
+  border-color:#46515d;
+}
+html[data-rr-night=true] .codeblock .title {
+  color:#c5dcef;
+  border-color:#46515d;
+}
+html[data-rr-night=true] .codeblock code {
+  background:transparent;
+  color:inherit;
+}
+/* Keep reporting easy to find among the quieter utility links. */
+.postbit_buttons>a.postbit_report:link,
+.postbit_buttons>a.postbit_report:visited {
+  border:1px solid #b8c3ca;
+  color:#193b54;
+  font-weight:600;
+}
+html[data-rr-night=true] .postbit_buttons>a.postbit_report:link,
+html[data-rr-night=true] .postbit_buttons>a.postbit_report:visited {
+  border-color:#718394;
+  color:#d6e7f5;
+}
+/* Comfortable keeps its existing reading rhythm; Compact trims the entire page. */
+html[data-rr-density=compact] #logo {padding:4px 0}
+html[data-rr-density=compact] #logo .rr-logo {width:240px}
+html[data-rr-density=compact] #header>.rr-nav {padding-top:4px;padding-bottom:4px}
+html[data-rr-density=compact] .rr-nav-links {row-gap:0}
+html[data-rr-density=compact] .rr-nav .rr-nav-links a {min-height:32px;padding-top:3px;padding-bottom:3px}
+html[data-rr-density=compact] #panel .upper {padding:4px 0}
+html[data-rr-density=compact] #panel .upper input.textbox {padding:4px 8px}
+html[data-rr-density=compact] #panel .upper input.button {min-height:30px;padding:4px 10px}
+html[data-rr-density=compact] #panel .lower {padding:1px 0}
+html[data-rr-density=compact] #panel .lower a {min-height:28px}
+html[data-rr-density=compact] #content {padding-top:8px;padding-bottom:12px}
+html[data-rr-density=compact] .navigation {margin-bottom:4px;line-height:1.4}
+html[data-rr-density=compact] #content>.wrapper>.navigation+br {display:none}
+html[data-rr-density=compact] .thead {padding:7px 12px;font-size:18px;line-height:1.3}
+html[data-rr-density=compact] .tcat {padding:5px 10px;line-height:1.4}
+html[data-rr-density=compact] .tfoot {padding:6px 10px}
+html[data-rr-density=compact] .rr-table-scroll {padding-top:6px}
+html[data-rr-density=compact] .post .post_content,
+html[data-rr-density=compact] .post.classic .post_content {padding:6px 12px}
+html[data-rr-density=compact] .post .post_body {padding:5px 0}
+html[data-rr-density=compact] .post .post_head {padding-bottom:4px}
+html[data-rr-density=compact] .rr-rules {margin-bottom:10px}
+html[data-rr-density=compact] .rr-rules>summary {padding:8px 12px;font-size:18px}
+html[data-rr-density=compact] .rr-rules-content {padding:10px;line-height:1.4}
+html[data-rr-density=compact] .pm_alert,
+html[data-rr-density=compact] .red_alert,
+html[data-rr-density=compact] .yellow_alert {padding-top:7px;padding-bottom:7px;margin-bottom:8px}
+html[data-rr-density=compact] #content>.wrapper:has(>.rr-welcome)>.navigation {padding:10px 20px 3px}
+@media(max-width:760px) {
+  html[data-rr-density=compact] #logo {padding:4px 16px}
+  html[data-rr-density=compact] #logo .rr-logo {width:210px}
+  html[data-rr-density=compact] #header>.rr-nav {padding-top:0;padding-bottom:0}
+  html[data-rr-density=compact] .rr-nav summary {min-height:36px}
+  /* Keep touch targets usable even when spacing is compressed. */
+  html[data-rr-density=compact] .rr-nav .rr-nav-links a {min-height:44px}
+  html[data-rr-density=compact] #panel .upper .wrapper #search {margin-bottom:4px}
+  html[data-rr-density=compact] #panel .lower a {min-height:32px}
+  html[data-rr-density=compact] .rr-forums .rr-forum-row {padding:6px 8px}
+}
+
+</style>
+
+<style id="rr-mobile-review">
+/* Mobile review: preserve a phone-width canvas and readable controls. */
+.rr-account-tools>summary,.rr-mobile-crumb{display:none}
+html[data-rr-night=true] .rr-nav summary{color:#c5dcef}
+html[data-rr-night=true] .author_information a span[style*="color:"]{color:#c5dcef!important}
+html[data-rr-night=true] .author_information a span[style*="green"]{color:#82d795!important}
+html[data-rr-night=true] .pm_alert{background:#40371e;color:#fff0bd;border-color:#8e793e}
+html[data-rr-night=true] .pm_alert a:link,html[data-rr-night=true] .pm_alert a:visited{color:#b9dcff}
+html[data-rr-night=true] .pagination a:link,html[data-rr-night=true] .pagination a:visited{background:#263746;color:#d3e8f7;border-color:#65788a}
+html[data-rr-night=true] .pagination .pagination_current{background:#a6cde8;color:#152b3a;border-color:#a6cde8}
+@media(max-width:760px){
+  #header,#panel,#content,.wrapper,#posts_container,#posts,.post,.post .post_content{min-width:0;max-width:100%}
+  .post_content fieldset{min-width:0;max-width:100%;margin-left:0;margin-right:0}
+  .post_content img.attachment{max-width:100%;height:auto}
+  .post_body table{display:block;max-width:100%;overflow-x:auto}
+  /* The forum's old table cell rules must not stack the smiley grid vertically. */
+  #quick_reply_form table table tbody,.rr-compose table table tbody{display:table-row-group}
+  #quick_reply_form table table tr,.rr-compose table table tr{display:table-row}
+  #quick_reply_form table table td,.rr-compose table table td{display:table-cell;width:auto!important;padding:4px!important}
+  #quick_reply_form #clickable_smilies td,.rr-compose #clickable_smilies td{width:20%!important;height:32px}
+  #quick_reply_form input.textbox,#quick_reply_form textarea,.rr-compose input.textbox,.rr-compose textarea{font-size:16px}
+  #panel .lower .rr-account-tools{margin:0}
+  #panel .lower .rr-account-tools>summary{display:flex;align-items:center;justify-content:space-between;min-height:40px;font-size:13px;cursor:pointer;list-style:none;color:var(--rr-ink)}
+  .rr-account-tools>summary:after{content:'＋'}
+  .rr-account-tools[open]>summary:after{content:'−'}
+  .rr-account-tools>summary::-webkit-details-marker{display:none}
+  #panel .lower #search{float:none;margin:4px 0 8px;display:flex;gap:6px}
+  #panel .lower #search form{display:flex;gap:6px;width:100%;align-items:center}
+  #panel .lower #search input.textbox{font-size:16px;min-width:0;width:100%;flex:1;padding:6px 8px}
+  #panel .lower #search input.button{min-height:36px}
+  #panel .lower .rr-account-content ul{gap:2px 12px}
+  #panel .upper .welcome{font-size:0;line-height:24px}
+  #panel .upper .welcome>strong,#panel .upper .welcome>a{font-size:13px}
+  html[data-rr-density=compact] #panel .upper{padding:2px 0}
+  html[data-rr-density=compact]:not([data-rr-size=small]) .post .post_body{font-size:max(15px,var(--rr-reading-size))}
+  /* One legible forum breadcrumb above two distinct actions; no tiny wrapped trail. */
+  html.rr-reading-mode body .rr-reading-bar{display:grid;grid-template-columns:50px minmax(0,1fr) auto;grid-template-rows:18px 36px;column-gap:8px;row-gap:2px;height:64px;padding:4px 10px}
+  html .rr-reading-bar .rr-reading-logo{grid-column:1;grid-row:1/3;min-width:0}
+  html .rr-reading-bar .rr-reading-logo img{width:50px;height:48px}
+  html .rr-reading-bar .navigation{grid-column:2/-1;grid-row:1;display:flex;align-items:center;margin:0;font-size:0;max-height:18px;line-height:18px;white-space:nowrap;overflow:hidden}
+  .rr-reading-bar .navigation>*{display:none!important}
+  .rr-reading-bar .navigation>a.rr-mobile-crumb{display:block!important;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;line-height:18px}
+  html .rr-reading-bar a.rr-reading-reply:link,html .rr-reading-bar a.rr-reading-reply:visited{grid-column:2;grid-row:2;min-height:36px;height:36px;font-size:12px;padding:6px 10px;display:flex;justify-content:center;align-items:center}
+  html .rr-reading-bar a.rr-reading-subscribe:link,html .rr-reading-bar a.rr-reading-subscribe:visited{grid-column:3;grid-row:2}
+  html.rr-reading-mode{scroll-padding-top:80px}
+  /* Forum threads become readable cards rather than a 700px-wide desktop table. */
+  .rr-table-scroll:has(.thread_status)>.tborder{display:block;min-width:0;width:100%}
+  .rr-table-scroll:has(.thread_status)>.tborder>tbody{display:block;width:100%}
+  .rr-table-scroll:has(.thread_status)>.tborder>tbody>tr:not(.inline_row){max-width:100%}
+  .rr-table-scroll:has(.thread_status) tr:has(>.thead){display:block}
+  .rr-table-scroll:has(.thread_status) tr>.thead{display:block;width:100%}
+  .rr-table-scroll:has(.thread_status) .thead .float_right{float:none;margin-bottom:4px}
+  .rr-table-scroll:has(.thread_status) tr:has(>.tcat){display:flex;flex-wrap:wrap}
+  .rr-table-scroll:has(.thread_status) tr>.tcat{display:block;width:auto!important;flex:1 0 auto;padding:6px!important}
+  .rr-table-scroll tr.inline_row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:2px 6px;padding:10px 8px;border-top:1px solid var(--rr-line)}
+  .rr-table-scroll tr.inline_row>td{display:block;width:auto!important;min-width:0;border:0;padding:0!important;text-align:left!important;white-space:normal!important}
+  .rr-table-scroll tr.inline_row>td:nth-child(1){grid-column:1;grid-row:1}
+  .rr-table-scroll tr.inline_row>td:nth-child(2){grid-column:1;grid-row:2}
+  .rr-table-scroll tr.inline_row>td:nth-child(3){grid-column:2/-1;grid-row:1;font-size:15px;overflow-wrap:anywhere}
+  .rr-table-scroll tr.inline_row>td:nth-child(4){grid-column:2;grid-row:2;font-size:12px}
+  .rr-table-scroll tr.inline_row>td:nth-child(4):before{content:'Replies: '}
+  .rr-table-scroll tr.inline_row>td:nth-child(5){grid-column:3;grid-row:2;font-size:12px}
+  .rr-table-scroll tr.inline_row>td:nth-child(5):before{content:'Views: '}
+  .rr-table-scroll tr.inline_row>td:nth-child(6){grid-column:2/-1;grid-row:3}
+  .rr-table-scroll tr.inline_row .lastpost br{display:none}
+  .rr-table-scroll tr.inline_row .lastpost a{margin-left:4px}
+  .rr-table-scroll tr.inline_row>td:nth-child(7){grid-column:1;grid-row:3}
+}
+
+</style>
+<script>
+(function(){'use strict';
+function init(){
+ var lower=document.querySelector('#panel .lower .wrapper'),search=document.getElementById('search');
+ if(lower&&!lower.querySelector('.rr-account-tools')){
+  var tools=document.createElement('details'),summary=document.createElement('summary'),content=document.createElement('div');
+  tools.className='rr-account-tools';summary.textContent='Account, messages & search';content.className='rr-account-content';
+  var searchForm=search&&(search.closest('form')||search),home=searchForm&&searchForm.parentNode,marker=document.createComment('rr-search-home');
+  if(searchForm)home.insertBefore(marker,searchForm);
+  while(lower.firstChild)content.appendChild(lower.firstChild);
+  tools.appendChild(summary);tools.appendChild(content);lower.appendChild(tools);
+  var phone=matchMedia('(max-width:760px)');function sync(){tools.open=!phone.matches;if(searchForm){if(phone.matches)content.insertBefore(searchForm,content.firstChild);else marker.parentNode.insertBefore(searchForm,marker);}}sync();
+  if(phone.addEventListener)phone.addEventListener('change',sync);
+ }
+ var nav=document.querySelector('.rr-reading-bar .navigation');
+ if(nav&&!nav.querySelector('.rr-mobile-crumb')){
+  var links=nav.querySelectorAll(':scope > a'),last=links[links.length-1];
+  if(last){var crumb=last.cloneNode(true);crumb.className='rr-mobile-crumb';crumb.removeAttribute('id');nav.appendChild(crumb);}
+ }
+}
+if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});
+})();
+
+</script>
+
+<style id="rr-single-line-menu">
+@import url("jscripts/voynich-reading-room/mobile-search.css?v=20261016b");
+@import url("jscripts/voynich-reading-room/mobile-pm.css?v=20261016b");
+.rr-reading-bar{display:none;position:fixed;inset:0 0 auto;z-index:110;background:#fff;border-bottom:1px solid #deded6;box-shadow:0 2px 6px #193b5412}
+html.rr-reading-mode #header{visibility:hidden;pointer-events:none}
+/* Feedback from nablator, post 93033: readable night buttons and source editor. */
+html[data-rr-night=true] input.button,html[data-rr-night=true] button.button{background:#263e52;color:#e4eef5;border-color:#718394}
+html[data-rr-night=true] input.button:hover,html[data-rr-night=true] button.button:hover{background:#364d63;color:#fff}
+html[data-rr-night=true] #content table{color:#dde3e8}
+html[data-rr-night=true] #content fieldset .smalltext,html[data-rr-night=true] #content fieldset label{color:#dde3e8}
+html[data-rr-night=true] #content fieldset legend{color:#f0f5f8}
+html[data-rr-night=true] #content fieldset{border-color:#526270}
+html div.sceditor-container textarea{font:400 14px/1.5 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace!important;letter-spacing:normal;text-transform:none}
+html[data-rr-night=true] div.sceditor-container textarea{background:#1b242e;color:#e2eaf0;border-color:#526270}
+@media(max-width:760px){html div.sceditor-container textarea{font-size:16px!important}}
+.rr-site-menu[hidden]{display:none!important}
+.rr-appearance[hidden]{display:none!important}
+.usercp_nav_item.rr-usercp-appearance{background:none!important;position:relative;padding-left:24px}
+.rr-usercp-appearance:before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:18px;height:18px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3a9 9 0 0 0 0 18h1a2 2 0 0 0 1.5-3.3c-.4-.5-.5-1.2-.2-1.8.3-.6.9-.9 1.6-.9H18a3 3 0 0 0 3-3 9 9 0 0 0-9-9Z' fill='none' stroke='black' stroke-width='1.8'/%3E%3Ccircle cx='7.5' cy='10' r='1'/%3E%3Ccircle cx='10' cy='6.5' r='1'/%3E%3Ccircle cx='15' cy='7' r='1'/%3E%3Ccircle cx='17.5' cy='11' r='1'/%3E%3C/svg%3E") center/contain no-repeat;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3a9 9 0 0 0 0 18h1a2 2 0 0 0 1.5-3.3c-.4-.5-.5-1.2-.2-1.8.3-.6.9-.9 1.6-.9H18a3 3 0 0 0 3-3 9 9 0 0 0-9-9Z' fill='none' stroke='black' stroke-width='1.8'/%3E%3Ccircle cx='7.5' cy='10' r='1'/%3E%3Ccircle cx='10' cy='6.5' r='1'/%3E%3Ccircle cx='15' cy='7' r='1'/%3E%3Ccircle cx='17.5' cy='11' r='1'/%3E%3C/svg%3E") center/contain no-repeat}
+.rr-appearance.rr-appearance-in-cp{position:static;right:auto;bottom:auto;z-index:auto;width:100%;max-width:100%;margin:0 0 18px;scroll-margin-top:64px;color:var(--rr-ink);border:1px solid var(--rr-line);border-radius:6px;background:#fff}
+.rr-appearance-in-cp>summary{border:0;border-radius:0;box-shadow:none;background:transparent;color:inherit;padding:12px 16px;font-size:18px;font-weight:600}
+.rr-appearance-in-cp .rr-appearance-panel{position:static;right:auto;bottom:auto;width:100%;max-height:none;box-shadow:none;border:0;border-radius:0;padding:0 16px 16px}
+.rr-appearance-in-cp .rr-appearance-panel select{max-width:360px}
+html[data-rr-night=true] .rr-appearance.rr-appearance-in-cp{background:#202831;color:#d6e7f5;border-color:#46515d}
+html[data-rr-night=true] .rr-appearance-in-cp>summary{background:transparent;color:inherit}
+.rr-site-menu{position:fixed;z-index:180;top:54px;right:max(10px,calc((100vw - 1184px)/2));width:340px;max-width:calc(100vw - 20px);max-height:calc(100dvh - 66px);overflow:auto;background:#fff;color:#193b54;border:1px solid #bec6ca;border-radius:6px;padding:12px;box-shadow:0 6px 24px #0003}
+.rr-site-menu-heading{display:flex;align-items:center;justify-content:space-between;font-size:17px;font-weight:600}
+.rr-site-menu button.rr-close-menu,.rr-menu-toggle,.rr-header-appearance{font:13px/1.3 system-ui,sans-serif;cursor:pointer;background:transparent;color:inherit;border:1px solid #b8c3ca;border-radius:4px;min-height:40px;padding:7px 10px}
+.rr-site-menu .rr-menu-links{display:grid;grid-template-columns:1fr 1fr;gap:2px 8px;margin:8px 0;padding:0;list-style:none}
+.rr-site-menu .rr-menu-links a{display:flex;align-items:center;min-height:40px;font-size:13px;color:inherit;padding:6px;border-radius:4px;overflow-wrap:anywhere}
+.rr-site-menu .rr-menu-links a:hover{background:#eeeadf;text-decoration:none}
+.rr-site-menu .rr-appearance-in-menu{position:static;right:auto;bottom:auto;font:13px/1.5 system-ui,sans-serif;color:inherit}
+.rr-site-menu .rr-appearance-in-menu>summary{box-shadow:none;border:0;border-top:1px solid #d3d9dc;border-radius:0;background:transparent;color:inherit;padding:12px 6px;min-height:44px}
+.rr-site-menu .rr-appearance-in-menu>summary:after{content:' ＋'}
+.rr-site-menu .rr-appearance-in-menu[open]>summary:after{content:' −'}
+.rr-site-menu .rr-appearance-panel{position:static;bottom:auto;right:auto;width:100%;max-height:none;border:0;border-radius:0;box-shadow:none;padding:6px}
+html.rr-reading-mode body .rr-reading-bar{display:flex;align-items:center;gap:8px;height:48px;padding:4px max(10px,calc((100vw - 1184px)/2))}
+html .rr-reading-bar .rr-reading-logo{flex:0 0 120px;min-width:0}
+html .rr-reading-bar .rr-reading-logo img{width:120px;height:40px}
+html .rr-reading-bar .navigation{display:flex;flex:1;align-items:center;min-width:0;max-height:20px;margin:0;font-size:0;line-height:20px;white-space:nowrap;overflow:hidden}
+html .rr-reading-bar .navigation>*{display:none!important}
+html .rr-reading-bar .navigation>.rr-mobile-crumb{display:block!important;flex:1;min-width:0;font-size:13px;line-height:20px;text-overflow:ellipsis;overflow:hidden}
+html .rr-reading-bar a.rr-reading-reply:link,html .rr-reading-bar a.rr-reading-reply:visited{display:flex;align-items:center;justify-content:center;font-size:12px;min-height:36px;height:36px;padding:6px 9px;white-space:nowrap;margin:0}
+.rr-reading-bar .rr-menu-toggle{flex:0 0 auto;white-space:nowrap;min-height:40px}
+html.rr-reading-mode{scroll-padding-top:64px}
+html[data-rr-night=true] .rr-site-menu{background:#202831;color:#d6e7f5;border-color:#718394}
+html[data-rr-night=true] .rr-site-menu .rr-menu-links a:hover{background:#364453}
+html[data-rr-night=true] .rr-site-menu .rr-appearance-in-menu>summary{background:transparent;color:#d6e7f5;border-color:#46515d}
+@media(max-width:760px){
+ html .rr-reading-bar .rr-reading-logo{flex-basis:96px}
+ html .rr-reading-bar .rr-reading-logo img{width:96px;height:36px}
+ html .rr-reading-bar a.rr-reading-subscribe:link,html .rr-reading-bar a.rr-reading-subscribe:visited{display:none}
+ .rr-site-menu{right:10px}
+}
+@media print{.rr-site-menu,.rr-menu-toggle,.rr-header-appearance{display:none!important}}
+/* Night audit: editor chrome, menus, metadata and moderation rows. */
+blockquote [data-rr-quote-colour]{color:inherit!important}
+blockquote [data-rr-quote-paper]{background-color:transparent!important}
+/* Only the timestamp wrapper floats. MyBB's nested relative-date span stays inline. */
+blockquote.mycode_quote cite > span span{float:none;display:inline;margin:0}
+html[data-rr-night=true] .post .edited_post a:link,html[data-rr-night=true] .post .edited_post a:visited{color:#bbc9d5}
+html[data-rr-night=true] .navigation{color:#bbc9d5}
+html[data-rr-night=true] .tfoot a:link,html[data-rr-night=true] .tfoot a:visited,html[data-rr-night=true] .post_meta a:link,html[data-rr-night=true] .post_meta a:visited,html[data-rr-night=true] blockquote cite span{color:#bbc9d5}
+html[data-rr-night=true] a[href*="user-"] span[style*="color"],html[data-rr-night=true] a[href*="member.php?action=profile"] span[style*="color"]{color:#c5dcef!important}
+html[data-rr-night=true] a[href*="user-"] [style*="green"],html[data-rr-night=true] a[href*="member.php?action=profile"] [style*="green"],html[data-rr-night=true] .reputation_positive,html[data-rr-night=true] [class*="tyl_rcvdlikesrange_"]{color:#82d795!important}
+html[data-rr-night=true] .reputation_negative{color:#ffaba6}
+html[data-rr-night=true] .trow_shaded,html[data-rr-night=true] .trow_deleted{background:#3b2c29;color:#f0dfd8;border-color:#715b54}
+html[data-rr-night=true] div.sceditor-container,html[data-rr-night=true] div.sceditor-container iframe{background:#1b242e;color:#e2eaf0;border-color:#65717d}
+html[data-rr-night=true] div.sceditor-toolbar{background:#29323c;color:#e2eaf0;border-color:#65717d}
+html[data-rr-night=true] div.sceditor-group{background:#202831;border-color:#526270}
+html[data-rr-night=true] .sceditor-button{color:#e2eaf0;border-color:transparent}
+html[data-rr-night=true] .sceditor-button:hover,html[data-rr-night=true] .sceditor-button.active,html[data-rr-night=true] .sceditor-button:active{background:#3a536a;border-color:#a6cde8}
+html[data-rr-night=true] .sceditor-button div,html[data-rr-night=true] div.sceditor-grip{filter:invert(.9) hue-rotate(180deg)}
+html[data-rr-night=true] .sceditor-button svg{fill:#e2eaf0}
+html[data-rr-night=true] .sceditor-button.disabled div{opacity:.45}
+html[data-rr-night=true] div.sceditor-dropdown{background:#202831;color:#e2eaf0;border-color:#718394;box-shadow:0 3px 12px #0008}
+html[data-rr-night=true] div.sceditor-dropdown label,html[data-rr-night=true] div.sceditor-dropdown a:link,html[data-rr-night=true] div.sceditor-dropdown a:visited{color:#e2eaf0}
+html[data-rr-night=true] div.sceditor-dropdown a:hover:not(.sceditor-color-option){background:#3a536a;color:#fff}
+html[data-rr-night=true] div.sceditor-dropdown input,html[data-rr-night=true] div.sceditor-dropdown textarea,html[data-rr-night=true] div.sceditor-dropdown select{background:#1b242e;color:#e2eaf0;border-color:#718394}
+html[data-rr-night=true] div.sceditor-dropdown .button{background:#263e52;color:#e4eef5;border-color:#718394}
+html[data-rr-night=true] div.sceditor-dropdown .button:hover{background:#364d63;color:#fff}
+html[data-rr-night=true] div.sceditor-dropdown .sceditor-color-option{border-color:#526270}
+html[data-rr-night=true] input::placeholder,html[data-rr-night=true] textarea::placeholder{color:#b1bac3;opacity:1}
+html[data-rr-night=true] input:focus-visible,html[data-rr-night=true] textarea:focus-visible,html[data-rr-night=true] select:focus-visible,html[data-rr-night=true] button:focus-visible,html[data-rr-night=true] .sceditor-button:focus-visible{outline:2px solid #88c9ff;outline-offset:2px}
+
+
+</style>
+<script>
+(function(){'use strict';
+function init(){
+ if(document.querySelector('.rr-site-menu'))return;
+ var header=document.getElementById('header'),logo=document.querySelector('#logo a'),appearance=document.querySelector('.rr-appearance'),bar=document.querySelector('.rr-reading-bar'),originalNav=document.querySelector('#content .navigation');
+ if(!header||!logo||!appearance)return;
+ if(!bar){
+  bar=document.createElement('nav');bar.className='rr-reading-bar';bar.setAttribute('aria-label','Page navigation');
+  var l=logo.cloneNode(true);l.className='rr-reading-logo';bar.appendChild(l);
+  if(originalNav){var n=originalNav.cloneNode(true);n.querySelectorAll('[id],script,.pagination').forEach(function(e){e.remove();});bar.appendChild(n);}
+  document.body.appendChild(bar);
+  function update(){var small=window.scrollY>Math.max(160,header.offsetHeight+20);document.documentElement.classList.toggle('rr-reading-mode',small);bar.setAttribute('aria-hidden',String(!small));header.inert=small;}
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+ }
+ var crumbs=bar.querySelector('.navigation');
+ if(crumbs&&!crumbs.querySelector('.rr-mobile-crumb')){var links=crumbs.querySelectorAll(':scope>a'),last=links[links.length-1];if(last){var crumb=last.cloneNode(true);crumb.className='rr-mobile-crumb';crumbs.appendChild(crumb);}}
+ var menu=document.createElement('section');menu.className='rr-site-menu';menu.id='rr-site-menu';menu.hidden=true;menu.setAttribute('aria-label','Forum menu');
+ var heading=document.createElement('div');heading.className='rr-site-menu-heading';heading.textContent='Menu';
+ var close=document.createElement('button');close.type='button';close.className='rr-close-menu';close.textContent='Close';heading.appendChild(close);menu.appendChild(heading);
+ var list=document.createElement('ul');list.className='rr-menu-links';
+ function add(a){var li=document.createElement('li'),copy=a.cloneNode(true);copy.removeAttribute('id');copy.removeAttribute('class');copy.querySelectorAll('svg,img').forEach(function(e){e.remove();});li.appendChild(copy);list.appendChild(li);}
+ document.querySelectorAll('#header .rr-nav-links a').forEach(add);
+ document.querySelectorAll('#panel .lower a').forEach(add);
+ var subscription=bar.querySelector('.rr-reading-subscribe');if(subscription)add(subscription);
+ menu.appendChild(list);appearance.hidden=true;document.body.appendChild(menu);
+ var profileNav=document.getElementById('usercpprofile_e');
+ if(profileNav){var row=document.createElement('tr'),cell=document.createElement('td'),link=document.createElement('a');cell.className='trow1 smalltext';link.className='usercp_nav_item rr-usercp-appearance';link.href='usercp.php?action=options#rr-appearance-settings';link.textContent='Appearance';cell.appendChild(link);row.appendChild(cell);profileNav.appendChild(row);}
+ var optionsAction=document.querySelector('input[name="action"][value="do_options"]'),optionsForm=optionsAction&&optionsAction.form;
+ if(optionsForm){var table=optionsForm.querySelector(':scope>table'),firstRow=table&&table.rows[0],main=firstRow&&firstRow.cells[firstRow.cells.length-1];if(main){appearance.id='rr-appearance-settings';appearance.classList.add('rr-appearance-in-cp');appearance.hidden=false;appearance.open=true;main.insertBefore(appearance,main.firstChild);if(location.hash==='#rr-appearance-settings')appearance.scrollIntoView({block:'start'});}}
+ var toggle=document.createElement('button');toggle.type='button';toggle.className='rr-menu-toggle';toggle.textContent='☰ Menu';toggle.setAttribute('aria-controls',menu.id);toggle.setAttribute('aria-expanded','false');bar.appendChild(toggle);
+ var lastFocus;
+ function setOpen(open,trigger){menu.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open){lastFocus=trigger||toggle;}else{appearance.open=false;if(lastFocus&&lastFocus.isConnected)lastFocus.focus();}}
+ toggle.addEventListener('click',function(){setOpen(menu.hidden,toggle);});close.addEventListener('click',function(){setOpen(false);});
+ document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.target)&&e.target!==toggle)setOpen(false);});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){e.preventDefault();setOpen(false);}});
+}
+if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});
+})();
+
+/* Reading Room only: recognise copied theme ink/paper, not intentional accent colours. */
+(function(){'use strict';
+ var ink=['dde3e8','dce3e9','e2eaf0','c5dcef','bbc9d5','b1bac3','d6e7f5','e4eef5','f0f5f8','ffffff','333333','52616b','273640','193b54','657078','88c9ff','b9dcff'];
+ var paper=['171c22','1b242e','202831','20262e','29323c','222c36','18212a','243e53','ffffff','f5f2eb','f5f3ed','eeeadf','eeeee7','faf9f5'];
+ function key(value){value=String(value||'').trim().toLowerCase();var m=value.match(/^#([\da-f]{3}|[\da-f]{6})$/);if(m)return m[1].length===3?m[1].replace(/./g,function(c){return c+c;}):m[1];m=value.match(/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)(?:\s*,\s*([\d.]+))?\s*\)$/);if(m&&(!m[4]||Number(m[4])===1))return m.slice(1,4).map(function(n){return Number(n).toString(16).padStart(2,'0');}).join('');return value==='white'?'ffffff':value;}
+ function isInk(v){return ink.indexOf(key(v))!==-1;}
+ function isPaper(v){return paper.indexOf(key(v))!==-1;}
+ function mark(root){root.querySelectorAll('blockquote [style],blockquote font[color]').forEach(function(e){if(e.closest('code,pre,.codeblock'))return;var colour=e.style.color||(e.tagName==='FONT'?e.getAttribute('color'):'');if(isInk(colour))e.setAttribute('data-rr-quote-colour','');else e.removeAttribute('data-rr-quote-colour');if(isPaper(e.style.backgroundColor))e.setAttribute('data-rr-quote-paper','');else e.removeAttribute('data-rr-quote-paper');});}
+ var watched=new WeakSet();
+ function watch(root){if(!root||watched.has(root))return;watched.add(root);mark(root);var queued=false;new MutationObserver(function(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;mark(root);});}).observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['style','color']});}
+ window.RRQuoteColours={isInk:isInk,isPaper:isPaper,watch:watch};
+ function init(){watch(document.body);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Reading Room quote headers: use MyBB's already-localised original timestamp. */
+(function(){'use strict';
+ function fix(){document.querySelectorAll('blockquote.mycode_quote cite > span span[title]').forEach(function(span){var date=span.getAttribute('title');if(date&&/\d/.test(date)&&span.textContent!==date)span.textContent=date;});}
+ function init(){fix();var queued=false;new MutationObserver(function(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;fix();});}).observe(document.body,{subtree:true,childList:true});}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Normalize copied font sizes and theme colours in Reading Room's rich editor. */
+(function(){'use strict';
+ var attached=new WeakSet();
+ function cleanHTML(html){
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  doc.querySelectorAll('style').forEach(function(e){e.remove();});
+  doc.body.querySelectorAll('*').forEach(function(e){
+   e.style.removeProperty('font-size');e.style.removeProperty('line-height');
+   var colours=window.RRQuoteColours;
+   if(colours&&colours.isInk(e.style.color))e.style.removeProperty('color');
+   if(colours&&colours.isPaper(e.style.backgroundColor))e.style.removeProperty('background-color');
+   if(e.tagName==='FONT'&&colours&&colours.isInk(e.getAttribute('color')))e.removeAttribute('color');
+   if(e.tagName==='FONT')e.removeAttribute('size');
+   if(e.tagName==='SMALL'||e.tagName==='BIG'){var span=doc.createElement('span');while(e.firstChild)span.appendChild(e.firstChild);e.replaceWith(span);}
+  });
+  return doc.body.innerHTML;
+ }
+ function cleanBBCode(value){
+  var stack=[];
+  return value.split(/(\[(?:code|php)(?:=[^\]]*)?\][\s\S]*?\[\/(?:code|php)\])/gi).map(function(part){
+   if(/^\[(?:code|php)(?:=|\])/i.test(part))return part;
+   return part.replace(/\[size(?:=[^\]]*)?\]|\[\/size\]/gi,'').replace(/\[color\s*=\s*([^\]]+)\]|\[\/color\]/gi,function(tag,colour){
+    if(colour!==undefined){var drop=!!(window.RRQuoteColours&&RRQuoteColours.isInk(colour.replace(/^['"]|['"]$/g,'')));stack.push(drop);return drop?'':tag;}
+    return stack.pop()?'':tag;
+   });
+  }).join('');
+ }
+ function attach(){
+  if(!window.jQuery||!jQuery.fn.sceditor)return;
+  document.querySelectorAll('textarea').forEach(function(textarea){
+   var editor=jQuery(textarea).sceditor('instance');
+   if(!editor||attached.has(editor))return;
+   attached.add(editor);
+   textarea.dataset.rrReadablePaste='true';
+   editor.bind('pasteraw',function(event){var data=event.detail;if(data&&data.html)data.html=cleanHTML(data.html);},false,true);
+   editor.bind('paste',function(event){var data=event.detail;if(data&&typeof data.val==='string')data.val=cleanBBCode(data.val);},false,true);
+  });
+ }
+ function init(){attach();var queued=false;new MutationObserver(function(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;attach();});}).observe(document.body,{childList:true,subtree:true});}
+ if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});
+})();
+
+/* Theme the editor document, not the user's post HTML or saved BBCode. */
+(function(){'use strict';
+ var documents=new Set();
+ var css='blockquote [data-rr-quote-colour]{color:inherit!important}blockquote [data-rr-quote-paper]{background-color:transparent!important}'+
+ 'html[data-rr-editor-night=true]{color-scheme:dark;background:#1b242e;color:#e2eaf0}'+
+ 'html[data-rr-editor-night=true] body,html[data-rr-editor-night=true] p,html[data-rr-editor-night=true] table,html[data-rr-editor-night=true] code:before{color:#e2eaf0}'+
+ 'html[data-rr-editor-night=true] body{background:#1b242e;caret-color:#fff}'+
+ 'html[data-rr-editor-night=true] a{color:#88c9ff;text-decoration:underline}'+
+ 'html[data-rr-editor-night=true] blockquote,html[data-rr-editor-night=true] code{background:#29323c;color:#e2eaf0;border-color:#65717d}'+
+ 'html[data-rr-editor-night=true] blockquote cite,html[data-rr-editor-night=true] code:before,html[data-rr-editor-night=true] td,html[data-rr-editor-night=true] table{border-color:#65717d}'+
+ 'html[data-rr-editor-night=true] ::selection{background:#385e7c;color:#fff}';
+ function sync(){documents.forEach(function(doc){if(!doc.defaultView||!doc.defaultView.frameElement||!doc.defaultView.frameElement.isConnected){documents.delete(doc);return;}doc.documentElement.dataset.rrEditorNight=document.documentElement.dataset.rrNight||'false';});}
+ function attach(){if(!window.jQuery||!jQuery.fn.sceditor)return;document.querySelectorAll('textarea').forEach(function(textarea){var editor=jQuery(textarea).sceditor('instance');if(!editor)return;var body=editor.getBody(),doc=body&&body.ownerDocument;if(!doc||documents.has(doc))return;var style=doc.createElement('style');style.id='rr-editor-night';style.textContent=css;doc.head.appendChild(style);if(window.RRQuoteColours)RRQuoteColours.watch(body);documents.add(doc);});sync();}
+ function init(){attach();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['data-rr-night']});var queued=false;new MutationObserver(function(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;attach();});}).observe(document.body,{subtree:true,childList:true});}
+ if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});
+})();
+
+(function(){var s=document.createElement("script");s.src="jscripts/voynich-reading-room/mobile-search.js?v=20261016b";document.head.appendChild(s);})();
+(function(){var s=document.createElement("script");s.src="jscripts/voynich-reading-room/mobile-pm.js?v=20261016b";document.head.appendChild(s);})();
+</script>
+
+
+	
+	
+	<div class="float_left">
+		
+<div class="pagination">
+<span class="pages">Pages (2):</span>
+
+ <span class="pagination_current">1</span>
+
+<a href="thread-710-page-2.html" class="pagination_page">2</a>
+
+<a href="thread-710-page-2.html" class="pagination_next">Next &raquo;</a>
+
+</div>
+
+	</div>
+	<div class="float_right">
+		
+	</div>
+	
+	<table border="0" cellspacing="0" cellpadding="5" class="tborder tfixed clear">
+		<tr>
+			<td class="thead">
+				<div class="float_right">
+					<span class="smalltext"><strong><a href="javascript:void(0)" id="thread_modes">Thread modes</a></strong></span>
+				</div>
+				<div>
+					<strong>f116v wiki project</strong>
+				</div>
+			</td>
+		</tr>
+<tr><td id="posts_container">
+	<div id="posts" data-rr-starter="68">
+		
+
+<a name="pid5276" id="pid5276"></a>
+<div class="post rr-post " style="" id="post_5276" data-rr-author="68">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-68.html"><img src="https://www.gravatar.com/avatar/467fbde5c1e06a0da2c8082e82a31a0e?s=90&amp;r=r&amp;d=mm" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-68.html"><span style="color:#D4AF37;">Koen G</span></a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Moderator<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>10,719</b></span><span>Threads: <b>442</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 10,719<br />
+	Threads: 442<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />-->
+	Joined: Mar 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=68"><strong class="reputation_positive">11</strong></a>
+
+
+
+<br />Country: <img src="images/flags/belgium.png" alt="Belgium" title="Belgium" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5276.html#pid5276" title="f116v wiki project">#1</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 11:07 AM <span class="post_edit" id="edited_by_5276">
+<span class="edited_post">(This post was last modified: 01-09-2016, 12:21 PM by <a href="https://www.voynich.ninja/user-68.html">Koen G</a>.)</span>
+</span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5276">
+		An exciting project is going on on the You are not allowed to view links. <a href="https://www.voynich.ninja/member.php?action=register">Register</a> or <a href="https://www.voynich.ninja/member.php?action=login">Login</a> to view.. We are gathering all possible readings for the marginalia on this folio. The goal is to compile a table with possible glyph readings. This thread is for the discussion of this project. I think the first questions we should ask are:<br />
+<br />
+<ul class="mycode_list"><li>are there any problems with any of the proposed readings?<br />
+</li>
+<li>are there any additional readings for glyphs that have not yet been mentioned- regardless of whether the word would still make sense or not? <br />
+</li>
+</ul>
+I will edit this first post to reflect the discussion in the thread and add stuff from the wiki. Anton and David, feel free to edit as well! I remove all things between brackets because we are looking for possible glyph readings, <span style="text-decoration: line-through;" class="mycode_s">not for what people wish was there</span> not for possible abbreviations yet. Duplicates are omitted. For references and background, see wiki.<br />
+<br />
+<br />
+<br />
+<span style="font-weight: bold;" class="mycode_b">Line 0</span><br />
+<span style="font-weight: bold;" class="mycode_b"><img src="https://herculeaf.files.wordpress.com/2016/03/line0.jpg?w=616" loading="lazy"  alt="[Image: line0.jpg?w=616]" class="mycode_img" /></span><br />
+<br />
+<br />
+<div class="codeblock"><div class="title">Code:</div><div class="body" dir="ltr"><code>- poxleber umen  putriter
+- p**labo* pinŠn pati*er</code></div></div><br />
+<br />
+<span style="font-weight: bold;" class="mycode_b">Line1</span><br />
+<span style="font-weight: bold;" class="mycode_b"><img src="https://herculeaf.files.wordpress.com/2016/03/line1.jpg?w=616" loading="lazy"  alt="[Image: line1.jpg?w=616]" class="mycode_img" /></span><br />
+<br />
+<br />
+<div class="codeblock"><div class="title">Code:</div><div class="body" dir="ltr"><code>- michiton  oladabas   + multos + te + tccr cerc + portas  + M +   
+- an chiton olei dabas + multas + tc + tta  cere + porta8  + n +
+- nuchiton  ola  dabas + miltos + cc + tav  terc + noovca8 
+- anthicon  ola6..ba8. + m–Lcò8 +    + tar  cev‡ +  
+- anchiton             + mlco8  +    + tar  tere + 
+- ancicon         </code></div></div><br />
+<br />
+<span style="font-weight: bold;" class="mycode_b">Line2</span><br />
+<img src="https://herculeaf.files.wordpress.com/2016/03/line2.jpg?w=616" loading="lazy"  alt="[Image: line2.jpg?w=616]" class="mycode_img" /><br />
+<br />
+<br />
+<div class="codeblock"><div class="title">Code:</div><div class="body" dir="ltr"><code>- fix + man IX + mor IX + vix + altra + matura +
+- siX + j?ariX + moriX  + viX + abta  + ma+ria + 
+- sis + marix  + mo*ix  +     + alma  + mama
+-  ix + andiix +              + abia  + ma(+)na +</code></div></div><br />
+<br />
+<span style="font-weight: bold;" class="mycode_b">Line3</span><br />
+<img src="https://herculeaf.files.wordpress.com/2016/03/line3.jpg?w=616" loading="lazy"  alt="[Image: line3.jpg?w=616]" class="mycode_img" /><br />
+<br />
+<br />
+<div class="codeblock"><div class="title">Code:</div><div class="body" dir="ltr"><code>- pals en pbrey  so nim geismich o
+- val8e^, vbreY  o  mm  gas mich 
+- valsen  ub ren        gal
+- pal8ch  ubven</code></div></div>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5276">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5276"><span>Reply</span></div><script>$(function(){quick_quote(5276,"Koen G",1472724436);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5276">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5276" style=""></span><span id="tyl_title_collapsed_5276" style="display: none;"></span><br />
+	<span id="tyl_data_5276" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=68" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5276" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5277" id="pid5277"></a>
+<div class="post rr-post " style="" id="post_5277" data-rr-author="41">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-41.html"><img src="https://www.voynich.ninja/uploads/avatars/avatar_41.jpg?dateline=1453821725" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-41.html">MarcoP</a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Armarius<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>3,037</b></span><span>Threads: <b>94</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 3,037<br />
+	Threads: 94<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />-->
+	Joined: Jan 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=41"><strong class="reputation_positive">7</strong></a>
+
+
+<br />Location: Italy
+
+
+<br />Country: <img src="images/flags/italy.png" alt="Italy" title="Italy" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5277.html#pid5277" title="RE: f116v wiki project">#2</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 11:30 AM <span class="post_edit" id="edited_by_5277">
+<span class="edited_post">(This post was last modified: 01-09-2016, 11:31 AM by <a href="https://www.voynich.ninja/user-41.html">MarcoP</a>.)</span>
+</span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5277">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5277">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5277"><span>Reply</span></div><script>$(function(){quick_quote(5277,"MarcoP",1472725845);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="" id="tyl_5277">
+<div class="post_controls tyllist ">
+	<a href="javascript:void(0)" onclick="thankyoulike.tgl(5277);return false;" title="[+]" id="tyl_a_expcol_5277"><img src="https://www.voynich.ninja/images/collapse_collapsed.png" alt="[+]" id="tyl_i_expcol_5277" /></a> 
+	<span id="tyl_title_5277" style="display: none;">The following 1 user says Thank You to <a href="https://www.voynich.ninja/user-41.html">MarcoP</a> for this post:</span><span id="tyl_title_collapsed_5277" style="">1 user says Thank You to <a href="https://www.voynich.ninja/user-41.html">MarcoP</a> for this post</span><br />
+	<span id="tyl_data_5277" style="display: none;">&nbsp;&nbsp;• <span class="smalltext"></span><a href="user-26.html" class="smalltext" title='Thursday 01st September 2016 (17:51)'>Helmut Winkler</a></span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=41" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5277" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5278" id="pid5278"></a>
+<div class="post rr-post " style="" id="post_5278" data-rr-author="68">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-68.html"><img src="https://www.gravatar.com/avatar/467fbde5c1e06a0da2c8082e82a31a0e?s=90&amp;r=r&amp;d=mm" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-68.html"><span style="color:#D4AF37;">Koen G</span></a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Moderator<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>10,719</b></span><span>Threads: <b>442</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 10,719<br />
+	Threads: 442<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />-->
+	Joined: Mar 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=68"><strong class="reputation_positive">11</strong></a>
+
+
+
+<br />Country: <img src="images/flags/belgium.png" alt="Belgium" title="Belgium" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5278.html#pid5278" title="RE: f116v wiki project">#3</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 11:32 AM <span class="post_edit" id="edited_by_5278">
+<span class="edited_post">(This post was last modified: 01-09-2016, 11:41 AM by <a href="https://www.voynich.ninja/user-68.html">Koen G</a>.)</span>
+</span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5278">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5278">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5278"><span>Reply</span></div><script>$(function(){quick_quote(5278,"Koen G",1472725973);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5278">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5278" style=""></span><span id="tyl_title_collapsed_5278" style="display: none;"></span><br />
+	<span id="tyl_data_5278" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=68" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5278" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5279" id="pid5279"></a>
+<div class="post rr-post " style="" id="post_5279" data-rr-author="41">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-41.html"><img src="https://www.voynich.ninja/uploads/avatars/avatar_41.jpg?dateline=1453821725" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-41.html">MarcoP</a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Armarius<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>3,037</b></span><span>Threads: <b>94</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 3,037<br />
+	Threads: 94<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />-->
+	Joined: Jan 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=41"><strong class="reputation_positive">7</strong></a>
+
+
+<br />Location: Italy
+
+
+<br />Country: <img src="images/flags/italy.png" alt="Italy" title="Italy" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5279.html#pid5279" title="RE: f116v wiki project">#4</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 11:44 AM <span class="post_edit" id="edited_by_5279"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5279">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5279">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5279"><span>Reply</span></div><script>$(function(){quick_quote(5279,"MarcoP",1472726656);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5279">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5279" style=""></span><span id="tyl_title_collapsed_5279" style="display: none;"></span><br />
+	<span id="tyl_data_5279" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=41" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5279" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5280" id="pid5280"></a>
+<div class="post rr-post " style="" id="post_5280" data-rr-author="68">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-68.html"><img src="https://www.gravatar.com/avatar/467fbde5c1e06a0da2c8082e82a31a0e?s=90&amp;r=r&amp;d=mm" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-68.html"><span style="color:#D4AF37;">Koen G</span></a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Moderator<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>10,719</b></span><span>Threads: <b>442</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 10,719<br />
+	Threads: 442<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />-->
+	Joined: Mar 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=68"><strong class="reputation_positive">11</strong></a>
+
+
+
+<br />Country: <img src="images/flags/belgium.png" alt="Belgium" title="Belgium" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5280.html#pid5280" title="RE: f116v wiki project">#5</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 11:53 AM <span class="post_edit" id="edited_by_5280"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5280">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5280">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5280"><span>Reply</span></div><script>$(function(){quick_quote(5280,"Koen G",1472727183);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5280">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5280" style=""></span><span id="tyl_title_collapsed_5280" style="display: none;"></span><br />
+	<span id="tyl_data_5280" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=68" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5280" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5281" id="pid5281"></a>
+<div class="post rr-post " style="" id="post_5281" data-rr-author="41">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-41.html"><img src="https://www.voynich.ninja/uploads/avatars/avatar_41.jpg?dateline=1453821725" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-41.html">MarcoP</a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Armarius<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>3,037</b></span><span>Threads: <b>94</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 3,037<br />
+	Threads: 94<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />-->
+	Joined: Jan 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=41"><strong class="reputation_positive">7</strong></a>
+
+
+<br />Location: Italy
+
+
+<br />Country: <img src="images/flags/italy.png" alt="Italy" title="Italy" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5281.html#pid5281" title="RE: f116v wiki project">#6</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 12:03 PM <span class="post_edit" id="edited_by_5281"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5281">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5281">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5281"><span>Reply</span></div><script>$(function(){quick_quote(5281,"MarcoP",1472727821);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5281">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5281" style=""></span><span id="tyl_title_collapsed_5281" style="display: none;"></span><br />
+	<span id="tyl_data_5281" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=41" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5281" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5282" id="pid5282"></a>
+<div class="post rr-post " style="" id="post_5282" data-rr-author="27">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-27.html"><img src="https://www.voynich.ninja/uploads/avatars/avatar_27.jpg?dateline=1611255495" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-27.html">ReneZ</a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Armoire<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>4,494</b></span><span>Threads: <b>170</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 4,494<br />
+	Threads: 170<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,324</span> in 1,870 posts</span>
+<br />
+Thanks Given: 579<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,324</span> in 1,870 posts</span>
+<br />
+Thanks Given: 579<br />-->
+	Joined: Jan 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=27"><strong class="reputation_positive">10</strong></a>
+
+
+
+<br />Country: <img src="images/flags/thailand.png" alt="Thailand" title="Thailand" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5282.html#pid5282" title="RE: f116v wiki project">#7</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 12:08 PM <span class="post_edit" id="edited_by_5282"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5282">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5282">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5282"><span>Reply</span></div><script>$(function(){quick_quote(5282,"ReneZ",1472728084);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5282">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5282" style=""></span><span id="tyl_title_collapsed_5282" style="display: none;"></span><br />
+	<span id="tyl_data_5282" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=27" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5282" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5283" id="pid5283"></a>
+<div class="post rr-post " style="" id="post_5283" data-rr-author="68">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-68.html"><img src="https://www.gravatar.com/avatar/467fbde5c1e06a0da2c8082e82a31a0e?s=90&amp;r=r&amp;d=mm" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-68.html"><span style="color:#D4AF37;">Koen G</span></a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Moderator<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>10,719</b></span><span>Threads: <b>442</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 10,719<br />
+	Threads: 442<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">5,203</span> in 2,919 posts</span>
+<br />
+Thanks Given: 5048<br />-->
+	Joined: Mar 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=68"><strong class="reputation_positive">11</strong></a>
+
+
+
+<br />Country: <img src="images/flags/belgium.png" alt="Belgium" title="Belgium" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5283.html#pid5283" title="RE: f116v wiki project">#8</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 12:24 PM <span class="post_edit" id="edited_by_5283"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5283">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5283">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5283"><span>Reply</span></div><script>$(function(){quick_quote(5283,"Koen G",1472729052);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5283">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5283" style=""></span><span id="tyl_title_collapsed_5283" style="display: none;"></span><br />
+	<span id="tyl_data_5283" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=68" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5283" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5284" id="pid5284"></a>
+<div class="post rr-post " style="" id="post_5284" data-rr-author="27">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-27.html"><img src="https://www.voynich.ninja/uploads/avatars/avatar_27.jpg?dateline=1611255495" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-27.html">ReneZ</a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Armoire<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>4,494</b></span><span>Threads: <b>170</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 4,494<br />
+	Threads: 170<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,324</span> in 1,870 posts</span>
+<br />
+Thanks Given: 579<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,324</span> in 1,870 posts</span>
+<br />
+Thanks Given: 579<br />-->
+	Joined: Jan 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=27"><strong class="reputation_positive">10</strong></a>
+
+
+
+<br />Country: <img src="images/flags/thailand.png" alt="Thailand" title="Thailand" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5284.html#pid5284" title="RE: f116v wiki project">#9</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 12:28 PM <span class="post_edit" id="edited_by_5284"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5284">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5284">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5284"><span>Reply</span></div><script>$(function(){quick_quote(5284,"ReneZ",1472729314);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5284">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5284" style=""></span><span id="tyl_title_collapsed_5284" style="display: none;"></span><br />
+	<span id="tyl_data_5284" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=27" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5284" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+
+<a name="pid5285" id="pid5285"></a>
+<div class="post rr-post " style="" id="post_5285" data-rr-author="41">
+<div class="post_author">
+	
+<div class="author_avatar"><a href="user-41.html"><img src="https://www.voynich.ninja/uploads/avatars/avatar_41.jpg?dateline=1453821725" alt="" width="55" height="55" /></a></div>
+
+	<div class="author_information">
+			<strong><span class="largetext"><a href="https://www.voynich.ninja/user-41.html">MarcoP</a></span></strong> 
+<img src="https://www.voynich.ninja/images/buddy_offline.png" title="Offline" alt="Offline" class="buddy_status" />
+<br />
+			<span class="smalltext">
+				Armarius<br />
+				<img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><img src="images/small.png" border="0" alt="*" /><br />
+				
+			</span>
+	</div>
+	<div class="author_statistics rr-summary"><span>Posts: <b>3,037</b></span><span>Threads: <b>94</b></span></div><details class="rr-member-details"><summary>Member details</summary><div class="rr-details-content">
+		
+	Posts: 3,037<br />
+	Threads: 94<br />
+		<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />
+<!--	<span class="rr-thanks-received">Thanks Received: <span class="tyl_rcvdlikesrange_1">3,855</span> in 1,811 posts</span>
+<br />
+Thanks Given: 4100<br />-->
+	Joined: Jan 2016
+	
+<br />Reputation: 
+<a href="reputation.php?uid=41"><strong class="reputation_positive">7</strong></a>
+
+
+<br />Location: Italy
+
+
+<br />Country: <img src="images/flags/italy.png" alt="Italy" title="Italy" />
+
+	</div></details>
+</div>
+<div class="post_content">
+	<div class="post_head">
+		
+<div class="float_right" style="vertical-align: top">
+<!-- IS_UNREAD --><strong><a href="thread-710-post-5285.html#pid5285" title="RE: f116v wiki project">#10</a></strong>
+
+</div>
+
+		
+		<span class="post_date">01-09-2016, 12:35 PM <span class="post_edit" id="edited_by_5285"></span></span>
+		
+	</div>
+	<div class="post_body scaleimages" id="pid_5285">
+		<center><a href="member.php?action=register">Register</a> or <a href="member.php?action=login">login</a> to view the content</b></center>
+	</div>
+	
+	
+	<div class="post_meta" id="post_meta_5285">
+			<div class="rin-qc" style="display: none;" id="qr_pid_5285"><span>Reply</span></div><script>$(function(){quick_quote(5285,"MarcoP",1472729758);});</script>
+	
+		<div class="float_right">
+			
+		</div>
+	</div>
+	
+</div>
+<div style="display: none;" id="tyl_5285">
+<div class="post_controls tyllist ">
+	
+	<span id="tyl_title_5285" style=""></span><span id="tyl_title_collapsed_5285" style="display: none;"></span><br />
+	<span id="tyl_data_5285" style="">&nbsp;&nbsp;• </span>
+</div>
+</div>
+<div class="post_controls">
+	<div class="postbit_buttons author_buttons float_left">
+		
+<a href="search.php?action=finduser&amp;uid=41" title="Find all posts by this user" class="postbit_find"><span>Find</span></a>
+
+	</div>
+	<div class="postbit_buttons post_management_buttons float_right">
+		
+<a href="newreply.php?tid=710&amp;replyto=5285" title="Quote this message in a reply" class="postbit_quote postbit_mirage"><span>Reply</span></a>
+
+	</div>
+</div>
+</div>
+
+	</div>
+</td></tr>
+		<tr>
+			<td class="tfoot">
+				
+	<div class="float_right">
+		<form action="search.php" method="post">
+			<input type="hidden" name="action" value="thread" />
+			<input type="hidden" name="tid" value="710" />
+			<input type="text" name="keywords" value="Enter Keywords" onfocus="if(this.value == 'Enter Keywords') { this.value = ''; }" onblur="if(this.value=='') { this.value='Enter Keywords'; }" class="textbox" size="25" />
+			<input type="submit" class="button" value="Search Thread" />
+		</form>
+	</div>
+
+				<div>
+					<strong>&laquo; <a href="thread-710-nextoldest.html">Next Oldest</a> | <a href="thread-710-nextnewest.html">Next Newest</a> &raquo;</strong>
+				</div>
+			</td>
+		</tr>
+	</table>
+	<div class="float_left">
+		
+<div class="pagination">
+<span class="pages">Pages (2):</span>
+
+ <span class="pagination_current">1</span>
+
+<a href="thread-710-page-2.html" class="pagination_page">2</a>
+
+<a href="thread-710-page-2.html" class="pagination_next">Next &raquo;</a>
+
+</div>
+
+	</div>
+	<div style="padding-top: 4px;" class="float_right">
+		
+	</div>
+	<br class="clear" />
+	
+	
+	
+	<br />
+	<div class="float_left">
+		<ul class="thread_tools">
+			
+<li class="printable"><a href="printthread.php?tid=710">View a Printable Version</a></li>
+
+			
+			
+			
+		</ul>
+	</div>
+
+	<div class="float_right" style="text-align: right;">
+		
+		
+<form action="forumdisplay.php" method="get">
+<span class="smalltext"><strong>Forum Jump:</strong></span>
+<select name="fid" class="forumjump">
+<option value="-4">Private Messages</option>
+<option value="-3">User Control Panel</option>
+<option value="-5">Who's Online</option>
+<option value="-2">Search</option>
+<option value="-1">Forum Home</option>
+
+<option value="27" > Voynich Research</option>
+
+<option value="25" >-- News</option>
+
+<option value="57" >-- Curated threads</option>
+
+<option value="58" >-- Theories &amp; Solutions</option>
+
+<option value="59" >---- The Slop Bucket</option>
+
+<option value="34" >-- Astrology &amp; Astronomy</option>
+
+<option value="41" >-- Analysis of the text</option>
+
+<option value="45" selected="selected">-- Marginalia</option>
+
+<option value="42" >-- Physical material</option>
+
+<option value="43" >-- Imagery</option>
+
+<option value="44" >-- Provenance &amp; history</option>
+
+<option value="6" >-- Voynich Talk</option>
+
+<option value="36" > Water Cooler</option>
+
+<option value="4" >-- Fiction, Comics, Films &amp; Videos, Games &amp; other Media</option>
+
+</select>
+
+<input type="submit" class="button" value="Go" />
+
+</form>
+<script type="text/javascript">
+$(".forumjump").on('change', function() {
+	var option = $(this).val();
+
+	if(option < 0)
+	{
+		window.location = 'forumdisplay.php?fid='+option;
+	}
+	else
+	{
+		window.location = 'forum-'+option+'.html';
+	}
+});
+</script>
+
+	</div>
+	<br class="clear" />
+	
+<br />
+<span class="smalltext">Users browsing this thread: 1 Guest(s)</span>
+<br />
+<!-- PLUGIN_USERS_BROWSED_TOPIC -->
+	
+
+	</div>
+</div>
+<div id="footer">
+	<div class="upper">
+		<div class="wrapper">
+			
+			
+			<ul class="menu bottom_links">
+				
+				
+<li><a href="https://www.voynich.ninja/contact.php">Contact Us</a></li>
+
+				<li><a href="https://www.voynich.ninja/">The Voynich Ninja</a></li>
+				<li><a href="#top">Return to Top</a></li>
+				<li><a href="https://www.voynich.ninja/archive/index.php/thread-710.html">Lite (Archive) Mode</a></li>
+				<li><a href="https://www.voynich.ninja/misc.php?action=markread">Mark all forums read</a></li>
+				<li><a href="https://www.voynich.ninja/misc.php?action=syndication">RSS Syndication</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="lower">
+		<div class="wrapper">
+			<span id="current_time"><strong>Current time:</strong> 16-12-2026, 06:11 PM</span>
+			<span id="copyright">
+				<!-- MyBB is free software developed and maintained by a volunteer community.
+					It would be much appreciated by the MyBB Group if you left the full copyright and "powered by" notice intact,
+					to show your support for MyBB.  If you choose to remove or modify the copyright below,
+					you may be refused support on the MyBB Community Forums.
+
+					This is free software, support us and we'll support you. -->
+				Powered By <a href="https://mybb.com" target="_blank" rel="noopener">MyBB</a>, &copy; 2002-2026 <a href="https://mybb.com" target="_blank" rel="noopener">MyBB Group</a>.
+				<!-- End powered by -->
+			</span>
+		</div>
+	</div>
+</div>
+<!-- The following piece of code allows MyBB to run scheduled tasks. DO NOT REMOVE --><!-- End task image code -->
+
+</div>
+
+	<div id="thread_modes_popup" class="popup_menu" style="display: none;"><div class="popup_item_container"><a href="showthread.php?mode=linear&amp;tid=710&amp;pid=5276#pid5276" class="popup_item">Linear Mode</a></div><div class="popup_item_container"><a href="showthread.php?mode=threaded&amp;tid=710&amp;pid=5276#pid5276" class="popup_item">Threaded Mode</a></div></div>
+	<script type="text/javascript">
+	// <!--
+		if(use_xmlhttprequest == "1")
+		{
+			$("#thread_modes").popupMenu();
+		}
+	// -->
+	</script>
+	<script type="text/javascript">
+		var thread_deleted = "0";
+		if(thread_deleted == "1")
+		{
+			$("#quick_reply_form, .new_reply_button, .thread_tools, .inline_rating").hide();
+			$("#moderator_options_selector option.option_mirage").attr("disabled","disabled");
+		}
+	</script>
+<link rel="stylesheet" href="https://www.voynich.ninja/jscripts/vnconnections/forum-cards.css?v=1.3.0"><script type="application/json" id="vnc-forum-config">{"base":"https:\/\/www.voynich.ninja\/","folios":{"1006075":"fly leaf","1006076":"f1r","1006077":"f1v","1006078":"f2r","1006079":"f2v","1006080":"f3r","1006081":"f3v","1006082":"f4r","1006083":"f4v","1006084":"f5r","1006085":"f5v","1006086":"f6r","1006087":"f6v","1006088":"f7r","1006089":"f7v","1006090":"f8r","1006091":"f8v","1006092":"f9r","1006093":"f9v","1006094":"f10r","1006095":"f10v","1006096":"f11r","1006097":"f11v","1006098":"f13r","1006099":"f13v","1006100":"f14r","1006101":"f14v","1006102":"f15r","1006103":"f15v","1006104":"f16r","1006105":"f16v","1006106":"f17r","1006107":"f17v","1006108":"f18r","1006109":"f18v","1006110":"f19r","1006111":"f19v","1006112":"f20r","1006113":"f20v","1006114":"f21r","1006115":"f21v","1006116":"f22r","1006117":"f22v","1006118":"f23r","1006119":"f23v","1006120":"f24r","1006121":"f24v","1006122":"f25r","1006123":"f25v","1006124":"f26r","1006125":"f26v","1006126":"f27r","1006127":"f27v","1006128":"f28r","1006129":"f28v","1006130":"f29r","1006131":"f29v","1006132":"f30r","1006133":"f30v","1006134":"f31r","1006135":"f31v","1006136":"f32r","1006137":"f32v","1006138":"f33r","1006139":"f33v","1006140":"f34r","1006141":"f34v","1006142":"f35r","1006143":"f35v","1006144":"f36r","1006145":"f36v","1006146":"f37r","1006147":"f37v","1006148":"f38r","1006149":"f38v","1006150":"f39r","1006151":"f39v","1006152":"f40r","1006153":"f40v","1006154":"f41r","1006155":"f41v","1006156":"f42r","1006157":"f42v","1006158":"f43r","1006159":"f43v","1006160":"f44r","1006161":"f44v","1006162":"f45r","1006163":"f45v","1006164":"f46r","1006165":"f46v","1006166":"f47r","1006167":"f47v","1006168":"f48r","1006169":"f48v","1006170":"f49r","1006171":"f49v","1006172":"f50r","1006173":"f50v","1006174":"f51r","1006175":"f51v","1006176":"f52r","1006177":"f52v","1006178":"f53r","1006179":"f53v","1006180":"f54r","1006181":"f54v","1006182":"f55r","1006183":"f55v","1006184":"f56r","1006185":"f56v","1006186":"f57r","1006187":"f57v","1006188":"f58r","1006189":"f58v","1006190":"f65r","1006191":"f65v","1006192":"f66r","1006193":"f66v","1006194":"f67r1-2","1006195":"f67v1-2","1006196":"f68v2-3","1006197":"f68v1","1006198":"f69r","1006199":"f69v-70r2","1006200":"f70v2","1006201":"f70v1","1006202":"f71r","1006203":"f71v-r3","1006204":"f72v2-3","1006205":"f72v1","1006206":"f73r","1006207":"f73v","1006208":"f75r","1006209":"f75v","1006210":"f76r","1006211":"f76v","1006212":"f77r","1006213":"f77v","1006214":"f78r","1006215":"f78v","1006216":"f79r","1006217":"f79v","1006218":"f80r","1006219":"f80v","1006220":"f81r","1006221":"f81v","1006222":"f82r","1006223":"f82v","1006224":"f83r","1006225":"f83v","1006226":"f84r","1006227":"f84v","1006228":"f85r1","1006229":"f85r2-f86v6","1006230":"f86v3-5","1006231":"f86-ins-ros","1006232":"f87r","087":"f87v","1037112":"f88r","1006233":"f88v-r2","1006234":"f89v2","1006235":"f89v1-90r2","1006236":"f90v2","1006237":"f90v1","1006238":"f93r","1006239":"f93v","1006240":"f94r","1006241":"f94v-95r2","1006242":"f95v2","1006243":"f95v1","1006244":"f96r","1006245":"f96v","1006246":"f99r","1006247":"f99v","1006248":"f100r","1006249":"f100v-101r2","1006250":"f101v2","1006251":"f101v1-102r2","1006252":"f102v2","1006253":"f102v1","1006254":"f103r","1006255":"f103v","1006256":"f104r","1006257":"f104v","1006258":"f105r","1006259":"f105v","1006260":"f106r","1006261":"f106v","1006262":"f107r","1006263":"f107v","1006264":"f108r","1006265":"f108v","1006266":"f111r","1006267":"f111v","1006268":"f112r","1006269":"f112v","1006270":"f113r","1006271":"f113v","1006272":"f114r","1006273":"f114v","1006274":"f115r","1006275":"f115v","1006276":"f116r","1006277":"f116v"}}</script><script defer src="https://www.voynich.ninja/jscripts/vnconnections/forum-cards.js?v=1.3.0"></script></body>
+</html>
+<style>
+.rr-reading-bar{display:none;position:fixed;inset:0 0 auto;z-index:110;background:#fff;border-bottom:1px solid #deded6;box-shadow:0 2px 6px #193b5412;height:58px;padding:5px max(16px,calc((100vw - 1184px)/2));align-items:center;gap:20px}
+.rr-reading-bar .rr-reading-logo{flex:0 0 150px}.rr-reading-bar .rr-reading-logo img{display:block;width:150px;height:50px;object-fit:contain}.rr-reading-bar .navigation{flex:1;min-width:0;margin:0;font-size:12px;line-height:1.35}.rr-reading-bar .navigation br{display:none}.rr-reading-bar .navigation .active{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rr-reading-bar .navigation img{display:none}.rr-reading-bar .rr-reading-reply{flex-shrink:0;white-space:nowrap;margin:0}
+html.rr-reading-mode #header{visibility:hidden;pointer-events:none}html.rr-reading-mode .rr-reading-bar{display:flex}html.rr-reading-mode{scroll-padding-top:74px}
+@media(max-width:760px){.rr-reading-bar{gap:10px;padding:5px 10px;height:58px}.rr-reading-bar .rr-reading-logo{flex-basis:85px}.rr-reading-bar .rr-reading-logo img{width:85px;height:40px}.rr-reading-bar .navigation{font-size:10px;max-height:44px;overflow:hidden}.rr-reading-bar .rr-reading-reply{padding:7px;font-size:11px}}
+@media print{.rr-reading-bar{display:none!important}html.rr-reading-mode #header{visibility:visible}}
+</style>
+<script>
+(function(){function init(){
+if(document.querySelector('.rr-reading-bar'))return;
+var header=document.getElementById('header'),logo=document.querySelector('#logo a'),nav=document.querySelector('#content .navigation'),reply=document.querySelector('a.new_reply_button');
+if(!header||!logo||!nav)return;
+var bar=document.createElement('nav');bar.className='rr-reading-bar';bar.setAttribute('aria-label','Discussion navigation');
+var smallLogo=logo.cloneNode(true);smallLogo.className='rr-reading-logo';smallLogo.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id');});bar.appendChild(smallLogo);
+var crumbs=nav.cloneNode(true);crumbs.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id');});bar.appendChild(crumbs);
+if(reply){var button=reply.cloneNode(true);button.removeAttribute('id');button.classList.add('rr-reading-reply');bar.appendChild(button);}
+var subscription=document.querySelector('a[href*="action=addsubscription"],a[href*="action=removesubscription"]');if(subscription){var sub=subscription.cloneNode(true);sub.removeAttribute('id');sub.className='button rr-reading-reply rr-reading-subscribe';sub.textContent=subscription.href.indexOf('action=removesubscription')!==-1?'Unsubscribe':'Subscribe';bar.appendChild(sub);}
+document.body.appendChild(bar);
+function update(){var compact=window.scrollY>Math.max(180,header.offsetHeight+20);document.documentElement.classList.toggle('rr-reading-mode',compact);bar.setAttribute('aria-hidden',compact?'false':'true');header.inert=compact;}
+window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+</script>
+<style>@media(max-width:760px){.rr-reading-bar{gap:6px}.rr-reading-bar .rr-reading-logo{flex-basis:60px}.rr-reading-bar .rr-reading-logo img{width:60px}.rr-reading-bar .rr-reading-reply{font-size:10px;padding:6px}}</style>

@@ -1,0 +1,12 @@
+f8v last words: ['oteey', 'dchor', 'chodey', 'cho', 'raiin', 'dain', 'chear', 'daiin']
+f9r first words: ['tydlo', 'choly', 'cthor', 'orchey', 's', 'shy', 'odaiin', 'sary']
+  no 1-word match
+  no 2-word match
+  no 3-word match
+
+f24v last words: ['kchod', 'dch', 'a', 'o', 'l', 'ochdy', 'otchol', 'odaiim']
+f25r first words: ['fcholdy', 'soshy', 'daiin', 'ck', 'y', 'shody', 'daiin', 'ocholdy']
+  no 1-word match
+  no 2-word match
+  no 3-word match
+

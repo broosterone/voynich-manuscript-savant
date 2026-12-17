@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 8,
+  "id": "A6",
+  "question": "Is 'the other Voynich manuscript' the Rohonc Codex?",
+  "metric": "identity established",
+  "value": "Yes - Rohonc Codex (Hungarian Academy, K 114)",
+  "control": "CONFIRMED vs REPORTED grading fixed before search",
+  "gain": "",
+  "source": "wave8/a6-other-voynich/REPORT.md"
+ },
+ {
+  "wave": 8,
+  "id": "D7",
+  "question": "What do the published readings of f116v Latin-script words support?",
+  "metric": "tokens by script",
+  "value": "2 Voynich (oror, sheey) vs 23 Latin tokens; 25 reading rows from 3 sources",
+  "control": "positive anchors oror/sheey match; negative control 'zwickelbromm' matches no reading",
+  "gain": "",
+  "source": "wave8/d7-f116v-retry/REPORT.md"
+ },
+ {
+  "wave": 8,
+  "id": "H1",
+  "question": "Does line-filling mechanics explain the line-final register?",
+  "metric": "Cramér V observed vs packing generators",
+  "value": "ZL 0.1127; LF-CUT 0.0171; LF-OVER 0.0260; LF-LEN 0.0172",
+  "control": "UNI 0.0164 at analytic floor; positive control SYN-LINK S_dep 0.894 bits [0.878-0.905]",
+  "gain": "~4-7× below observed",
+  "source": "wave8/h1-line-filling/REPORT.md"
+ },
+ {
+  "wave": 8,
+  "id": "H2",
+  "question": "Is the 0.18-bit within-line anomaly a length artefact?",
+  "metric": "share of ΔMI explained by conditioning on exact length",
+  "value": "ZL 14.1% (Δ_CMI 0.1595, r=0.859); IT 11.3%",
+  "control": "Latin and Italian r>1 (suppressor); Naibbe/Timm near zero baseline",
+  "gain": "threshold Δ_CMI ≤ 0.02 and share ≥ 0.80 far from met → NOT LENGTH-MEDIATED",
+  "source": "wave8/h2-length/REPORT.md"
+ },
+ {
+  "wave": 8,
+  "id": "H3",
+  "question": "Do G1 and G3 replicate on the GC (v101) transcription?",
+  "metric": "position share and positional-null residual on GC",
+  "value": "G1 GCm share 0.969 / GCn 0.857 (NOT POSITION-MEDIATED); G3 residual 0.1907/0.1973 bits",
+  "control": "pipeline reproduces ZL numbers to last digit (0.1162, 0.1728...)",
+  "gain": "",
+  "source": "wave8/h3-gc/REPORT.md"
+ },
+ {
+  "wave": 8,
+  "id": "T",
+  "question": "Are the S_dep findings artefacts of glyph inventory or transcription?",
+  "metric": "S_dep under alternative EVA inventories",
+  "value": "ZL 0.184 (EVA-greedy), 0.178 (no digraphs), 0.200 (v101), 0.071 (stroke-minimal); IT 0.169/0.163/0.061",
+  "control": "SYN-COPY positive 0.480; SYN-IND negative ≈0.000",
+  "gain": "survives all audits (I4 inventory collapsed)",
+  "source": "wave8/t-audits/REPORT.md"
+ }
+]

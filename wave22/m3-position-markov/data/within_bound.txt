@@ -1,0 +1,3 @@
+S3 within-line marginals: I(A;Si) 0.0078 I(B;Sj) 0.0250 I(Si;Sj) 0.0230 bound 0.0078
+S5 within-line marginals: I(A;Si) 0.0133 I(B;Sj) 0.0396 I(Si;Sj) 1.1129 bound 0.0133
+S8 within-line marginals: I(A;Si) 0.0159 I(B;Sj) 0.0433 I(Si;Sj) 1.9774 bound 0.0159

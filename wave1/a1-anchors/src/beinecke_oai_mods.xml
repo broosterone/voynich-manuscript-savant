@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/assets/blacklight_oai_provider/oai2-6e663b2c661d65491a7b49ce9f1d8ba2f4e5d0c78b2dbcd8914f4e87dfad4ead.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-16T11:57:07Z</responseDate><request identifier="oai:collections.library.yale.edu:2002046" metadataPrefix="oai_mods" verb="GetRecord">https://collections.library.yale.edu/catalog/oai</request><GetRecord><record><header><identifier>oai:collections.library.yale.edu:2002046</identifier><datestamp>2026-08-17T05:11:41Z</datestamp><setSpec>language:Undetermined</setSpec></header><metadata><mods xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xlink="http://www.w3.org/1999/xlink" version="3.4">
+  <mods:identifier type="ladybird">oid2002046</mods:identifier>
+  <mods:identifier displayLabel="Barcode" type="local">39002091549676</mods:identifier>
+  <mods:abstract>Scientific or magical text in an unidentified language, in cipher, apparently based on Roman minuscule characters; the text is believed by some scholars to be the work of Roger Bacon since the themes of the illustrations seem to represent topics known to have interested Bacon (see also Provenance below.)  A history of the numerous attempts to decipher the manuscript can be found in a volume edited by R. S. Brumbaugh, The Most Mysterious Manuscript: The Voynich "Roger Bacon" Cipher Manuscript (Carbondale, Illinois, 1978). Although several scholars have claimed decipherments of the manuscript,  for the most part the text remains an unsolved puzzle</mods:abstract>
+  <mods:genre>Manuscripts, Medieval Europe 15th century</mods:genre>
+  <mods:genre>Manuscripts, Medieval Europe 16th century</mods:genre>
+  <mods:genre>Medieval and Renaissance Manuscripts in Beinecke Library</mods:genre>
+  <mods:genre>Manuscripts</mods:genre>
+  <mods:note>In unidentified cipher.</mods:note>
+  <mods:note>Decoration: Almost every page contains botanical and scientific drawings, many full-page, of a provincial but lively character, in ink with washes in various shades of green, brown, yellow, blue and red.</mods:note>
+  <mods:note>Binding: Modern (18th-19th centuries).</mods:note>
+  <mods:classification>Beinecke MS 408 1</mods:classification>
+  <mods:note type="preferred citation">Beinecke Rare Book and Manuscript Library</mods:note>
+  <mods:note displayLabel="Parts scanned">Completely digitized</mods:note>
+  <mods:accessCondition type="restriction on access">The use of this image may be subject to the copyright law of the United States (Title 17, United States Code) or to site license or other rights management terms and conditions. The person using the image is liable for any infringement.</mods:accessCondition>
+  <mods:language>
+    <mods:languageTerm type="text">Undetermined</mods:languageTerm>
+    <mods:languageTerm type="code" authority="iso639-2b">und</mods:languageTerm>
+  </mods:language>
+  <mods:titleInfo>
+    <mods:title>Cipher manuscript</mods:title>
+    <mods:alternative>Voynich manuscript</mods:alternative>
+  </mods:titleInfo>
+  <mods:physicalDescription>
+    <mods:extent>ff. 102 +1 : 225 x 160 mm.</mods:extent>
+  </mods:physicalDescription>
+  <mods:originInfo>
+    <mods:place>
+      <mods:placeTerm type="text">Central Europe?</mods:placeTerm>
+    </mods:place>
+    <mods:dateCreated>[ca. 1401-1599?]</mods:dateCreated>
+  </mods:originInfo>
+  <mods:subject>
+    <mods:topic>Ciphers</mods:topic>
+    <mods:topic>Manuscripts, Medieval</mods:topic>
+    <mods:geographic>Connecticut</mods:geographic>
+    <mods:geographic>New Haven.</mods:geographic>
+  </mods:subject>
+  <mods:location>
+    <mods:holdingSimple>
+      <mods:copyInformation>
+        <mods:electronicLocator>11167038</mods:electronicLocator>
+      </mods:copyInformation>
+    </mods:holdingSimple>
+    <mods:url access="object in context" displayLabel="View information and digital image(s) in the Beinecke Library&#x2019;s Digital Images Online database" xlink:href="https://collections.library.yale.edu/catalog/2002046"/>
+    <mods:url access="preview" xlink:href="https://collections.library.yale.edu/iiif/2/1006074/full/!200,200/0/default.jpg"/>
+    <mods:url access="raw object" xlink:href="https://collections.library.yale.edu/iiif/2/1006074/full/full/0/default.jpg"/>
+  </mods:location>
+</mods></metadata></record></GetRecord></OAI-PMH>

@@ -1,0 +1,9 @@
+len: expect LENGTH ARTIFACT
+  word  Delta_MI 0.0103  CMIc r -0.117  CMIe r -0.401
+  glyph Delta_dep -0.0001  CMIe r 50.439  CMIc r 8.778
+poslen: expect LENGTH ARTIFACT
+  word  Delta_MI 0.0033  CMIc r -0.900  CMIe r -1.079
+  glyph Delta_dep -0.0004  CMIe r 1.740  CMIc r -3.266
+copy: expect NOT LENGTH-MEDIATED
+  word  Delta_MI 0.2044  CMIc r 1.178  CMIe r 1.109
+  glyph Delta_dep 0.0003  CMIe r 73.326  CMIc r 23.891

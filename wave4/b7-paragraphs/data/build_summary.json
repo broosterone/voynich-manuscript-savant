@@ -1,0 +1,50 @@
+{
+ "ZL": {
+  "tp": "ZL",
+  "file": "ZL3b-n.txt",
+  "paragraphs": 740,
+  "lines_in_spans": 4117,
+  "words": 34767,
+  "paragraphs_with_words": 740,
+  "paragraphs_without_words": 0,
+  "sections": {
+   "text-only": 323,
+   "herbal": 247,
+   "astronomical": 36,
+   "biological": 86,
+   "other": 8,
+   "pharmaceutical": 40
+  },
+  "languages": {
+   "A": 234,
+   "B": 479,
+   "?": 27
+  },
+  "mean_lines": 5.563513513513514,
+  "mean_words": 46.98243243243243
+ },
+ "IT": {
+  "tp": "IT",
+  "file": "IT2a-n.txt",
+  "paragraphs": 772,
+  "lines_in_spans": 4118,
+  "words": 34411,
+  "paragraphs_with_words": 772,
+  "paragraphs_without_words": 0,
+  "sections": {
+   "text-only": 331,
+   "herbal": 267,
+   "astronomical": 40,
+   "biological": 87,
+   "pharmaceutical": 43,
+   "other": 4
+  },
+  "languages": {
+   "A": 253,
+   "B": 491,
+   "?": 28
+  },
+  "mean_lines": 5.33419689119171,
+  "mean_words": 44.57383419689119
+ }
+}

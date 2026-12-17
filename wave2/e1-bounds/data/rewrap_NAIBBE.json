@@ -1,0 +1,57 @@
+{
+  "name": "NAIBBE",
+  "input": "data/naibbe_ciphertext.txt",
+  "config": {
+    "name": "NAIBBE",
+    "input": "data/naibbe_ciphertext.txt",
+    "format": "text",
+    "out": "data/rewrap_NAIBBE.json",
+    "seed": 20261216,
+    "n_perm": 999,
+    "n_boot": 200,
+    "n_perm_boot": 5,
+    "truncate": 0,
+    "rewrap_lengths": "data/zl_line_lengths.txt",
+    "rewrap_seed": 20261216
+  },
+  "full": {
+    "n_words": 81395,
+    "n_lines": 11264,
+    "stats": {
+      "edge": {
+        "kind": "edge",
+        "n": 76521,
+        "n_perm": 999,
+        "obs_mi": 0.28805105787434654,
+        "null_mean": 0.008784687900461535,
+        "null_sd": 0.0004019168142244281,
+        "delta": 0.279266369973885,
+        "p": 0.001,
+        "normalised": 0.11153028921338852,
+        "bootstrap": {
+          "boot_mean": 0.28471319304408527,
+          "ci99_lo": 0.2757709947242307,
+          "ci99_median": 0.28484860876969154,
+          "ci99_hi": 0.2914632282056064
+        }
+      },
+      "dep": {
+        "kind": "dep",
+        "n": 70131,
+        "n_perm": 999,
+        "obs_mi": 0.006268654845113311,
+        "null_mean": 0.0033286755575660442,
+        "null_sd": 0.0002915992828856041,
+        "delta": 0.002939979287547267,
+        "p": 0.001,
+        "normalised": 0.001159229740736375,
+        "bootstrap": {
+          "boot_mean": 0.0045995729436099884,
+          "ci99_lo": 0.0034151682745204486,
+          "ci99_median": 0.004612655651927816,
+          "ci99_hi": 0.006143853072712051
+        }
+      }
+    }
+  }
+}

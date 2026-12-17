@@ -1,0 +1,7 @@
+ZL vert {'gain_bits': -1.6603, 'p_cahier_langue': 0.4143, 'hasard_moyen_cahier_langue': -1.7173, 'p_bifeuillet': 0.6777, 'hasard_moyen_bifeuillet': -1.5344, 'pages_avec_trait': 60, 'puissance': {'0.6/0.1': np.float64(0.2), '0.4/0.1': np.float64(0.0), '0.3/0.05': np.float64(0.0)}}
+ZL dessin_grand {'gain_bits': -1.5414, 'p_cahier_langue': 0.055, 'hasard_moyen_cahier_langue': -1.9393, 'p_bifeuillet': 0.047, 'hasard_moyen_bifeuillet': -1.9255, 'pages_avec_trait': 60, 'puissance': {'0.6/0.1': np.float64(0.975), '0.4/0.1': np.float64(0.625), '0.3/0.05': np.float64(0.4)}}
+langue {'gain_bits': 0.6712, 'p_toutes_pages': 0.002, 'hasard_moyen_toutes_pages': -1.4576, 'pages_B': 27}
+IT vert {'gain_bits': -1.6952, 'p_cahier_langue': 0.4673, 'hasard_moyen_cahier_langue': -1.7193, 'p_bifeuillet': 0.7241, 'hasard_moyen_bifeuillet': -1.5412, 'pages_avec_trait': 60}
+IT dessin_grand {'gain_bits': -1.3666, 'p_cahier_langue': 0.024, 'hasard_moyen_cahier_langue': -1.8914, 'p_bifeuillet': 0.031, 'hasard_moyen_bifeuillet': -1.8323, 'pages_avec_trait': 60}
+langue {'gain_bits': 0.6742, 'p_toutes_pages': 0.002, 'hasard_moyen_toutes_pages': -1.4548, 'pages_B': 27}
+saved data/q59_global.json

@@ -1,0 +1,125 @@
+{
+  "L_max": 6,
+  "brute_max": 4,
+  "pre_registered_all_match": false,
+  "product_brute_agree": true,
+  "deviations": [
+    "C2: pre-registered L* = 3 is wrong; {a->0,b->01,c->011} is uniquely decodable (product and brute force agree: no witness <= 4). Added post-hoc C2b with a verified delayed witness at L* = 3."
+  ],
+  "cases": {
+    "C0_prefix_UD": {
+      "expected_L_star": null,
+      "product_L_star": null,
+      "brute_force_L_star_capped4": null,
+      "product_match": true,
+      "brute_match": true,
+      "witness": null,
+      "expected": "no witness <= 6"
+    },
+    "C1_nonUD_immediate": {
+      "expected_L_star": 2,
+      "product_L_star": 2,
+      "brute_force_L_star_capped4": 2,
+      "product_match": true,
+      "brute_match": true,
+      "witness": {
+        "p1": "ac",
+        "p2": "ba",
+        "ciphertext": "010",
+        "length": 2,
+        "moves": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "expected": "L* = 2"
+    },
+    "C2_nonUD_delayed": {
+      "expected_L_star": 3,
+      "product_L_star": null,
+      "brute_force_L_star_capped4": null,
+      "product_match": false,
+      "brute_match": false,
+      "witness": null,
+      "expected": "no witness <= 2, L* = 3"
+    },
+    "C3_homophonic_overlap": {
+      "expected_L_star": 1,
+      "product_L_star": 1,
+      "brute_force_L_star_capped4": 1,
+      "product_match": true,
+      "brute_match": true,
+      "witness": {
+        "p1": "a",
+        "p2": "b",
+        "ciphertext": "1",
+        "length": 1,
+        "moves": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": "L* = 1"
+    },
+    "C4_homophonic_disjoint": {
+      "expected_L_star": null,
+      "product_L_star": null,
+      "brute_force_L_star_capped4": null,
+      "product_match": true,
+      "brute_match": true,
+      "witness": null,
+      "expected": "no witness <= 6"
+    },
+    "C5_simple_substitution": {
+      "expected_L_star": null,
+      "product_L_star": null,
+      "brute_force_L_star_capped4": null,
+      "product_match": true,
+      "brute_match": true,
+      "witness": null,
+      "expected": "no witness <= 6"
+    }
+  },
+  "post_hoc": {
+    "C2b_nonUD_delayed_verified": {
+      "expected_L_star": 3,
+      "product_L_star": 3,
+      "brute_force_L_star_capped4": 3,
+      "product_match": true,
+      "brute_match": true,
+      "witness": {
+        "p1": "aab",
+        "p2": "c",
+        "ciphertext": "001",
+        "length": 3,
+        "moves": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "expected": "no witness <= 2, L* = 3 (aab vs c = 001)"
+    }
+  }
+}

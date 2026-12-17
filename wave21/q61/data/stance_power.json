@@ -1,0 +1,12 @@
+{
+ "registered_all_mixed": {
+  "n27_k2": 0.2,
+  "n54_k5": 0.49,
+  "n130_k12": 0.95,
+  "n290_k12": 1.0
+ },
+ "supplementary_40pct_mixed": {
+  "k5": 0.48,
+  "k12": 0.95
+ }
+}

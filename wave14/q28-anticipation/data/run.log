@@ -1,0 +1,99 @@
+{
+ "verified_strata": 941,
+ "verified_positions": 21,
+ "controls": {
+  "tables_checked": 461,
+  "tails_checked": 1650,
+  "passed": true
+ },
+ "decisions": {
+  "anticipation": {
+   "IT": {
+    "k100": 4,
+    "anticipation_sufficient": true,
+    "first_k_p_above_cutoff": 3,
+    "k50": 3,
+    "k90": 4
+   },
+   "ZL": {
+    "k100": 3,
+    "anticipation_sufficient": true,
+    "first_k_p_above_cutoff": 2,
+    "k50": 2,
+    "k90": 3
+   },
+   "same": {
+    "k100": 3,
+    "anticipation_sufficient": true,
+    "first_k_p_above_cutoff": 2,
+    "k50": 2,
+    "k90": 3
+   }
+  },
+  "localization": {
+   "IT": {
+    "verdict": "refuted_as_sufficient",
+    "positional_placebo": false,
+    "c1_effect": "-25",
+    "c3_effect": "-18.233254861",
+    "c3_p_holm": "2.33628989372e-10",
+    "c3_closure": "100"
+   },
+   "ZL": {
+    "verdict": "refuted_as_sufficient",
+    "positional_placebo": false,
+    "c1_effect": "-18.3916083916",
+    "c3_effect": "-17.9489710854",
+    "c3_p_holm": "4.08841276043e-08",
+    "c3_closure": "100"
+   },
+   "same": {
+    "verdict": "refuted_as_sufficient",
+    "positional_placebo": false,
+    "c1_effect": "-29.6296296296",
+    "c3_effect": "-15.0677716255",
+    "c3_p_holm": "0.000408769578497",
+    "c3_closure": "100"
+   }
+  },
+  "edge_concentration_present": true,
+  "edge_detail": {
+   "IT": {
+    "short_dy_d2": {
+     "observed": "100",
+     "q95": "99",
+     "above95": true
+    },
+    "gain_d2": {
+     "observed": "6045382566962257/270019116647280",
+     "q95": "2095844473123/94412278548",
+     "above95": true
+    }
+   },
+   "ZL": {
+    "short_dy_d2": {
+     "observed": "182",
+     "q95": "175",
+     "above95": true
+    },
+    "gain_d2": {
+     "observed": "10204779149641/253339566480",
+     "q95": "1066319147429249/28193074612560",
+     "above95": true
+    }
+   },
+   "same": {
+    "short_dy_d2": {
+     "observed": "91",
+     "q95": "92",
+     "above95": false
+    },
+    "gain_d2": {
+     "observed": "2588915939/174594420",
+     "q95": "2926824701/174594420",
+     "above95": false
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "50": {
+  "sampled_null_mean": 33.9,
+  "sampled_null_max": 38,
+  "draws": 20,
+  "samples": 5000
+ },
+ "100": {
+  "sampled_null_mean": 20.3,
+  "sampled_null_max": 30,
+  "draws": 20,
+  "samples": 5000
+ },
+ "200": {
+  "sampled_null_mean": 12.2,
+  "sampled_null_max": 20,
+  "draws": 20,
+  "samples": 5000
+ },
+ "400": {
+  "sampled_null_mean": 8.3,
+  "sampled_null_max": 15,
+  "draws": 20,
+  "samples": 5000
+ }
+}

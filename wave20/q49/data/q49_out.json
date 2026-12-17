@@ -1,0 +1,632 @@
+{
+  "A1_document_coverage": {
+    "PISTES.md": {
+      "rows": [
+        {
+          "condition": "R1",
+          "needle": "preuve nouvelle",
+          "found": true
+        },
+        {
+          "condition": "R2",
+          "needle": "prédiction distincte",
+          "found": true
+        },
+        {
+          "condition": "R3",
+          "needle": "contrôles positifs",
+          "found": true
+        }
+      ],
+      "conditions_named": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "all_three": true
+    },
+    "BILAN_FINAL.md": {
+      "rows": [
+        {
+          "condition": "R1",
+          "needle": "mêmes pages",
+          "found": true
+        },
+        {
+          "condition": "R1",
+          "needle": "passage parallèle authentifié",
+          "found": true
+        },
+        {
+          "condition": "R2",
+          "needle": "prédiction différente",
+          "found": true
+        },
+        {
+          "condition": "R2",
+          "needle": "prédit un passage entier sans retouche",
+          "found": true
+        },
+        {
+          "condition": "R3",
+          "needle": "contrôle positif",
+          "found": true
+        }
+      ],
+      "conditions_named": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "all_three": true
+    },
+    "DECISIONS.md": {
+      "rows": [
+        {
+          "condition": "R1",
+          "needle": "fait nouveau",
+          "found": true
+        },
+        {
+          "condition": "R1",
+          "needle": "mêmes pages",
+          "found": true
+        },
+        {
+          "condition": "R1",
+          "needle": "indépendance",
+          "found": true
+        },
+        {
+          "condition": "R2",
+          "needle": "concurrentes",
+          "found": true
+        },
+        {
+          "condition": "R3",
+          "needle": "contrôle positif",
+          "found": true
+        }
+      ],
+      "conditions_named": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "all_three": true
+    }
+  },
+  "A2_independence_witnesses": {
+    "W1": {
+      "n": 23,
+      "design_threshold": 16,
+      "design_alpha": 0.04656982421875015,
+      "design_power": 0.9284941648080514,
+      "buggy_threshold": 7,
+      "control_power_implementation": 3.7471678237769785e-07,
+      "R1": "MET",
+      "R2": "MET",
+      "R3": "NOT_MET",
+      "gate": {
+        "statuses": {
+          "R1": "MET",
+          "R2": "MET",
+          "R3": "NOT_MET"
+        },
+        "verdict": "STAY_STOPPED"
+      }
+    },
+    "W2": {
+      "n": 20,
+      "threshold": 15,
+      "alpha": 0.02069473266601564,
+      "control_power": 0.80420778545955,
+      "separation": 0.0,
+      "R1": "MET",
+      "R2": "NOT_MET",
+      "R3": "MET",
+      "gate": {
+        "statuses": {
+          "R1": "MET",
+          "R2": "NOT_MET",
+          "R3": "MET"
+        },
+        "verdict": "STAY_STOPPED"
+      }
+    },
+    "W3": {
+      "n": 20,
+      "observed": 17,
+      "likelihood_ratio": 188.89465931478574,
+      "detector_control_power": 0.80420778545955,
+      "R1": "NOT_MET",
+      "R2": "MET",
+      "R3": "MET",
+      "gate": {
+        "statuses": {
+          "R1": "NOT_MET",
+          "R2": "MET",
+          "R3": "MET"
+        },
+        "verdict": "STAY_STOPPED"
+      }
+    }
+  },
+  "A3_junction_power": {
+    "injection_10pct": {
+      "k": 16,
+      "n": 500,
+      "rate": 0.032,
+      "cp95": [
+        0.018399185323640245,
+        0.05144676829164471
+      ],
+      "r3_decision": "NOT_MET"
+    },
+    "injection_50pct": {
+      "k": 441,
+      "n": 500,
+      "rate": 0.882,
+      "cp95": [
+        0.8504396036842721,
+        0.9089483228272137
+      ],
+      "r3_decision": "MET"
+    },
+    "macer_words": {
+      "k": 2325,
+      "n": 3393,
+      "rate": 0.6852343059239611,
+      "cp95": [
+        0.6693054820795132,
+        0.7008433126417193
+      ],
+      "r3_decision": "NOT_MET"
+    },
+    "ordinary_space_false_junctions": {
+      "k": 3,
+      "n": 3606,
+      "rate": 0.0008319467554076539,
+      "cp95": [
+        0.00017160029335373139,
+        0.002429357883340334
+      ],
+      "r3_decision": "NOT_MET"
+    },
+    "check_8_of_10": {
+      "cp95": [
+        0.4439045376923584,
+        0.9747892736731667
+      ],
+      "expected_approx": [
+        0.4439,
+        0.9748
+      ],
+      "ok": true
+    }
+  },
+  "A4_gate_ledger": {
+    "rows": [
+      {
+        "id": "L1",
+        "title": "Dessins et inscriptions",
+        "role": "lead",
+        "verdict": "STAY_STOPPED",
+        "statuses": {
+          "R1": "NOT_MET",
+          "R2": "NOT_MET",
+          "R3": "MET"
+        }
+      },
+      {
+        "id": "L2",
+        "title": "Espaces",
+        "role": "lead",
+        "verdict": "STAY_STOPPED",
+        "statuses": {
+          "R1": "NOT_MET",
+          "R2": "NOT_MET",
+          "R3": "NOT_MET"
+        }
+      },
+      {
+        "id": "L3",
+        "title": "Lecture (f106r.45 and keys)",
+        "role": "lead",
+        "verdict": "STAY_STOPPED",
+        "statuses": {
+          "R1": "NOT_MET",
+          "R2": "NOT_MET",
+          "R3": "MET"
+        }
+      },
+      {
+        "id": "P1",
+        "title": "Positive control: the post-S101 reopen",
+        "role": "positive_control",
+        "verdict": "REOPEN",
+        "statuses": {
+          "R1": "MET",
+          "R2": "MET",
+          "R3": "MET"
+        }
+      },
+      {
+        "id": "N1",
+        "title": "Negative control: ring order after studies 158-160",
+        "role": "negative_control",
+        "verdict": "STAY_STOPPED",
+        "statuses": {
+          "R1": "NOT_MET",
+          "R2": "NOT_MET",
+          "R3": "NOT_MET"
+        }
+      }
+    ],
+    "summary": {
+      "lead": [
+        "STAY_STOPPED",
+        "STAY_STOPPED",
+        "STAY_STOPPED"
+      ],
+      "positive_control": [
+        "REOPEN"
+      ],
+      "negative_control": [
+        "STAY_STOPPED"
+      ]
+    }
+  },
+  "A5_keyword_audit_exploratory": {
+    "n_paragraphs": 46,
+    "keyword_counts": {
+      "R1": 8,
+      "R2": 14,
+      "R3": 15,
+      "none": 21
+    },
+    "manual_counts": {
+      "R1": 18,
+      "R2": 22,
+      "R3": 20,
+      "none": 6
+    },
+    "agreement_keyword_vs_manual": {
+      "R1": 0.782608695652174,
+      "R2": 0.782608695652174,
+      "R3": 0.717391304347826
+    },
+    "manual_rows": [
+      {
+        "line": 19,
+        "categories": [
+          "R1",
+          "R3"
+        ],
+        "evidence": "filmed refills and pauses; success on reserved writers"
+      },
+      {
+        "line": 21,
+        "categories": [
+          "R1",
+          "R3"
+        ],
+        "evidence": "measure absolute charges and deposits over several rest durations, controlling contact and angle"
+      },
+      {
+        "line": 23,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "modern trial measuring deposited quantities; scans give no volumes or speeds"
+      },
+      {
+        "line": 25,
+        "categories": [
+          "R1",
+          "R3"
+        ],
+        "evidence": "missing pages paired to gestures; pilot must succeed on reserved writers"
+      },
+      {
+        "line": 27,
+        "categories": [],
+        "evidence": "stop: 75 % order preference does not survive decoys"
+      },
+      {
+        "line": 33,
+        "categories": [
+          "R1"
+        ],
+        "evidence": "missing contemporary testimony attached to the volume"
+      },
+      {
+        "line": 35,
+        "categories": [],
+        "evidence": "stop; controls detect strong preferences, weaker effect possible"
+      },
+      {
+        "line": 37,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "need a gloss with demonstrated alignment or a witness predicting hidden elements without rule changes"
+      },
+      {
+        "line": 39,
+        "categories": [
+          "R1"
+        ],
+        "evidence": "block regularity noticed after the fact; which part survives the choice of cuts and units"
+      },
+      {
+        "line": 41,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "position-under-blanks fails the sensitivity control"
+      },
+      {
+        "line": 43,
+        "categories": [
+          "R2",
+          "R3"
+        ],
+        "evidence": "mirror method stops at the control; new predictive question"
+      },
+      {
+        "line": 45,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "verify on other quires that already-signalled forms can be recovered"
+      },
+      {
+        "line": 47,
+        "categories": [],
+        "evidence": "new question on stacking; no condition"
+      },
+      {
+        "line": 49,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "small strokes need a separate geometric control"
+      },
+      {
+        "line": 51,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "test misses an imposed substitution in more than half the trials"
+      },
+      {
+        "line": 53,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "check the counterpart among competitors on known witnesses"
+      },
+      {
+        "line": 55,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "do not reuse forms; another prediction on the copyist's gesture"
+      },
+      {
+        "line": 57,
+        "categories": [
+          "R2",
+          "R3"
+        ],
+        "evidence": "respect abstention; expansion must predict outside its neighbourhood"
+      },
+      {
+        "line": 59,
+        "categories": [
+          "R2",
+          "R3"
+        ],
+        "evidence": "separate graphic verification of hand attribution"
+      },
+      {
+        "line": 61,
+        "categories": [
+          "R2",
+          "R3"
+        ],
+        "evidence": "controllable constraint; other explicit links to guide the comparison"
+      },
+      {
+        "line": 63,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "a less position-dependent prediction from a repeated dose"
+      },
+      {
+        "line": 65,
+        "categories": [],
+        "evidence": "negative: fragment table does not restore a clear text"
+      },
+      {
+        "line": 67,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "free imitation is a control; compatibility of all cuts must be checked"
+      },
+      {
+        "line": 69,
+        "categories": [
+          "R1"
+        ],
+        "evidence": "Dioscorides copy test succeeded; comparable cases missing in the Voynich"
+      },
+      {
+        "line": 71,
+        "categories": [],
+        "evidence": "coverage limit reached; no new condition"
+      },
+      {
+        "line": 73,
+        "categories": [
+          "R1"
+        ],
+        "evidence": "attributing a concept to a row needs checking where the same thing is designated"
+      },
+      {
+        "line": 75,
+        "categories": [],
+        "evidence": "bound leaves the question intact"
+      },
+      {
+        "line": 77,
+        "categories": [
+          "R1",
+          "R3"
+        ],
+        "evidence": "independent manual landmarks; no sign flip after observation"
+      },
+      {
+        "line": 79,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "a witness program only counts if the method recognises it"
+      },
+      {
+        "line": 81,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "explanation must include space, length and hand habits before any value hypothesis"
+      },
+      {
+        "line": 83,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "true duplicate-absence control and independent boundary annotation"
+      },
+      {
+        "line": 85,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "rule must handle line ends and predict elsewhere; rhyme and last word are not a key"
+      },
+      {
+        "line": 87,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "independently verifiable grouping rule before interpreting"
+      },
+      {
+        "line": 89,
+        "categories": [
+          "R1"
+        ],
+        "evidence": "stroke grouping must be justified independently"
+      },
+      {
+        "line": 91,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "key fails three predictions on the next 23 pages"
+      },
+      {
+        "line": 93,
+        "categories": [
+          "R2",
+          "R3"
+        ],
+        "evidence": "recover known-value letters from non-parallel texts, verify on a sequence without tuning"
+      },
+      {
+        "line": 95,
+        "categories": [
+          "R3"
+        ],
+        "evidence": "Hebrew controls and homophones required"
+      },
+      {
+        "line": 97,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "separate length from repetition; measure what remains across transcriptions"
+      },
+      {
+        "line": 99,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "independent localisation; show traces and restore reserved elements"
+      },
+      {
+        "line": 101,
+        "categories": [
+          "R2"
+        ],
+        "evidence": "predict word correspondences without internal order or after-the-fact sense"
+      },
+      {
+        "line": 103,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "exact 2016 entry needed; predict a passage without choosing anagrams"
+      },
+      {
+        "line": 105,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "fix what the scribe would count before choosing correspondences"
+      },
+      {
+        "line": 107,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "external data and positions predicted before being chosen"
+      },
+      {
+        "line": 109,
+        "categories": [
+          "R1",
+          "R2"
+        ],
+        "evidence": "historical witnesses allowed additional predictions"
+      },
+      {
+        "line": 111,
+        "categories": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "evidence": "information deciding compatible readings; independent prediction; reader abstains on adversarial witnesses"
+      },
+      {
+        "line": 113,
+        "categories": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "evidence": "attested correspondence, material observation predicted differently, blind reader; threshold change is not a reopen"
+      }
+    ]
+  }
+}

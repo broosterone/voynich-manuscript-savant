@@ -1,0 +1,68 @@
+{
+ "ZL": {
+  "H_within": 2.0628,
+  "H_across": 2.994,
+  "diff": 0.9312,
+  "ci95": [
+   0.8874,
+   0.9739
+  ],
+  "n_within_events": 139065,
+  "n_across_events": 34862
+ },
+ "IT": {
+  "H_within": 2.0838,
+  "H_across": 3.0436,
+  "diff": 0.9598,
+  "ci95": [
+   0.9288,
+   0.9992
+  ],
+  "n_within_events": 139911,
+  "n_across_events": 34410
+ },
+ "LATIN": {
+  "H_within": 3.1065,
+  "H_across": 4.0074,
+  "diff": 0.9009,
+  "ci95": [
+   0.8705,
+   0.9242
+  ],
+  "n_within_events": 102807,
+  "n_across_events": 20546
+ },
+ "ITALIAN": {
+  "H_within": 2.9935,
+  "H_across": 3.945,
+  "diff": 0.9516,
+  "ci95": [
+   0.9193,
+   0.9853
+  ],
+  "n_within_events": 858731,
+  "n_across_events": 239303
+ },
+ "SHUF_V": {
+  "H_within": 2.0595,
+  "H_across": 3.1759,
+  "diff": 1.1164,
+  "ci95": [
+   1.077,
+   1.149
+  ],
+  "n_within_events": 139065,
+  "n_across_events": 34862
+ },
+ "ZL_token_shuffle": {
+  "H_within": 2.0392,
+  "H_across": 3.1764,
+  "diff": 1.1372,
+  "ci95": [
+   1.1015,
+   1.1715
+  ],
+  "n_within_events": 139065,
+  "n_across_events": 34862
+ }
+}

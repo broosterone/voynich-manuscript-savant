@@ -1,0 +1,22 @@
+{
+ "ZL_vs_IT_baseline": {
+  "shared_loci": 5178,
+  "exact_token_list": 2482,
+  "exact_rate": 0.4793,
+  "mean_token_dice": 0.8546
+ },
+ "GCmapped_vs_ZL": {
+  "shared_loci": 5321,
+  "exact_token_list": 1646,
+  "exact_rate": 0.3093,
+  "mean_token_dice": 0.7882
+ },
+ "GCmapped_vs_IT": {
+  "shared_loci": 5180,
+  "exact_token_list": 1458,
+  "exact_rate": 0.2815,
+  "mean_token_dice": 0.771
+ },
+ "n_mapping_entries": 54,
+ "n_pairs_used": 1019
+}

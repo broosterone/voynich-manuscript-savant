@@ -1,0 +1,13 @@
+locus,run_start,run_end,slot,n,whole,status,parts,shape,joined,outside,sheets
+f26r.8,5,8,5,2,0,ok,s+ok,1+2,sok,0,
+f26r.8,5,8,6,2,0,ok,ok+ol,2+2,okol,9,I1 M2 M5 O2 S1 S2 T3 T4 T5
+f26r.8,5,8,7,2,0,unreadable,ol+?,,,,
+f26r.8,5,8,5,3,0,ok,s+ok+ol,1+2+2,sokol,1,M4
+f26r.8,5,8,6,3,0,unreadable,ok+ol+?,,,,
+f26r.8,5,8,5,4,1,unreadable,s+ok+ol+?,,,,
+f36r.5,5,8,5,2,0,ok,s+o,1+1,so,1,S2
+f36r.5,5,8,6,2,0,ok,o+r,1+1,or,14,M1 M2 M4 M5 N1 O2 S1 S2 T1 T2 T3 T4 T5 T6
+f36r.5,5,8,7,2,0,ok,r+chy,1+2,rchy,1,M3
+f36r.5,5,8,5,3,0,ok,s+o+r,1+1+1,sor,9,M1 M2 M3 M4 M5 S1 S2 T2 T3
+f36r.5,5,8,6,3,0,ok,o+r+chy,1+1+2,orchy,0,
+f36r.5,5,8,5,4,1,ok,s+o+r+chy,1+1+1+2,sorchy,0,

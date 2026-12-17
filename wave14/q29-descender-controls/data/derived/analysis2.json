@@ -1,0 +1,27 @@
+{
+  "mean_signed_error": -4.205882352941177,
+  "median_signed_error": -2.0,
+  "n_negative_error": 27,
+  "n_positive_error": 5,
+  "studyD_returned": {
+    "n_ain": 10,
+    "n_aiin": 24,
+    "median_ain": 1.325,
+    "median_aiin": 9.0,
+    "p": 0.007664936881635445
+  },
+  "truth_summary": {
+    "min": -19.0,
+    "q1": -1.0,
+    "median": 7.0,
+    "q3": 13.5,
+    "max": 65.0
+  },
+  "estimate_summary": {
+    "min": -27.0,
+    "median": 4.0,
+    "max": 33.4
+  },
+  "abs_truth_gt20_returned": 5,
+  "abs_diff_gt12_but_returned": 5
+}

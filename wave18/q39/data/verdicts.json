@@ -1,0 +1,37 @@
+{
+ "RK-raw": {
+  "length_dominated": true,
+  "label": "REPETITION-SURVIVES",
+  "rank_equal": 1
+ },
+ "RK-clear": {
+  "length_dominated": true,
+  "label": "REPETITION-SURVIVES",
+  "rank_equal": 1
+ },
+ "ZL-char": {
+  "length_dominated": true,
+  "label": "REPETITION-SURVIVES",
+  "rank_equal": 1
+ },
+ "ZL-unit": {
+  "length_dominated": true,
+  "label": "AMBIGUOUS",
+  "rank_equal": 39
+ },
+ "IT-char": {
+  "length_dominated": true,
+  "label": "REPETITION-SURVIVES",
+  "rank_equal": 1
+ },
+ "IT-unit": {
+  "length_dominated": true,
+  "label": "AMBIGUOUS",
+  "rank_equal": 36
+ },
+ "GC-v101": {
+  "length_dominated": true,
+  "label": "REPETITION-SURVIVES",
+  "rank_equal": 9
+ }
+}

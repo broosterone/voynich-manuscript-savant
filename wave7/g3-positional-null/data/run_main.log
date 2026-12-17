@@ -1,0 +1,16 @@
+[17:39:50] ZL: V=4512 N=19976 lines=2558 pairs=17418 breaks=2557
+[17:40:36] ZL: 50/200 replicates
+[17:41:19] ZL: 100/200 replicates
+[17:42:01] ZL: 150/200 replicates
+[17:42:45] ZL: 200/200 replicates
+[17:44:39] IT: V=4617 N=19978 lines=2581 pairs=17397 breaks=2580
+[17:45:24] IT: 50/200 replicates
+[17:46:04] IT: 100/200 replicates
+[17:46:45] IT: 150/200 replicates
+[17:47:25] IT: 200/200 replicates
+[17:49:15] LATIN: V=5593 N=19983 lines=2072 pairs=17911 breaks=2071
+[17:50:00] LATIN: 50/200 replicates
+[17:50:42] LATIN: 100/200 replicates
+[17:51:23] LATIN: 150/200 replicates
+[17:52:05] LATIN: 200/200 replicates
+[17:53:55] wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave7/g3-positional-null/data/results_main.json

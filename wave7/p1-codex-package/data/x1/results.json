@@ -1,0 +1,157 @@
+{
+  "constants": {
+    "Q0": 0.008080263157894738,
+    "C60": 0.48481578947368426,
+    "q1": 0.029301315789473686,
+    "q10": 0.00542763157894737,
+    "ratio_q1_q10": 5.398545454545453
+  },
+  "predictions": [
+    {
+      "id": "P1",
+      "ok": true,
+      "detail": "same-path diff 0, analytic-vs-RK4 1.03050e-13 q0 (threshold 1e-12)"
+    },
+    {
+      "id": "P3",
+      "ok": true,
+      "detail": "L0 refill mid-stroke: max diff 0.00000 q0 (pred 0); V_end A 0.466667C, B 0.466667C (both > 0)"
+    },
+    {
+      "id": "P4",
+      "ok": true,
+      "detail": "restart after the dry gap both at 8 mm; inked 66 vs 66 mm; refill counts 1 vs 2; max diff 0.00000 q0"
+    },
+    {
+      "id": "P5",
+      "ok": true,
+      "detail": "L0 recovery(lambda=0.5) vs refill: max diff 0.00000 q0; M_end 0.400000C vs 0.800000C (unobservable); V_end 2.43759e-15C vs 2.09409e-15C"
+    },
+    {
+      "id": "P6",
+      "ok": true,
+      "detail": "L1 speed match over 200 bins: max diff 2.06099e-13 q0 (threshold 1e-9); v_B in [2.50554, 3.11868] mm/s; deposits 0.137430 / 0.137430 uL; mass 1.14499e-16 / 0.00000 C"
+    },
+    {
+      "id": "P7",
+      "ok": true,
+      "detail": "L1 known v: exact boundary residual after refill 0.200000 q0 (pred 0.2), control without refill 2.46889e-15 q0; naive midpoint estimate 0.200000 q0 (O(bin) offset)"
+    },
+    {
+      "id": "P8",
+      "ok": true,
+      "detail": "L1 jump r=3 hidden by speed: max diff 5.15248e-14 q0; v_B in [1.04911, 5.00000] mm/s; mass residual -1.14499e-16 C"
+    },
+    {
+      "id": "P9",
+      "ok": true,
+      "detail": "jump r=8 vs max speed-only ratio q(1)/q(10) = 5.39855; required v at best case = 0.652617 mm/s < 1, infeasible -> V must jump (ink input)"
+    },
+    {
+      "id": "P10",
+      "ok": true,
+      "detail": "L1 recovery(lambda=0.5) vs refill: max diff 0.00000 q0; M_end 0.819886C vs 1.06989C; V_end 0.569886C vs 0.569886C"
+    },
+    {
+      "id": "P11",
+      "ok": true,
+      "detail": "L15 refill while saturated: max diff 0.00000 q0; V_end 0.366667C / 0.366667C (both >= knee 0.15C)"
+    },
+    {
+      "id": "P12",
+      "ok": true,
+      "detail": "third stroke: deposits 0.136686 / 0.0826111 uL (parallel: 0.136686 / 0.082611); ratio 0.604388 vs 2-exp(1/3) = 0.604388"
+    },
+    {
+      "id": "P2",
+      "ok": true,
+      "detail": "worst |mass residual| over 18 runs: 1.85614e-15 C (threshold 1e-9 C)"
+    }
+  ],
+  "numbers": {
+    "p3": {
+      "d": 0,
+      "minVA": 0.4666666666666694,
+      "minVB": 0.4666666666666693
+    },
+    "p4": {
+      "d": 0,
+      "restartA": 8,
+      "restartB": 8,
+      "inkedA": 66,
+      "inkedB": 66,
+      "nA": 1,
+      "nB": 2
+    },
+    "p5": {
+      "d": 0,
+      "MA": 0.40000000000000396,
+      "MB": 0.8000000000000039,
+      "VA": 2.437586385732486e-15,
+      "VB": 2.0940879739448623e-15
+    },
+    "p6": {
+      "d": 2.0609904707257422e-13,
+      "vmin": 2.505542529437765,
+      "vmax": 3.11867510382932,
+      "depA": 0.1374300964552373,
+      "depB": 0.1374300964552387,
+      "massA": 1.1449947059587457e-16,
+      "massB": 0,
+      "conv": [
+        {
+          "substeps": 4,
+          "maxDiffOverQ0": 1.373993647150495e-13
+        },
+        {
+          "substeps": 8,
+          "maxDiffOverQ0": 2.0609904707257422e-13
+        },
+        {
+          "substeps": 16,
+          "maxDiffOverQ0": 2.74798729430099e-13
+        },
+        {
+          "substeps": 32,
+          "maxDiffOverQ0": 2.74798729430099e-13
+        }
+      ]
+    },
+    "p7": {
+      "maxRes": 0.1999999999999985,
+      "maxRes0": 2.4688948347235454e-15,
+      "maxResMid": 0.1999998777773223
+    },
+    "p8": {
+      "d": 5.1524761768143555e-14,
+      "vmin": 1.0491082352649155,
+      "vmax": 5,
+      "ratio": 3,
+      "delta_over_C": 0.36801776585172935
+    },
+    "p9": {
+      "ratio": 8,
+      "maxRatio": 5.398545454545453,
+      "vNeeded": 0.6526172671651936
+    },
+    "p10": {
+      "d": 0,
+      "MA": 0.8198860865095506,
+      "MB": 1.06988608650955,
+      "VA": 0.5698860865095509,
+      "VB": 0.5698860865095512
+    },
+    "p11": {
+      "d": 0,
+      "VA": 0.36666666666666925,
+      "VB": 0.36666666666666925,
+      "knee": 0.15
+    },
+    "p12": {
+      "depA": 0.13668561945723737,
+      "depB": 0.08261109006936523,
+      "ratio": 0.6043875749139099,
+      "ratioPred": 0.6043875749139105
+    }
+  }
+}

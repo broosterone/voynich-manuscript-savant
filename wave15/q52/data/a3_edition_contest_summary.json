@@ -1,0 +1,26 @@
+{
+  "rows": 89,
+  "summary": {
+    "same": 79,
+    "other": 8,
+    "unalignable": 2
+  },
+  "alignable": 87,
+  "flipped_share_of_alignable": 0.0,
+  "gc_initial_counts": {
+    "a": 1,
+    "o": 1,
+    "A": 1
+  },
+  "focal": [
+    {
+      "locus": "f106r.45",
+      "slot": 2,
+      "word": "okain",
+      "it": "",
+      "class": "unalignable",
+      "gc": "ohan",
+      "gc_initial": "o"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+
+Early Modern Letters Online : Work
+ h3,h4{margin-top: 0.5rem;margin-bottom: 0.2rem;}
+ h3.worklegend{font-size:25px !important}
+ .profilepart h4{font-size:22px !important}
+ .profilepart h5 { font-size: 20px !important; }
+ p{margin-bottom:0}
+ span.as-marked {
+ font-family: monospace;
+ font-size: 17px;
+ }
+ .people,.locations {
+ margin-bottom: 17px;
+ margin-left: 10px;
+ }
+ .fieldlabel { color:#172854; min-width: 120px; margin-right: 10px;display:inline-block }
+ .flags{font-size:smaller}
+ .flags:before { content:"("}
+ .flags:after { content:")"}
+ .profilepart .profilepart .content { margin-left: 6px; }
+ .display_details_of_one_object.True {
+ border-left: 1px dashed #777;
+ padding: 5px 0 5px 20px;
+ margin-bottom: 10px;
+ }
+ .comment {
+ margin-top: 10px;
+ }
+EMLO   
+Menu
+Home
+Search+
+Browse
+Collections
+Contribute
+About
+ .change {
+ background-color: #e0e0e0;
+ padding: 5px;
+ text-align: center;
+ font-size: smaller;
+ }
+12 Sep 1640: Marci, Johannes Marcus, 1595-1667 (Prague, Czech Republic) to Kircher, Athanasius, 1601-1680 (Rome, Latium, Italy)
+Dates
+12 September 1640
+Calendar:
+ Gregorian.
+People
+Author
+Marci, Johannes Marcus, 1595-1667
+ - Bohemian physician, rector of the University of Prague
+Recipient
+Kircher, Athanasius, 1601-1680
+ - German Jesuit scholar
+Places
+Origin
+Prague, Czech Republic
+Destination
+Rome, Latium, Italy
+Destination is inferred
+ Content
+Language
+ Latin
+ Repositories and Versions
+Versions (originals, copies, digital, etc.)
+Version: Letter
+Repository:
+Archivio della Pontificia Università Gregoriana
+City
+:
+    Rome
+Country
+:
+    Italy
+Shelfmark:
+557, fol. 127r–v
+Related Resources
+ Athanasius Kircher correspondence project, Stanford University.
+Source of data: Iva Lelkova; compiled originally for the Athanasius Kircher correspondence project, Stanford University 04 Nov 2013 10:16
+ Record ID 901473, last altered 
+ by Miranda Lewis
+ on 29/03/2017.
+Alternative urls for this record:
+emlo.bodleian.ox.ac.uk/63553deb-7c9d-451c-bac6-7844cdba7bc2
+emlo.bodleian.ox.ac.uk/cdakvtvwkn2hsep6f12cvekvr8
+emlo.bodleian.ox.ac.uk/w/901473
+https://tinyurl.com/yco28hpr
+Editing interface
+ (requires login)
+Letter
+ Short URL: 
+/tinyurl.com/yco28hpr
+Send Comment
+ Related Resources
+ Athanasius Kircher correspondence project, Stanford University.
+Source of record
+Iva Lelkova; compiled originally for the Athanasius Kircher correspondence project, Stanford University 04 Nov 2013 10:16
+Cultures of Knowledge
+Bodleian Libraries
+Andrew Mellon Foundation
+University of Oxford
+Top

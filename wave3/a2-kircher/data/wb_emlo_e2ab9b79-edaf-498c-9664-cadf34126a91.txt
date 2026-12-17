@@ -1,0 +1,106 @@
+
+Early Modern Letters Online : Work
+ h3,h4{margin-top: 0.5rem;margin-bottom: 0.2rem;}
+ h3.worklegend{font-size:25px !important}
+ .profilepart h4{font-size:22px !important}
+ .profilepart h5 { font-size: 20px !important; }
+ p{margin-bottom:0}
+ span.as-marked {
+ font-family: monospace;
+ font-size: 17px;
+ }
+ .people,.locations {
+ margin-bottom: 17px;
+ margin-left: 10px;
+ }
+ .fieldlabel { color:#172854; min-width: 120px; margin-right: 10px;display:inline-block }
+ .flags{font-size:smaller}
+ .flags:before { content:"("}
+ .flags:after { content:")"}
+ .profilepart .profilepart .content { margin-left: 6px; }
+ .display_details_of_one_object.True {
+ border-left: 1px dashed #777;
+ padding: 5px 0 5px 20px;
+ margin-bottom: 10px;
+ }
+ .comment {
+ margin-top: 10px;
+ }
+EMLO   
+Menu
+Home
+Search+
+Browse
+Collections
+Contribute
+About
+ .change {
+ background-color: #e0e0e0;
+ padding: 5px;
+ text-align: center;
+ font-size: smaller;
+ }
+4 Jan 1666: Kinner von Löwenthurn, Gottfried Alois, b.1610 (Prague, Czech Republic) to Kircher, Athanasius, 1601-1680 (Rome, Latium, Italy)
+Dates
+4 January 1666
+Calendar:
+ Gregorian.
+People
+Author
+Kinner von Löwenthurn, Gottfried Alois, b.1610
+ - Tutor of mathematics to Archduke Charles Joseph
+Recipient
+Kircher, Athanasius, 1601-1680
+ - German Jesuit scholar
+Places
+Origin
+Prague, Czech Republic
+Destination
+Rome, Latium, Italy
+Destination is inferred
+ Content
+Language
+ Latin
+ Repositories and Versions
+Versions (originals, copies, digital, etc.)
+Version: Letter
+Repository:
+Archivio della Pontificia Università Gregoriana
+City
+:
+    Rome
+Country
+:
+    Italy
+Shelfmark:
+562, fol. 138r–v
+Related Resources
+ Athanasius Kircher correspondence project, Stanford University.
+ Transcription by Thomas E. Conlon and Philip Neal
+ Translation by Thomas E. Conlon and Philip Neal
+Source of data: Iva Lelkova; compiled originally for the Athanasius Kircher correspondence project, Stanford University 04 Nov 2013 10:16
+ Record ID 902234, last altered 
+ by Charlotte Marique
+ on 25/09/2018.
+Alternative urls for this record:
+emlo.bodleian.ox.ac.uk/e2ab9b79-edaf-498c-9664-cadf34126a91
+emlo.bodleian.ox.ac.uk/wanspyfdnx4rs5k4sbfk84kaj4
+emlo.bodleian.ox.ac.uk/w/902234
+https://tinyurl.com/yaojkhdc
+Editing interface
+ (requires login)
+Letter
+ Short URL: 
+/tinyurl.com/yaojkhdc
+Send Comment
+ Related Resources
+ Athanasius Kircher correspondence project, Stanford University.
+ Transcription by Thomas E. Conlon and Philip Neal
+ Translation by Thomas E. Conlon and Philip Neal
+Source of record
+Iva Lelkova; compiled originally for the Athanasius Kircher correspondence project, Stanford University 04 Nov 2013 10:16
+Cultures of Knowledge
+Bodleian Libraries
+Andrew Mellon Foundation
+University of Oxford
+Top

@@ -1,0 +1,7 @@
+[18:26:16] ZL_full: V=7009 N=34836 lines=4103 pairs=30733 breaks=4102
+[18:27:40] ZL_full: 50/50 replicates
+[18:27:42] GCm_full: V=6117 N=36343 lines=4103 pairs=32240 breaks=4102
+[18:29:25] GCm_full: 50/50 replicates
+[18:29:27] GCn_full: V=8334 N=36360 lines=4103 pairs=32257 breaks=4102
+[18:31:22] GCn_full: 50/50 replicates
+[18:31:24] wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave8/h3-gc/data/g3_results_full.json

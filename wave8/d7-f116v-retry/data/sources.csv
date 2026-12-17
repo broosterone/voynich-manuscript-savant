@@ -1,0 +1,4 @@
+source_id,name,year,kind,url,local_file
+S0,ZL3b-n.txt shared transcription (extraneous-writing comments),2025,corpus file,/home/one/.openclaw/workspace/tmp/voynich-2026-12-16/ZL3b-n.txt,data/zl-f116v-block.txt
+S1,voynich.nu f116v interlinear page (J. Stolfi U transcription),1998,web page,https://www.voynich.nu/q20/f116v_tr.txt,data/voynich-nu-f116v_tr.txt
+S2,Voynich Ninja "f116v wiki project" thread 710,2016,forum wiki,https://www.voynich.ninja/thread-710.html,data/voynich-ninja-710.html

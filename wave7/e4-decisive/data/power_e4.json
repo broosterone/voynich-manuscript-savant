@@ -1,0 +1,102 @@
+{
+  "estimates": {
+    "n_lines": 3642,
+    "tokens": 33180,
+    "f7b": 0.026397694361985635,
+    "se_f7b": 0.0011328290456492933,
+    "h2": 2.194317102432251,
+    "se_h2": 0.006746430818795106,
+    "glyph_types": 31
+  },
+  "sd_dep_scaling": [
+    {
+      "pairs": 2000,
+      "approx_words": 2320,
+      "sd": 0.00241,
+      "mde_single": 0.00599,
+      "mde_two_corpora": 0.00955
+    },
+    {
+      "pairs": 5000,
+      "approx_words": 5800,
+      "sd": 0.001524,
+      "mde_single": 0.00379,
+      "mde_two_corpora": 0.00604
+    },
+    {
+      "pairs": 10000,
+      "approx_words": 11601,
+      "sd": 0.001078,
+      "mde_single": 0.00268,
+      "mde_two_corpora": 0.00427
+    },
+    {
+      "pairs": 20000,
+      "approx_words": 23202,
+      "sd": 0.000762,
+      "mde_single": 0.00189,
+      "mde_two_corpora": 0.00302
+    },
+    {
+      "pairs": 38000,
+      "approx_words": 44084,
+      "sd": 0.000553,
+      "mde_single": 0.00137,
+      "mde_two_corpora": 0.00219
+    }
+  ],
+  "chain_power": {
+    "fitted_noncentrality_c": 4.575,
+    "d_detectable_80pct_at_n533": 0.0235,
+    "required_pairs": [
+      {
+        "nmi_excess": 0.005,
+        "n_pairs_80pct": 11814
+      },
+      {
+        "nmi_excess": 0.01,
+        "n_pairs_80pct": 2954
+      },
+      {
+        "nmi_excess": 0.02,
+        "n_pairs_80pct": 738
+      }
+    ],
+    "source": "B9 detection rates: 0.0206->68%, 0.0063->22% at N=533"
+  },
+  "chain_class_power": {
+    "n_pairs": 533,
+    "q_detectable_80pct_k10": 0.278,
+    "q_detectable_80pct_k30": 0.457,
+    "pairs_for_q10_k10": 4114,
+    "pairs_for_q10_k30": 11116,
+    "note": "equiprobable classes; copy successor = predecessor with prob q"
+  },
+  "pmi_pairs": {
+    "n_pairs_vm": 65,
+    "pairs_needed": [
+      {
+        "survival_rate": 0.05,
+        "pairs_needed_80pct": 31.4
+      },
+      {
+        "survival_rate": 0.1,
+        "pairs_needed_80pct": 15.3
+      },
+      {
+        "survival_rate": 0.2,
+        "pairs_needed_80pct": 7.2
+      },
+      {
+        "survival_rate": 0.3,
+        "pairs_needed_80pct": 4.5
+      },
+      {
+        "survival_rate": 0.5,
+        "pairs_needed_80pct": 2.3
+      }
+    ],
+    "p_zero_survivors_if_latin_rate": 2.792e-54,
+    "note": "per-pair power depends on pair counts; sets are not count-matched"
+  }
+}

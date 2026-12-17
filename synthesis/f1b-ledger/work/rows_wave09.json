@@ -1,0 +1,22 @@
+[
+ {
+  "wave": 9,
+  "id": "Q1",
+  "question": "Are all open questions of the parallel repo addressed by waves 1-8?",
+  "metric": "open questions addressed / partial / not",
+  "value": "84 distinct (78 open, 6 stopped): 5 addressed, 47 partial, 32 not addressed",
+  "control": "cross-check against wave reports",
+  "gain": "",
+  "source": "wave9/q1-open-questions/REPORT.md"
+ },
+ {
+  "wave": 9,
+  "id": "Q2",
+  "question": "What do the repo's GitHub issues ask?",
+  "metric": "issues / PRs triaged",
+  "value": "0 issues ever; 9 PRs (8 open, 1 merged)",
+  "control": "read-only API snapshots",
+  "gain": "",
+  "source": "wave9/q2-issues/REPORT.md"
+ }
+]

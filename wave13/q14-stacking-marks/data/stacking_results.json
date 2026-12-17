@@ -1,0 +1,979 @@
+{
+  "book_q3": {
+    "closed_front": [
+      [
+        "1v",
+        "2r"
+      ],
+      [
+        "2v",
+        "3r"
+      ],
+      [
+        "3v",
+        "4r"
+      ],
+      [
+        "4v",
+        "5r"
+      ],
+      [
+        "5v",
+        "6r"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "closed_back": [
+      [
+        "8r",
+        "7v"
+      ],
+      [
+        "7r",
+        "6v"
+      ],
+      [
+        "6r",
+        "5v"
+      ],
+      [
+        "5r",
+        "4v"
+      ],
+      [
+        "4r",
+        "3v"
+      ],
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ]
+    ],
+    "open_0": [
+      [
+        "1v",
+        "2r"
+      ],
+      [
+        "2v",
+        "3r"
+      ],
+      [
+        "3v",
+        "4r"
+      ],
+      [
+        "4v",
+        "5r"
+      ],
+      [
+        "5v",
+        "6r"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_1": [
+      [
+        "2v",
+        "3r"
+      ],
+      [
+        "3v",
+        "4r"
+      ],
+      [
+        "4v",
+        "5r"
+      ],
+      [
+        "5v",
+        "6r"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_2": [
+      [
+        "2r",
+        "1v"
+      ],
+      [
+        "3v",
+        "4r"
+      ],
+      [
+        "4v",
+        "5r"
+      ],
+      [
+        "5v",
+        "6r"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_3": [
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ],
+      [
+        "4v",
+        "5r"
+      ],
+      [
+        "5v",
+        "6r"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_4": [
+      [
+        "4r",
+        "3v"
+      ],
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ],
+      [
+        "5v",
+        "6r"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_5": [
+      [
+        "5r",
+        "4v"
+      ],
+      [
+        "4r",
+        "3v"
+      ],
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ],
+      [
+        "6v",
+        "7r"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_6": [
+      [
+        "6r",
+        "5v"
+      ],
+      [
+        "5r",
+        "4v"
+      ],
+      [
+        "4r",
+        "3v"
+      ],
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ],
+      [
+        "7v",
+        "8r"
+      ]
+    ],
+    "open_7": [
+      [
+        "7r",
+        "6v"
+      ],
+      [
+        "6r",
+        "5v"
+      ],
+      [
+        "5r",
+        "4v"
+      ],
+      [
+        "4r",
+        "3v"
+      ],
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ]
+    ],
+    "open_8": [
+      [
+        "8r",
+        "7v"
+      ],
+      [
+        "7r",
+        "6v"
+      ],
+      [
+        "6r",
+        "5v"
+      ],
+      [
+        "5r",
+        "4v"
+      ],
+      [
+        "4r",
+        "3v"
+      ],
+      [
+        "3r",
+        "2v"
+      ],
+      [
+        "2r",
+        "1v"
+      ]
+    ]
+  },
+  "book_q3_predicts": {
+    "24v-23v": false,
+    "8v-7v": false,
+    "23v-24r": false,
+    "17v-18r": false
+  },
+  "closed_pile_q3": {
+    "total": 384,
+    "n_24v_23v": 48,
+    "frac_24v_23v": 0.125
+  },
+  "closed_pile_q1": {
+    "total": 384,
+    "n_8v_7v": 48,
+    "frac_8v_7v": 0.125
+  },
+  "open_pile_q3": {
+    "total": 384,
+    "n_24v_23v": 48,
+    "frac_24v_23v": 0.125
+  },
+  "mixed_q3": {
+    "total": 3072,
+    "n_24v_23v": 288,
+    "frac_24v_23v": 0.09375,
+    "by_pos": {
+      "0": {
+        "hits": 96,
+        "total": 1536,
+        "frac": 0.0625
+      },
+      "1": {
+        "hits": 192,
+        "total": 1536,
+        "frac": 0.125
+      }
+    }
+  },
+  "closed_pile_q3_23v_bottom": {
+    "frac": 0.125,
+    "hits": 48,
+    "total": 384
+  },
+  "closed_pile_q4_32v_top": {
+    "frac": 0.125,
+    "hits": 48,
+    "total": 384
+  },
+  "cross_quire_32v_23v_product": 0.015625,
+  "closed_pile_partners_24v": {
+    "total": 384,
+    "n_writable": 48,
+    "n_contact_and_writable": 0,
+    "partners": [
+      {
+        "page": "23v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "22v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "21v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "18r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "19r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "20r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "18v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "19v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "20v",
+        "count": 24,
+        "frac": 0.0625
+      }
+    ]
+  },
+  "closed_pile_partners_8v": {
+    "total": 384,
+    "n_writable": 48,
+    "n_contact_and_writable": 0,
+    "partners": [
+      {
+        "page": "7v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "6v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "5v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "2r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "3r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "4r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "2v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "3v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "4v",
+        "count": 24,
+        "frac": 0.0625
+      }
+    ]
+  },
+  "closed_pile_partners_23v": {
+    "total": 384,
+    "n_writable": 48,
+    "n_contact_and_writable": 0,
+    "partners": [
+      {
+        "page": "22v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "24v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "21v",
+        "count": 48,
+        "frac": 0.125
+      },
+      {
+        "page": "19r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "17v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "20r",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "19v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "20v",
+        "count": 24,
+        "frac": 0.0625
+      },
+      {
+        "page": "17r",
+        "count": 24,
+        "frac": 0.0625
+      }
+    ]
+  },
+  "cooccurring_closed": [
+    {
+      "kind": "inter",
+      "pair": [
+        "23v",
+        "24v"
+      ],
+      "count": 48
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "17v",
+        "24r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "18r",
+        "23r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "19v",
+        "22r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "20v",
+        "21r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "20r",
+        "21r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "19r",
+        "22r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "18v",
+        "23r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "intra",
+      "pair": [
+        "17r",
+        "24r"
+      ],
+      "count": 24
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21v",
+        "22v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "19r"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "20r",
+        "22v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "22v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19v",
+        "20r"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19v",
+        "21v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "20r"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19r",
+        "21v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "21v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19r",
+        "20v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "20v",
+        "22v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "19r"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "22v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "20r"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "21v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17r",
+        "22v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17r",
+        "19v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18r",
+        "22v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18r",
+        "19v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17r",
+        "21v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17r",
+        "20v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18r",
+        "21v"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18r",
+        "20v"
+      ],
+      "count": 4
+    }
+  ],
+  "cooccurring_open": [
+    {
+      "kind": "inter",
+      "pair": [
+        "17r",
+        "18r"
+      ],
+      "count": 48
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "23v",
+        "24v"
+      ],
+      "count": 48
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "19v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "22r",
+        "23r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19r",
+        "20v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21r",
+        "22v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19r",
+        "20r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21v",
+        "22v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "19r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "22v",
+        "23r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19v",
+        "20v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21r",
+        "22r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "19v",
+        "20r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21v",
+        "22r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "20v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21r",
+        "23r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "18v",
+        "20r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21v",
+        "23r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "19v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "22r",
+        "24r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "19r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "22v",
+        "24r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "20v"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21r",
+        "24r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "17v",
+        "20r"
+      ],
+      "count": 8
+    },
+    {
+      "kind": "inter",
+      "pair": [
+        "21v",
+        "24r"
+      ],
+      "count": 8
+    }
+  ]
+}

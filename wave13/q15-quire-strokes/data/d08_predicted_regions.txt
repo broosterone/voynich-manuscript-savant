@@ -1,0 +1,7 @@
+d08 (f24v) ink components intersecting the q3 registration predictions
+(transform from d07: dx=-8.83, dy=90.73, k=0.0014, t=0.0170):
+check window (dot) prediction x 99-119, y 171-191:
+  area=54  x=103-112 y=175-183 meanL=62.4
+fit window (stroke) prediction x 145-168, y 167-202:
+  area=113 x=151-163 y=172-195 meanL=73.1
+  area=5   x=151-153 y=173-177 meanL=114.6

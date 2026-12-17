@@ -1,0 +1,37 @@
+{
+ "f1_exact": {
+  "ZL": {
+   "table_identical_after_line_permutation": true
+  },
+  "IT": {
+   "table_identical_after_line_permutation": true
+  },
+  "GCmapped": {
+   "table_identical_after_line_permutation": true
+  }
+ },
+ "f2_line_order": {
+  "ZL": 0.000457,
+  "IT": 6.5e-05,
+  "GCmapped": 0.000172,
+  "GCnative": 0.000302
+ },
+ "f2_within_line_destructive": {
+  "ZL": {
+   "max": 0.000767,
+   "mean": -0.001071
+  },
+  "IT": {
+   "max": 0.001467,
+   "mean": -0.000117
+  },
+  "GCmapped": {
+   "max": 0.000206,
+   "mean": -0.001612
+  },
+  "GCnative": {
+   "max": -0.000691,
+   "mean": -0.002829
+  }
+ }
+}

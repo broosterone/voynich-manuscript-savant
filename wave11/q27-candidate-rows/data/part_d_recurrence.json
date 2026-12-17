@@ -1,0 +1,15 @@
+{
+  "seed": 20261216,
+  "draws": 200000,
+  "ambiguous_cases": 39187,
+  "SINGLE_accuracy": 0.9091535458187664,
+  "POOLED_accuracy": 0.979789215811366,
+  "ORACLE_accuracy": 1.0,
+  "changed_choice": 3770,
+  "gain_points": 7.063566999259959,
+  "mcnemar": {
+    "single_only": 501,
+    "pooled_only": 3269,
+    "p_two_sided": 0.0
+  }
+}

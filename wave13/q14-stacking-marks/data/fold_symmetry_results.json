@@ -1,0 +1,644 @@
+{
+  "collation_quires": [
+    {
+      "section": "Botanical",
+      "quire": "1",
+      "bifolia": [
+        [
+          1,
+          8,
+          true,
+          true
+        ],
+        [
+          2,
+          7,
+          true,
+          true
+        ],
+        [
+          3,
+          6,
+          true,
+          true
+        ],
+        [
+          4,
+          5,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "2",
+      "bifolia": [
+        [
+          9,
+          16,
+          true,
+          true
+        ],
+        [
+          10,
+          15,
+          true,
+          true
+        ],
+        [
+          11,
+          14,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "3",
+      "bifolia": [
+        [
+          17,
+          24,
+          true,
+          true
+        ],
+        [
+          18,
+          23,
+          true,
+          true
+        ],
+        [
+          19,
+          22,
+          true,
+          true
+        ],
+        [
+          20,
+          21,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "4",
+      "bifolia": [
+        [
+          25,
+          32,
+          true,
+          true
+        ],
+        [
+          26,
+          31,
+          true,
+          true
+        ],
+        [
+          27,
+          30,
+          true,
+          true
+        ],
+        [
+          28,
+          29,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "5",
+      "bifolia": [
+        [
+          33,
+          40,
+          true,
+          true
+        ],
+        [
+          34,
+          39,
+          true,
+          true
+        ],
+        [
+          35,
+          38,
+          true,
+          true
+        ],
+        [
+          36,
+          37,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "6",
+      "bifolia": [
+        [
+          41,
+          48,
+          true,
+          true
+        ],
+        [
+          42,
+          47,
+          true,
+          true
+        ],
+        [
+          43,
+          46,
+          true,
+          true
+        ],
+        [
+          44,
+          45,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "7",
+      "bifolia": [
+        [
+          49,
+          56,
+          true,
+          true
+        ],
+        [
+          50,
+          55,
+          true,
+          true
+        ],
+        [
+          51,
+          54,
+          true,
+          true
+        ],
+        [
+          52,
+          53,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Botanical",
+      "quire": "8",
+      "bifolia": [
+        [
+          57,
+          66,
+          true,
+          true
+        ],
+        [
+          58,
+          65,
+          true,
+          true
+        ],
+        [
+          59,
+          64,
+          false,
+          false
+        ],
+        [
+          60,
+          63,
+          false,
+          false
+        ],
+        [
+          61,
+          62,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "section": "Cosmological/Astrological",
+      "quire": "9",
+      "bifolia": [
+        [
+          67,
+          68,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Cosmological/Astrological",
+      "quire": "10",
+      "bifolia": [
+        [
+          69,
+          70,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Cosmological/Astrological",
+      "quire": "11",
+      "bifolia": [
+        [
+          71,
+          72,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Cosmological/Astrological",
+      "quire": "12",
+      "bifolia": [
+        [
+          73,
+          74,
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "section": "Balneological",
+      "quire": "13",
+      "bifolia": [
+        [
+          75,
+          84,
+          true,
+          true
+        ],
+        [
+          76,
+          83,
+          true,
+          true
+        ],
+        [
+          77,
+          82,
+          true,
+          true
+        ],
+        [
+          78,
+          81,
+          true,
+          true
+        ],
+        [
+          79,
+          80,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Rose",
+      "quire": "14",
+      "bifolia": [
+        [
+          85,
+          86,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Pharmaceutical",
+      "quire": "15",
+      "bifolia": [
+        [
+          87,
+          90,
+          true,
+          true
+        ],
+        [
+          88,
+          89,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Pharmaceutical",
+      "quire": "[16]",
+      "bifolia": [
+        [
+          91,
+          92,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "section": "Pharmaceutical",
+      "quire": "17",
+      "bifolia": [
+        [
+          93,
+          96,
+          true,
+          true
+        ],
+        [
+          94,
+          95,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Pharmaceutical",
+      "quire": "[18]",
+      "bifolia": [
+        [
+          97,
+          98,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "section": "Pharmaceutical",
+      "quire": "19",
+      "bifolia": [
+        [
+          99,
+          102,
+          true,
+          true
+        ],
+        [
+          100,
+          101,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "section": "Marginal Stars",
+      "quire": "20",
+      "bifolia": [
+        [
+          103,
+          116,
+          true,
+          true
+        ],
+        [
+          104,
+          115,
+          true,
+          true
+        ],
+        [
+          105,
+          114,
+          true,
+          true
+        ],
+        [
+          106,
+          113,
+          true,
+          true
+        ],
+        [
+          107,
+          112,
+          true,
+          true
+        ],
+        [
+          108,
+          111,
+          true,
+          true
+        ],
+        [
+          109,
+          110,
+          false,
+          false
+        ]
+      ]
+    }
+  ],
+  "B1_claimed": [
+    {
+      "pair": "78v|81r",
+      "conjoint": true,
+      "quire": "13",
+      "fold_type": "F1"
+    },
+    {
+      "pair": "10v|15r",
+      "conjoint": true,
+      "quire": "2",
+      "fold_type": "F1"
+    },
+    {
+      "pair": "33v|40r",
+      "conjoint": true,
+      "quire": "5",
+      "fold_type": "F1"
+    },
+    {
+      "pair": "58v|65r",
+      "conjoint": true,
+      "quire": "8",
+      "fold_type": "F1"
+    },
+    {
+      "pair": "76v|83r",
+      "conjoint": true,
+      "quire": "13",
+      "fold_type": "F1"
+    }
+  ],
+  "B1_n_F1": 5,
+  "B1_binomial_two_sided": 0.0625,
+  "ZL3b-n.txt": {
+    "transcription": "ZL3b-n.txt",
+    "n_fold_pairs_total": 98,
+    "dLines": {
+      "fold_mean": 9.540816326530612,
+      "ctrl_mean": 8.054474708171206,
+      "diff_ctrl_minus_fold": -1.4863416183594058,
+      "perm_p_one_sided": 0.9001549922503875,
+      "n_fold": 98,
+      "n_ctrl": 1285,
+      "sd_pooled": 10.819853808063518,
+      "mde80": 2.8193977239216093,
+      "fold_median": 4,
+      "ctrl_median": 5
+    },
+    "dLen": {
+      "fold_mean": 7.951359791899051,
+      "ctrl_mean": 8.93555327906442,
+      "diff_ctrl_minus_fold": 0.9841934871653688,
+      "perm_p_one_sided": 0.15659217039148043,
+      "n_fold": 98,
+      "n_ctrl": 1285,
+      "sd_pooled": 9.287958428424755,
+      "mde80": 2.4202220582189176,
+      "fold_median": 5.058695652173913,
+      "ctrl_median": 6.539869281045753
+    },
+    "dLines_F1": {
+      "n": 49,
+      "mean": 9.938775510204081
+    },
+    "dLines_F2": {
+      "n": 49,
+      "mean": 9.142857142857142
+    }
+  },
+  "IT2a-n.txt": {
+    "transcription": "IT2a-n.txt",
+    "n_fold_pairs_total": 98,
+    "dLines": {
+      "fold_mean": 9.144329896907216,
+      "ctrl_mean": 7.400633412509897,
+      "diff_ctrl_minus_fold": -1.7436964843973186,
+      "perm_p_one_sided": 0.9488525573721314,
+      "n_fold": 97,
+      "n_ctrl": 1263,
+      "sd_pooled": 9.69699702421897,
+      "mde80": 2.540432368992229,
+      "fold_median": 4,
+      "ctrl_median": 5
+    },
+    "dLen": {
+      "fold_mean": 7.627016504351325,
+      "ctrl_mean": 8.42131480044522,
+      "diff_ctrl_minus_fold": 0.7942982960938947,
+      "perm_p_one_sided": 0.17654117294135294,
+      "n_fold": 97,
+      "n_ctrl": 1263,
+      "sd_pooled": 8.153532276206638,
+      "mde80": 2.1360733910059713,
+      "fold_median": 5.304166666666667,
+      "ctrl_median": 6.493734335839601
+    },
+    "dLines_F1": {
+      "n": 49,
+      "mean": 10.040816326530612
+    },
+    "dLines_F2": {
+      "n": 48,
+      "mean": 8.229166666666666
+    }
+  },
+  "GC2a-n.txt": {
+    "transcription": "GC2a-n.txt",
+    "n_fold_pairs_total": 98,
+    "dLines": {
+      "fold_mean": 9.103092783505154,
+      "ctrl_mean": 7.406175771971497,
+      "diff_ctrl_minus_fold": -1.6969170115336576,
+      "perm_p_one_sided": 0.9476026198690065,
+      "n_fold": 97,
+      "n_ctrl": 1263,
+      "sd_pooled": 9.700708628233528,
+      "mde80": 2.5414047400217257,
+      "fold_median": 4,
+      "ctrl_median": 5
+    },
+    "dLen": {
+      "fold_mean": 4.875498528934732,
+      "ctrl_mean": 4.750683910485381,
+      "diff_ctrl_minus_fold": -0.12481461844935104,
+      "perm_p_one_sided": 0.6148692565371732,
+      "n_fold": 97,
+      "n_ctrl": 1263,
+      "sd_pooled": 4.855608046048259,
+      "mde80": 1.272078749793536,
+      "fold_median": 3.583333333333334,
+      "ctrl_median": 3.474025974025974
+    },
+    "dLines_F1": {
+      "n": 49,
+      "mean": 9.979591836734693
+    },
+    "dLines_F2": {
+      "n": 48,
+      "mean": 8.208333333333334
+    }
+  },
+  "ZL3b-n.txt_sensitivity_no_foldout_quires": {
+    "transcription": "ZL3b-n.txt",
+    "n_fold_pairs_total": 86,
+    "dLines": {
+      "fold_mean": 9.418604651162791,
+      "ctrl_mean": 7.505358615004122,
+      "diff_ctrl_minus_fold": -1.9132460361586698,
+      "perm_p_one_sided": 0.9443027848607569,
+      "n_fold": 86,
+      "n_ctrl": 1213,
+      "sd_pooled": 10.431230065993438,
+      "mde80": 2.894335938048445,
+      "fold_median": 4,
+      "ctrl_median": 5
+    },
+    "dLen": {
+      "fold_mean": 7.150741773449705,
+      "ctrl_mean": 8.592112139621804,
+      "diff_ctrl_minus_fold": 1.441370366172099,
+      "perm_p_one_sided": 0.04444777761111944,
+      "n_fold": 86,
+      "n_ctrl": 1213,
+      "sd_pooled": 7.929381736711402,
+      "mde80": 2.200152271771708,
+      "fold_median": 4.88095238095238,
+      "ctrl_median": 6.476190476190478
+    },
+    "dLines_F1": {
+      "n": 43,
+      "mean": 9.930232558139535
+    },
+    "dLines_F2": {
+      "n": 43,
+      "mean": 8.906976744186046
+    }
+  }
+}

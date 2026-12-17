@@ -1,0 +1,60 @@
+ZL A lines 1408 delta 0.1209 f7b 0.0284 h2 2.299 G 0.0119
+ZL B lines 2244 delta 0.2413 f7b 0.0299 h2 2.026 G 0.0322
+ZL herbal lines 1608 delta 0.1372 f7b 0.0299 h2 2.341 G 0.0203
+ZL astronomical lines 56 delta 0.082 f7b 0.1055 h2 2.294 G -0.0051
+ZL cosmological lines 107 delta 0.2055 f7b 0.0784 h2 2.123 G -0.0037
+ZL biological lines 744 delta 0.2814 f7b 0.0206 h2 1.773 G 0.0354
+ZL pharmaceutical lines 224 delta 0.1579 f7b 0.0324 h2 2.113 G 0.005
+ZL recipes lines 1084 delta 0.2479 f7b 0.0405 h2 2.053 G 0.0198
+ZL PATTERN both {
+"register": {
+"delta": {
+"observed": 0.12041474878384957,
+"null_p99": 0.01867130005841191,
+"heterogeneous": true
+},
+"f7b": {
+"observed": 0.0015305624015015985,
+"null_p99": 0.006719379435387585,
+"heterogeneous": false
+},
+"h2": {
+"observed": 0.27263338981298,
+"null_p99": 0.03557224574896367,
+"heterogeneous": true
+}
+},
+"section": {
+"delta": {
+"observed": 0.19931455678614973,
+"null_p99": 0.127883148
+IT A lines 1408 delta 0.0959 f7b 0.0294 h2 2.3 G 0.0019
+IT B lines 2244 delta 0.2261 f7b 0.0313 h2 2.043 G 0.0239
+IT herbal lines 1608 delta 0.1141 f7b 0.0308 h2 2.347 G 0.0026
+IT astronomical lines 55 delta 0.0951 f7b 0.1156 h2 2.306 G -0.0104
+IT cosmological lines 96 delta 0.206 f7b 0.0825 h2 2.147 G 0.0028
+IT biological lines 745 delta 0.274 f7b 0.0207 h2 1.785 G 0.016
+IT pharmaceutical lines 224 delta 0.1334 f7b 0.0301 h2 2.117 G 0.0006
+IT recipes lines 1083 delta 0.2331 f7b 0.0426 h2 2.068 G 0.0089
+IT PATTERN both {
+"register": {
+"delta": {
+"observed": 0.13018289419089293,
+"null_p99": 0.020660223039351933,
+"heterogeneous": true
+},
+"f7b": {
+"observed": 0.00186141309629239,
+"null_p99": 0.006377613865494906,
+"heterogeneous": false
+},
+"h2": {
+"observed": 0.25658338545099557,
+"null_p99": 0.03542859507107,
+"heterogeneous": true
+}
+},
+"section": {
+"delta": {
+"observed": 0.1789218100162695,
+"null_p99": 0.14975017173

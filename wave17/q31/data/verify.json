@@ -1,0 +1,51 @@
+{
+ "vandermonde_max_error": 0.0,
+ "enumeration_max_error": 1.1102230246251565e-16,
+ "mle_tables": [
+  {
+   "cells": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "got": 0.4831037631881082,
+   "bruteforce": 0.48311526978677843
+  },
+  {
+   "cells": [
+    10,
+    5,
+    2,
+    1
+   ],
+   "got": 0.9999999999999994,
+   "bruteforce": 1.0
+  },
+  {
+   "cells": [
+    4,
+    0,
+    1,
+    6
+   ],
+   "got": Infinity,
+   "bruteforce": 22026.465794806718
+  },
+  {
+   "cells": [
+    1,
+    6,
+    7,
+    2
+   ],
+   "got": 0.06174478034802538,
+   "bruteforce": 0.0617476105357549
+  }
+ ],
+ "strata_agreement": {
+  "agree": 941,
+  "mismatch": 0,
+  "examples": []
+ }
+}

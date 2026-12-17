@@ -1,0 +1,239 @@
+{
+ "poids": {
+  "P": {
+   "amounts": [
+    "iij",
+    "iij",
+    "j",
+    "j",
+    "j",
+    "ij",
+    "j",
+    "j"
+   ],
+   "multiset": {
+    "iij": 2,
+    "j": 5,
+    "ij": 1
+   }
+  },
+  "H": {
+   "amounts": [
+    "iij",
+    "iij",
+    "j",
+    "j",
+    "j",
+    "j",
+    "j",
+    "ij"
+   ],
+   "multiset": {
+    "iij": 2,
+    "j": 5,
+    "ij": 1
+   }
+  }
+ },
+ "ZL3b": {
+  "whole_forms": {},
+  "lot_final_substrings": {},
+  "zodiac_forms": {},
+  "zodiac_max_group": [
+   [
+    "f70v2",
+    "al",
+    3
+   ],
+   [
+    "f70v1",
+    "cheody",
+    2
+   ],
+   [
+    "f71r",
+    "oteody",
+    3
+   ],
+   [
+    "f71v",
+    "al",
+    4
+   ],
+   [
+    "f72r1",
+    "aiin",
+    4
+   ],
+   [
+    "f72r2",
+    "aiin",
+    4
+   ],
+   [
+    "f72r3",
+    "okeeol",
+    2
+   ],
+   [
+    "f72v3",
+    "oteey",
+    3
+   ],
+   [
+    "f72v2",
+    "oty",
+    2
+   ],
+   [
+    "f72v1",
+    "oteos",
+    2
+   ],
+   [
+    "f73r",
+    "otaly",
+    2
+   ],
+   [
+    "f73v",
+    "oteody",
+    4
+   ]
+  ]
+ },
+ "IT2a": {
+  "whole_forms": {},
+  "lot_final_substrings": {},
+  "zodiac_forms": {},
+  "zodiac_max_group": [
+   [
+    "f70v2",
+    "ar",
+    7
+   ],
+   [
+    "f70v1",
+    "dal",
+    3
+   ],
+   [
+    "f71r",
+    "otol",
+    4
+   ],
+   [
+    "f71v",
+    "al",
+    4
+   ],
+   [
+    "f72r1",
+    "aiin",
+    6
+   ],
+   [
+    "f72r2",
+    "aiin",
+    3
+   ],
+   [
+    "f72r3",
+    "aiin",
+    5
+   ],
+   [
+    "f72v3",
+    "otoly",
+    3
+   ],
+   [
+    "f72v2",
+    "al",
+    3
+   ],
+   [
+    "f72v1",
+    "oteos",
+    3
+   ],
+   [
+    "f73r",
+    "ar",
+    5
+   ],
+   [
+    "f73v",
+    "oteody",
+    4
+   ]
+  ]
+ },
+ "GC2a": {
+  "whole_forms": {},
+  "lot_final_substrings": {},
+  "zodiac_forms": {},
+  "zodiac_max_group": [
+   [
+    "f70v2",
+    "ay",
+    4
+   ],
+   [
+    "f70v1",
+    "bam",
+    1
+   ],
+   [
+    "f71r",
+    "ae",
+    3
+   ],
+   [
+    "f71v",
+    "ae",
+    4
+   ],
+   [
+    "f72r1",
+    "am",
+    4
+   ],
+   [
+    "f72r2",
+    "am",
+    3
+   ],
+   [
+    "f72r3",
+    "oeam",
+    4
+   ],
+   [
+    "f72v3",
+    "okcos",
+    2
+   ],
+   [
+    "f72v2",
+    "okcos",
+    1
+   ],
+   [
+    "f72v1",
+    "okcos",
+    2
+   ],
+   [
+    "f73r",
+    "ay",
+    3
+   ],
+   [
+    "f73v",
+    "ohae",
+    2
+   ]
+  ]
+ }
+}

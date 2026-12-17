@@ -1,0 +1,15 @@
+{
+ "matched_by_start_locus": 724,
+ "zl_paragraphs": 740,
+ "it_paragraphs": 772,
+ "zl_only": 16,
+ "it_only": 48,
+ "spearman_words": 0.9304574854021664,
+ "spearman_words_p": 4.7804606e-317,
+ "spearman_lines": 0.9365769552753314,
+ "spearman_lines_p": 0.0,
+ "mean_abs_diff_words": 3.2361878453038675,
+ "mean_words_matched": 47.23756906077348,
+ "mean_abs_diff_lines": 0.2527624309392265,
+ "same_line_count": 0.9267955801104972
+}

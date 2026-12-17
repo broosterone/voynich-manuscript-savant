@@ -1,0 +1,542 @@
+{
+ "o": {
+  "eva": "o",
+  "support": 8085,
+  "aligned": 8166,
+  "frac": 0.99,
+  "runners": [
+   [
+    "e",
+    31
+   ],
+   [
+    "a",
+    21
+   ],
+   [
+    "eo",
+    18
+   ]
+  ]
+ },
+ "9": {
+  "eva": "y",
+  "support": 5402,
+  "aligned": 6178,
+  "frac": 0.874,
+  "runners": [
+   [
+    "ey",
+    434
+   ],
+   [
+    "dy",
+    292
+   ],
+   [
+    "eey",
+    32
+   ]
+  ]
+ },
+ "a": {
+  "eva": "a",
+  "support": 4601,
+  "aligned": 4654,
+  "frac": 0.989,
+  "runners": [
+   [
+    "ai",
+    37
+   ],
+   [
+    "o",
+    10
+   ],
+   [
+    "r",
+    3
+   ]
+  ]
+ },
+ "c": {
+  "eva": "e",
+  "support": 4008,
+  "aligned": 4015,
+  "frac": 0.998,
+  "runners": [
+   [
+    "a",
+    4
+   ],
+   [
+    "k",
+    3
+   ]
+  ]
+ },
+ "1": {
+  "eva": "ch",
+  "support": 3614,
+  "aligned": 3620,
+  "frac": 0.998,
+  "runners": [
+   [
+    "e",
+    6
+   ]
+  ]
+ },
+ "8": {
+  "eva": "d",
+  "support": 3312,
+  "aligned": 3546,
+  "frac": 0.934,
+  "runners": [
+   [
+    "e",
+    211
+   ],
+   [
+    "o",
+    9
+   ],
+   [
+    "ed",
+    9
+   ]
+  ]
+ },
+ "h": {
+  "eva": "k",
+  "support": 3457,
+  "aligned": 3460,
+  "frac": 0.999,
+  "runners": [
+   [
+    "e",
+    3
+   ]
+  ]
+ },
+ "e": {
+  "eva": "l",
+  "support": 3350,
+  "aligned": 3369,
+  "frac": 0.994,
+  "runners": [
+   [
+    "ol",
+    13
+   ],
+   [
+    "in",
+    3
+   ],
+   [
+    "al",
+    3
+   ]
+  ]
+ },
+ "4": {
+  "eva": "q",
+  "support": 2191,
+  "aligned": 2191,
+  "frac": 1.0,
+  "runners": []
+ },
+ "y": {
+  "eva": "r",
+  "support": 2089,
+  "aligned": 2107,
+  "frac": 0.991,
+  "runners": [
+   [
+    "s",
+    9
+   ],
+   [
+    "or",
+    6
+   ],
+   [
+    "o",
+    3
+   ]
+  ]
+ },
+ "k": {
+  "eva": "t",
+  "support": 1998,
+  "aligned": 2007,
+  "frac": 0.996,
+  "runners": [
+   [
+    "k",
+    9
+   ]
+  ]
+ },
+ "m": {
+  "eva": "iin",
+  "support": 1635,
+  "aligned": 1643,
+  "frac": 0.995,
+  "runners": [
+   [
+    "in",
+    4
+   ],
+   [
+    "i",
+    4
+   ]
+  ]
+ },
+ "2": {
+  "eva": "sh",
+  "support": 1077,
+  "aligned": 1077,
+  "frac": 1.0,
+  "runners": []
+ },
+ "7": {
+  "eva": "d",
+  "support": 738,
+  "aligned": 808,
+  "frac": 0.913,
+  "runners": [
+   [
+    "e",
+    70
+   ]
+  ]
+ },
+ "C": {
+  "eva": "e",
+  "support": 791,
+  "aligned": 791,
+  "frac": 1.0,
+  "runners": []
+ },
+ "n": {
+  "eva": "in",
+  "support": 627,
+  "aligned": 639,
+  "frac": 0.981,
+  "runners": [
+   [
+    "iin",
+    9
+   ],
+   [
+    "r",
+    3
+   ]
+  ]
+ },
+ "s": {
+  "eva": "s",
+  "support": 587,
+  "aligned": 618,
+  "frac": 0.95,
+  "runners": [
+   [
+    "es",
+    15
+   ],
+   [
+    "ees",
+    7
+   ],
+   [
+    "r",
+    3
+   ]
+  ]
+ },
+ "K": {
+  "eva": "cth",
+  "support": 362,
+  "aligned": 362,
+  "frac": 1.0,
+  "runners": []
+ },
+ "H": {
+  "eva": "ckh",
+  "support": 306,
+  "aligned": 306,
+  "frac": 1.0,
+  "runners": []
+ },
+ "p": {
+  "eva": "m",
+  "support": 265,
+  "aligned": 265,
+  "frac": 1.0,
+  "runners": []
+ },
+ "g": {
+  "eva": "p",
+  "support": 130,
+  "aligned": 130,
+  "frac": 1.0,
+  "runners": []
+ },
+ "3": {
+  "eva": "sh",
+  "support": 116,
+  "aligned": 116,
+  "frac": 1.0,
+  "runners": []
+ },
+ "z": {
+  "eva": "ir",
+  "support": 101,
+  "aligned": 104,
+  "frac": 0.971,
+  "runners": [
+   [
+    "i",
+    3
+   ]
+  ]
+ },
+ "A": {
+  "eva": "o",
+  "support": 62,
+  "aligned": 87,
+  "frac": 0.713,
+  "runners": [
+   [
+    "a",
+    25
+   ]
+  ]
+ },
+ "j": {
+  "eva": "p",
+  "support": 79,
+  "aligned": 79,
+  "frac": 1.0,
+  "runners": []
+ },
+ "5": {
+  "eva": "sh",
+  "support": 70,
+  "aligned": 70,
+  "frac": 1.0,
+  "runners": []
+ },
+ "M": {
+  "eva": "iin",
+  "support": 45,
+  "aligned": 45,
+  "frac": 1.0,
+  "runners": []
+ },
+ "d": {
+  "eva": "e",
+  "support": 39,
+  "aligned": 39,
+  "frac": 1.0,
+  "runners": []
+ },
+ "(": {
+  "eva": "y",
+  "support": 22,
+  "aligned": 28,
+  "frac": 0.786,
+  "runners": [
+   [
+    "ey",
+    3
+   ],
+   [
+    "dy",
+    3
+   ]
+  ]
+ },
+ "%": {
+  "eva": "sh",
+  "support": 25,
+  "aligned": 25,
+  "frac": 1.0,
+  "runners": []
+ },
+ "Z": {
+  "eva": "iir",
+  "support": 23,
+  "aligned": 23,
+  "frac": 1.0,
+  "runners": []
+ },
+ "i": {
+  "eva": "i",
+  "support": 19,
+  "aligned": 19,
+  "frac": 1.0,
+  "runners": []
+ },
+ "N": {
+  "eva": "n",
+  "support": 18,
+  "aligned": 18,
+  "frac": 1.0,
+  "runners": []
+ },
+ "+": {
+  "eva": "sh",
+  "support": 14,
+  "aligned": 14,
+  "frac": 1.0,
+  "runners": []
+ },
+ "x": {
+  "eva": "r",
+  "support": 14,
+  "aligned": 14,
+  "frac": 1.0,
+  "runners": []
+ },
+ "G": {
+  "eva": "cph",
+  "support": 12,
+  "aligned": 12,
+  "frac": 1.0,
+  "runners": []
+ },
+ "*": {
+  "eva": "g",
+  "support": 6,
+  "aligned": 9,
+  "frac": 0.667,
+  "runners": [
+   [
+    "m",
+    3
+   ]
+  ]
+ },
+ "P": {
+  "eva": "im",
+  "support": 7,
+  "aligned": 7,
+  "frac": 1.0,
+  "runners": []
+ },
+ "6": {
+  "eva": "d",
+  "support": 7,
+  "aligned": 7,
+  "frac": 1.0,
+  "runners": []
+ },
+ "J": {
+  "eva": "cph",
+  "support": 6,
+  "aligned": 6,
+  "frac": 1.0,
+  "runners": []
+ },
+ "I": {
+  "eva": "i",
+  "support": 5,
+  "aligned": 5,
+  "frac": 1.0,
+  "runners": []
+ },
+ "l": {
+  "eva": "ckh",
+  "support": 5,
+  "aligned": 5,
+  "frac": 1.0,
+  "runners": []
+ },
+ "$": {
+  "eva": "s",
+  "support": 5,
+  "aligned": 5,
+  "frac": 1.0,
+  "runners": []
+ },
+ "U": {
+  "eva": "cfh",
+  "support": 4,
+  "aligned": 4,
+  "frac": 1.0,
+  "runners": []
+ },
+ "#": {
+  "eva": "sh",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "!": {
+  "eva": "sh",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "r": {
+  "eva": "cfh",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "u": {
+  "eva": "f",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "F": {
+  "eva": "cfh",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "Y": {
+  "eva": "r",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "|": {
+  "eva": "x",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "w": {
+  "eva": "f",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "L": {
+  "eva": "cth",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ },
+ "f": {
+  "eva": "f",
+  "support": 3,
+  "aligned": 3,
+  "frac": 1.0,
+  "runners": []
+ }
+}

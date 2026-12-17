@@ -1,0 +1,6 @@
+1b9c653b4194b6841cb2f010558de1c8  /home/one/.openclaw/workspace/tmp/voynich-2026-12-16/ZL3b-n.txt
+0e7b3a6a3053c7d35a52feed8ff103de  /home/one/.openclaw/workspace/tmp/voynich-2026-12-16/IT2a-n.txt
+bea0906badbd314d65237082b1eeb912  /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave1/c1-naibbe/data/naibbe_ciphertext.txt
+494fe25e52fbad2c0b365157d99f1678  /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave2/e1-bounds/data/timm_selfcitation.txt
+1d5c6ec1bba888df4ac940377dc9d765  /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave2/e1-bounds/data/latin_pg218.txt
+e41e911169bac728e2f763a8737b9131  /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave3/c4-battery/data/pg45334_raw.txt

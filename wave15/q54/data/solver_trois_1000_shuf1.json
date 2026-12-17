@@ -1,0 +1,102 @@
+{
+ "cut": "trois",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "balayages": 1000,
+ "shuffle": 1,
+ "transcription": "ZL",
+ "witness_cut": "trois",
+ "temoin": {
+  "test_bits": 5.31459,
+  "train_bits": 4.80989,
+  "symboles": 1155,
+  "gardes": 301,
+  "fenetres_test": 1946,
+  "lettres_train": 22426,
+  "graines": [
+   [
+    1,
+    4.80989,
+    5.31459
+   ],
+   [
+    5,
+    4.91023,
+    5.81894
+   ],
+   [
+    2,
+    4.91933,
+    5.85338
+   ],
+   [
+    6,
+    4.92376,
+    5.80103
+   ],
+   [
+    4,
+    4.92842,
+    5.79099
+   ],
+   [
+    3,
+    4.93295,
+    5.70378
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.6909,
+  "part_lue": 0.783,
+  "extrait": "hi ?u de ta ?u r?i u s n te r u r? tc s t? t u ?u re n i n m ti"
+ },
+ "voynich": {
+  "test_bits": 5.86383,
+  "train_bits": 5.05225,
+  "symboles": 1279,
+  "gardes": 291,
+  "fenetres_test": 2038,
+  "lettres_train": 23154,
+  "graines": [
+   [
+    5,
+    5.05225,
+    5.86383
+   ],
+   [
+    4,
+    5.0588,
+    5.98514
+   ],
+   [
+    2,
+    5.06261,
+    5.878
+   ],
+   [
+    3,
+    5.08311,
+    5.92628
+   ],
+   [
+    1,
+    5.10504,
+    5.94687
+   ],
+   [
+    6,
+    5.10718,
+    5.95547
+   ]
+  ],
+  "extrait": "t a ?o so a di so c u i ?o s r? c ni i do s li a i i t n ?o"
+ },
+ "secondes": 64.5
+}

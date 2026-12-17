@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 21,
+  "id": "Q60",
+  "question": "Is there a label-object association with a better design?",
+  "metric": "held-out kind prediction T vs null (D2, primary)",
+  "value": "ZL 0.325 vs 0.323 [0.304-0.342], p=0.571; IT 0.336 vs 0.338, p=0.402; D1 container/fragment p=0.574",
+  "control": "N1 null 10%/3%/9%; N2 page style 5%/3%/11%; P1 planted 97%/96%/100%; 100 seeds, B=999",
+  "gain": "no claim (S4 prefix nymph/tube suggestive only: ZL p=0.038, IT p=0.008)",
+  "source": "wave21/q60/REPORT.md"
+ },
+ {
+  "wave": 21,
+  "id": "Q61",
+  "question": "Is zodica label form linked to the ring of its figure?",
+  "metric": "ring × label-form association p",
+  "value": "ZL p=0.50; IT p=0.84; inventory 299 labels (290 readable, 107 inner ring) reproduced exactly",
+  "control": "Bonferroni 0.0167; synthetic-unit power; ring permutation across pages",
+  "gain": "inner-ring labels shorter by 0.83 signs ZL (p=0.0015), 0.88 IT (p=0.0014)",
+  "source": "wave21/q61/REPORT.md"
+ },
+ {
+  "wave": 21,
+  "id": "Q62",
+  "question": "Should the whole set be re-read before another fabrication gesture?",
+  "metric": "deviations closed by post-v3 gestures",
+  "value": "0 gestures pass joint admission (1 of 6 passes, a setting); 13 measures opened for 11 closed; final 11 deviations vs 9 (v3); A pages: none beats v3's 7",
+  "control": "nine published counts reproduced exactly; seeded versions",
+  "gain": "recommendation confirmed",
+  "source": "wave21/q62/REPORT.md"
+ },
+ {
+  "wave": 21,
+  "id": "Q63",
+  "question": "Can signs, spaces, abbreviations and phonetic units be segmented jointly?",
+  "metric": "space-boundary F1 vs natural languages",
+  "value": "0.78 vs 0.65 (Latin/Italian) at 10k tokens; BPE max F1 0.71 spaces; 55% occurrences equal a standard glyph",
+  "control": "Latin and Italian witnesses; bigram-matched random pairs; zero-split observed 17.2% vs control 18.6%",
+  "gain": "pre-registered 'BPE solves spaces' rule not satisfied (no corpus reaches 0.80)",
+  "source": "wave21/q63/REPORT.md"
+ },
+ {
+  "wave": 21,
+  "id": "Q64",
+  "question": "Does more resource close the solver gap after calibration?",
+  "metric": "held-out token accuracy (bar 0.60)",
+  "value": "R2 big budget 0.0620; R3 oracle LM 0.0215; R4 0.0537; R5 600 merges 0.0168 (R1 replicate 0.0355 exact)",
+  "control": "P1 oracle mapping 0.7111/0.7825 shows the metric can reach the bar",
+  "gain": "all negative per the decision table",
+  "source": "wave21/q64/REPORT.md"
+ },
+ {
+  "wave": 21,
+  "id": "Q69",
+  "question": "What would count as decisive progress, and does any rule family deliver it?",
+  "metric": "held-out suffix-class gain (bits/token)",
+  "value": "Voynich 0.0394; Latin 0.0367; Italian 0.0351; Timm 0.1411; MDL penalty 0.0625 > gain",
+  "control": "positive control 0.035-0.037 < 0.10 threshold (test invalid by its own criteria); shuffled witness +0.0125±0.0024; Naibbe/Timm comparators",
+  "gain": "no family produces a reading",
+  "source": "wave21/q69/REPORT.md"
+ }
+]

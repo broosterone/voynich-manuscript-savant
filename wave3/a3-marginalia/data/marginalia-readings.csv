@@ -1,0 +1,21 @@
+# Competing published readings of the marginalia (data)
+# Columns: string_id, line, source, reading (letters only; <...> marks uncertain)
+# f66r note
+f66r,note,Salomon (via voynich.nu q08),der musdel
+f66r,note,Zandbergen (voynich.nu q08/origin),der musmel
+f66r,note,ZL3b (RZ transcription),NOT TRANSCRIBED - comment only: "Has extraneous writing"
+# f116v
+f116v,1 margin,Palmer 2004,poxlebef umon potifer
+f116v,1 margin,Stolfi (via Palmer),poxlebor.umon.potifer
+f116v,1 margin,Zandbergen (voynich.nu q20),first word widely considered "poxleber"
+f116v,1 margin,ZL3b (RZ),p*clabc* nomon nucor*v (approx. EVA)
+f116v,2,Palmer 2004,[hole] + anchiton oladabas + multos + te + tav cere + portad + M +
+f116v,2,Stolfi (via Palmer),michiton oladabad multod te tar terc portad (M)
+f116v,2,ZL3b (RZ),+ nuchicon oladab<yd> + multo<d> + tc + c<h>vc + porta<d> + n +
+f116v,3,Palmer 2004,six + marix + morix + vix + alka + ma+ria +
+f116v,3,Stolfi (via Palmer),six marix marix vix abta maria
+f116v,3,ZL3b (RZ),fix + marix + mocix + vix + ahra + maria +
+f116v,4,Palmer 2004,[oror.sheey] valoc vhren to num galmich o
+f116v,4,Stolfi (via Palmer),(OROR SHEEY) valden ubrey o nim gas mich (o)
+f116v,4,ZL3b (RZ),oror.sheey vailsch vbren so nim gaf mich o
+f116v,4,Zandbergen (voynich.nu q20),last line appears to end: "so nim geis mi(l)ch"

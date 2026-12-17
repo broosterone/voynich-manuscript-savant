@@ -1,0 +1,7 @@
+Le signal finale/modèle latin retenu en phase 18 ne suffit pas à identifier un message. Avec le critère fixé avant calcul, quatre des six nouvelles générations de Markov et l’échantillon publié Timm–Schinner le reproduisent. Les deux échecs de Markov sont conservés. Cela ne prouve pas que le manuscrit est dépourvu de sens, et aucune traduction n’est proposée.
+
+Cette PR dépend de #1 et cible sa branche pour isoler les ajouts de phase 19. Le protocole et le code de génération/ajustement ont été figés localement dans 5afafb7 avant génération ou ajustement ; il ne s’agit pas d’une préinscription externe. Même solveur, modèle de langue et budget que la phase 18. Les mélanges sont corrigés pour préserver exactement les fréquences des caractères effectivement notés.
+
+Validation : 368 ajustements et 6 466 992 prédictions réservées recalculés par un décodeur distinct ; six générations (240 789 caractères) reconstruites séparément ; 342 ensembles mélangés vérifiés, écart des fréquences par rôle nul ; 10 823 mots de l’échantillon Timm contrôlés contre la source ; contrôles et observations ZL identiques à la phase 18. Six tests ciblés réussis. Inventaire des 390 fichiers de phase 19 valide ; inventaires des phases précédentes inchangés. Contrôle interne, pas réplication externe.
+
+Rapport : voynich_phase19/RAPPORT.md. Le bilan et les pistes du dépôt ont été actualisés. Les textes générés partagent des statistiques du Voynich ; trois tirages par gabarit ne permettent pas d’estimer un taux général de faux positifs.

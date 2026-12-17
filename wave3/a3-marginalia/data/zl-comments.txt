@@ -1,0 +1,42 @@
+# ZL3b comment lines relevant to A3 (exact, with line numbers)
+
+## f66r / f66v
+<f66r>     <! $Q=H $P=G $F=z $B=1 $I=T $L=B $H=5 $X=O>
+<f66r.80,+P0>     daiin.shey.qoteoly.raiin.sheedy.shcthy.lkeol.qokol.dkar
+<f66r.81,+P0>     lchey.lkeedy.chety.shekaly.shckhar<$>
+# text above female figure
+<f66r.82,@Lx>     otcheo,daiin.chty.ykees,cheg
+#
+#
+<f66v>     <! $Q=H $P=H $F=z $B=1 $I=H $L=B $H=5>
+# page 118
+# herbal
+# Currier's language B
+# gathering mark 8
+# Plant ID: Primula?
+# Has extraneous writing
+# Petersen had some problems with this page, and FSG also on locus 7
+#
+
+## f116v
+<f116r.45,+P0>    odain.sh??y.qoka[r:s].oleey.chy<$>
+#
+<f116r.46,+P0>    <%>oqokaiin.al.shey.qokar.okaral.okeysh{cphh}y.oteey.ookar.okydy
+<f116r.47,+P0>    osain.shky.qorain.chckhey.qokey.lkechy.okeey.okal.chedkaly
+<f116r.48,+P0>    sykar.ain.olkeey.dainchey.qokar.chey.dain.y.otan.otain.oly
+<f116r.49,+P0>    sysor,shey.qokey.okeolan.chey.qol.or.cheey.qor.arom.ol.lkan
+<f116r.50,+P0>    sodal.ch,al.chcthy.chckhy.qol,ain,ary<$>
+#
+#
+<f116v>    <! $Q=T $P=X $F=z $B=1 $I=T $H=3 $X=V>
+# page 235
+# has "key-like" sequence
+# has extraneous writing mixed with voynich script
+# eva in < >, approximately:
+# p*clabc* nomon nucor*v
+#
+# + nuchicon oladab<yd> + multo<d> + tc + c<h>vc + porta<d> + n +
+# fix + marix + mocix + vix + ahra + maria +
+<f116v.1,@Lx>     oror.sheey<!valsch vbren so nim gaf mich o>
+#
+# end of file

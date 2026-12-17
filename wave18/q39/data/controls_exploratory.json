@@ -1,0 +1,30 @@
+{
+ "RK-raw": {
+  "observed_within": 0.007830634873000076,
+  "shuffle_mean": 0.06414791832651806,
+  "shuffle_p05": 0.06235705241943955,
+  "shuffle_min": 0.06013922651702823,
+  "fraction_below_observed": 0.0
+ },
+ "ZL-char": {
+  "observed_within": 0.011527741132258195,
+  "shuffle_mean": 0.0497923033640547,
+  "shuffle_p05": 0.048338078417925645,
+  "shuffle_min": 0.04698093771918708,
+  "fraction_below_observed": 0.0
+ },
+ "IT-char": {
+  "observed_within": 0.011242119357317922,
+  "shuffle_mean": 0.049733696328033344,
+  "shuffle_p05": 0.048523099045356836,
+  "shuffle_min": 0.04793644125093936,
+  "fraction_below_observed": 0.0
+ },
+ "GC-v101": {
+  "observed_within": 0.008176254546745473,
+  "shuffle_mean": 0.042725099751714145,
+  "shuffle_p05": 0.04145626138540761,
+  "shuffle_min": 0.04086015848955576,
+  "fraction_below_observed": 0.0
+ }
+}

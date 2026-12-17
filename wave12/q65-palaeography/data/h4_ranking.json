@@ -1,0 +1,15 @@
+{
+  "swap_odd_train": {
+    "n_candidates": 2840,
+    "n_prefix_95": 2490,
+    "ratio": 0.8767605633802817,
+    "events": 918
+  },
+  "swap_even_train": {
+    "n_candidates": 3124,
+    "n_prefix_95": 2739,
+    "ratio": 0.8767605633802817,
+    "events": 963
+  },
+  "supported": false
+}

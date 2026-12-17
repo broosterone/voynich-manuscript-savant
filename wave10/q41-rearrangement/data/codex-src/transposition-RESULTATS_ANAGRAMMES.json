@@ -1,0 +1,106 @@
+{
+ "anagrammes|B|latin|temoin": {
+  "test_bits": 2.60192,
+  "train_bits": 2.55251,
+  "symboles": 30,
+  "lettres_exactes": 0.9948
+ },
+ "anagrammes|B|latin|temoin_redistribue": {
+  "test_bits": 3.6498,
+  "train_bits": 3.63066,
+  "symboles": 30
+ },
+ "anagrammes|B|latin|ZL|reel": {
+  "test_bits": 3.42472,
+  "train_bits": 3.40049,
+  "symboles": 29
+ },
+ "anagrammes|B|latin|ZL|redistribue1": {
+  "test_bits": 4.51223,
+  "train_bits": 4.45084,
+  "symboles": 29
+ },
+ "anagrammes|B|latin|IT|reel": {
+  "test_bits": 3.37074,
+  "train_bits": 3.38835,
+  "symboles": 30
+ },
+ "anagrammes|B|italien|temoin": {
+  "test_bits": 2.73971,
+  "train_bits": 2.7641,
+  "symboles": 30,
+  "lettres_exactes": 1.0
+ },
+ "anagrammes|B|italien|temoin_redistribue": {
+  "test_bits": 4.66627,
+  "train_bits": 4.6121,
+  "symboles": 30
+ },
+ "anagrammes|B|italien|ZL|reel": {
+  "test_bits": 3.58731,
+  "train_bits": 3.58623,
+  "symboles": 29
+ },
+ "anagrammes|B|italien|ZL|redistribue1": {
+  "test_bits": 4.8144,
+  "train_bits": 4.64845,
+  "symboles": 29
+ },
+ "anagrammes|B|italien|IT|reel": {
+  "test_bits": 3.54813,
+  "train_bits": 3.55067,
+  "symboles": 30
+ },
+ "anagrammes|A|latin|temoin": {
+  "test_bits": 2.64322,
+  "train_bits": 2.59765,
+  "symboles": 30,
+  "lettres_exactes": 0.997
+ },
+ "anagrammes|A|latin|temoin_redistribue": {
+  "test_bits": 3.77456,
+  "train_bits": 3.5962,
+  "symboles": 30
+ },
+ "anagrammes|A|latin|ZL|reel": {
+  "test_bits": 4.04037,
+  "train_bits": 3.9032,
+  "symboles": 29
+ },
+ "anagrammes|A|latin|ZL|redistribue1": {
+  "test_bits": 5.06236,
+  "train_bits": 4.99667,
+  "symboles": 29
+ },
+ "anagrammes|A|latin|IT|reel": {
+  "test_bits": 3.8526,
+  "train_bits": 3.76562,
+  "symboles": 29
+ },
+ "anagrammes|A|italien|temoin": {
+  "test_bits": 2.831,
+  "train_bits": 2.85417,
+  "symboles": 29,
+  "lettres_exactes": 0.9991
+ },
+ "anagrammes|A|italien|temoin_redistribue": {
+  "test_bits": 4.84786,
+  "train_bits": 4.67109,
+  "symboles": 29
+ },
+ "anagrammes|A|italien|ZL|reel": {
+  "test_bits": 4.08971,
+  "train_bits": 3.93453,
+  "symboles": 29
+ },
+ "anagrammes|A|italien|ZL|redistribue1": {
+  "test_bits": 5.27106,
+  "train_bits": 5.12989,
+  "symboles": 29
+ },
+ "anagrammes|A|italien|IT|reel": {
+  "test_bits": 3.92078,
+  "train_bits": 3.89776,
+  "symboles": 29
+ }
+}

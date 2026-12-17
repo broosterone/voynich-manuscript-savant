@@ -1,0 +1,16 @@
+{
+  "ZL": {
+    "tokens_all": 39026,
+    "tokens_kept": 38623,
+    "dropped": 403,
+    "dropped_frac": 0.0103,
+    "pages": 227
+  },
+  "IT": {
+    "tokens_all": 37919,
+    "tokens_kept": 37759,
+    "dropped": 160,
+    "dropped_frac": 0.0042,
+    "pages": 225
+  }
+}

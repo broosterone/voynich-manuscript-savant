@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 3,
+  "id": "A2",
+  "question": "Where are the Voynich-related Kircher/Baresch/Marci letters?",
+  "metric": "documented surviving pieces",
+  "value": "11 (9 in APUG); 5 of 6 digitisation targets archived, 354r missing",
+  "control": "non-Voynich catalogue entry checked in same film inventory",
+  "gain": "",
+  "source": "wave3/a2-kircher/REPORT.md"
+ },
+ {
+  "wave": 3,
+  "id": "A3",
+  "question": "What do the marginalia imply (f66r note, month names, f116v)?",
+  "metric": "month-name distance to Latin",
+  "value": "northern-French forms closest; f66r note German (only 'der' secure)",
+  "control": "negative control 'zwickelbromm' absent; positive Latin month names; edit-distance control",
+  "gain": "",
+  "source": "wave3/a3-marginalia/REPORT.md"
+ },
+ {
+  "wave": 3,
+  "id": "B3",
+  "question": "Do repeated labels recur above chance across the manuscript?",
+  "metric": "label recurrence R and spread E vs shuffle",
+  "value": "NOT above chance (pre-registered answer: No)",
+  "control": "token shuffle null (10,000 perms)",
+  "gain": "",
+  "source": "wave3/b3-labels/REPORT.md"
+ },
+ {
+  "wave": 3,
+  "id": "B5",
+  "question": "Which words are section-specific?",
+  "metric": "ZL-significant words replicated in IT",
+  "value": "183/188 replicated (IT q<0.05, same sign)",
+  "control": "page-shuffle null; 1% expected p<0.01 vs 12-38% observed",
+  "gain": "",
+  "source": "wave3/b5-sections/REPORT.md"
+ },
+ {
+  "wave": 3,
+  "id": "C4",
+  "question": "Which hypothesis class (language/cipher/generator/shuffle) does the 10-feature profile favour?",
+  "metric": "nearest-profile margin (pre-registered rule)",
+  "value": "undecided (margin 0.47; outside control range on 6/10 features)",
+  "control": "Latin, Italian, Naibbe, Timm, shuffled-Voynich profiles",
+  "gain": "",
+  "source": "wave3/c4-battery/REPORT.md"
+ },
+ {
+  "wave": 3,
+  "id": "C5",
+  "question": "Does the Schwartz 2026 writing procedure reproduce the residual anomalies?",
+  "metric": "S_dep (bits) of generator vs Voynich",
+  "value": "GEN mean −0.0030 (5 seeds) vs ZL 0.1800",
+  "control": "calibrated on TTR (4.8856 vs 4.7865) and length (4.4799 vs 4.4788); Latin/Timm/shuffle controls",
+  "gain": "NOT reproduced (5/5 seeds < 0.05); S_edge mean 0.2452 vs 0.2400 passes but 2/5 seeds",
+  "source": "wave3/c5-schwartz/REPORT.md"
+ }
+]

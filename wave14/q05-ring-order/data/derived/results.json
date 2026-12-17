@@ -1,0 +1,955 @@
+{
+ "rings": [
+  "f67r1.5",
+  "f67r1.6",
+  "f67r1.7",
+  "f68r3.1",
+  "f68v3.5",
+  "f68v2.6",
+  "f68v1.1",
+  "f68v1.2",
+  "f69v.1",
+  "f69v.2",
+  "f69v.3",
+  "f70r1.2",
+  "f70r1.3",
+  "f70r2.15",
+  "f70r2.16",
+  "f70r2.17",
+  "f70r2.18",
+  "f70v2.1",
+  "f70v2.21",
+  "f70v2.32",
+  "f70v1.1",
+  "f70v1.12",
+  "f71v.1",
+  "f71v.12",
+  "f72r1.1",
+  "f72r1.12",
+  "f72r2.6",
+  "f72r2.22",
+  "f72r3.1",
+  "f72r3.14",
+  "f72r3.26",
+  "f72v3.1",
+  "f72v3.20",
+  "f72v2.1",
+  "f72v2.20",
+  "f72v1.1",
+  "f72v1.22",
+  "f73r.5",
+  "f73r.22",
+  "f73v.5",
+  "f73v.22"
+ ],
+ "variants": {
+  "ZL_joined": {
+   "wins": {
+    "R0": 32,
+    "R1": 36,
+    "R2": 27,
+    "R3": 26
+   },
+   "ties": {
+    "R0": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0
+   },
+   "n": 41,
+   "agree": {
+    "R0_R1": 35,
+    "R0_R2": 26,
+    "R0_R3": 19,
+    "R1_R2": 24,
+    "R1_R3": 23,
+    "R2_R3": 24
+   },
+   "p_coin": {
+    "R0": 0.0002154285211872775,
+    "R1": 3.920786184608005e-07,
+    "R2": 0.029791944009048166,
+    "R3": 0.05863760297870613
+   },
+   "sheets": {
+    "R0": {
+     "I1": 40.960332,
+     "J1": 67.658366,
+     "K1": 102.755188,
+     "L1": 18.777436
+    },
+    "R1": {
+     "I1": 73.030651,
+     "J1": 112.353691,
+     "K1": 98.559547,
+     "L1": 24.396345
+    },
+    "R2": {
+     "I1": 13.695364,
+     "J1": 88.933762,
+     "K1": 100.235058,
+     "L1": 2.131517
+    },
+    "R3": {
+     "I1": 1.847201,
+     "J1": -0.9018,
+     "K1": 5.501297,
+     "L1": 1.022865
+    }
+   },
+   "positive": {
+    "R0": {
+     "other": {
+      "total": 362,
+      "correct": 320,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 7,
+      "ties": 0
+     }
+    },
+    "R1": {
+     "other": {
+      "total": 362,
+      "correct": 317,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 8,
+      "ties": 0
+     }
+    },
+    "R2": {
+     "other": {
+      "total": 362,
+      "correct": 302,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 8,
+      "ties": 0
+     }
+    },
+    "R3": {
+     "other": {
+      "total": 362,
+      "correct": 196,
+      "ties": 1
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 5,
+      "ties": 0
+     }
+    }
+   },
+   "n_std": 362,
+   "n_near": 9,
+   "fabricated": {
+    "R0": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R1": {
+     "n": 1000,
+     "correct": 341,
+     "tied": 40,
+     "reverse": 619
+    },
+    "R2": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R3": {
+     "n": 1000,
+     "correct": 0,
+     "tied": 1000,
+     "reverse": 0
+    }
+   },
+   "shuffles": {
+    "R0": {
+     "total": 8159,
+     "success": 4027,
+     "ties": 0,
+     "rate": 0.49356538791518567
+    },
+    "R1": {
+     "total": 8159,
+     "success": 4090,
+     "ties": 0,
+     "rate": 0.5012869224169628
+    },
+    "R2": {
+     "total": 8159,
+     "success": 4082,
+     "ties": 0,
+     "rate": 0.5003064100992769
+    },
+    "R3": {
+     "total": 8159,
+     "success": 4043,
+     "ties": 3,
+     "rate": 0.4957102586101238
+    }
+   },
+   "pair_decoys": {
+    "R0": {
+     "mean_above": 0.5,
+     "mean_invariant": 1.0,
+     "mean_same": 1.0,
+     "rings_below": 0,
+     "rings_above": 0,
+     "p_below": 1.0
+    },
+    "R1": {
+     "mean_above": 0.4165,
+     "mean_invariant": 0.0427,
+     "mean_same": 0.8927,
+     "rings_below": 21,
+     "rings_above": 17,
+     "p_below": 0.5
+    },
+    "R2": {
+     "mean_above": 0.5128,
+     "mean_invariant": 0.111,
+     "mean_same": 0.9159,
+     "rings_below": 19,
+     "rings_above": 20,
+     "p_below": 0.733645
+    },
+    "R3": {
+     "mean_above": 0.4774,
+     "mean_invariant": 0.028,
+     "mean_same": 0.7232,
+     "rings_below": 20,
+     "rings_above": 20,
+     "p_below": 0.622386
+    }
+   },
+   "exchange": {
+    "R0": {
+     "original": -0.275889841,
+     "swapped": -0.275889841,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R1": {
+     "original": -4.304053212,
+     "swapped": -4.249754217,
+     "delta": -0.054298996,
+     "verdict": -1
+    },
+    "R2": {
+     "original": 2.13975244,
+     "swapped": 2.13975244,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R3": {
+     "original": 0.29638359,
+     "swapped": 0.29638359,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "locus": "f70v1.12",
+    "found": true,
+    "i": 4,
+    "j": 14
+   }
+  },
+  "ZL_split": {
+   "wins": {
+    "R0": 38,
+    "R1": 37,
+    "R2": 33,
+    "R3": 23
+   },
+   "ties": {
+    "R0": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0
+   },
+   "n": 41,
+   "agree": {
+    "R0_R1": 36,
+    "R0_R2": 34,
+    "R0_R3": 26,
+    "R1_R2": 31,
+    "R1_R3": 23,
+    "R2_R3": 23
+   },
+   "p_coin": {
+    "R0": 5.2395989769138396e-09,
+    "R1": 5.129186320118606e-08,
+    "R2": 5.611071310340776e-05,
+    "R3": 0.26635462761805684
+   },
+   "sheets": {
+    "R0": {
+     "I1": 62.840897,
+     "J1": 90.888986,
+     "K1": 195.584277,
+     "L1": 44.63908
+    },
+    "R1": {
+     "I1": 95.37397,
+     "J1": 132.355989,
+     "K1": 209.183225,
+     "L1": 60.767196
+    },
+    "R2": {
+     "I1": 32.888223,
+     "J1": 95.299803,
+     "K1": 191.874971,
+     "L1": 45.171081
+    },
+    "R3": {
+     "I1": -0.121152,
+     "J1": -4.496849,
+     "K1": 4.539659,
+     "L1": 0.756982
+    }
+   },
+   "positive": {
+    "R0": {
+     "other": {
+      "total": 391,
+      "correct": 354,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 8,
+      "ties": 0
+     }
+    },
+    "R1": {
+     "other": {
+      "total": 391,
+      "correct": 354,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 8,
+      "ties": 0
+     }
+    },
+    "R2": {
+     "other": {
+      "total": 391,
+      "correct": 334,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 7,
+      "ties": 0
+     }
+    },
+    "R3": {
+     "other": {
+      "total": 391,
+      "correct": 211,
+      "ties": 1
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 4,
+      "ties": 0
+     }
+    }
+   },
+   "n_std": 391,
+   "n_near": 9,
+   "fabricated": {
+    "R0": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R1": {
+     "n": 1000,
+     "correct": 347,
+     "tied": 54,
+     "reverse": 599
+    },
+    "R2": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R3": {
+     "n": 1000,
+     "correct": 0,
+     "tied": 1000,
+     "reverse": 0
+    }
+   },
+   "shuffles": {
+    "R0": {
+     "total": 8159,
+     "success": 4110,
+     "ties": 0,
+     "rate": 0.5037382032111778
+    },
+    "R1": {
+     "total": 8159,
+     "success": 4016,
+     "ties": 0,
+     "rate": 0.49221718347836746
+    },
+    "R2": {
+     "total": 8159,
+     "success": 4115,
+     "ties": 0,
+     "rate": 0.5043510234097316
+    },
+    "R3": {
+     "total": 8159,
+     "success": 4036,
+     "ties": 0,
+     "rate": 0.49466846427258243
+    }
+   },
+   "pair_decoys": {
+    "R0": {
+     "mean_above": 0.5,
+     "mean_invariant": 1.0,
+     "mean_same": 1.0,
+     "rings_below": 0,
+     "rings_above": 0,
+     "p_below": 1.0
+    },
+    "R1": {
+     "mean_above": 0.4439,
+     "mean_invariant": 0.0171,
+     "mean_same": 0.922,
+     "rings_below": 24,
+     "rings_above": 16,
+     "p_below": 0.174444
+    },
+    "R2": {
+     "mean_above": 0.4793,
+     "mean_invariant": 0.078,
+     "mean_same": 0.8976,
+     "rings_below": 22,
+     "rings_above": 17,
+     "p_below": 0.377614
+    },
+    "R3": {
+     "mean_above": 0.5457,
+     "mean_invariant": 0.0207,
+     "mean_same": 0.7293,
+     "rings_below": 15,
+     "rings_above": 25,
+     "p_below": 0.970208
+    }
+   },
+   "exchange": {
+    "R0": {
+     "original": -2.88889065,
+     "swapped": -2.88889065,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R1": {
+     "original": -11.129284396,
+     "swapped": -11.06258484,
+     "delta": -0.066699555,
+     "verdict": -1
+    },
+    "R2": {
+     "original": -3.272182923,
+     "swapped": -3.272182923,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R3": {
+     "original": -0.074294893,
+     "swapped": -0.074294893,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "locus": "f70v1.12",
+    "found": true,
+    "i": 4,
+    "j": 14
+   }
+  },
+  "IT_joined": {
+   "wins": {
+    "R0": 36,
+    "R1": 31,
+    "R2": 33,
+    "R3": 24
+   },
+   "ties": {
+    "R0": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0
+   },
+   "n": 41,
+   "agree": {
+    "R0_R1": 28,
+    "R0_R2": 34,
+    "R0_R3": 23,
+    "R1_R2": 25,
+    "R1_R3": 22,
+    "R2_R3": 24
+   },
+   "p_coin": {
+    "R0": 3.920786184608005e-07,
+    "R1": 0.0007252455070556607,
+    "R2": 5.611071310340776e-05,
+    "R3": 0.17444443972453882
+   },
+   "sheets": {
+    "R0": {
+     "I1": 39.42556,
+     "J1": 95.316186,
+     "K1": 143.777428,
+     "L1": 35.116844
+    },
+    "R1": {
+     "I1": 49.521712,
+     "J1": 123.149933,
+     "K1": 119.96557,
+     "L1": 37.671547
+    },
+    "R2": {
+     "I1": 37.876522,
+     "J1": 134.631904,
+     "K1": 138.143717,
+     "L1": 26.61395
+    },
+    "R3": {
+     "I1": 4.626182,
+     "J1": -1.544938,
+     "K1": 4.046007,
+     "L1": 0.095521
+    }
+   },
+   "positive": {
+    "R0": {
+     "other": {
+      "total": 382,
+      "correct": 344,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 9,
+      "ties": 0
+     }
+    },
+    "R1": {
+     "other": {
+      "total": 382,
+      "correct": 348,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 8,
+      "ties": 0
+     }
+    },
+    "R2": {
+     "other": {
+      "total": 382,
+      "correct": 334,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 7,
+      "ties": 0
+     }
+    },
+    "R3": {
+     "other": {
+      "total": 382,
+      "correct": 205,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 4,
+      "ties": 0
+     }
+    }
+   },
+   "n_std": 382,
+   "n_near": 9,
+   "fabricated": {
+    "R0": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R1": {
+     "n": 1000,
+     "correct": 314,
+     "tied": 26,
+     "reverse": 660
+    },
+    "R2": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R3": {
+     "n": 1000,
+     "correct": 0,
+     "tied": 1000,
+     "reverse": 0
+    }
+   },
+   "shuffles": {
+    "R0": {
+     "total": 8159,
+     "success": 4128,
+     "ties": 0,
+     "rate": 0.5059443559259713
+    },
+    "R1": {
+     "total": 8159,
+     "success": 4026,
+     "ties": 0,
+     "rate": 0.49344282387547495
+    },
+    "R2": {
+     "total": 8159,
+     "success": 4119,
+     "ties": 0,
+     "rate": 0.5048412795685746
+    },
+    "R3": {
+     "total": 8159,
+     "success": 4019,
+     "ties": 0,
+     "rate": 0.4925848755974997
+    }
+   },
+   "pair_decoys": {
+    "R0": {
+     "mean_above": 0.5,
+     "mean_invariant": 1.0,
+     "mean_same": 1.0,
+     "rings_below": 0,
+     "rings_above": 0,
+     "p_below": 1.0
+    },
+    "R1": {
+     "mean_above": 0.4262,
+     "mean_invariant": 0.0085,
+     "mean_same": 0.7963,
+     "rings_below": 23,
+     "rings_above": 17,
+     "p_below": 0.266355
+    },
+    "R2": {
+     "mean_above": 0.4189,
+     "mean_invariant": 0.0207,
+     "mean_same": 0.9305,
+     "rings_below": 24,
+     "rings_above": 14,
+     "p_below": 0.174444
+    },
+    "R3": {
+     "mean_above": 0.5195,
+     "mean_invariant": 0.0049,
+     "mean_same": 0.7305,
+     "rings_below": 19,
+     "rings_above": 21,
+     "p_below": 0.733645
+    }
+   },
+   "exchange": {
+    "R0": {
+     "original": -1.14774404,
+     "swapped": -1.14774404,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R1": {
+     "original": -9.903409615,
+     "swapped": -9.899040532,
+     "delta": -0.004369083,
+     "verdict": -1
+    },
+    "R2": {
+     "original": -2.131058362,
+     "swapped": -2.131058362,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R3": {
+     "original": 0.996962417,
+     "swapped": 0.996962417,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "locus": "f70v1.12",
+    "found": true,
+    "i": 4,
+    "j": 14
+   }
+  },
+  "IT_split": {
+   "wins": {
+    "R0": 36,
+    "R1": 31,
+    "R2": 33,
+    "R3": 24
+   },
+   "ties": {
+    "R0": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0
+   },
+   "n": 41,
+   "agree": {
+    "R0_R1": 28,
+    "R0_R2": 34,
+    "R0_R3": 23,
+    "R1_R2": 25,
+    "R1_R3": 22,
+    "R2_R3": 24
+   },
+   "p_coin": {
+    "R0": 3.920786184608005e-07,
+    "R1": 0.0007252455070556607,
+    "R2": 5.611071310340776e-05,
+    "R3": 0.17444443972453882
+   },
+   "sheets": {
+    "R0": {
+     "I1": 39.42556,
+     "J1": 95.316186,
+     "K1": 143.777428,
+     "L1": 35.116844
+    },
+    "R1": {
+     "I1": 49.521712,
+     "J1": 123.149933,
+     "K1": 119.96557,
+     "L1": 37.671547
+    },
+    "R2": {
+     "I1": 37.876522,
+     "J1": 134.631904,
+     "K1": 138.143717,
+     "L1": 26.61395
+    },
+    "R3": {
+     "I1": 4.626182,
+     "J1": -1.544938,
+     "K1": 4.046007,
+     "L1": 0.095521
+    }
+   },
+   "positive": {
+    "R0": {
+     "other": {
+      "total": 382,
+      "correct": 344,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 9,
+      "ties": 0
+     }
+    },
+    "R1": {
+     "other": {
+      "total": 382,
+      "correct": 348,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 8,
+      "ties": 0
+     }
+    },
+    "R2": {
+     "other": {
+      "total": 382,
+      "correct": 334,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 7,
+      "ties": 0
+     }
+    },
+    "R3": {
+     "other": {
+      "total": 382,
+      "correct": 205,
+      "ties": 0
+     },
+     "hand4": {
+      "total": 9,
+      "correct": 4,
+      "ties": 0
+     }
+    }
+   },
+   "n_std": 382,
+   "n_near": 9,
+   "fabricated": {
+    "R0": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R1": {
+     "n": 1000,
+     "correct": 314,
+     "tied": 26,
+     "reverse": 660
+    },
+    "R2": {
+     "n": 1000,
+     "correct": 1000,
+     "tied": 0,
+     "reverse": 0
+    },
+    "R3": {
+     "n": 1000,
+     "correct": 0,
+     "tied": 1000,
+     "reverse": 0
+    }
+   },
+   "shuffles": {
+    "R0": {
+     "total": 8159,
+     "success": 4128,
+     "ties": 0,
+     "rate": 0.5059443559259713
+    },
+    "R1": {
+     "total": 8159,
+     "success": 4026,
+     "ties": 0,
+     "rate": 0.49344282387547495
+    },
+    "R2": {
+     "total": 8159,
+     "success": 4119,
+     "ties": 0,
+     "rate": 0.5048412795685746
+    },
+    "R3": {
+     "total": 8159,
+     "success": 4019,
+     "ties": 0,
+     "rate": 0.4925848755974997
+    }
+   },
+   "pair_decoys": {
+    "R0": {
+     "mean_above": 0.5,
+     "mean_invariant": 1.0,
+     "mean_same": 1.0,
+     "rings_below": 0,
+     "rings_above": 0,
+     "p_below": 1.0
+    },
+    "R1": {
+     "mean_above": 0.4262,
+     "mean_invariant": 0.0085,
+     "mean_same": 0.7963,
+     "rings_below": 23,
+     "rings_above": 17,
+     "p_below": 0.266355
+    },
+    "R2": {
+     "mean_above": 0.4189,
+     "mean_invariant": 0.0207,
+     "mean_same": 0.9305,
+     "rings_below": 24,
+     "rings_above": 14,
+     "p_below": 0.174444
+    },
+    "R3": {
+     "mean_above": 0.5195,
+     "mean_invariant": 0.0049,
+     "mean_same": 0.7305,
+     "rings_below": 19,
+     "rings_above": 21,
+     "p_below": 0.733645
+    }
+   },
+   "exchange": {
+    "R0": {
+     "original": -1.14774404,
+     "swapped": -1.14774404,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R1": {
+     "original": -9.903409615,
+     "swapped": -9.899040532,
+     "delta": -0.004369083,
+     "verdict": -1
+    },
+    "R2": {
+     "original": -2.131058362,
+     "swapped": -2.131058362,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "R3": {
+     "original": 0.996962417,
+     "swapped": 0.996962417,
+     "delta": 0.0,
+     "verdict": 0
+    },
+    "locus": "f70v1.12",
+    "found": true,
+    "i": 4,
+    "j": 14
+   }
+  }
+ },
+ "conditional_information": {
+  "ZL_joined": {
+   "test_edges": 10045,
+   "bigram_bits": -61324.4,
+   "trigram_bits": -47476.523,
+   "gain_bits": 13847.877,
+   "gain_per_edge": 1.378584
+  },
+  "IT_joined": {
+   "test_edges": 11248,
+   "bigram_bits": -69113.866,
+   "trigram_bits": -55219.705,
+   "gain_bits": 13894.162,
+   "gain_per_edge": 1.235256
+  }
+ }
+}

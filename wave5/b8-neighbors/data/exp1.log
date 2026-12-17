@@ -1,0 +1,73 @@
+ZL: 38623 tokens, 5348 lines
+  ZL fold 0: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  ZL fold 1: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  ZL fold 2: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  ZL fold 3: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  ZL fold 4: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  ZL shuffled fold 0: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  ZL shuffled fold 1: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  ZL shuffled fold 2: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  ZL shuffled fold 3: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  ZL shuffled fold 4: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+ZL: M0=8.052 M1=8.007 M2=7.931 M4=7.998 | shuf M0=8.014 M1=8.014
+IT: 37759 tokens, 5193 lines
+  IT fold 0: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  IT fold 1: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  IT fold 2: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  IT fold 3: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  IT fold 4: lam1=0.1 lam2=0.3 lam4=0.1,0.0
+  IT shuffled fold 0: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  IT shuffled fold 1: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  IT shuffled fold 2: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  IT shuffled fold 3: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  IT shuffled fold 4: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+IT: M0=8.062 M1=8.030 M2=7.957 M4=8.020 | shuf M0=8.011 M1=8.011
+LATIN: 20547 tokens, 2152 lines
+  LATIN fold 0: lam1=0.2 lam2=0.3 lam4=0.2,0.1
+  LATIN fold 1: lam1=0.2 lam2=0.3 lam4=0.2,0.1
+  LATIN fold 2: lam1=0.2 lam2=0.3 lam4=0.2,0.1
+  LATIN fold 3: lam1=0.2 lam2=0.3 lam4=0.2,0.1
+  LATIN fold 4: lam1=0.2 lam2=0.3 lam4=0.2,0.1
+  LATIN shuffled fold 0: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  LATIN shuffled fold 1: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  LATIN shuffled fold 2: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  LATIN shuffled fold 3: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  LATIN shuffled fold 4: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+LATIN: M0=7.553 M1=7.110 M2=7.239 M4=7.083 | shuf M0=7.534 M1=7.534
+TIMM: 38000 tokens, 5282 lines
+  TIMM fold 0: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  TIMM fold 1: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  TIMM fold 2: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  TIMM fold 3: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  TIMM fold 4: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  TIMM shuffled fold 0: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  TIMM shuffled fold 1: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  TIMM shuffled fold 2: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  TIMM shuffled fold 3: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  TIMM shuffled fold 4: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+TIMM: M0=8.681 M1=8.532 M2=8.606 M4=8.524 | shuf M0=8.456 M1=8.456
+NAIBBE: 81395 tokens, 2152 lines
+  NAIBBE fold 0: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  NAIBBE fold 1: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  NAIBBE fold 2: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  NAIBBE fold 3: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  NAIBBE fold 4: lam1=0.1 lam2=0.1 lam4=0.1,0.0
+  NAIBBE shuffled fold 0: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  NAIBBE shuffled fold 1: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  NAIBBE shuffled fold 2: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  NAIBBE shuffled fold 3: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+  NAIBBE shuffled fold 4: lam1=0.0 lam2=0.0 lam4=0.1,0.0
+NAIBBE: M0=9.604 M1=9.558 M2=9.583 M4=9.558 | shuf M0=9.613 M1=9.613
+SYN2: 38623 tokens, 5348 lines
+  SYN2 fold 0: lam1=0.0 lam2=0.0 lam4=0.1,0.1
+  SYN2 fold 1: lam1=0.0 lam2=0.0 lam4=0.1,0.1
+  SYN2 fold 2: lam1=0.0 lam2=0.0 lam4=0.1,0.1
+  SYN2 fold 3: lam1=0.0 lam2=0.0 lam4=0.1,0.1
+  SYN2 fold 4: lam1=0.0 lam2=0.0 lam4=0.1,0.1
+  SYN2 shuffled fold 0: lam1=0.1 lam2=0.0 lam4=0.1,0.0
+  SYN2 shuffled fold 1: lam1=0.1 lam2=0.0 lam4=0.1,0.0
+  SYN2 shuffled fold 2: lam1=0.1 lam2=0.0 lam4=0.1,0.0
+  SYN2 shuffled fold 3: lam1=0.1 lam2=0.0 lam4=0.1,0.0
+  SYN2 shuffled fold 4: lam1=0.1 lam2=0.0 lam4=0.1,0.0
+SYN2: M0=8.605 M1=8.605 M2=8.605 M4=8.582 | shuf M0=8.605 M1=8.551
+done

@@ -1,0 +1,605 @@
+{
+ "ZL": {
+  "class_stats": {
+   "tokens": 38623,
+   "types": 8002,
+   "classes": 5954,
+   "compression": 0.7441,
+   "token_weighted_class_size": 2.0699,
+   "share_tokens_multi_type_class": 0.5271,
+   "max_class_types": 15,
+   "class_size_hist": {
+    "1": 4682,
+    "2": 817,
+    "3": 274,
+    "4": 105,
+    "5": 46,
+    "6": 16,
+    "7": 7,
+    "8": 3,
+    "10": 3,
+    "15": 1
+   }
+  },
+  "consistency": {
+   "label": "ZL_all",
+   "candidates": {
+    "n": 46,
+    "mean": 0.1003,
+    "median": 0.078
+   },
+   "self": {
+    "n": 290,
+    "mean": 0.1806,
+    "median": 0.1314
+   },
+   "rand": {
+    "n": 920,
+    "mean": 0.081,
+    "median": 0.0634
+   },
+   "over": {
+    "n": 75,
+    "mean": 0.1017,
+    "median": 0.0789
+   },
+   "perm_p": 0.02594810379241517,
+   "perm_null_mean": 0.0789,
+   "gate_midpoint": 0.1298,
+   "gate_pass_vs_rand": false,
+   "gate_pass_effect": false,
+   "candidate_pairs": [
+    [
+     "chocthy",
+     "chotchy"
+    ],
+    [
+     "teody",
+     "otedy"
+    ],
+    [
+     "ols",
+     "sol"
+    ],
+    [
+     "ckhey",
+     "kchey"
+    ],
+    [
+     "ckhey",
+     "cheky"
+    ],
+    [
+     "kchey",
+     "cheky"
+    ],
+    [
+     "cthey",
+     "tchey"
+    ],
+    [
+     "cthey",
+     "chety"
+    ],
+    [
+     "tchey",
+     "chety"
+    ],
+    [
+     "chdy",
+     "dchy"
+    ],
+    [
+     "cthy",
+     "chty"
+    ],
+    [
+     "cthy",
+     "tchy"
+    ],
+    [
+     "chty",
+     "tchy"
+    ],
+    [
+     "shckhey",
+     "sheckhy"
+    ],
+    [
+     "kchy",
+     "ckhy"
+    ],
+    [
+     "kchy",
+     "chky"
+    ],
+    [
+     "ckhy",
+     "chky"
+    ],
+    [
+     "cthol",
+     "tchol"
+    ],
+    [
+     "cthor",
+     "tchor"
+    ],
+    [
+     "choty",
+     "otchy"
+    ],
+    [
+     "choty",
+     "octhy"
+    ],
+    [
+     "otchy",
+     "octhy"
+    ],
+    [
+     "ol",
+     "lo"
+    ],
+    [
+     "ykol",
+     "olky"
+    ],
+    [
+     "cheody",
+     "ochedy"
+    ],
+    [
+     "ckhol",
+     "kchol"
+    ],
+    [
+     "qokchy",
+     "qockhy"
+    ],
+    [
+     "chokchy",
+     "chockhy"
+    ],
+    [
+     "ychol",
+     "choly"
+    ],
+    [
+     "ychol",
+     "olchy"
+    ],
+    [
+     "choly",
+     "olchy"
+    ],
+    [
+     "lor",
+     "rol"
+    ],
+    [
+     "dcheey",
+     "cheedy"
+    ],
+    [
+     "dchey",
+     "chedy"
+    ],
+    [
+     "ycheol",
+     "olchey"
+    ],
+    [
+     "qokechy",
+     "qokchey"
+    ],
+    [
+     "qokechy",
+     "qockhey"
+    ],
+    [
+     "qokchey",
+     "qockhey"
+    ],
+    [
+     "daly",
+     "aldy"
+    ],
+    [
+     "chckhey",
+     "checkhy"
+    ],
+    [
+     "keody",
+     "okedy"
+    ],
+    [
+     "dshey",
+     "shedy"
+    ],
+    [
+     "cthedy",
+     "tchedy"
+    ],
+    [
+     "okeedy",
+     "keeody"
+    ],
+    [
+     "olor",
+     "orol"
+    ],
+    [
+     "ykeeol",
+     "olkeey"
+    ]
+   ]
+  }
+ },
+ "IT": {
+  "class_stats": {
+   "tokens": 37759,
+   "types": 8026,
+   "classes": 5928,
+   "compression": 0.7386,
+   "token_weighted_class_size": 2.1229,
+   "share_tokens_multi_type_class": 0.5477,
+   "max_class_types": 15,
+   "class_size_hist": {
+    "1": 4629,
+    "2": 835,
+    "3": 280,
+    "4": 104,
+    "5": 45,
+    "6": 22,
+    "7": 3,
+    "8": 5,
+    "9": 2,
+    "10": 2,
+    "15": 1
+   }
+  },
+  "consistency": {
+   "label": "IT_all",
+   "candidates": {
+    "n": 45,
+    "mean": 0.0916,
+    "median": 0.0819
+   },
+   "self": {
+    "n": 290,
+    "mean": 0.1737,
+    "median": 0.1261
+   },
+   "rand": {
+    "n": 900,
+    "mean": 0.0781,
+    "median": 0.0635
+   },
+   "over": {
+    "n": 68,
+    "mean": 0.0822,
+    "median": 0.0741
+   },
+   "perm_p": 0.07385229540918163,
+   "perm_null_mean": 0.0778,
+   "gate_midpoint": 0.1257,
+   "gate_pass_vs_rand": false,
+   "gate_pass_effect": false,
+   "candidate_pairs": [
+    [
+     "or",
+     "ro"
+    ],
+    [
+     "chocthy",
+     "chotchy"
+    ],
+    [
+     "ol",
+     "lo"
+    ],
+    [
+     "ckhey",
+     "kchey"
+    ],
+    [
+     "ckhey",
+     "cheky"
+    ],
+    [
+     "kchey",
+     "cheky"
+    ],
+    [
+     "cthey",
+     "tchey"
+    ],
+    [
+     "cthey",
+     "chety"
+    ],
+    [
+     "tchey",
+     "chety"
+    ],
+    [
+     "chdy",
+     "dchy"
+    ],
+    [
+     "cthy",
+     "chty"
+    ],
+    [
+     "cthy",
+     "tchy"
+    ],
+    [
+     "chty",
+     "tchy"
+    ],
+    [
+     "shckhey",
+     "sheckhy"
+    ],
+    [
+     "kchy",
+     "ckhy"
+    ],
+    [
+     "kchy",
+     "chky"
+    ],
+    [
+     "ckhy",
+     "chky"
+    ],
+    [
+     "cthol",
+     "tchol"
+    ],
+    [
+     "cthor",
+     "tchor"
+    ],
+    [
+     "choty",
+     "otchy"
+    ],
+    [
+     "choty",
+     "octhy"
+    ],
+    [
+     "otchy",
+     "octhy"
+    ],
+    [
+     "ykol",
+     "olky"
+    ],
+    [
+     "chockhy",
+     "chokchy"
+    ],
+    [
+     "qokchey",
+     "qokechy"
+    ],
+    [
+     "qokchey",
+     "qockhey"
+    ],
+    [
+     "qokechy",
+     "qockhey"
+    ],
+    [
+     "ckhol",
+     "kchol"
+    ],
+    [
+     "qokchy",
+     "qockhy"
+    ],
+    [
+     "cthody",
+     "otchdy"
+    ],
+    [
+     "lor",
+     "rol"
+    ],
+    [
+     "dcheey",
+     "cheedy"
+    ],
+    [
+     "dchey",
+     "chedy"
+    ],
+    [
+     "ycheol",
+     "olchey"
+    ],
+    [
+     "sol",
+     "ols"
+    ],
+    [
+     "daly",
+     "aldy"
+    ],
+    [
+     "chckhey",
+     "checkhy"
+    ],
+    [
+     "keody",
+     "okedy"
+    ],
+    [
+     "dshey",
+     "shedy"
+    ],
+    [
+     "cthedy",
+     "tchedy"
+    ],
+    [
+     "olar",
+     "oral"
+    ],
+    [
+     "olar",
+     "arol"
+    ],
+    [
+     "oral",
+     "arol"
+    ],
+    [
+     "olor",
+     "orol"
+    ],
+    [
+     "ykeeol",
+     "olkeey"
+    ]
+   ]
+  }
+ },
+ "GC": {
+  "class_stats": {
+   "tokens": 40120,
+   "types": 9403,
+   "classes": 7894,
+   "compression": 0.8395,
+   "token_weighted_class_size": 1.6098,
+   "share_tokens_multi_type_class": 0.3848,
+   "max_class_types": 10,
+   "class_size_hist": {
+    "1": 6789,
+    "2": 834,
+    "3": 191,
+    "4": 53,
+    "5": 11,
+    "6": 10,
+    "7": 4,
+    "8": 1,
+    "10": 1
+   }
+  },
+  "consistency": {
+   "label": "GC_all",
+   "candidates": {
+    "n": 20,
+    "mean": 0.0679,
+    "median": 0.0551
+   },
+   "self": {
+    "n": 286,
+    "mean": 0.1709,
+    "median": 0.1213
+   },
+   "rand": {
+    "n": 400,
+    "mean": 0.0854,
+    "median": 0.069
+   },
+   "over": {
+    "n": 4,
+    "mean": 0.0632,
+    "median": 0.0358
+   },
+   "perm_p": 0.8323353293413174,
+   "perm_null_mean": 0.0826,
+   "gate_midpoint": 0.1267,
+   "gate_pass_vs_rand": false,
+   "gate_pass_effect": false,
+   "candidate_pairs": [
+    [
+     "oy",
+     "yo"
+    ],
+    [
+     "os",
+     "so"
+    ],
+    [
+     "oes",
+     "soe"
+    ],
+    [
+     "189",
+     "819"
+    ],
+    [
+     "k1c9",
+     "1ck9"
+    ],
+    [
+     "h1c9",
+     "1ch9"
+    ],
+    [
+     "1ok9",
+     "ok19"
+    ],
+    [
+     "oe",
+     "eo"
+    ],
+    [
+     "1oh9",
+     "oh19"
+    ],
+    [
+     "9hoe",
+     "oeh9"
+    ],
+    [
+     "h9",
+     "9h"
+    ],
+    [
+     "h19",
+     "1h9"
+    ],
+    [
+     "1k9",
+     "k19"
+    ],
+    [
+     "81c9",
+     "1c89"
+    ],
+    [
+     "91coe",
+     "oe1c9"
+    ],
+    [
+     "4ohc19",
+     "4oh1c9"
+    ],
+    [
+     "yoe",
+     "eoy"
+    ],
+    [
+     "1Hc9",
+     "1cH9"
+    ],
+    [
+     "hco89",
+     "ohc89"
+    ],
+    [
+     "oeoy",
+     "oyoe"
+    ]
+   ]
+  }
+ }
+}

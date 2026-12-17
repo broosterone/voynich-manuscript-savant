@@ -1,0 +1,378 @@
+<!-- filename: find-b-list-head --> 
+<html> 
+<head> 
+<!-- nepouzivat spolecny meta-tags - uprava pro mobilni verzi --> 
+ 
+<META NAME="viewport" CONTENT="user-scalable=yes"> 
+<META NAME="format-detection" CONTENT="telephone=no"> 
+<META HTTP-EQUIV="Cache-Control" CONTENT="no-cache"> 
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache"> 
+<META HTTP-EQUIV="Expires" CONTENT="Sun, 06 Nov 1994 08:49:37 GMT"> 
+<META HTTP-EQUIV="Refresh" CONTENT="600; URL=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03498?func=logout"> 
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8"> 
+<META HTTP-EQUIV="Content-Script-Type" CONTENT="text/javascript"> 
+ 
+<link rel="stylesheet" href="https://aleph.nkp.cz/aleph.css" TYPE="text/css"> 
+<!--link rel="stylesheet" media="only screen and (min-width: 1500px)" href="https://aleph.nkp.cz/aleph-max.css" TYPE="text/css"--> 
+ 
+<script type="text/javascript"> 
+<!-- 
+var bas = "NKC".substring(0,3); 
+if ( document.cookie.match(/_type=mobil/i) || 
+   ( document.cookie.match(/_type=stand/i) == null && navigator.userAgent.match(/Android|Bada|BlackBerry|iP(hone|ad|od)|Mobile|Phone|Palm|webOS/i) )) { 
+  loc = this.location.href.replace(/^[^?]*\?(local_base=[^&]*\&*)?/,"?").replace(/\&local_base=[^&]*/gi,""); 
+  this.location.replace('https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03499' + loc.replace("func=find-b","func=find-a") + '&local_base=MOBIL-' + bas); } 
+// --> 
+</script> 
+<title>NKC - Základní vyhledávání - Výsledky  </title> 
+<script type="text/javascript"> 
+<!-- 
+var sid = "9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X"; 
+function my_reset() { 
+for (var i = 0; i< document.form1.elements.length; i++) { 
+  if (document.form1.elements[i].name == "request") 
+    document.form1.elements[i].value = ""; } 
+} 
+function set_page() { 
+if ( document.getElementById("feedback") ) { 
+  var f = document.getElementById("feedback"); 
+  if ( f.innerHTML.replace(/&nbsp;|\s/g,"") == "" ) 
+    f.innerHTML = "<img src='https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-alert.gif' border=0 alt='System Message'>&nbsp;Váš požadavek na vyhledávání nenalezl žádné odpovídající záznamy."; 
+  } 
+if ( document.getElementById("word_list") ) { 
+  var t = document.getElementById("word_list"); 
+  for ( var i = 1; i < t.rows.length; i++ ) { 
+    var r = t.rows[i]; 
+    if ( r.cells[1].innerHTML.match(/^<a href=/i) == null ) 
+      r.cells[1].style.fontWeight = 'bold'; 
+    r.cells[1].innerHTML = r.cells[1].innerHTML.replace(/c\|/g,'č').replace(/r\|/g,'ř').replace(/s\|/g,'š').replace(/z\|/g,'ž'); } 
+  } 
+} 
+// --> 
+</script> 
+</head> 
+ 
+<body topmargin="0" 
+      onload="set_page(); document.form1.request.focus()"> 
+<!-- filename: head-1-nobor  --> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center"> 
+  <tr class="topbar"> 
+    <td valign="middle" rowspan="3" width="60"> 
+      <a href="http://www.nkp.cz" target=new title="NK ČR"> 
+      <img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/nk-logo-b.gif" border="0" align="center" width="50" alt="NK ČR"></a></td> 
+    <td class="topbar" valign="middle" align="left" colspan="7"> 
+      &nbsp; Databáze Národní knihovny ČR 
+    </td> 
+    <td class="topbar" valign="middle" align="right" colspan="8"> 
+      Aktuální báze: &nbsp;NKC &nbsp; 
+    </td> 
+  </tr> 
+ 
+  <tr class="middlebar"> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03500?func=file&file_name=logout" class="blue" title="Ukončení stávající relace"> 
+      Konec</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03501?func=bor-info" title="Zobrazení informací o vašem účtu v knihovně" class="blue"> 
+      Přihlášení</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03502?func=file&file_name=base-list" class="blue" title="Volba databáze pro vyhledávání"> 
+      Databáze</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03503?func=file&file_name=logbase" class="blue" title="Volba dílčí báze"> 
+      Dílčí báze</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03504?func=option-show&func_param=DISPLAY-OPTION" class="blue" title="Nastavení vašich voleb pro zobrazení"> 
+      Nastavení</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03505?func=file&file_name=feedback" class="blue" title="Zaslání připomínek k bázím a systému"> 
+      Otázky</a> 
+
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03506?func=new-ill-request-l" class="blue" title="Požadavek na meziknihovní výpůjčku z jiné knihovny"> 
+      MVS</a> 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="middlebar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03507?func=file&file_name=help-1" class="blue" title="Nápověda k používání tohoto systému" target="new"> 
+      Nápověda</a> 
+    </td> 
+  </tr> 
+ 
+  <tr class="bottombar"> 
+    <td class="bottombar" valign="middle" height="20" align="center" colspan="3" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03508?func=file&file_name=find-b" class="blue" title="Vyhledávání záznamů pomocí kombinace slov a prohlížením rejstříků"> 
+      Vyhledávání / Rejstříky</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03509?func=short" class="blue" title="Zobrazení seznamu vyhledaných záznamů"> 
+      Výsledky dotazu</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03510?func=history" class="blue" title="Použití výsledků předchozích vyhledávání"> 
+      Předchozí dotazy</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03511?func=myshelf-short" class="blue" title="Zobrazení záznamů, které jste uložili do své schránky"> 
+      Schránka</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03512?func=save-history-short" class="blue" 
+      title="Zobrazení dotazů, které jste uložili do historie"> Historie</a> 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" nowrap> 
+      | 
+    </td> 
+    <td class="bottombar" valign="middle" height="20" align="center" colspan="3" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03513?func=file&file_name=find-b&CON_LNG=ENG" title="English" 
+         onclick="this.href = window.location.href.replace(/#.*/,'').replace(/&CON_LNG=.*/i,'') + '&CON_LNG=ENG'"> 
+      <img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/eng.gif" border="1" align="absmiddle"></a> 
+    </td> 
+  </tr> 
+  <tr> 
+    <td class="feedbackbar" id="feedback" valign="middle" height="20" align="center" colspan="16"> 
+      &nbsp; 
+    </td> 
+  </tr> 
+  <tr> 
+    <td valign="middle" height="15" background="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-spacer.jpg" colspan="16"> </td> 
+  </tr> 
+</table> 
+<!-- find-include-buttons --> 
+<table width="100%" align="center" border="0" cellpadding="0" cellspacing="0"> 
+ <tr class="bar" height="25"> 
+  <td class="bar" width="20%" align="center" nowrap> 
+    &nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03514?func=file&file_name=find-b" 
+         title="Základní vyhledávání" class="blue"> 
+         Základní vyhledávání</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <!--td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03515?func=file&file_name=find-x" 
+         title="Vyhledávání z různých polí" class="blue"> 
+         Z různých polí</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td--> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03516?func=file&file_name=find-d" 
+         title="Rozšířené vyhledávání" class="blue"> 
+         Rozšířené vyhledávání</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03517?func=file&file_name=find-m" 
+         title="Vyhledávání z více bází" class="blue"> 
+         Z více bází</a> 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      &nbsp;|&nbsp; 
+  </td> 
+  <td class="bar" align="center" nowrap> 
+      <a href="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03518?func=file&file_name=find-c" 
+      title="Vyhledávání pomocí jazyka CCL" class="blue"> 
+      Vyhledávání CCL</a> 
+  </td> 
+  <td class="bar" width="20%" align="center" nowrap> 
+    &nbsp; 
+  </td> 
+ </tr> 
+</table> 
+ 
+<p class="title"> 
+NKC - Základní vyhledávání 
+</p> 
+ 
+<form method=get name=form1 action="https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03519" 
+      onsubmit="var r = this.request.value.replace(/ *\(.*/,''); if ( this.find_code.value == 'WRD' && r.match(/^((97[89][ -]+)?[0-9M]+[ -]+[0-9]+[ -]+[0-9]+[ -]+[0-9X*]|[0-9]{4}[ -]+[0-9]{3}[0-9X*])/i) ) this.find_code.value = 'ISN'; if ( this.find_code.value == 'ISN' ) this.request.value = r"> 
+
+<input type="hidden" name="func" value="find-b"> 
+ 
+<table border=0 cellspacing=2 cellpadding=3 width="95%"> 
+ <tr> 
+  <td class="td2" width="35%" nowrap>Vyberte údaj pro vyhledávání:&nbsp; </td> 
+  <td class="td2" id="small"> 
+<!-- filename: find-code-include-nkc01 --> 
+    <select name=find_code> 
+     <option value=WRD selected     >Všechny údaje</option> 
+     <option value=WTL              >Název</option> 
+     <option value=WAU              >Autor (osoba, korporace)</option> 
+     <option value=WKW              >Předmět (klíčová slova)</option> 
+     <!--option value=TXT              >Slova z obsahu (table of cont.)</option> 
+     <option value=WTC              >Slova z obsahu (table of cont.)</option--> 
+     <option value=WPB              >Nakladatel</option> 
+     <option value=WPP              >Místo vydání</option> 
+     <option value=WYR              >Rok vydání</option> 
+     <option value=ISN              >ISBN / ISMN / ISSN atd.</option> 
+     <option value=OB             >Obsazení (hudební díla)</option> 
+     <option value=WPF              >Periodicita</option> 
+     <option value=WPV              >Kód země vydání</option> 
+     <option value=WLN              >Kód jazyka dokumentu</option> 
+     <option value=WLO              >Kód jazyka originálu</option> 
+     <option value=WTP              >Druh dokumentu</option> 
+     <option value=SG              >Signatura</option> 
+     <option value=BAR              >Čárový kód</option> 
+     <option value=CNB              >Číslo národní bibl.</option> 
+     <option value=ICZ              >Identifikační číslo</option> 
+     <option value=SYS              >Systémové číslo</option> 
+     <option value=WPK              ></option> 
+    </select> 
+  </td> 
+  <td class=td2 width=25% align=center rowspan=3> 
+   <input type="image" alt=" Hledej " src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-go.gif" border=0> 
+   <a href="javascript:my_reset();"> 
+     <img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-clear0.gif" border=0 alt="Zrušit"></a> 
+  </td> 
+ </tr> 
+ <tr> 
+  <td class="td2" nowrap>Zadejte slovo nebo slovní spojení:&nbsp; </td> 
+  <td class="td2" id="small"> 
+    <input size=50 name="request" value='Horčický'> 
+  </td> 
+ </tr> 
+ <tr> 
+  <td class=td2 nowrap> Blízkost slov? </td> 
+  <td class=td2 id="small"> 
+    <input type="radio" name="adjacent" checked     value="N">Ne 
+    <input type="radio" name="adjacent"             value="Y">Ano 
+  </td> 
+ </tr> 
+</table> 
+<img src="https://aleph.nkp.cz/exlibris/aleph/u24_1/alephe/www_f_cze/icon/f-separator.gif" border="0" alt="Nápověda"> 
+<font class="text1">Pro <i>krácení/maskování</i> použijte znak <i>?</i> nebo <i>*</i>, 
+pro <i>kombinaci slov</i> logické spojky AND, OR a NOT.</font> 
+</form> 
+ 
+<br> 
+ 
+<table id="word_list" border=0 cellspacing=2 cellpadding=2 width=60%> 
+ <tr class=tr1> 
+  <th class="text3" width=20% nowrap>Poč. zázn.</th> 
+  <th class="text3">Slovo (bez omezení na druh dokumentu)</th> 
+ </tr> 
+ 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>1 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03520?func=find-word&scan_code=WRD&rec_number=004433204&scan_word=horc|ecke>horc|ecke</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>12 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03521?func=find-word&scan_code=WRD&rec_number=006718702&scan_word=horc|iak>horc|iak</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>11 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03522?func=find-word&scan_code=WRD&rec_number=003259050&scan_word=horc|ic>horc|ic</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>10 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03523?func=find-word&scan_code=WRD&rec_number=000409231&scan_word=horc|ica>horc|ica</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>10 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03524?func=find-word&scan_code=WRD&rec_number=006718703&scan_word=horc|ice>horc|ice</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered><br> </td> 
+  <td class=td1>horc|icky </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>16 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03525?func=find-word&scan_code=WRD&rec_number=000409232&scan_word=horc|icova>horc|icova</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>2 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03526?func=find-word&scan_code=WRD&rec_number=002926886&scan_word=horc|icu>horc|icu</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>1 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03527?func=find-word&scan_code=WRD&rec_number=006718704&scan_word=horc|ic|ak>horc|ic|ak</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>287 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03528?func=find-word&scan_code=WRD&rec_number=000409233&scan_word=horc|ic|ka>horc|ic|ka</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-body --> 
+ <tr> 
+  <td class=td1 id=centered>3 </td> 
+  <td class=td1><A HREF=https://aleph.nkp.cz/F/9Q2G3N4UEU5EM73PXJD3FT5K3BF1LUGRT8UGHSFRGHPPR2N97X-03529?func=find-word&scan_code=WRD&rec_number=006950888&scan_word=horc|ic|ko>horc|ic|ko</A> </td> 
+ </tr> 
+
+<!-- filename: find-b-list-tail --> 
+</table> 
+ 
+<br> 
+<!-- filename: copyrights --> 
+<br> 
+<div id="copyright" class="copyright"> &copy; 2015 Ex Libris<br> 
+Národní knihovna ČR zpřístupňuje své databáze jako <a href="https://www.nkp.cz/o-knihovne/odborne-cinnosti/otevrena-data" target="_blank">otevřená data pod licencí CC0</a></div> 
+<br> 
+</body> 
+</html> 
+ 
+
+ 

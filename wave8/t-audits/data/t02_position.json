@@ -1,0 +1,68 @@
+{
+ "ZL": {
+  "n_pairs": 29538,
+  "cells": 5,
+  "cmi": 0.23274623250190835,
+  "cell_null_mean": 0.03157657047619967,
+  "delta_cmi": 0.20116966202570868,
+  "delta_dep": 0.18732544750394797,
+  "share": 1.0739046120333915,
+  "p": 0.001,
+  "gain_bits_per_pair": 0.17001678891182395,
+  "n_test": 29538
+ },
+ "IT": {
+  "n_pairs": 29196,
+  "cells": 5,
+  "cmi": 0.2157378253180039,
+  "cell_null_mean": 0.030263695925818977,
+  "delta_cmi": 0.1854741293921849,
+  "delta_dep": 0.17215753374350504,
+  "share": 1.0773512222155788,
+  "p": 0.001,
+  "gain_bits_per_pair": 0.15677542134558678,
+  "n_test": 29196
+ },
+ "LATIN": {
+  "n_pairs": 18294,
+  "cells": 5,
+  "cmi": 0.10208684433174989,
+  "cell_null_mean": 0.06162876080917181,
+  "delta_cmi": 0.04045808352257808,
+  "delta_dep": 0.031571835569222474,
+  "share": 1.2814612388903446,
+  "p": 0.001,
+  "gain_bits_per_pair": -0.00992490018312992,
+  "n_test": 18294
+ },
+ "SYN_POS": {
+  "n_pairs": 29538,
+  "cells": 5,
+  "cmi": 0.02952576452152026,
+  "cell_null_mean": 0.030751372962637413,
+  "delta_cmi": -0.0012256084411171528,
+  "delta_dep": -0.0014760725241638167,
+  "share": 0.8303172242918417,
+  "p": 0.862,
+  "gain_bits_per_pair": -0.02867092667314516,
+  "n_test": 29538
+ },
+ "_decision": {
+  "ZL": {
+   "position_verdict": "NOT",
+   "model_gain": "material"
+  },
+  "IT": {
+   "position_verdict": "NOT",
+   "model_gain": "material"
+  },
+  "LATIN": {
+   "position_verdict": "NOT",
+   "model_gain": "negligible"
+  },
+  "SYN_POS": {
+   "position_verdict": "NOT",
+   "model_gain": "negligible"
+  }
+ }
+}

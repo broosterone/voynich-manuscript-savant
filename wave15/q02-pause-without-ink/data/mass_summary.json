@@ -1,0 +1,6 @@
+{
+  "max_pause_charge_change_fraction_of_C": 1.1102230246251565e-16,
+  "pause_conservation_pass": true,
+  "dip_addition_pass": true,
+  "note": "1 nL of ink of density 1 g/mL weighs 1 microgram"
+}

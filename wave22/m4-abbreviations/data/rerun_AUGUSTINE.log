@@ -1,0 +1,37 @@
+known answers {"ZL": {"pairs": 33366, "lines": 4420, "units_A": 28, "units_B": 29, "I_obs": 0.204766, "I_perm_mean": 0.024774, "perm_sd": 0.001146, "Delta": 0.179993, "normalised": 0.073193, "H_A": 2.459159, "H_B": 3.366781, "p_perm": 0.001}, "LATIN_RAW": {"pairs": 18395, "lines": 2128, "units_A": 22, "units_B": 22, "I_obs": 0.053042, "I_perm_mean": 0.02116, "perm_sd": 0.001385, "Delta": 0.031882, "normalised": 0.009678, "H_A": 3.294317, "H_B": 4.091697, "p_perm": 0.001}, "TIMM": {"pairs": 32718, "lines": 4321, "units_A": 20, "units_B": 20, "I_obs": 0.018094, "I_perm_mean": 0.013933, "perm_sd": 0.000823, "Delta": 0.00416, "normalised": 0.001204, "H_A": 3.456062, "H_B": 3.872785, "p_perm": 0.001}, "pass_ZL": true, "pass_LATIN": true}
+== AUGUSTINE: 133529 words, 13834 lines
+  V0_raw: cached Delta=0.0276
+  V0_ALPHA-B: cached Delta=0.0276
+  V1_ALPHA-B: cached Delta=0.0214
+  V2_ALPHA-B: cached Delta=0.0241
+  V0_ALPHA-20: cached Delta=0.0231
+  V1_ALPHA-20: cached Delta=0.0170
+  V2_ALPHA-20: cached Delta=0.0196
+  V3_ALPHA-B: cached Delta=0.0292
+  V5_shuffle_ALPHA-B: cached Delta=-0.0043
+  V4_seed0_ALPHA-B: cached Delta=0.0077
+  V4_seed0_ALPHA-20: cached Delta=0.0061
+  V4_seed1_ALPHA-B: cached Delta=0.0073
+  V4_seed1_ALPHA-20: cached Delta=0.0058
+  V4_seed2_ALPHA-B: cached Delta=0.0081
+  V4_seed2_ALPHA-20: cached Delta=0.0064
+  V4_seed3_ALPHA-B: cached Delta=0.0075
+  V4_seed3_ALPHA-20: cached Delta=0.0060
+  V4_seed4_ALPHA-B: cached Delta=0.0077
+  V4_seed4_ALPHA-20: cached Delta=0.0061
+  V4_seed5_ALPHA-B: cached Delta=0.0078
+  V4_seed5_ALPHA-20: cached Delta=0.0064
+  V4_seed6_ALPHA-B: cached Delta=0.0070
+  V4_seed6_ALPHA-20: cached Delta=0.0054
+  V4_seed7_ALPHA-B: cached Delta=0.0071
+  V4_seed7_ALPHA-20: cached Delta=0.0055
+  V4_seed8_ALPHA-B: cached Delta=0.0081
+  V4_seed8_ALPHA-20: cached Delta=0.0066
+  V4_seed9_ALPHA-B: cached Delta=0.0075
+  V4_seed9_ALPHA-20: cached Delta=0.0059
+  boot V1-V0: cached
+  boot V2-V0: cached
+  boot V3-V1: {'n_boot': 499, 'mean_diff': 0.008726, 'ci99_lo': 0.006659, 'ci99_median': 0.00874, 'ci99_hi': 0.01062, 'p_boot_two_sided': 0.0}
+saved results_AUGUSTINE.json
+done
+attempt 1 rc=0

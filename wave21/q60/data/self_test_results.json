@@ -1,0 +1,38 @@
+{
+ "ZL": {
+  "null": {
+   "D1_container_fragment": 0.1,
+   "D1_nymph_tube": 0.03,
+   "D2": 0.09
+  },
+  "page": {
+   "D1_container_fragment": 0.05,
+   "D1_nymph_tube": 0.03,
+   "D2": 0.11
+  },
+  "kind": {
+   "D1_container_fragment": 0.97,
+   "D1_nymph_tube": 0.96,
+   "D2": 1.0
+  },
+  "R1_container_split": 0.05
+ },
+ "IT": {
+  "null": {
+   "D1_container_fragment": 0.08,
+   "D1_nymph_tube": 0.03,
+   "D2": 0.07
+  },
+  "page": {
+   "D1_container_fragment": 0.06,
+   "D1_nymph_tube": 0.03,
+   "D2": 0.02
+  },
+  "kind": {
+   "D1_container_fragment": 0.99,
+   "D1_nymph_tube": 0.89,
+   "D2": 1.0
+  },
+  "R1_container_split": 0.06
+ }
+}

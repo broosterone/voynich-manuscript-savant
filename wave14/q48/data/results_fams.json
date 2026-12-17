@@ -1,0 +1,1348 @@
+{
+ "meta": {
+  "words43": [
+   "okodaly",
+   "odchecthy",
+   "otcheody",
+   "okoaly",
+   "octhey",
+   "cphocthy",
+   "ytchody",
+   "otys",
+   "olor",
+   "ockhy",
+   "ofcheor",
+   "otykchs",
+   "otol",
+   "oiinar",
+   "okoldy",
+   "ykchdy",
+   "ocphy",
+   "okeeodal",
+   "okshor",
+   "otochedy",
+   "dolchedy",
+   "cheorol",
+   "odaiin",
+   "ochory",
+   "shdar",
+   "dchol",
+   "todaraiily",
+   "olcheesey",
+   "okchor",
+   "oteool",
+   "oydchy",
+   "dcheoldy",
+   "otcheodar",
+   "odair",
+   "chol",
+   "opocphor",
+   "otoshol",
+   "chodar",
+   "okos",
+   "okolchy",
+   "o",
+   "cthyd",
+   "darall"
+  ],
+  "n_zl": 64,
+  "n_it": 69
+ },
+ "M0_43_prefix": {
+  "name": "M0_43_prefix",
+  "n": 6048,
+  "nodes": 59532,
+  "node_capped": false,
+  "solution_capped": false,
+  "size_hist": {
+   "19": 24,
+   "20": 52,
+   "21": 28,
+   "22": 292,
+   "23": 664,
+   "24": 544,
+   "25": 1028,
+   "26": 3416
+  },
+  "octhey_lengths": [
+   3,
+   4,
+   5
+  ],
+  "octhey_segs": {
+   "o\u00b7ct\u00b7h\u00b7e\u00b7y": 612,
+   "o\u00b7ct\u00b7h\u00b7ey": 1104,
+   "o\u00b7ct\u00b7he\u00b7y": 672,
+   "o\u00b7ct\u00b7hey": 536,
+   "o\u00b7cth\u00b7e\u00b7y": 1668,
+   "o\u00b7cth\u00b7ey": 1456
+  },
+  "contains": {
+   "ct": 2924,
+   "cth": 3124
+  },
+  "seconds": 2.7,
+  "unique_words": 11,
+  "n_words": 43,
+  "word_length_sets": {
+   "okodaly": [
+    5,
+    6,
+    7
+   ],
+   "odchecthy": [
+    5,
+    6,
+    7
+   ],
+   "otcheody": [
+    5,
+    6,
+    7
+   ],
+   "okoaly": [
+    4,
+    5,
+    6
+   ],
+   "octhey": [
+    3,
+    4,
+    5
+   ],
+   "cphocthy": [
+    4,
+    5,
+    6
+   ],
+   "ytchody": [
+    6
+   ],
+   "otys": [
+    4
+   ],
+   "olor": [
+    4
+   ],
+   "ockhy": [
+    3,
+    4
+   ],
+   "ofcheor": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "otykchs": [
+    5,
+    6
+   ],
+   "otol": [
+    4
+   ],
+   "oiinar": [
+    4,
+    5,
+    6
+   ],
+   "okoldy": [
+    4,
+    5,
+    6
+   ],
+   "ykchdy": [
+    3,
+    4,
+    5
+   ],
+   "ocphy": [
+    3,
+    4
+   ],
+   "okeeodal": [
+    6,
+    7,
+    8
+   ],
+   "okshor": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "otochedy": [
+    5,
+    6,
+    7
+   ],
+   "dolchedy": [
+    5,
+    6,
+    7
+   ],
+   "cheorol": [
+    4,
+    5,
+    6
+   ],
+   "odaiin": [
+    4,
+    5,
+    6
+   ],
+   "ochory": [
+    5
+   ],
+   "shdar": [
+    3,
+    4,
+    5
+   ],
+   "dchol": [
+    4
+   ],
+   "todaraiily": [
+    8,
+    9,
+    10
+   ],
+   "olcheesey": [
+    5,
+    6,
+    8
+   ],
+   "okchor": [
+    3,
+    4,
+    5
+   ],
+   "oteool": [
+    4,
+    5,
+    6
+   ],
+   "oydchy": [
+    5
+   ],
+   "dcheoldy": [
+    5,
+    6,
+    7
+   ],
+   "otcheodar": [
+    6,
+    7,
+    8
+   ],
+   "odair": [
+    4,
+    5
+   ],
+   "chol": [
+    3
+   ],
+   "opocphor": [
+    5,
+    6,
+    7
+   ],
+   "otoshol": [
+    5,
+    6,
+    7
+   ],
+   "chodar": [
+    5
+   ],
+   "okos": [
+    2,
+    3,
+    4
+   ],
+   "okolchy": [
+    4,
+    5,
+    6
+   ],
+   "o": [
+    1
+   ],
+   "cthyd": [
+    3,
+    4
+   ],
+   "darall": [
+    6
+   ]
+  },
+  "word_nseq": {
+   "okodaly": 3,
+   "odchecthy": 7,
+   "otcheody": 3,
+   "okoaly": 3,
+   "octhey": 6,
+   "cphocthy": 8,
+   "ytchody": 1,
+   "otys": 1,
+   "olor": 1,
+   "ockhy": 3,
+   "ofcheor": 11,
+   "otykchs": 4,
+   "otol": 1,
+   "oiinar": 3,
+   "okoldy": 3,
+   "ykchdy": 5,
+   "ocphy": 3,
+   "okeeodal": 6,
+   "okshor": 7,
+   "otochedy": 3,
+   "dolchedy": 3,
+   "cheorol": 3,
+   "odaiin": 3,
+   "ochory": 1,
+   "shdar": 3,
+   "dchol": 1,
+   "todaraiily": 3,
+   "olcheesey": 3,
+   "okchor": 5,
+   "oteool": 3,
+   "oydchy": 1,
+   "dcheoldy": 3,
+   "otcheodar": 3,
+   "odair": 2,
+   "chol": 1,
+   "opocphor": 4,
+   "otoshol": 3,
+   "chodar": 1,
+   "okos": 3,
+   "okolchy": 3,
+   "o": 1,
+   "cthyd": 3,
+   "darall": 1
+  }
+ },
+ "M0_43_suffix": {
+  "name": "M0_43_suffix_rev",
+  "n": 29964,
+  "nodes": 121317,
+  "node_capped": false,
+  "solution_capped": false,
+  "size_hist": {
+   "19": 6,
+   "20": 66,
+   "21": 168,
+   "22": 252,
+   "23": 1392,
+   "24": 4200,
+   "25": 8760,
+   "26": 15120
+  },
+  "octhey_lengths": [],
+  "octhey_segs": {},
+  "contains": {},
+  "seconds": 7.4,
+  "unique_words": 12,
+  "n_words": 43,
+  "word_length_sets": {
+   "yladoko": [
+    6,
+    7
+   ],
+   "yhtcehcdo": [
+    5,
+    6,
+    7
+   ],
+   "ydoehcto": [
+    6,
+    7
+   ],
+   "ylaoko": [
+    5,
+    6
+   ],
+   "yehtco": [
+    3,
+    4,
+    5
+   ],
+   "yhtcohpc": [
+    4,
+    5,
+    6
+   ],
+   "ydohcty": [
+    6
+   ],
+   "syto": [
+    2,
+    3,
+    4
+   ],
+   "rolo": [
+    4
+   ],
+   "yhkco": [
+    3,
+    4
+   ],
+   "roehcfo": [
+    4,
+    5,
+    6
+   ],
+   "shckyto": [
+    4,
+    5,
+    6
+   ],
+   "loto": [
+    4
+   ],
+   "raniio": [
+    4,
+    5,
+    6
+   ],
+   "ydloko": [
+    5,
+    6
+   ],
+   "ydhcky": [
+    4,
+    5
+   ],
+   "yhpco": [
+    3,
+    4
+   ],
+   "ladoeeko": [
+    6,
+    7,
+    8
+   ],
+   "rohsko": [
+    4,
+    5
+   ],
+   "ydehcoto": [
+    6,
+    7
+   ],
+   "ydehclod": [
+    6,
+    7
+   ],
+   "loroehc": [
+    5,
+    6
+   ],
+   "niiado": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "yrohco": [
+    5
+   ],
+   "radhs": [
+    4
+   ],
+   "lohcd": [
+    4
+   ],
+   "yliiaradot": [
+    8,
+    9,
+    10
+   ],
+   "yeseehclo": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "rohcko": [
+    4,
+    5
+   ],
+   "looeto": [
+    4,
+    5,
+    6
+   ],
+   "yhcdyo": [
+    5
+   ],
+   "ydloehcd": [
+    6,
+    7
+   ],
+   "radoehcto": [
+    7,
+    8
+   ],
+   "riado": [
+    3,
+    4,
+    5
+   ],
+   "lohc": [
+    3
+   ],
+   "rohpcopo": [
+    6,
+    7
+   ],
+   "lohsoto": [
+    6
+   ],
+   "radohc": [
+    5
+   ],
+   "soko": [
+    2,
+    3,
+    4
+   ],
+   "yhcloko": [
+    5,
+    6
+   ],
+   "o": [
+    1
+   ],
+   "dyhtc": [
+    3,
+    4
+   ],
+   "llarad": [
+    6
+   ]
+  },
+  "word_nseq": {
+   "yladoko": 2,
+   "yhtcehcdo": 6,
+   "ydoehcto": 3,
+   "ylaoko": 2,
+   "yehtco": 5,
+   "yhtcohpc": 4,
+   "ydohcty": 1,
+   "syto": 3,
+   "rolo": 1,
+   "yhkco": 3,
+   "roehcfo": 6,
+   "shckyto": 8,
+   "loto": 1,
+   "raniio": 6,
+   "ydloko": 2,
+   "ydhcky": 2,
+   "yhpco": 2,
+   "ladoeeko": 5,
+   "rohsko": 2,
+   "ydehcoto": 3,
+   "ydehclod": 3,
+   "loroehc": 3,
+   "niiado": 7,
+   "yrohco": 1,
+   "radhs": 1,
+   "lohcd": 1,
+   "yliiaradot": 3,
+   "yeseehclo": 9,
+   "rohcko": 2,
+   "looeto": 3,
+   "yhcdyo": 1,
+   "ydloehcd": 3,
+   "radoehcto": 3,
+   "riado": 3,
+   "lohc": 1,
+   "rohpcopo": 2,
+   "lohsoto": 1,
+   "radohc": 1,
+   "soko": 5,
+   "yhcloko": 2,
+   "o": 1,
+   "dyhtc": 2,
+   "llarad": 1
+  }
+ },
+ "M0_43_bifix": {
+  "n": 0,
+  "ct": 0,
+  "cth": 0,
+  "octhey_lengths": [],
+  "octhey_segs": {},
+  "size_hist": {}
+ },
+ "M0_47_prefix": {
+  "name": "M0_47_prefix",
+  "n": 6048,
+  "nodes": 59532,
+  "node_capped": false,
+  "solution_capped": false,
+  "size_hist": {
+   "19": 24,
+   "20": 52,
+   "21": 28,
+   "22": 292,
+   "23": 664,
+   "24": 544,
+   "25": 1028,
+   "26": 3416
+  },
+  "octhey_lengths": [
+   3,
+   4,
+   5
+  ],
+  "octhey_segs": {
+   "o\u00b7ct\u00b7h\u00b7e\u00b7y": 612,
+   "o\u00b7ct\u00b7h\u00b7ey": 1104,
+   "o\u00b7ct\u00b7he\u00b7y": 672,
+   "o\u00b7ct\u00b7hey": 536,
+   "o\u00b7cth\u00b7e\u00b7y": 1668,
+   "o\u00b7cth\u00b7ey": 1456
+  },
+  "contains": {
+   "ct": 2924,
+   "cth": 3124
+  },
+  "seconds": 2.9,
+  "unique_words": 15,
+  "n_words": 47,
+  "word_length_sets": {
+   "okodaly": [
+    5,
+    6,
+    7
+   ],
+   "odchecthy": [
+    5,
+    6,
+    7
+   ],
+   "otcheody": [
+    5,
+    6,
+    7
+   ],
+   "okoaly": [
+    4,
+    5,
+    6
+   ],
+   "octhey": [
+    3,
+    4,
+    5
+   ],
+   "otydy": [
+    5
+   ],
+   "cphocthy": [
+    4,
+    5,
+    6
+   ],
+   "ytchody": [
+    6
+   ],
+   "otys": [
+    4
+   ],
+   "olor": [
+    4
+   ],
+   "ockhy": [
+    3,
+    4
+   ],
+   "ofcheor": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "otykchs": [
+    5,
+    6
+   ],
+   "otol": [
+    4
+   ],
+   "otor": [
+    4
+   ],
+   "oiinar": [
+    4,
+    5,
+    6
+   ],
+   "okoldy": [
+    4,
+    5,
+    6
+   ],
+   "ykchdy": [
+    3,
+    4,
+    5
+   ],
+   "ocphy": [
+    3,
+    4
+   ],
+   "okeeodal": [
+    6,
+    7,
+    8
+   ],
+   "okshor": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "otochedy": [
+    5,
+    6,
+    7
+   ],
+   "dolchedy": [
+    5,
+    6,
+    7
+   ],
+   "cheorol": [
+    4,
+    5,
+    6
+   ],
+   "odaiin": [
+    4,
+    5,
+    6
+   ],
+   "ochory": [
+    5
+   ],
+   "shdar": [
+    3,
+    4,
+    5
+   ],
+   "dchol": [
+    4
+   ],
+   "todaraiily": [
+    8,
+    9,
+    10
+   ],
+   "olcheesey": [
+    5,
+    6,
+    8
+   ],
+   "okchor": [
+    3,
+    4,
+    5
+   ],
+   "oteool": [
+    4,
+    5,
+    6
+   ],
+   "oydchy": [
+    5
+   ],
+   "cholar": [
+    5
+   ],
+   "dcheoldy": [
+    5,
+    6,
+    7
+   ],
+   "otcheodar": [
+    6,
+    7,
+    8
+   ],
+   "odair": [
+    4,
+    5
+   ],
+   "chol": [
+    3
+   ],
+   "opocphor": [
+    5,
+    6,
+    7
+   ],
+   "otoshol": [
+    5,
+    6,
+    7
+   ],
+   "chodar": [
+    5
+   ],
+   "doaro": [
+    5
+   ],
+   "okos": [
+    2,
+    3,
+    4
+   ],
+   "okolchy": [
+    4,
+    5,
+    6
+   ],
+   "o": [
+    1
+   ],
+   "cthyd": [
+    3,
+    4
+   ],
+   "darall": [
+    6
+   ]
+  },
+  "word_nseq": {
+   "okodaly": 3,
+   "odchecthy": 7,
+   "otcheody": 3,
+   "okoaly": 3,
+   "octhey": 6,
+   "otydy": 1,
+   "cphocthy": 8,
+   "ytchody": 1,
+   "otys": 1,
+   "olor": 1,
+   "ockhy": 3,
+   "ofcheor": 11,
+   "otykchs": 4,
+   "otol": 1,
+   "otor": 1,
+   "oiinar": 3,
+   "okoldy": 3,
+   "ykchdy": 5,
+   "ocphy": 3,
+   "okeeodal": 6,
+   "okshor": 7,
+   "otochedy": 3,
+   "dolchedy": 3,
+   "cheorol": 3,
+   "odaiin": 3,
+   "ochory": 1,
+   "shdar": 3,
+   "dchol": 1,
+   "todaraiily": 3,
+   "olcheesey": 3,
+   "okchor": 5,
+   "oteool": 3,
+   "oydchy": 1,
+   "cholar": 1,
+   "dcheoldy": 3,
+   "otcheodar": 3,
+   "odair": 2,
+   "chol": 1,
+   "opocphor": 4,
+   "otoshol": 3,
+   "chodar": 1,
+   "doaro": 1,
+   "okos": 3,
+   "okolchy": 3,
+   "o": 1,
+   "cthyd": 3,
+   "darall": 1
+  }
+ },
+ "M0_ZL64_prefix": {
+  "name": "M0_ZL64_prefix",
+  "n": 1662,
+  "nodes": 11914,
+  "node_capped": false,
+  "solution_capped": false,
+  "size_hist": {
+   "21": 48,
+   "22": 96,
+   "23": 6,
+   "24": 112,
+   "25": 500,
+   "26": 900
+  },
+  "octhey_lengths": [
+   3,
+   4,
+   5
+  ],
+  "octhey_segs": {
+   "o\u00b7ct\u00b7h\u00b7e\u00b7y": 456,
+   "o\u00b7ct\u00b7he\u00b7y": 240,
+   "o\u00b7ct\u00b7hey": 128,
+   "o\u00b7cth\u00b7e\u00b7y": 838
+  },
+  "contains": {
+   "ct": 824,
+   "cth": 838
+  },
+  "seconds": 0.5
+ },
+ "M0_IT69_prefix": {
+  "name": "M0_IT69_prefix",
+  "n": 1512,
+  "nodes": 37971,
+  "node_capped": false,
+  "solution_capped": false,
+  "size_hist": {
+   "21": 24,
+   "22": 72,
+   "23": 52,
+   "24": 44,
+   "25": 284,
+   "26": 1036
+  },
+  "octhey_lengths": [
+   3,
+   4,
+   5
+  ],
+  "octhey_segs": {
+   "o\u00b7ct\u00b7h\u00b7e\u00b7y": 312,
+   "o\u00b7ct\u00b7h\u00b7ey": 96,
+   "o\u00b7ct\u00b7he\u00b7y": 176,
+   "o\u00b7ct\u00b7hey": 144,
+   "o\u00b7cth\u00b7e\u00b7y": 688,
+   "o\u00b7cth\u00b7ey": 96
+  },
+  "contains": {
+   "ct": 728,
+   "cth": 784
+  },
+  "seconds": 1.6
+ },
+ "heldout_octhey": {
+  "n_tables": 6136,
+  "lengths": [
+   3,
+   4,
+   5
+  ],
+  "segs": [
+   "o\u00b7cth\u00b7ey",
+   "o\u00b7cth\u00b7e\u00b7y",
+   "o\u00b7ct\u00b7he\u00b7y",
+   "o\u00b7ct\u00b7h\u00b7ey",
+   "o\u00b7ct\u00b7h\u00b7e\u00b7y"
+  ],
+  "capped": false
+ },
+ "M0_43_nofixed": {
+  "name": "M0_43_nofixed",
+  "n": 83969,
+  "nodes": 2876705,
+  "node_capped": false,
+  "solution_capped": false,
+  "size_hist": {
+   "16": 3,
+   "17": 12,
+   "18": 21,
+   "19": 81,
+   "20": 281,
+   "21": 613,
+   "22": 1867,
+   "23": 4697,
+   "24": 8727,
+   "25": 20424,
+   "26": 47243
+  },
+  "octhey_lengths": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "octhey_segs": {
+   "o\u00b7c\u00b7t\u00b7h\u00b7e\u00b7y": 4929,
+   "o\u00b7c\u00b7t\u00b7h\u00b7ey": 6684,
+   "o\u00b7c\u00b7t\u00b7he\u00b7y": 5023,
+   "o\u00b7c\u00b7t\u00b7hey": 61,
+   "o\u00b7c\u00b7th\u00b7e\u00b7y": 5616,
+   "o\u00b7c\u00b7th\u00b7ey": 1168,
+   "o\u00b7c\u00b7the\u00b7y": 3032,
+   "o\u00b7ct\u00b7h\u00b7e\u00b7y": 15720,
+   "o\u00b7ct\u00b7h\u00b7ey": 4320,
+   "o\u00b7ct\u00b7he\u00b7y": 3984,
+   "o\u00b7ct\u00b7hey": 2840,
+   "o\u00b7cth\u00b7e\u00b7y": 25440,
+   "o\u00b7cth\u00b7ey": 5152
+  },
+  "contains": {
+   "ct": 26864,
+   "cth": 30592
+  },
+  "seconds": 97.4,
+  "unique_words": 2,
+  "n_words": 43,
+  "word_length_sets": {
+   "okodaly": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "odchecthy": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "otcheody": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "okoaly": [
+    4,
+    5,
+    6
+   ],
+   "octhey": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "cphocthy": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ytchody": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "otys": [
+    2,
+    3,
+    4
+   ],
+   "olor": [
+    4
+   ],
+   "ockhy": [
+    3,
+    4,
+    5
+   ],
+   "ofcheor": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "otykchs": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "otol": [
+    2,
+    3,
+    4
+   ],
+   "oiinar": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "okoldy": [
+    4,
+    5,
+    6
+   ],
+   "ykchdy": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "ocphy": [
+    3,
+    4,
+    5
+   ],
+   "okeeodal": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "okshor": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "otochedy": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "dolchedy": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "cheorol": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "odaiin": [
+    4,
+    5,
+    6
+   ],
+   "ochory": [
+    4,
+    5,
+    6
+   ],
+   "shdar": [
+    3,
+    4,
+    5
+   ],
+   "dchol": [
+    3,
+    4,
+    5
+   ],
+   "todaraiily": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "olcheesey": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "okchor": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "oteool": [
+    4,
+    5,
+    6
+   ],
+   "oydchy": [
+    4,
+    5,
+    6
+   ],
+   "dcheoldy": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "otcheodar": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "odair": [
+    3,
+    4,
+    5
+   ],
+   "chol": [
+    2,
+    3,
+    4
+   ],
+   "opocphor": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "otoshol": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "chodar": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "okos": [
+    2,
+    3,
+    4
+   ],
+   "okolchy": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "o": [
+    1
+   ],
+   "cthyd": [
+    3,
+    4,
+    5
+   ],
+   "darall": [
+    4,
+    6
+   ]
+  },
+  "word_nseq": {
+   "okodaly": 6,
+   "odchecthy": 21,
+   "otcheody": 17,
+   "okoaly": 5,
+   "octhey": 13,
+   "cphocthy": 23,
+   "ytchody": 9,
+   "otys": 3,
+   "olor": 1,
+   "ockhy": 7,
+   "ofcheor": 17,
+   "otykchs": 16,
+   "otol": 3,
+   "oiinar": 8,
+   "okoldy": 3,
+   "ykchdy": 9,
+   "ocphy": 7,
+   "okeeodal": 13,
+   "okshor": 7,
+   "otochedy": 18,
+   "dolchedy": 9,
+   "cheorol": 9,
+   "odaiin": 6,
+   "ochory": 5,
+   "shdar": 5,
+   "dchol": 5,
+   "todaraiily": 21,
+   "olcheesey": 14,
+   "okchor": 9,
+   "oteool": 5,
+   "oydchy": 4,
+   "dcheoldy": 9,
+   "otcheodar": 31,
+   "odair": 4,
+   "chol": 5,
+   "opocphor": 15,
+   "otoshol": 7,
+   "chodar": 10,
+   "okos": 3,
+   "okolchy": 11,
+   "o": 1,
+   "cthyd": 7,
+   "darall": 2
+  }
+ },
+ "assignments": {
+  "table_I": 70572902400,
+  "reproduced": true,
+  "min": 70572902400,
+  "median": 355687428096000,
+  "max": 355687428096000,
+  "by_size": {
+   "19": [
+    24,
+    70572902400
+   ],
+   "20": [
+    52,
+    494010316800
+   ],
+   "21": [
+    28,
+    2964061900800
+   ],
+   "22": [
+    292,
+    14820309504000
+   ],
+   "23": [
+    664,
+    59281238016000
+   ],
+   "24": [
+    544,
+    177843714048000
+   ],
+   "25": [
+    1028,
+    355687428096000
+   ],
+   "26": [
+    3416,
+    355687428096000
+   ]
+  }
+ },
+ "witnesses": {
+  "I_in": true,
+  "II_in": true,
+  "I_octhey": [
+   "o",
+   "ct",
+   "h",
+   "e",
+   "y"
+  ],
+  "II_octhey": [
+   "o",
+   "cth",
+   "e",
+   "y"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "workstreams": 117,
+  "reports_with_rows": 117,
+  "prereg": {
+    "file": 107,
+    "text": 5,
+    "none": 5,
+    "with_preregistration_inclusive": 112
+  },
+  "controls": {
+    "known-answer": 76,
+    "null-only": 9,
+    "none": 8,
+    "control-corpus": 21,
+    "source-verification": 3
+  },
+  "replication": {
+    "n-a": 53,
+    "no": 3,
+    "yes": 38,
+    "partial": 23
+  },
+  "replicated_yes": 38,
+  "replicated_yes_or_partial": 61,
+  "waves": 21
+}

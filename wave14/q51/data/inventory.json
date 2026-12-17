@@ -1,0 +1,538 @@
+{
+  "aligned_H": 1048,
+  "aligned_P0": 2334,
+  "all_pass": true,
+  "attested_subwindows": [
+    {
+      "joined": "okol",
+      "locus": "f26r.8",
+      "n": 2,
+      "outside": 9,
+      "parts": "ok+ol",
+      "run_end": 8,
+      "run_start": 5,
+      "shape": "2+2",
+      "sheets": "I1 M2 M5 O2 S1 S2 T3 T4 T5",
+      "slot": 6,
+      "status": "ok",
+      "whole": 0
+    },
+    {
+      "joined": "sokol",
+      "locus": "f26r.8",
+      "n": 3,
+      "outside": 1,
+      "parts": "s+ok+ol",
+      "run_end": 8,
+      "run_start": 5,
+      "shape": "1+2+2",
+      "sheets": "M4",
+      "slot": 5,
+      "status": "ok",
+      "whole": 0
+    },
+    {
+      "joined": "so",
+      "locus": "f36r.5",
+      "n": 2,
+      "outside": 1,
+      "parts": "s+o",
+      "run_end": 8,
+      "run_start": 5,
+      "shape": "1+1",
+      "sheets": "S2",
+      "slot": 5,
+      "status": "ok",
+      "whole": 0
+    },
+    {
+      "joined": "or",
+      "locus": "f36r.5",
+      "n": 2,
+      "outside": 14,
+      "parts": "o+r",
+      "run_end": 8,
+      "run_start": 5,
+      "shape": "1+1",
+      "sheets": "M1 M2 M4 M5 N1 O2 S1 S2 T1 T2 T3 T4 T5 T6",
+      "slot": 6,
+      "status": "ok",
+      "whole": 0
+    },
+    {
+      "joined": "rchy",
+      "locus": "f36r.5",
+      "n": 2,
+      "outside": 1,
+      "parts": "r+chy",
+      "run_end": 8,
+      "run_start": 5,
+      "shape": "1+2",
+      "sheets": "M3",
+      "slot": 7,
+      "status": "ok",
+      "whole": 0
+    },
+    {
+      "joined": "sor",
+      "locus": "f36r.5",
+      "n": 3,
+      "outside": 9,
+      "parts": "s+o+r",
+      "run_end": 8,
+      "run_start": 5,
+      "shape": "1+1+1",
+      "sheets": "M1 M2 M3 M4 M5 S1 S2 T2 T3",
+      "slot": 5,
+      "status": "ok",
+      "whole": 0
+    }
+  ],
+  "checks": {
+    "A10_sokol_prefix": {
+      "expected": [
+        "f88r.26",
+        "f99v.10"
+      ],
+      "observed": [
+        "f88r.26",
+        "f99v.10"
+      ],
+      "pass_": true
+    },
+    "A11_herb_matches_prose_H": {
+      "expected": true,
+      "observed": true,
+      "pass_": true
+    },
+    "A12_no_ordinary_shape_triplet_in_aligned_P0": {
+      "expected": false,
+      "observed": false,
+      "pass_": true
+    },
+    "A1_gap_windows_by_n": {
+      "expected": {
+        "3": 29,
+        "4": 8
+      },
+      "observed": {
+        "3": 29,
+        "4": 8
+      },
+      "pass_": true
+    },
+    "A2_complete_series_by_n": {
+      "expected": {
+        "3": 11,
+        "4": 8
+      },
+      "observed": {
+        "3": 11,
+        "4": 8
+      },
+      "pass_": true
+    },
+    "A3_ordinary_windows_by_n": {
+      "expected": {
+        "3": 2713,
+        "4": 1779
+      },
+      "observed": {
+        "3": 2713,
+        "4": 1779
+      },
+      "pass_": true
+    },
+    "A4_attested_gap_windows": {
+      "expected": [
+        [
+          "f26r.8",
+          "sokol",
+          1
+        ],
+        [
+          "f36r.5",
+          "sor",
+          9
+        ]
+      ],
+      "observed": [
+        [
+          "f26r.8",
+          "sokol",
+          1
+        ],
+        [
+          "f36r.5",
+          "sor",
+          9
+        ]
+      ],
+      "pass_": true
+    },
+    "A4b_attested_are_partial_and_unmatched": {
+      "expected": true,
+      "observed": true,
+      "pass_": true
+    },
+    "A5_ordinary_attested": {
+      "expected": false,
+      "observed": false,
+      "pass_": true
+    },
+    "A6_s_gap_H": {
+      "expected": 14,
+      "observed": 14,
+      "pass_": true
+    },
+    "A6b_s_gap_nonH": {
+      "expected": [
+        "f88r.26",
+        "f99v.10"
+      ],
+      "observed": [
+        "f88r.26",
+        "f99v.10"
+      ],
+      "pass_": true
+    },
+    "A7_local_overlaps": {
+      "expected": [
+        [
+          "f101r.2",
+          "rorol",
+          1
+        ],
+        [
+          "f111v.18",
+          "olr",
+          2
+        ],
+        [
+          "f26r.9",
+          "sdydy",
+          0
+        ]
+      ],
+      "observed": [
+        [
+          "f101r.2",
+          "rorol",
+          1
+        ],
+        [
+          "f111v.18",
+          "olr",
+          2
+        ],
+        [
+          "f26r.9",
+          "sdydy",
+          0
+        ]
+      ],
+      "pass_": true
+    },
+    "A8_main_sheet_matched_controls": {
+      "expected": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "observed": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pass_": true
+    },
+    "A9_sor_matches": {
+      "expected": [
+        "f51r.15",
+        "f54r.3",
+        "f96r.4"
+      ],
+      "observed": [
+        "f51r.15",
+        "f54r.3",
+        "f96r.4"
+      ],
+      "pass_": true
+    },
+    "C2_attested_subwindows_are_partial": {
+      "expected": true,
+      "observed": true,
+      "pass_": true
+    },
+    "C3_complete_any_external": {
+      "expected": false,
+      "observed": false,
+      "pass_": true
+    },
+    "C3_complete_at_9": {
+      "expected": 3,
+      "observed": 3,
+      "pass_": true
+    },
+    "C3_complete_in_concordant_prose_groups": {
+      "expected": [],
+      "observed": [],
+      "pass_": true
+    },
+    "C3_complete_over_cap": {
+      "expected": 15,
+      "observed": 15,
+      "pass_": true
+    },
+    "C3_ext_max_signs_twice": {
+      "expected": 9,
+      "observed": 9,
+      "pass_": true
+    }
+  },
+  "complete_series": [
+    {
+      "end": 6,
+      "joined": "sorytoldydchol",
+      "length": 13,
+      "locus": "f2r.6",
+      "outside": 0,
+      "parts": "sor+ytoldy+dchol",
+      "shape": "3+6+4",
+      "slot": 4
+    },
+    {
+      "end": 5,
+      "joined": "sychorychear",
+      "length": 10,
+      "locus": "f8v.3",
+      "outside": 0,
+      "parts": "sy+chory+chear",
+      "shape": "2+4+4",
+      "slot": 3
+    },
+    {
+      "end": 4,
+      "joined": "sholdolchean",
+      "length": 10,
+      "locus": "f8v.4",
+      "outside": 0,
+      "parts": "shol+dol+chean",
+      "shape": "3+3+4",
+      "slot": 2
+    },
+    {
+      "end": 7,
+      "joined": "sharsyshydal",
+      "length": 10,
+      "locus": "f9r.6",
+      "outside": 0,
+      "parts": "shar+sy+shydal",
+      "shape": "3+2+5",
+      "slot": 5
+    },
+    {
+      "end": 6,
+      "joined": "chycthaiinshan",
+      "length": 10,
+      "locus": "f15r.12",
+      "outside": 0,
+      "parts": "chy+cthaiin+shan",
+      "shape": "2+5+3",
+      "slot": 4
+    },
+    {
+      "end": 5,
+      "joined": "qokysaiinodaiin",
+      "length": 15,
+      "locus": "f22v.4",
+      "outside": 0,
+      "parts": "qoky+saiin+odaiin",
+      "shape": "4+5+6",
+      "slot": 3
+    },
+    {
+      "end": 8,
+      "joined": "dainykchydaiin",
+      "length": 13,
+      "locus": "f28v.8",
+      "outside": 0,
+      "parts": "dain+yk+chy+daiin",
+      "shape": "4+2+2+5",
+      "slot": 5
+    },
+    {
+      "end": 6,
+      "joined": "shotychshyshy",
+      "length": 9,
+      "locus": "f29v.5",
+      "outside": 0,
+      "parts": "shoty+chshy+shy",
+      "shape": "4+3+2",
+      "slot": 4
+    },
+    {
+      "end": 8,
+      "joined": "cthoddarchsshody",
+      "length": 12,
+      "locus": "f29v.6",
+      "outside": 0,
+      "parts": "cthod+dar+chs+shody",
+      "shape": "3+3+2+4",
+      "slot": 5
+    },
+    {
+      "end": 6,
+      "joined": "octhydarchytotody",
+      "length": 14,
+      "locus": "f29v.11",
+      "outside": 0,
+      "parts": "octhy+dar+chyt+otody",
+      "shape": "3+3+3+5",
+      "slot": 3
+    },
+    {
+      "end": 8,
+      "joined": "darchorychdain",
+      "length": 12,
+      "locus": "f30r.12",
+      "outside": 0,
+      "parts": "dar+chor+ychdain",
+      "shape": "3+3+6",
+      "slot": 6
+    },
+    {
+      "end": 5,
+      "joined": "dyokyotal",
+      "length": 9,
+      "locus": "f33v.2",
+      "outside": 0,
+      "parts": "dy+oky+otal",
+      "shape": "2+3+4",
+      "slot": 3
+    },
+    {
+      "end": 5,
+      "joined": "dydykyckhdy",
+      "length": 9,
+      "locus": "f33v.3",
+      "outside": 0,
+      "parts": "dy+dyky+ckhdy",
+      "shape": "2+4+3",
+      "slot": 3
+    },
+    {
+      "end": 8,
+      "joined": "sorchy",
+      "length": 5,
+      "locus": "f36r.5",
+      "outside": 0,
+      "parts": "s+o+r+chy",
+      "shape": "1+1+1+2",
+      "slot": 5
+    },
+    {
+      "end": 8,
+      "joined": "cheodysysolcheey",
+      "length": 14,
+      "locus": "f90v1.4",
+      "outside": 0,
+      "parts": "cheody+sy+s+olcheey",
+      "shape": "5+2+1+6",
+      "slot": 5
+    },
+    {
+      "end": 7,
+      "joined": "oporopchyotchdal",
+      "length": 14,
+      "locus": "f93v.1",
+      "outside": 0,
+      "parts": "opor+opchy+otchdal",
+      "shape": "4+4+6",
+      "slot": 5
+    },
+    {
+      "end": 8,
+      "joined": "yteyokydaiindar",
+      "length": 15,
+      "locus": "f93v.2",
+      "outside": 0,
+      "parts": "ytey+oky+daiin+dar",
+      "shape": "4+3+5+3",
+      "slot": 5
+    },
+    {
+      "end": 9,
+      "joined": "otydaiinotaldair",
+      "length": 16,
+      "locus": "f93v.3",
+      "outside": 0,
+      "parts": "oty+daiin+otal+dair",
+      "shape": "3+5+4+4",
+      "slot": 6
+    },
+    {
+      "end": 9,
+      "joined": "cholcholctyykchy",
+      "length": 13,
+      "locus": "f93v.4",
+      "outside": 0,
+      "parts": "chol+chol+cty+ykchy",
+      "shape": "3+3+3+4",
+      "slot": 6
+    }
+  ],
+  "excluded_sheets": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "H1",
+    "H2",
+    "O1",
+    "Q1",
+    "Q2"
+  ],
+  "ext_max_signs": 12,
+  "ext_max_signs_twice": 9,
+  "ext_types": 2556,
+  "ext_types_two": 792,
+  "ordinary_H": {
+    "3": 2713,
+    "4": 1779
+  }
+}

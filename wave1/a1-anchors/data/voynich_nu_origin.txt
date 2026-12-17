@@ -1,0 +1,452 @@
+Voynich MS - Origin of the MS 
+ The origin of the Voynich MS
+ Introduction
+The history of the Voynich MS is described in three parts, on three pages:
+ The origin of the manuscript, describing its creation and addressing the questions where, when, 
+ who, how, how long etc.
+ The history of the manuscript, describing its whereabouts and who owned it until present
+ The history of the research and analysis of the MS
+This page addresses the first part, the origin or creation of the manuscript. It will first address the process 
+of creating the MS, and the time frame when this probably took place, followed by a discussion about the possible 
+place where this happened, and the possible author(s). No attempt is made to identify sources used in the process.
+ A word on terminology
+The production of an illustrated medieval manuscript typically involved several different people. These could be 
+scribes/copyists or artists, or an author in case the MS is an autograph. Several other people would have been more 
+involved with the materials (parchment maker, book binder) and are not considered here. On this page, I am not 
+referring to people but to 'roles', and leave open all possibilities, for example that several roles were performed 
+by the same person (e.g. scribe and artist), or that one role was performed by several different people 
+(e.g. two scribes). I will usually refer to the 'author' as if the MS were conceived and written by a single person. 
+While this is probably not true, it is done for convenience and readability. 
+The 'artist' is the person (or persons) who made the drawings, regardless of their perceived artistic quality. 
+The question about the number of people involved is briefly discussed
+ further below .
+ When and how was the Voynich MS produced
+ The creation date
+In 2009, the University of Arizona performed a radiocarbon dating of the parchment. Four samples from different bifolios
+ (1) 
+were individually tested, and the probability curves of their 14 C content were fully consistent with each other. 
+The combined date of the parchment was established as ranging between 1404 and 1438 with 95% probability
+Radio-carbon dating of the MS. 
+ The materials
+The Voynich MS has been written on parchment made of calf skin. The species was established in 2014 by means of 
+protein analysis
+ (2) . 
+The cover is made of goat skin, as established by a professional parchment maker who analysed the MS in November 2014, 
+during a workshop at the Folger library in Washington
+ (3) . 
+The present cover is not original to the MS but was added at a much later date and it cannot tell us anything about 
+the origin of the MS.
+The binding of the MS. 
+The stitching used for the binding is old, but it has not yet been established if this is original to the MS or not. 
+From insect holes, which are numerous on the first and last folios of the MS, conservators conclude that the original 
+(or at least earlier) binding was made of wood
+ (4) . 
+Discolouring on the edges of the first and last folio further suggests that this wooden binding was covered with 
+tanned leather. This binding will have been with the MS for most of the earlier part of its history.
+The quality of the parchment used for the text block shows two different aspects. The quality of the raw material 
+is at best average. Some folios show concave outlines, some folios have holes, and in some places holes or tears 
+were stitched during the parchment production process. Such deficiencies are not uncommon in parchment codices that 
+are not of top quality. On the other hand, the parchment has been prepared with signficant care and effort, 
+has an overall whitish colour and it is barely possibly to distinguish the hair side from the flesh side of the 
+leaves in the MS, with only few exceptions
+ (5) . 
+In many places marks of the stretching of the parchment during its production are visible. While this is usually 
+best seen through a microscope, in some cases they are also visible to the naked eye. An example is shown below, 
+for folio 44r (top right corner). The MS has been analysed under the microscope in January 2009 and in October 2009, 
+both by McCrone and Yale specialists, and again in November 2014 
+ (see note 2) . 
+It was concluded that the parchment does not show any signs of erasure of earlier writing. Multispectral images 
+taken in 2014 equally did not show any signs of earlier writing, so we can be certain that the parchment was not 
+previously written upon and the MS is not a palimpsest
+ (6) . 
+At the same time as the radio-carbon dating of the Voynich MS, McCrone Associates analysed the inks and the pigments 
+used for the writing and painting of the MS respectively. A detailed report of this analysis has been made available
+ (7) . 
+Later, in 2014, Yale University initiated another range of forensic tests on the MS which have been reported in 
+Clemens (2016)
+ (8) . 
+To briefly summarise the collective findings, there were only minor variations of the ink composition throughout 
+the manuscript, and iron gall ink was used everywhere. This fact does not provide any additional or more specific 
+information related to the dating of the MS, because this type of ink has been used over many centuries. 
+The pigments were based on ground minerals, for which recipes existed since the middle ages. There was no sign of 
+any constituent that was inconsistent with the radiocarbon dating of the parchment. The pigments are considered 
+to be mostly inexpensive. Despite some suggestions to the contrary
+ (9) , 
+all materials were in use in Europe.
+It has also been observed that the MS curiously lacks any yellow pigment
+ (10) 
+and this is most probably explained by the use of organic yellow colourants that have faded over time
+ (11) .
+The resulting beige is still visible in many places in the MS, for example in the above illustration.
+Based on the above information, the origin of the MS (i.e. the time it was produced) appears to be in the first half 
+of the 15th century. It is not impossible for the parchment to have remained unused for any longer amount of time, 
+but this would have been very unusual.
+Before this scientific dating of the materials of the MS, there have been many discussions caused by an observation 
+of the botanist Hugh O'Neill of the Catholic University, who identified two new wold species in the herbal drawings, 
+in particular a sunflower, not seen in Europe before 1493
+ (12) .
+This identification is by no means certain, and nowadays hardly believed anymore. 
+ The order in which the MS was produced
+We may now analyse the sequence of steps in which the MS was produced. Parts of this analysis are reasonably certain, 
+while other parts are still the subject of discussion and analysis. 
+Looking at the production of each single bifolio (or foldout folio), there is little doubt that the illustration outline 
+was drawn first. Secondly, the text was written, carefully avoiding the illustation. There are also cases where the text 
+interleaves with the illustration, and the size of the gap between (for example) braches of a herb exactly fits the size 
+of the word written in between. This has been seen by some as an indication that the text is meaningless filler. 
+However, it could also be that the page has been copied from a well-prepared draft. It seems impossible to say whether 
+all four drawings on a bifolio were done before all four text sections, or it was done page by page.
+The painting of the illustrations was done afterwards. There are places in the MS where one can observe the painting to 
+be on top of the plant outlines, and even apparently over the text. Some people, most notably Jorge Stolfi, have 
+suggested that the painting was done in several stages, by different people, introducing a 'light painter' and a 'heavy' 
+or 'dark' painter. Furthermore, due to the very low quality of the painting, it has also been suggested that it was 
+done by a child. However, at least in one other herbal MS that I am aware of
+ (13) ,
+similar low-quality, even sloppy, painting may be observed. It remains an open question for the moment how long after 
+the production of the bifolios the paint was applied, and it is not even certain whether this was done by the original 
+creator(s).
+There is every reason to believe that the Voynich MS was basically produced bifolio per bifolio (or foldout folio), as the properties discovered by Currier (different hands and different text statistics throughout the MS
+ (14) )
+are generally consistent for each bifolio.
+ Collation of the MS
+How the MS was later assembled and numbered remains a complicated question, for which we still lack many answers. 
+The bifolios have been stacked and sewn into quires. The folios have two sets of numbers which both increase 
+monotonously, however, there are some missing folios (as we may conclude from gaps in the numbering) and the present 
+order of the folios seems not to be the originally planned one. To find out in which order all these things happened, 
+we shall first look at each of them separately.
+The sewing (stitching) of the quires has been analysed by several MS conservators in November 2014
+ (see note 2) . 
+The findings have been summarised in Zyats et al. (2016)
+ (15) . 
+The conclusion was that the present sewing is old, possibly 15th century, but it has not been established that this is 
+the first binding, and Zyats et al. do suggest that there could have been an earlier binding.
+ Folio and quire numbering
+Every folio of the Voynich MS is numbered, in the upper right corner of each folio. In the case of the large foldout 
+folios, the number was added when the folio was completely folded in. A reasonable first assumption is that the folio 
+numbers were added to the bound book, but we will come back to this question below.
+Quire numbers (mostly Latin ordinal numbers) are written mostly in the lower right corner of the verso side of the 
+last folio of each quire. D'Imperio already mentioned the difference in style between these two sets of numbers, and 
+this point is further analysed in Pelling (2006)
+ (16) . 
+This topic is discussed in more detail on a separate page, and summarised below.
+More about folio and quire numbers 
+The quire numbers almost certainly date from the 15th Century.
+The folio numbers appear in a style that is less constrained in time, and could be as early as the 15th century or 
+as late as the 17th. The two sets of numbers must have been added by different people, even if we cannot say how long 
+after each other. They increase monotonously and also essentially consistent with each other.
+ Missing folios
+There are 14 missing folios, and they are of two different types. Folios 12 and 74 are single missing folios, and 
+the 'other halves' of the two corresponding bifolios are still there. These two folios have been cut out of the MS, 
+after the MS was bound. Cut traces of the cutting out of folio 74 are still visible on folio 75. 
+The other missing folios are six bifolios that are missing from the centres of quires, or entire missing quires: 
+three in quire 8, the entire quires 16 and 18, and one more in quire 20. The two missing quires (numbers 16 and 18) 
+coincide with gaps in the foliation (2 missing folios each).
+The quire and folio numbers were certainly added when the missing folios were still available. 
+ The current vs. original page order
+There are several reasons to believe that the current page order in the Voynich MS is different from the original 
+order, or at least the originally planned order. While most of these arguments are quite sensible, they are difficult 
+to prove as long as we're not able to read the text. This is a problem for which not all evidence has been collected 
+yet, and it is treated in more detail in a dedicated page, which may be summarised in a bullet list.
+The page order of the MS 
+ After a long herbal section, there are astronomical, cosmological and biological sections, only to have another 
+number of herbal pages which are not fundamentally different from the earlier ones. They look out of place, as if 
+they should have belonged in the earlier part;
+ In the early herbal section, there are a number of bifolios written in a different hand and with different text 
+ statistics
+ (see note 14) .
+ The bifolios in the two styles seem arbitrarily mixed, as if it was unintentional;
+ In the biological section, the bifolio consisting of folios 78 (verso) and 81 (recto) together form an integrated 
+ design with water flowing from one folio to the other. This design would have been visible if the bifolio were in 
+ the centre of the quire, but it is not
+ (17) ;
+ Glen Claston has observed that the biological section could be considered to consist of two different topics, and 
+ should have formed two separate quires instead of one;
+ While it was already known that the quire mark of quire 9 is not in the usual place, there appear to be stitching 
+ gaps of a previous binding in one of the foldout creases. By assumung that this should have been the original binding 
+ crease, all of a sudden the quire number falls in its right place;
+ The pharmaceutical section, which consists of 3 bifolios that should belong together, are spread over two quires 
+ (quire 15 and quire 19) and the two bifolios of quire 19 logically belong before the bifolio in quire 15, based on 
+ the style of the container drawings.
+From all of the above, we may conclude with high confidence that the present order of the folios in the MS is not the 
+originally planned one. 
+However, as the folio and quire numbers increase monotonously, both sets of numbers must have been added to the 
+Voynich MS after all page rearrangements took place, yet before the now missing pages were lost. As the quire numbers 
+appear in a style belonging to the 15th Century, we have to conclude that the folio rearrangements must have taken 
+place relatively soon after the MS was written. It must also have happened before the present binding. 
+This is consistent with the observation made above that the sewing appears early, possibly of the 15th century.
+ Tentative reconstruction
+The main uncertainty about the production of the Voynich MS remains the question when, or in how many stages, the colours 
+were added. This question is addressed in a dedicated page, which also attempts to synthesise all information related to 
+the production of the MS.
+Reconstructing the order of production of the MS 
+Without repeating all the details presented there, following is a tentative reconstruction of how the MS arrived at its 
+present state. While I believe that this reconstruction is fully consistent with all observations, this certainly does 
+not mean that the reconstruction is correct. Some of the points that have been observed remain tentative, and other 
+points still require further investigation. 
+ All bifolios of the MS were prepared: the drawing outlines and the text were added in ink;
+ Sometime after this, the planned order of the bifolios was disturbed. The bifolios were stacked anew in an incorrect order, implying that the person who did this was not the original author or composer. At this point in time the MS would have still been complete;
+ The quires were numbered first, the MS may have been bound, and the folios were numbered after that;
+ At this point, the book had all folios including the now missing ones, and was not painted, or only partially painted. Folio 42 would not have been painted yet;
+ The MS was disassembled and painted (or the partial painting completed). Six bifolios were lost or removed at this
+point;
+ Shortly after the painting, the MS was rebound in the same order, but with the six bifolios missing. Folios 12 and 74 would have still been there. Especially the blue paint transferred on opposite pages;
+ Folios 12 and 74 were cut out sometime later.
+As long as there are no positively identifiable paint transfers that do not match with the presently opposite page, it seems safe to conclude that the painting was done after the pages got out of order. This matches with the above timeline, and it is a very important result, since it implies that the painting was done after understanding of the MS had been lost (otherwise the original page order could have been restored).
+This means that the colours are not necessarily 'correct', which has a significant impact on all attempts to identify the plants in the herbal and pharmaceutical sections of the MS. 
+ How long did it take to write the MS
+How long it may have taken to produce the entire MS is a question for which we have no evidence at all. The radiocarbon dating of the indivual folios does not help, as it is simply not accurate enough. Furthermore, all parchment may have been acquired at once, and then used over a longer period of time. 
+Gordon Rugg proposes that, using his method, it could have taken only a few months of continuous work, but this is by far the lowest estimate. Other people have estimated that, just to produce the MS as we see it, may have taken the order of a year, but such estimates may not have included any preparation time, and/or may assume that the author had all his time available for drawing and writing. There is one famous encyclopedic manuscript, written between 1090 and 1120, which took its author
+30 years to complete
+ (18) .
+This is not saying that this is the best estimate for the Voynich MS, but it provides a reasonable upper limit.
+ Where lies the origin of the Voynich MS
+ Hints from the illustrations in the MS
+The illustrations in the Voynich MS are discussed in more detail on a
+ later page . 
+Here, we will look at any points that may provide some indication about the place of origin of the MS.
+Probably the most famous and most indicative detail is the small castle which is part of the
+ rosettes page . 
+It has swallow-tail or ghibelline crenellations, a building style which is found predominantly in what is now Northern Italy.
+While these crenellations are also found in other places in Italy and central Europe, they are closely associated with the Scaliger family of the region around Verona, from the 14th century onwards. Manuscripts with drawings of castles and other buildings with similar crenellations all tend to originate from N. Italy. In German manuscripts only straight or guelph crenellations are observed. It is clearly tempting to try to identify this particular castle, but from the example shown below it will be clear that the representation should not be expected to be very accurate. These illustrations show the castle of Villalta (Friuli) in a medieval MS, and from a modern photo.
+In addition, the style of the drawing of the castle may tell more about the place of origin of the artist, than about the locality of the castle itself. Finally, it should also be noted that there are more illustrations of buildings in the Voynich MS, and a complete analysis including all of them should be made by a relevant expert.
+Another illustration that has received significant attention is the Sagittarius in the zodiac section which, quite unusually, is a human figure with a crossbow. Recently, more or less similar illustrations of Sagittarius have been found in German manuscripts throughout the 15th Century. This is discussed in more detail in
+ another page ,
+with reference to several other web resources. Elmar Vogt 
+ (19) 
+has furthermore identified a picture on a grave of a German warrior in W rzburg, dressed in a similar way as the Voynich MS archer. The overall conclusion is that the zodiac cycle in the Voynich MS is most similar to others found in German manuscripts roughly between 1400 and 1500.
+A modern historian of botany, Sergio Toresella 
+ (20) ,
+identifies the style of the herbal drawings of the Voynich MS and the style of the script with Northern Italy, around 1460. He recognises a humanist hand in the script of the MS. A similar opinion was expressed by J. Parez, archivist of the Strahov library in Prague, when I met him in 2004. He commented that the MS pages show an Italian style and that the scribe was clearly expert in writing the script of the Voynich MS. He also indicated that the last page of the MS, with its mixture of German, Latin and "Voynichese" text, looks more Central European, and is from well before 1550
+ (21) .
+Also, in a more recent publication the historian Alain Touwaide compares the herbal illustrations in the Voynich MS with those of italian herbals
+ (22) .
+With a mixture of Italian and German influences (in modern geographical terms), one way to describe the origin of the Voynich MS is 'Alpine'. Of course, many different scenarios can be imagined, such as collaboration of people from both regions, presence of a German in Italy, etc. etc.
+ Extraneous writing
+'Extraneous writing' is a term used here for entries which are in the Latin alphabet rather than in the Voynich script, 
+or which are found in the margins. An overview is presented in a
+ later page 
+and further details are provided in the 
+ folio descriptions . 
+Here, we are mainly interested which of these could have been
+added by the original author and which are more likely from later owners.
+Single Latin characters and the word 'rot' written inside herbal drawings have been observed after the high-resolution 
+colour images of the Voynich MS were made available by the Beinecke library. Since most of these are inside the drawings, 
+and in some cases under the paint, these were almost certainly written by the original scribe of the MS. 
+A comparison with another 15th Century herbal: MS 362 of the 'Biblioteca Civica Bertoliana' in Vicenza (one of the 
+so-called alchemical herbals), makes it plausbile that these are colour annotations, and the mother tongue of the 
+Voynich MS author
+was German
+ (23) .
+The famous entry on f116v, consisting of four lines, is a mixture of (apparently) pseudo-Latin, Voynichese and German 
+text. Most of it is written in the normal text frame of the Voynich MS, so it was also most probably written by the 
+original scribe, though this is not certain. Its meaning has been debated over many decades. The script appears to 
+my untrained eyes as German, and belonging to the 1430-1450 time interval
+ (24) .
+Both suspicions have been confirmed by other, for example Helmut Winkler, participant in several Voynich MS-related 
+fora. It suggests again that the scribe's mother language is German, and the timing is not inconsistent with the 
+time at which the MS may have been completed.
+Another entry is on f66v, which supposedly says 'der Musdel' which is supposed to be German, but it is not at all 
+clear whether this is from the original scribe or a later owner, and its meaning is also quite unclear. 
+It is significant that it includes writing in the Voynich script, which does not appear different from the remainder 
+of the MS so it could very well be original. 
+All of the extraneous writing is difficult to read. Nick Pelling argues that most of these entries have been modified 
+by having been written over at some later time. As Nick is an excellent observer, this has to be taken seriously, 
+but the precise consequence of this observation is not yet fully clear. How much later it was done certainly remains 
+open, and I would not exclude it was done by the original scribe. 
+ Some more annotations on the MS
+Some annotations on the Voynich MS were undoubtedly made at a much later date, and should not be considered as part 
+of the origin of the MS. Beside annotations on the MS pages, other annotations on the cover, made with a pencil, 
+are discussed on the
+ page describing the manuscript . 
+ The place of origin according to some sources
+Many people have proposed theories which include a suggestion for the place of origin of the MS. The respective 
+theories are described in
+ another page . 
+Following are some of the more reliable sources for the place of origin for the MS, in addition to those already 
+mentioned above.
+ Erwin Panofsky, art historian, in 1932: "it was written in the south-western corner of Europe: Spain, Portugal, 
+ Catalonia, or Provence; but most probably in Spain"
+ (25) .
+ Richard Salomon, scholar of medieval history, quoted in 1936 by Anne Nill: "he thinks it may be German (you will 
+ recall that Dr. Panofsky told me something of that when I ran across him in the Morgan Library in 1934), but that 
+ he is not yet absolutely certain of this"
+ (26) .
+ De Ricci (1937)
+ (27) :
+ "The country of origin seems to be some part of Central Europe".
+ Mgr.Pelzer of the Vatican library suggests in 1953: "The Voynich MS is certainly not by Bacon. It originates from 
+ the late 16th or early 17th century, most probably from Czechoslovakia or Poland"
+ (28) .
+ Erwin Panofsky again, in 1954, answering the question where and when the MS was written: "My guess is that the 
+ manuscript was produced in Germany"
+ (see note25) .
+ In the catalogue of medieval and renaissance manuscripts in the Beinecke Rare Book and Manuscript Library, Yale 
+ University
+ (29) : 
+ "Written in Central Europe [?]"
+Sergio Toresella, expert in the history of medicine and medieval herbals: "It was in France for a while: the month names on the zodiac diagrams are in French in a French handwriting. The book itself comes from Italy;"
+ (30) . 
+ Who was the author of the MS
+First of all, in my opinion, trying to identify the person who wrote the MS is not likely to lead to success. One just 
+needs to remember how many old manuscripts exist of which the author/scribe is unknown. In addition, it is far from 
+certain that the author of the Voynich MS is someone who is otherwise known. It is, however, of interest to try to find 
+an author profile. Evidence related to the author is even more scarce than for the dating or the place of origin of 
+the MS, so to some extent this section is a summary of the various
+possibilities that exist.
+ Author / scribe / artist
+It has been much debated whether the MS is the product of a single person, or of two or even more persons. 
+In his famous presentation, Prescott Currier
+ (see note 13) 
+recognised two or more writing styles and two different text properties, and concluded that the Voynich MS must be 
+the product of two people (perhaps even more). Both would have written part of the text of the MS. More 
+recent analysis of the text
+ (31) 
+shows that the text properties exhibit a relatively continuous change throughout the MS. On the other hand, 
+a detailed palaeographic analysis by Lisa Fagin Davis has since identified five different hands in the MS
+ (32) .
+This result should be considered reliable, but of course it does not yet tell us whether the scribes were more
+like authors or 'just' different copyists. 
+Only a partial relationship between the hands and the language variations can be identified, and more work is
+possible here.
+With respect to the artist, the quality of the illustrations does not show evidence of great artistics skills.
+While the line drawings in the herbal part are certainly adequate, this is not the case for any of the human
+figures, and also the painting, which is incomplete, is of very low quality.
+There is of course also the possibility of the collaboration of an author who made a draft, and a few scribes who 
+made a fair copy. In that case, the scribes could either read and understand the text, or they could not. In
+this second scenario, it is possible that the so-called 'ignorant scribes' introduced so many mistakes in the text, 
+that its meaning has become irrecoverable. This brings us to the key question about the Voynich MS, which is of 
+great importance for its origin and conception:
+ Does the text of the Voynich MS have any meaning?
+This question has been debated more heavily than any other question related to the Voynich MS. Many numerical analyses 
+performed on the MS text (for which see 
+ part 5 of the text analysis section )
+have resulted in arguments both for and against the possibility that the text is meaningful. To make matters more 
+complicated, there are more possibilities than just 'meaningful' or 'meaningless'.
+According to the many ideas proposed, the author(s) may have been a hoaxster, a scientist or someone with some sort 
+of a mental disorder. This last possibility has not received much attention yet, though more and more suggestions 
+in this direction are coming up. These possibilities are also not mutually exclusive. Toresella proposes
+ (see note 20) 
+that the author may have been someone impressed by a travelling quack or charlaten and decided that he would be able 
+to make an impression by owning a mysterious book.
+ What else can we deduce about the author(s)?
+Given that the parchment was relatively costly, the author must have had some means, or a patron with some means. 
+At the same time, the book was most probably not a commission by a (rich) client, as it has not been prepared with 
+the typical care of such valuable documents. The text area has not been delineated (apart from possibly the left 
+margin) and there is no ruling. The painting of the colours is of very low quality. 
+The layout of the berbal pages is typical for some MS herbals from the 15th century and before, and so are many 
+details of plant drawings, so the author almost certainly had access to, or was even familiar with such manuscripts. 
+The same consideration applies to the drawings of the zodiac pages. The author must have been familiar with the 
+meaning of paranatellonta. This means that the author had knowledge of at least two important sciences of his time.
+ The author according to some theories
+The following is not a complete list of proposed authors. The respective theories are described on 
+ another page .
+All of these suggestions are highly speculative.
+ Roger Bacon, as suggested by Voynich and Newbold, and which also Feely later believed. Nowadays largely rejected;
+ Someone from a Cathar cult of Isis followers, as suggested by Levitov. Disproven by Guy and Stallings;
+ Anthony Askham, writing a coded almanac, as suggested by L.C. Strong. The name of Askham derives from an otherwise 
+ incredible decryption of the MS;
+ John Dee and/or Edward Kelley as suggested by many and most strongly supported by Brumbaugh and more recently Rugg. 
+ This is essentially out of the question as it concerns Dee and as for Kelley, there is also no evidence to support it;
+ A designer of an early form of a synthetic language, as suggested by Friedman. This cannot be disproved, but is chronologically quite difficult;
+ Possibly a missionary to the Far East, in an early attempt to convert some oriental language to an alphabetic script. 
+This theory is based on certain peculiar text statistics and is by no means disproved, but there is difficulty with the 
+fact that the entire MS has a Western European look. A statistical connection of the text with any specific oriental 
+language has also not yet been proposed; 
+ Wilfrid Voynich creating a modern fake. Details why this is an untenable theory are provided
+ here . 
+ Notes
+ 2 
+ Namely f8 (same bifolio as f1, which has the datable ex libris of Tepenec), f26 (thin B language folio), 
+ f47 (thick A-language folio) and f68 (a foldout folio) 
+ 2 
+ The parchment of a number of MS leaves and of the cover has been subjected to protein testing at the University of 
+ York in the course of 2014, for which see
+ Zyats et al. (2016) . 
+For the cover this did not result in an identification of the species.
+ 3 
+ The Beinecke Rare Book and MS library of Yale university, and the Folger Shakespeare library in Washington D.C. co-organised a workshop about the Voynich MS on 7 November 2014, which I was fortunate to be able to attend. The MS was available for study by several MS conservators and other experts in the Folger's conservators lab. The species of the cover was identified by Jesse Meyer. The event is described (a.o.) 
+ >>here 
+ 4 
+ See Zyats et al. (2016) .
+ 5 
+ A very clear and easy to read overview of parchment preparation and quality in manuscripts may be found 
+ >> here . The assessment of the parchment 
+ quality of the Voynich MS was made during the already mentioned workshop at the Folger library in November 2014. 
+ 6 
+ For the multi-spectral images
+ see here . 
+ 7 
+ The main summary can be downloaded from the Beinecke library web site 
+ >> (PDF 5.77 MByte). 
+ 8 
+ Clemens (2016) . In particular, see:
+ Zyats et al. (2016) . 
+ 9 
+ In particular the use of Atacamite has been seen as evidence of a north- or meso-american origin by
+ Tucker and Talbert (2014) , but this material is not positively identified in the 
+ McCrone report, and recipes for pigments with similar chemical composition exist since antiquity. 
+ 10 
+ Observation made in November 2014 by Alain Touwaide. 
+ 11 
+ As described in M.Clarke: Colours versus Colorants in Art History: Evaluating lost Manscript Yellows. , 
+ Revista de Historia da Arte (2011), pp.139-151. I am grateful to Abigail Quandt for the reference. 
+ 12 
+ In O'Neill (1944) . The Sunflower illustration is on f93r. 
+ 13 
+ An alchemical herbal: Paris BN MS Lat 17844. 
+ 14 
+ The Currier hands and Currier languages, as explained in 
+ this copy of his paper . The definition of Currier languages is also 
+ summarised here . 
+ 15 
+ See Zyats et al. (2016) .
+ 16 
+ See Pelling (2006) , pp.15-21.
+ 17 
+ Even though I discovered this feature myself in the 90's (and others may well have see it independently before 
+ me and/or after me), I remain uncertain about its significance. It may well be a 'doodle' during the creation 
+ of the bifolio, before the binding. 
+ 18 
+ This is the 
+ >>Liber Floridus of Lambert de St.Omer .
+ 19 
+ See Elmar Vogt's 
+ >>blog entry .
+ 20 
+ See Toresella (1995) 
+ 21 
+ When confronted with the suggestion that the MS could have been written by Jacobus de Tepenec, 
+ he clearly stated that the handwriting is very significantly earlier. 
+ 22 
+ See Touwaide (2015) 
+ 23 
+ Vicenza MS 362 is described as 'Latin and German' by the authority on alchemical herbals in
+ Segre Rutz (2000) 
+and has similar colour annotations 
+ 24 
+ Primarily from comparing the writing with that or many MSs in the Heidelberg online MS collection 
+ (Pal.Germ. and some Pal.Lat).
+ 25 
+ The opinions of Panofsky have been preserved (among others) in a letter of E.L.Voynich to James Westfall Thompson, 
+written in 1932, preserved in the Beinecke library, box MS 408 B2, and in a letter he wrote to William Friedman in 1954, 
+now preserved in the Friedman collection in the Marshall Library. Both are 
+ discussed in detail here .
+ 26 
+ From a Letter of Anne Nill to E.L.Voynich, written in 1936, preserved in the Beinecke library, box MS 408 B2.
+ 27 
+ See De Ricci (1937) .
+ 28 
+ From a letter from Anselm Strittmatter (O.S.B.) in Rome to Th. Petersen, written in 1953, relating the opinion of 
+ Mgr.Pelzer of the Vatican library. It is preserved in the Beinecke library, box MS 408 B1.
+ 29 
+ See Shailor (1984) .
+ 30 
+ Priv. comm. with Karen Reeds (1995), equally an expert in the history of medicine and medieval herbals. 
+ 31 
+ See for example
+ here . 
+ 32 
+ See Davis (2020) or Davis (2022) .
+ For a brief summary, see here . 
+ Copyright René Zandbergen, 2026
+ Comments, questions, suggestions? Your feedback is welcome.
+ Latest update: 24/02/2026

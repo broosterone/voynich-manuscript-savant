@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 12,
+  "id": "P-HIST",
+  "question": "Where does the Voynich sit among historical European texts on six statistics?",
+  "metric": "percentile vs 11 historical texts (34,863 words each)",
+  "value": "h2 2.207 (pct 0; hist 2.830-3.286); within-line MI 0.184 (pct 100; 0.018-0.141); position NMI 0.040 (pct 100; 0.003-0.007); hapax pct 91; edge coupling 0.249 (pct 0; 0.513-1.263)",
+  "control": "11 samples: Latin, Italian, German, Czech",
+  "gain": "3 of 6 statistics outside the historical range",
+  "source": "wave12/p-historical-nulls/REPORT.md"
+ },
+ {
+  "wave": 12,
+  "id": "P-POSKEY",
+  "question": "Is a position-dependent cipher key recoverable from ciphertext alone?",
+  "metric": "EM solver gain on ZL vs null",
+  "value": "G = 34.87 bits vs null median 58.58 (p=0.851); held-out gain −1.18e-4 bit/letter",
+  "control": "synthetic control: 11/11 positions recovered exactly for 3 keys, min margin 195.7 bits",
+  "gain": "NEGATIVE",
+  "source": "wave12/p-position-key-retry/REPORT.md"
+ },
+ {
+  "wave": 12,
+  "id": "P-SUPERUNI",
+  "question": "Is the Naibbe ciphertext super-unique at practical window sizes?",
+  "metric": "unique-decoding fraction at w=6 tokens",
+  "value": "0% unique (predicted ≥ 90%) → FAIL; model-level L* = 2 as predicted",
+  "control": "6 calibration codes with known answers (5/6 match; C2 pre-registration arithmetic error)",
+  "gain": "",
+  "source": "wave12/p-super-unicity/REPORT.md"
+ },
+ {
+  "wave": 12,
+  "id": "Q17",
+  "question": "Can the space above a line identify the right counterpart of an optional substitution?",
+  "metric": "identifications on 12 imposed substitutions (OR 9)",
+  "value": "1000/1000 exact in ZL and IT; abstains 1000/1000 without effect",
+  "control": "null and label-permuted controls ≤ 20/1000 wrong; study 147 witnesses 0-604/1000",
+  "gain": "manuscript best 14.7 nats (p=0.001): f wins, k loses, but p also wins (OR 1.44-1.47)",
+  "source": "wave12/q17-optional-substitution/REPORT.md"
+ },
+ {
+  "wave": 12,
+  "id": "Q22",
+  "question": "Does a dose repeated in one preparation behave like one word?",
+  "metric": "E1 whole-token T (named endpoint)",
+  "value": "E1 +0.00375 (p=0.2324) NOT significant; E2 p=0.0015 and E3 p=0.0005 pass Bonferroni",
+  "control": "B=2000 permutations; negative control; power analysis",
+  "gain": "E2/E3 replicate in IT and GC; E1 does not (IT 0.0130, GC 0.8941)",
+  "source": "wave12/q22-repeated-dose/REPORT.md"
+ },
+ {
+  "wave": 12,
+  "id": "Q65",
+  "question": "How large is the palaeographic workload of ZL/IT disagreement?",
+  "metric": "aligned token pairs identical",
+  "value": "30,679/34,129 = 89.9%; 5,964 candidate discriminating loci",
+  "control": "markup census; pre-registered candidate rule",
+  "gain": "top substitution a/o 490 (26.1%)",
+  "source": "wave12/q65-palaeography/REPORT.md"
+ }
+]

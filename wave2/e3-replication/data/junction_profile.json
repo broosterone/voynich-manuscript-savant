@@ -1,0 +1,110 @@
+{
+ "ZL": {
+  "junctions": 3605,
+  "dy_2x2": {
+   "final_dy_initial_dy": 99,
+   "final_dy_initial_not": 475,
+   "final_not_initial_dy": 358,
+   "final_not_initial_not": 2673,
+   "or": 1.5561717142017053,
+   "fisher_p": 0.0005974545308128727,
+   "expected_dd": 72.76504854368932
+  },
+  "top_matching_suffixes": [
+   [
+    "in",
+    112
+   ],
+   [
+    "dy",
+    89
+   ],
+   [
+    "ol",
+    17
+   ],
+   [
+    "ar",
+    17
+   ],
+   [
+    "ey",
+    15
+   ],
+   [
+    "hy",
+    10
+   ],
+   [
+    "or",
+    9
+   ],
+   [
+    "al",
+    9
+   ],
+   [
+    "ty",
+    3
+   ],
+   [
+    "ky",
+    2
+   ]
+  ]
+ },
+ "IT": {
+  "junctions": 3603,
+  "dy_2x2": {
+   "final_dy_initial_dy": 97,
+   "final_dy_initial_not": 477,
+   "final_not_initial_dy": 363,
+   "final_not_initial_not": 2666,
+   "or": 1.4935056684627868,
+   "fisher_p": 0.001672862667291913,
+   "expected_dd": 73.28337496530669
+  },
+  "top_matching_suffixes": [
+   [
+    "in",
+    118
+   ],
+   [
+    "dy",
+    86
+   ],
+   [
+    "ar",
+    18
+   ],
+   [
+    "ol",
+    17
+   ],
+   [
+    "ey",
+    13
+   ],
+   [
+    "hy",
+    11
+   ],
+   [
+    "or",
+    9
+   ],
+   [
+    "al",
+    7
+   ],
+   [
+    "ty",
+    3
+   ],
+   [
+    "ky",
+    2
+   ]
+  ]
+ }
+}

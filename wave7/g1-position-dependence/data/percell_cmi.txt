@@ -1,0 +1,15 @@
+ZL first second 3579 0.0982 0.0119
+ZL second middle 3615 0.0945 0.0116
+ZL middle middle 15054 0.1371 0.0702
+ZL middle penultimate 3597 0.0546 0.0067
+ZL penultimate last 3576 0.0748 0.0091
+IT first second 3618 0.0771 0.0096
+IT second middle 3628 0.0927 0.0115
+IT middle middle 14654 0.1236 0.0621
+IT middle penultimate 3629 0.0732 0.0091
+IT penultimate last 3628 0.0872 0.0108
+LATIN first second 2079 0.1162 0.0132
+LATIN second middle 2079 0.1322 0.015
+LATIN middle middle 9978 0.275 0.15
+LATIN middle penultimate 2079 0.0234 0.0027
+LATIN penultimate last 2079 0.1553 0.0177

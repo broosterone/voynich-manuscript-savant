@@ -1,0 +1,58 @@
+{
+ "cell": "italien|latin",
+ "seuil": 20,
+ "section": "ZL_B",
+ "n_blocks": 248,
+ "oracle_bits": 9.580392837524414,
+ "oracle_windows": 2475,
+ "plaintext_bits": NaN,
+ "plaintext_windows": 0,
+ "random_key_bits_mean": 7.083470454656035,
+ "random_key_bits_min": 6.643990600158018,
+ "random_key_bits_max": 7.603046451094268,
+ "n_symboles": 1248,
+ "n_gardes": 290,
+ "n_symboles_ambigus": 158,
+ "lettres_par_symbole": 74.73,
+ "test_bits": 5.3561,
+ "train_bits": 4.79241,
+ "mots_exacts_parmi_lus": 0.103,
+ "lettres_lues": 3555,
+ "lettres_connues": 4515,
+ "fenetres_test": 2475,
+ "graines": [
+  [
+   3,
+   4.79241,
+   5.3561
+  ],
+  [
+   2,
+   4.79676,
+   5.41846
+  ],
+  [
+   1,
+   4.8033,
+   5.53637
+  ],
+  [
+   6,
+   4.80965,
+   5.50735
+  ],
+  [
+   5,
+   4.83229,
+   5.6292
+  ],
+  [
+   4,
+   4.83542,
+   5.55661
+  ]
+ ],
+ "test_bits_melange1": 5.62832,
+ "gain_ordre": 0.2722,
+ "secondes": 194.2
+}

@@ -1,0 +1,1794 @@
+{
+ "manuscript_ZL": {
+  "label": "ZL",
+  "candidates": {
+   "n": 40,
+   "mean": 0.1003,
+   "median": 0.0845
+  },
+  "self": {
+   "n": 259,
+   "mean": 0.1878,
+   "median": 0.1339
+  },
+  "rand": {
+   "n": 800,
+   "mean": 0.0872,
+   "median": 0.0699
+  },
+  "over": {
+   "n": 60,
+   "mean": 0.1062,
+   "median": 0.0859
+  },
+  "perm_p": 0.10494752623688156,
+  "perm_null_mean": 0.0848,
+  "gate_midpoint": 0.1363,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "chocthy",
+    "chotchy"
+   ],
+   [
+    "ols",
+    "sol"
+   ],
+   [
+    "ckhey",
+    "kchey"
+   ],
+   [
+    "ckhey",
+    "cheky"
+   ],
+   [
+    "kchey",
+    "cheky"
+   ],
+   [
+    "cthey",
+    "tchey"
+   ],
+   [
+    "cthey",
+    "chety"
+   ],
+   [
+    "tchey",
+    "chety"
+   ],
+   [
+    "chdy",
+    "dchy"
+   ],
+   [
+    "cthy",
+    "chty"
+   ],
+   [
+    "cthy",
+    "tchy"
+   ],
+   [
+    "chty",
+    "tchy"
+   ],
+   [
+    "shckhey",
+    "sheckhy"
+   ],
+   [
+    "kchy",
+    "ckhy"
+   ],
+   [
+    "kchy",
+    "chky"
+   ],
+   [
+    "ckhy",
+    "chky"
+   ],
+   [
+    "cthol",
+    "tchol"
+   ],
+   [
+    "cthor",
+    "tchor"
+   ],
+   [
+    "choty",
+    "otchy"
+   ],
+   [
+    "ol",
+    "lo"
+   ],
+   [
+    "ykol",
+    "olky"
+   ],
+   [
+    "ckhol",
+    "kchol"
+   ],
+   [
+    "qokchy",
+    "qockhy"
+   ],
+   [
+    "chokchy",
+    "chockhy"
+   ],
+   [
+    "ychol",
+    "choly"
+   ],
+   [
+    "ychol",
+    "olchy"
+   ],
+   [
+    "choly",
+    "olchy"
+   ],
+   [
+    "lor",
+    "rol"
+   ],
+   [
+    "dcheey",
+    "cheedy"
+   ],
+   [
+    "dchey",
+    "chedy"
+   ],
+   [
+    "ycheol",
+    "olchey"
+   ],
+   [
+    "qokechy",
+    "qokchey"
+   ],
+   [
+    "qokechy",
+    "qockhey"
+   ],
+   [
+    "qokchey",
+    "qockhey"
+   ],
+   [
+    "daly",
+    "aldy"
+   ],
+   [
+    "chckhey",
+    "checkhy"
+   ],
+   [
+    "keody",
+    "okedy"
+   ],
+   [
+    "dshey",
+    "shedy"
+   ],
+   [
+    "cthedy",
+    "tchedy"
+   ],
+   [
+    "okeedy",
+    "keeody"
+   ]
+  ]
+ },
+ "manuscript_shuf_ZL": {
+  "label": "ZL_shuf",
+  "candidates": {
+   "n": 40,
+   "mean": 0.0883,
+   "median": 0.085
+  },
+  "self": {
+   "n": 259,
+   "mean": 0.1076,
+   "median": 0.0779
+  },
+  "rand": {
+   "n": 800,
+   "mean": 0.0996,
+   "median": 0.0849
+  },
+  "over": {
+   "n": 60,
+   "mean": 0.1208,
+   "median": 0.1019
+  },
+  "perm_p": 0.8180909545227386,
+  "perm_null_mean": 0.0976,
+  "gate_midpoint": 0.1026,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "cthol",
+    "tchol"
+   ],
+   [
+    "ckhey",
+    "cheky"
+   ],
+   [
+    "ckhey",
+    "kchey"
+   ],
+   [
+    "cheky",
+    "kchey"
+   ],
+   [
+    "ychol",
+    "choly"
+   ],
+   [
+    "ychol",
+    "olchy"
+   ],
+   [
+    "choly",
+    "olchy"
+   ],
+   [
+    "shedy",
+    "dshey"
+   ],
+   [
+    "chedy",
+    "dchey"
+   ],
+   [
+    "chckhey",
+    "checkhy"
+   ],
+   [
+    "okeedy",
+    "keeody"
+   ],
+   [
+    "ol",
+    "lo"
+   ],
+   [
+    "cthey",
+    "chety"
+   ],
+   [
+    "cthey",
+    "tchey"
+   ],
+   [
+    "chety",
+    "tchey"
+   ],
+   [
+    "okedy",
+    "keody"
+   ],
+   [
+    "qokchey",
+    "qockhey"
+   ],
+   [
+    "qokchey",
+    "qokechy"
+   ],
+   [
+    "qockhey",
+    "qokechy"
+   ],
+   [
+    "sheckhy",
+    "shckhey"
+   ],
+   [
+    "chokchy",
+    "chockhy"
+   ],
+   [
+    "olky",
+    "ykol"
+   ],
+   [
+    "cheedy",
+    "dcheey"
+   ],
+   [
+    "ols",
+    "sol"
+   ],
+   [
+    "chdy",
+    "dchy"
+   ],
+   [
+    "otchy",
+    "choty"
+   ],
+   [
+    "qokchy",
+    "qockhy"
+   ],
+   [
+    "ckhol",
+    "kchol"
+   ],
+   [
+    "cthy",
+    "chty"
+   ],
+   [
+    "cthy",
+    "tchy"
+   ],
+   [
+    "chty",
+    "tchy"
+   ],
+   [
+    "tchedy",
+    "cthedy"
+   ],
+   [
+    "cthor",
+    "tchor"
+   ],
+   [
+    "rol",
+    "lor"
+   ],
+   [
+    "chky",
+    "ckhy"
+   ],
+   [
+    "chky",
+    "kchy"
+   ],
+   [
+    "ckhy",
+    "kchy"
+   ],
+   [
+    "aldy",
+    "daly"
+   ],
+   [
+    "olchey",
+    "ycheol"
+   ],
+   [
+    "chotchy",
+    "chocthy"
+   ]
+  ]
+ },
+ "manuscript_IT": {
+  "label": "IT",
+  "candidates": {
+   "n": 39,
+   "mean": 0.1059,
+   "median": 0.09
+  },
+  "self": {
+   "n": 264,
+   "mean": 0.1751,
+   "median": 0.1369
+  },
+  "rand": {
+   "n": 780,
+   "mean": 0.0824,
+   "median": 0.069
+  },
+  "over": {
+   "n": 59,
+   "mean": 0.0796,
+   "median": 0.0615
+  },
+  "perm_p": 0.03298350824587706,
+  "perm_null_mean": 0.0839,
+  "gate_midpoint": 0.1295,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "or",
+    "ro"
+   ],
+   [
+    "ol",
+    "lo"
+   ],
+   [
+    "ckhey",
+    "kchey"
+   ],
+   [
+    "ckhey",
+    "cheky"
+   ],
+   [
+    "kchey",
+    "cheky"
+   ],
+   [
+    "cthey",
+    "tchey"
+   ],
+   [
+    "cthey",
+    "chety"
+   ],
+   [
+    "tchey",
+    "chety"
+   ],
+   [
+    "chdy",
+    "dchy"
+   ],
+   [
+    "cthy",
+    "chty"
+   ],
+   [
+    "cthy",
+    "tchy"
+   ],
+   [
+    "chty",
+    "tchy"
+   ],
+   [
+    "shckhey",
+    "sheckhy"
+   ],
+   [
+    "kchy",
+    "ckhy"
+   ],
+   [
+    "kchy",
+    "chky"
+   ],
+   [
+    "ckhy",
+    "chky"
+   ],
+   [
+    "cthol",
+    "tchol"
+   ],
+   [
+    "cthor",
+    "tchor"
+   ],
+   [
+    "choty",
+    "otchy"
+   ],
+   [
+    "ykol",
+    "olky"
+   ],
+   [
+    "chockhy",
+    "chokchy"
+   ],
+   [
+    "qokchey",
+    "qokechy"
+   ],
+   [
+    "qokchey",
+    "qockhey"
+   ],
+   [
+    "qokechy",
+    "qockhey"
+   ],
+   [
+    "ckhol",
+    "kchol"
+   ],
+   [
+    "qokchy",
+    "qockhy"
+   ],
+   [
+    "cthody",
+    "otchdy"
+   ],
+   [
+    "lor",
+    "rol"
+   ],
+   [
+    "dcheey",
+    "cheedy"
+   ],
+   [
+    "dchey",
+    "chedy"
+   ],
+   [
+    "ycheol",
+    "olchey"
+   ],
+   [
+    "sol",
+    "ols"
+   ],
+   [
+    "daly",
+    "aldy"
+   ],
+   [
+    "chckhey",
+    "checkhy"
+   ],
+   [
+    "keody",
+    "okedy"
+   ],
+   [
+    "dshey",
+    "shedy"
+   ],
+   [
+    "cthedy",
+    "tchedy"
+   ],
+   [
+    "olor",
+    "orol"
+   ],
+   [
+    "ykeeol",
+    "olkeey"
+   ]
+  ]
+ },
+ "manuscript_shuf_IT": {
+  "label": "IT_shuf",
+  "candidates": {
+   "n": 39,
+   "mean": 0.1106,
+   "median": 0.1078
+  },
+  "self": {
+   "n": 264,
+   "mean": 0.0993,
+   "median": 0.0715
+  },
+  "rand": {
+   "n": 780,
+   "mean": 0.0974,
+   "median": 0.0871
+  },
+  "over": {
+   "n": 59,
+   "mean": 0.1107,
+   "median": 0.0971
+  },
+  "perm_p": 0.09745127436281859,
+  "perm_null_mean": 0.0971,
+  "gate_midpoint": 0.0982,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": true,
+  "candidate_pairs": [
+   [
+    "okedy",
+    "keody"
+   ],
+   [
+    "ol",
+    "lo"
+   ],
+   [
+    "ro",
+    "or"
+   ],
+   [
+    "chdy",
+    "dchy"
+   ],
+   [
+    "tchol",
+    "cthol"
+   ],
+   [
+    "checkhy",
+    "chckhey"
+   ],
+   [
+    "olchey",
+    "ycheol"
+   ],
+   [
+    "cthy",
+    "tchy"
+   ],
+   [
+    "cthy",
+    "chty"
+   ],
+   [
+    "tchy",
+    "chty"
+   ],
+   [
+    "qokchey",
+    "qockhey"
+   ],
+   [
+    "qokchey",
+    "qokechy"
+   ],
+   [
+    "qockhey",
+    "qokechy"
+   ],
+   [
+    "daly",
+    "aldy"
+   ],
+   [
+    "shedy",
+    "dshey"
+   ],
+   [
+    "chedy",
+    "dchey"
+   ],
+   [
+    "orol",
+    "olor"
+   ],
+   [
+    "cthor",
+    "tchor"
+   ],
+   [
+    "qockhy",
+    "qokchy"
+   ],
+   [
+    "lor",
+    "rol"
+   ],
+   [
+    "choty",
+    "otchy"
+   ],
+   [
+    "chky",
+    "ckhy"
+   ],
+   [
+    "chky",
+    "kchy"
+   ],
+   [
+    "ckhy",
+    "kchy"
+   ],
+   [
+    "tchedy",
+    "cthedy"
+   ],
+   [
+    "chockhy",
+    "chokchy"
+   ],
+   [
+    "cheedy",
+    "dcheey"
+   ],
+   [
+    "sheckhy",
+    "shckhey"
+   ],
+   [
+    "ykol",
+    "olky"
+   ],
+   [
+    "ckhey",
+    "cheky"
+   ],
+   [
+    "ckhey",
+    "kchey"
+   ],
+   [
+    "cheky",
+    "kchey"
+   ],
+   [
+    "sol",
+    "ols"
+   ],
+   [
+    "otchdy",
+    "cthody"
+   ],
+   [
+    "olkeey",
+    "ykeeol"
+   ],
+   [
+    "ckhol",
+    "kchol"
+   ],
+   [
+    "chety",
+    "tchey"
+   ],
+   [
+    "chety",
+    "cthey"
+   ],
+   [
+    "tchey",
+    "cthey"
+   ]
+  ]
+ },
+ "manuscript_GC": {
+  "label": "GC",
+  "candidates": {
+   "n": 17,
+   "mean": 0.0667,
+   "median": 0.0479
+  },
+  "self": {
+   "n": 259,
+   "mean": 0.1712,
+   "median": 0.1255
+  },
+  "rand": {
+   "n": 340,
+   "mean": 0.092,
+   "median": 0.0799
+  },
+  "over": {
+   "n": 3,
+   "mean": 0.0705,
+   "median": 0.0
+  },
+  "perm_p": 0.9575212393803099,
+  "perm_null_mean": 0.0943,
+  "gate_midpoint": 0.1327,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "oy",
+    "yo"
+   ],
+   [
+    "os",
+    "so"
+   ],
+   [
+    "oes",
+    "soe"
+   ],
+   [
+    "189",
+    "819"
+   ],
+   [
+    "k1c9",
+    "1ck9"
+   ],
+   [
+    "h1c9",
+    "1ch9"
+   ],
+   [
+    "1ok9",
+    "ok19"
+   ],
+   [
+    "oe",
+    "eo"
+   ],
+   [
+    "1oh9",
+    "oh19"
+   ],
+   [
+    "h19",
+    "1h9"
+   ],
+   [
+    "1k9",
+    "k19"
+   ],
+   [
+    "81c9",
+    "1c89"
+   ],
+   [
+    "91coe",
+    "oe1c9"
+   ],
+   [
+    "4ohc19",
+    "4oh1c9"
+   ],
+   [
+    "yoe",
+    "eoy"
+   ],
+   [
+    "1Hc9",
+    "1cH9"
+   ],
+   [
+    "hco89",
+    "ohc89"
+   ]
+  ]
+ },
+ "manuscript_shuf_GC": {
+  "label": "GC_shuf",
+  "candidates": {
+   "n": 17,
+   "mean": 0.0701,
+   "median": 0.0602
+  },
+  "self": {
+   "n": 259,
+   "mean": 0.098,
+   "median": 0.0728
+  },
+  "rand": {
+   "n": 340,
+   "mean": 0.1142,
+   "median": 0.0922
+  },
+  "over": {
+   "n": 3,
+   "mean": 0.0812,
+   "median": 0.1053
+  },
+  "perm_p": 0.9960019990004998,
+  "perm_null_mean": 0.1099,
+  "gate_midpoint": 0.1039,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "oy",
+    "yo"
+   ],
+   [
+    "1c89",
+    "81c9"
+   ],
+   [
+    "oe",
+    "eo"
+   ],
+   [
+    "eoy",
+    "yoe"
+   ],
+   [
+    "k1c9",
+    "1ck9"
+   ],
+   [
+    "189",
+    "819"
+   ],
+   [
+    "soe",
+    "oes"
+   ],
+   [
+    "ok19",
+    "1ok9"
+   ],
+   [
+    "1oh9",
+    "oh19"
+   ],
+   [
+    "1k9",
+    "k19"
+   ],
+   [
+    "4ohc19",
+    "4oh1c9"
+   ],
+   [
+    "ohc89",
+    "hco89"
+   ],
+   [
+    "1ch9",
+    "h1c9"
+   ],
+   [
+    "h19",
+    "1h9"
+   ],
+   [
+    "oe1c9",
+    "91coe"
+   ],
+   [
+    "1cH9",
+    "1Hc9"
+   ],
+   [
+    "so",
+    "os"
+   ]
+  ]
+ },
+ "ana1_Latin": {
+  "label": "ana1_Latin",
+  "candidates": {
+   "n": 100,
+   "mean": 0.0787,
+   "median": 0.0584
+  },
+  "self": {
+   "n": 53,
+   "mean": 0.0644,
+   "median": 0.04
+  },
+  "rand": {
+   "n": 2000,
+   "mean": 0.0312,
+   "median": 0.0
+  },
+  "over": {
+   "n": 0,
+   "mean": null,
+   "median": null
+  },
+  "perm_p": 0.0004997501249375312,
+  "perm_null_mean": 0.0306,
+  "gate_midpoint": 0.0475,
+  "gate_pass_vs_rand": true,
+  "gate_pass_effect": true,
+  "candidate_pairs": [
+   [
+    "ni",
+    "in"
+   ],
+   [
+    "de",
+    "ed"
+   ],
+   [
+    "ets",
+    "tes"
+   ],
+   [
+    "ets",
+    "est"
+   ],
+   [
+    "ets",
+    "set"
+   ],
+   [
+    "ets",
+    "tse"
+   ],
+   [
+    "tes",
+    "est"
+   ],
+   [
+    "tes",
+    "set"
+   ],
+   [
+    "tes",
+    "tse"
+   ],
+   [
+    "est",
+    "set"
+   ],
+   [
+    "est",
+    "tse"
+   ],
+   [
+    "set",
+    "tse"
+   ],
+   [
+    "iqu",
+    "qiu"
+   ],
+   [
+    "iqu",
+    "uqi"
+   ],
+   [
+    "iqu",
+    "uiq"
+   ],
+   [
+    "iqu",
+    "iuq"
+   ],
+   [
+    "iqu",
+    "qui"
+   ],
+   [
+    "qiu",
+    "uqi"
+   ],
+   [
+    "qiu",
+    "uiq"
+   ],
+   [
+    "qiu",
+    "iuq"
+   ],
+   [
+    "qiu",
+    "qui"
+   ],
+   [
+    "uqi",
+    "uiq"
+   ],
+   [
+    "uqi",
+    "iuq"
+   ],
+   [
+    "uqi",
+    "qui"
+   ],
+   [
+    "uiq",
+    "iuq"
+   ],
+   [
+    "uiq",
+    "qui"
+   ],
+   [
+    "iuq",
+    "qui"
+   ],
+   [
+    "es",
+    "se"
+   ],
+   [
+    "ba",
+    "ab"
+   ],
+   [
+    "et",
+    "te"
+   ],
+   [
+    "da",
+    "ad"
+   ],
+   [
+    "ose",
+    "eos"
+   ],
+   [
+    "ose",
+    "eso"
+   ],
+   [
+    "eos",
+    "eso"
+   ],
+   [
+    "ae",
+    "ea"
+   ],
+   [
+    "cum",
+    "umc"
+   ],
+   [
+    "cum",
+    "ucm"
+   ],
+   [
+    "cum",
+    "cmu"
+   ],
+   [
+    "cum",
+    "muc"
+   ],
+   [
+    "cum",
+    "mcu"
+   ],
+   [
+    "umc",
+    "ucm"
+   ],
+   [
+    "umc",
+    "cmu"
+   ],
+   [
+    "umc",
+    "muc"
+   ],
+   [
+    "umc",
+    "mcu"
+   ],
+   [
+    "ucm",
+    "cmu"
+   ],
+   [
+    "ucm",
+    "muc"
+   ],
+   [
+    "ucm",
+    "mcu"
+   ],
+   [
+    "cmu",
+    "muc"
+   ],
+   [
+    "cmu",
+    "mcu"
+   ],
+   [
+    "muc",
+    "mcu"
+   ],
+   [
+    "tau",
+    "atu"
+   ],
+   [
+    "tau",
+    "aut"
+   ],
+   [
+    "atu",
+    "aut"
+   ],
+   [
+    "is",
+    "si"
+   ],
+   [
+    "tu",
+    "ut"
+   ],
+   [
+    "eses",
+    "sese"
+   ],
+   [
+    "eses",
+    "esse"
+   ],
+   [
+    "eses",
+    "eess"
+   ],
+   [
+    "eses",
+    "ssee"
+   ],
+   [
+    "eses",
+    "sees"
+   ]
+  ]
+ },
+ "rand_Latin": {
+  "label": "rand_Latin",
+  "candidates": {
+   "n": 26,
+   "mean": 0.0007,
+   "median": 0.0
+  },
+  "self": {
+   "n": 38,
+   "mean": 0.0,
+   "median": 0.0
+  },
+  "rand": {
+   "n": 520,
+   "mean": 0.0147,
+   "median": 0.0
+  },
+  "over": {
+   "n": 0,
+   "mean": null,
+   "median": null
+  },
+  "perm_p": 0.7226386806596702,
+  "perm_null_mean": 0.0098,
+  "gate_midpoint": 0.0049,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "ue",
+    "eu"
+   ],
+   [
+    "tn",
+    "nt"
+   ],
+   [
+    "ic",
+    "ci"
+   ],
+   [
+    "tu",
+    "ut"
+   ],
+   [
+    "is",
+    "si"
+   ],
+   [
+    "im",
+    "mi"
+   ],
+   [
+    "te",
+    "et"
+   ],
+   [
+    "ot",
+    "to"
+   ],
+   [
+    "it",
+    "ti"
+   ],
+   [
+    "as",
+    "sa"
+   ],
+   [
+    "er",
+    "re"
+   ],
+   [
+    "ia",
+    "ai"
+   ],
+   [
+    "ui",
+    "iu"
+   ],
+   [
+    "es",
+    "se"
+   ],
+   [
+    "ae",
+    "ea"
+   ],
+   [
+    "ei",
+    "ie"
+   ],
+   [
+    "ni",
+    "in"
+   ],
+   [
+    "oi",
+    "io"
+   ],
+   [
+    "us",
+    "su"
+   ],
+   [
+    "en",
+    "ne"
+   ],
+   [
+    "ri",
+    "ir"
+   ],
+   [
+    "ts",
+    "st"
+   ],
+   [
+    "em",
+    "me"
+   ],
+   [
+    "oe",
+    "eo"
+   ],
+   [
+    "ta",
+    "at"
+   ],
+   [
+    "ua",
+    "au"
+   ]
+  ]
+ },
+ "ana1_Italian": {
+  "label": "ana1_Italian",
+  "candidates": {
+   "n": 141,
+   "mean": 0.1364,
+   "median": 0.1102
+  },
+  "self": {
+   "n": 70,
+   "mean": 0.1445,
+   "median": 0.1118
+  },
+  "rand": {
+   "n": 2820,
+   "mean": 0.063,
+   "median": 0.0306
+  },
+  "over": {
+   "n": 0,
+   "mean": null,
+   "median": null
+  },
+  "perm_p": 0.0004997501249375312,
+  "perm_null_mean": 0.0611,
+  "gate_midpoint": 0.1028,
+  "gate_pass_vs_rand": true,
+  "gate_pass_effect": true,
+  "candidate_pairs": [
+   [
+    "eld",
+    "dle"
+   ],
+   [
+    "eld",
+    "led"
+   ],
+   [
+    "eld",
+    "edl"
+   ],
+   [
+    "eld",
+    "lde"
+   ],
+   [
+    "eld",
+    "del"
+   ],
+   [
+    "dle",
+    "led"
+   ],
+   [
+    "dle",
+    "edl"
+   ],
+   [
+    "dle",
+    "lde"
+   ],
+   [
+    "dle",
+    "del"
+   ],
+   [
+    "led",
+    "edl"
+   ],
+   [
+    "led",
+    "lde"
+   ],
+   [
+    "led",
+    "del"
+   ],
+   [
+    "edl",
+    "lde"
+   ],
+   [
+    "edl",
+    "del"
+   ],
+   [
+    "lde",
+    "del"
+   ],
+   [
+    "el",
+    "le"
+   ],
+   [
+    "in",
+    "ni"
+   ],
+   [
+    "li",
+    "il"
+   ],
+   [
+    "lig",
+    "gil"
+   ],
+   [
+    "lig",
+    "igl"
+   ],
+   [
+    "lig",
+    "gli"
+   ],
+   [
+    "lig",
+    "lgi"
+   ],
+   [
+    "gil",
+    "igl"
+   ],
+   [
+    "gil",
+    "gli"
+   ],
+   [
+    "gil",
+    "lgi"
+   ],
+   [
+    "igl",
+    "gli"
+   ],
+   [
+    "igl",
+    "lgi"
+   ],
+   [
+    "gli",
+    "lgi"
+   ],
+   [
+    "all",
+    "lal"
+   ],
+   [
+    "all",
+    "lla"
+   ],
+   [
+    "lal",
+    "lla"
+   ],
+   [
+    "al",
+    "la"
+   ],
+   [
+    "di",
+    "id"
+   ],
+   [
+    "ad",
+    "da"
+   ],
+   [
+    "ocn",
+    "onc"
+   ],
+   [
+    "ocn",
+    "cno"
+   ],
+   [
+    "ocn",
+    "con"
+   ],
+   [
+    "ocn",
+    "noc"
+   ],
+   [
+    "ocn",
+    "nco"
+   ],
+   [
+    "onc",
+    "cno"
+   ],
+   [
+    "onc",
+    "con"
+   ],
+   [
+    "onc",
+    "noc"
+   ],
+   [
+    "onc",
+    "nco"
+   ],
+   [
+    "cno",
+    "con"
+   ],
+   [
+    "cno",
+    "noc"
+   ],
+   [
+    "cno",
+    "nco"
+   ],
+   [
+    "con",
+    "noc"
+   ],
+   [
+    "con",
+    "nco"
+   ],
+   [
+    "noc",
+    "nco"
+   ],
+   [
+    "iv",
+    "vi"
+   ],
+   [
+    "hce",
+    "ceh"
+   ],
+   [
+    "hce",
+    "hec"
+   ],
+   [
+    "hce",
+    "che"
+   ],
+   [
+    "hce",
+    "ehc"
+   ],
+   [
+    "hce",
+    "ech"
+   ],
+   [
+    "ceh",
+    "hec"
+   ],
+   [
+    "ceh",
+    "che"
+   ],
+   [
+    "ceh",
+    "ehc"
+   ],
+   [
+    "ceh",
+    "ech"
+   ],
+   [
+    "hec",
+    "che"
+   ]
+  ]
+ },
+ "rand_Italian": {
+  "label": "rand_Italian",
+  "candidates": {
+   "n": 35,
+   "mean": 0.0095,
+   "median": 0.0
+  },
+  "self": {
+   "n": 74,
+   "mean": 0.01,
+   "median": 0.0
+  },
+  "rand": {
+   "n": 700,
+   "mean": 0.0206,
+   "median": 0.0
+  },
+  "over": {
+   "n": 0,
+   "mean": null,
+   "median": null
+  },
+  "perm_p": 0.5382308845577212,
+  "perm_null_mean": 0.0155,
+  "gate_midpoint": 0.0128,
+  "gate_pass_vs_rand": false,
+  "gate_pass_effect": false,
+  "candidate_pairs": [
+   [
+    "le",
+    "el"
+   ],
+   [
+    "is",
+    "si"
+   ],
+   [
+    "oa",
+    "ao"
+   ],
+   [
+    "lo",
+    "ol"
+   ],
+   [
+    "or",
+    "ro"
+   ],
+   [
+    "ei",
+    "ie"
+   ],
+   [
+    "ca",
+    "ac"
+   ],
+   [
+    "at",
+    "ta"
+   ],
+   [
+    "ia",
+    "ai"
+   ],
+   [
+    "es",
+    "se"
+   ],
+   [
+    "er",
+    "re"
+   ],
+   [
+    "ne",
+    "en"
+   ],
+   [
+    "tn",
+    "nt"
+   ],
+   [
+    "al",
+    "la"
+   ],
+   [
+    "ae",
+    "ea"
+   ],
+   [
+    "ad",
+    "da"
+   ],
+   [
+    "na",
+    "an"
+   ],
+   [
+    "io",
+    "oi"
+   ],
+   [
+    "ni",
+    "in"
+   ],
+   [
+    "ue",
+    "eu"
+   ],
+   [
+    "it",
+    "ti"
+   ],
+   [
+    "od",
+    "do"
+   ],
+   [
+    "te",
+    "et"
+   ],
+   [
+    "as",
+    "sa"
+   ],
+   [
+    "ar",
+    "ra"
+   ],
+   [
+    "li",
+    "il"
+   ],
+   [
+    "lt",
+    "tl"
+   ],
+   [
+    "ot",
+    "to"
+   ],
+   [
+    "rn",
+    "nr"
+   ],
+   [
+    "no",
+    "on"
+   ],
+   [
+    "oe",
+    "eo"
+   ],
+   [
+    "ln",
+    "nl"
+   ],
+   [
+    "ed",
+    "de"
+   ],
+   [
+    "ci",
+    "ic"
+   ],
+   [
+    "ri",
+    "ir"
+   ]
+  ]
+ }
+}

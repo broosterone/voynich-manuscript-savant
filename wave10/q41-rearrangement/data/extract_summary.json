@@ -1,0 +1,23 @@
+{
+  "ZL": {
+    "all_clean_tokens": 38623,
+    "p0_clean_tokens": 33698,
+    "p0_clean_types": 6812,
+    "pages": 203,
+    "mean_word_len": 4.991
+  },
+  "IT": {
+    "all_clean_tokens": 37759,
+    "p0_clean_tokens": 33383,
+    "p0_clean_types": 6892,
+    "pages": 203,
+    "mean_word_len": 5.067
+  },
+  "GC": {
+    "all_clean_tokens": 40120,
+    "p0_clean_tokens": 35151,
+    "p0_clean_types": 8025,
+    "pages": 203,
+    "mean_word_len": 3.869
+  }
+}

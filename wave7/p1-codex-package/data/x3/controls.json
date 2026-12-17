@@ -1,0 +1,11 @@
+{
+  "full_refill_call_B_rate_sigma0.05": 1.0,
+  "null_BER": 0.50025,
+  "null_FPR": 0.001,
+  "no_exchange_call_B_rate": 0.0,
+  "rival_1p5x_call_B_rate": 0.0,
+  "rival_1p5x_mean_fhat": 0.7431079515000001,
+  "rival_1p5x_det_best_f": 0.7431079515,
+  "no_exchange_det_best_f": 0.7431079515,
+  "sigma_D": 0.05
+}

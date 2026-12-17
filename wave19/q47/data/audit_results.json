@@ -1,0 +1,178 @@
+{
+  "generated": "2026-12-17",
+  "C1": {
+    "verdict": "NOT MET",
+    "inventory": 23,
+    "attached": 14,
+    "intentionPropositions": 3,
+    "firstHandIntentionPropositions": 0,
+    "c1Witnesses": 0,
+    "repoFacts": {
+      "codexBilan": "historical anchors remain conjectural",
+      "a1InventoriesFound": "0 of 3",
+      "q07Wstar": "0 strict, 0 generous"
+    }
+  },
+  "C2": {
+    "verdict": "NOT MET",
+    "loci": 43,
+    "distinctLoci": 4,
+    "sameRendered": 43,
+    "detail": [
+      {
+        "location": "f68r1.9",
+        "eva": "odchecthy",
+        "sameStrokeString": true,
+        "changedUnits": [
+          "ct",
+          "h",
+          "cth"
+        ],
+        "diffIsCtVsCth": true
+      },
+      {
+        "location": "f68r1.13",
+        "eva": "octhey",
+        "sameStrokeString": true,
+        "changedUnits": [
+          "ct",
+          "h",
+          "cth"
+        ],
+        "diffIsCtVsCth": true
+      },
+      {
+        "location": "f68r1.17",
+        "eva": "cphocthy",
+        "sameStrokeString": true,
+        "changedUnits": [
+          "h",
+          "ct",
+          "cth"
+        ],
+        "diffIsCtVsCth": true
+      },
+      {
+        "location": "f68r3.18",
+        "eva": "cthyd",
+        "sameStrokeString": true,
+        "changedUnits": [
+          "ct",
+          "h",
+          "cth"
+        ],
+        "diffIsCtVsCth": true
+      }
+    ],
+    "materialLoci": 0,
+    "upperBoundIfUnitCutMeantPenLift": 4,
+    "interpretation": "unit cuts, not stroke commitments; RAPPORT.md: neither table prescribes pen placement"
+  },
+  "C3": {
+    "verdict": "NOT MET",
+    "rows": [
+      {
+        "mark": "&",
+        "total": 61,
+        "n": 23,
+        "direct": 15,
+        "reverse": 0,
+        "unchanged": 0,
+        "other": 8,
+        "unaligned": 38,
+        "proposal": "?",
+        "ref": "?",
+        "sufficient": false,
+        "success": false,
+        "halfMargin": -15,
+        "directRate": 0.6522,
+        "minExtraDirect": 9,
+        "readerRank1": 0.0025,
+        "readerRank2": 0.0275
+      },
+      {
+        "mark": "ꝰ",
+        "total": 313,
+        "n": 157,
+        "direct": 120,
+        "reverse": 0,
+        "unchanged": 0,
+        "other": 37,
+        "unaligned": 156,
+        "proposal": "?",
+        "ref": "us",
+        "sufficient": true,
+        "success": false,
+        "halfMargin": 1,
+        "directRate": 0.7643,
+        "minExtraDirect": 0,
+        "readerRank1": 0.0575,
+        "readerRank2": 0.01
+      },
+      {
+        "mark": "ꝓ",
+        "total": 100,
+        "n": 49,
+        "direct": 40,
+        "reverse": 0,
+        "unchanged": 0,
+        "other": 9,
+        "unaligned": 51,
+        "proposal": "?",
+        "ref": "pro",
+        "sufficient": false,
+        "success": false,
+        "halfMargin": -2,
+        "directRate": 0.8163,
+        "minExtraDirect": 1,
+        "readerRank1": 0.69,
+        "readerRank2": 1
+      },
+      {
+        "mark": "ꝯ",
+        "total": 51,
+        "n": 29,
+        "direct": 16,
+        "reverse": 0,
+        "unchanged": 0,
+        "other": 13,
+        "unaligned": 22,
+        "proposal": "con",
+        "ref": "?",
+        "sufficient": false,
+        "success": false,
+        "halfMargin": 7,
+        "directRate": 0.5517,
+        "minExtraDirect": 23,
+        "readerRank1": 0.1775,
+        "readerRank2": 0.0025
+      }
+    ],
+    "S_obs": 0,
+    "S_perfect": 1,
+    "bar": 3,
+    "requiresAmpersand": true,
+    "met": false,
+    "metByPerfectReader": false,
+    "successes": [],
+    "sufficientSigns": [
+      "ꝰ"
+    ]
+  },
+  "controls": {
+    "PC_C1_synthetic": "MET",
+    "PC_C1_marci": "NOT MET",
+    "PC_C2_synthetic_penlift": "MET",
+    "PC_C2_actual_pair": "NOT MET",
+    "PC_C3_perfectReaderSufficientSigns": 1,
+    "C3_N_solverNaibbe": {
+      "tokenAccuracy": 0.035,
+      "charAccuracy": 0.228,
+      "preRegistered": [
+        0.6,
+        0.8
+      ],
+      "validated": false
+    }
+  }
+}

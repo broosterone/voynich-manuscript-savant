@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 1,
+  "id": "A1",
+  "question": "Documentary chain of the manuscript: what is directly documented?",
+  "metric": "hand-offs directly documented",
+  "value": "3 of 8",
+  "control": "price-match control for Widemann link (1 of 126 Rudolf II transactions)",
+  "gain": "",
+  "source": "wave1/a1-anchors/REPORT.md"
+ },
+ {
+  "wave": 1,
+  "id": "B1",
+  "question": "How far do the ZL and IT expert transcriptions agree?",
+  "metric": "exact token-list agreement (5,214 paired lines)",
+  "value": "47.5%",
+  "control": "permuted agreement 2.05% ± 0.16% (min 1.7, max 2.4)",
+  "gain": "z ≈ 292 (~23× control)",
+  "source": "wave1/b1-corpus/REPORT.md"
+ },
+ {
+  "wave": 1,
+  "id": "B2",
+  "question": "Are the zodiac month names encoded as text, and do tokens recur across diagrams?",
+  "metric": "month names found among EVA tokens",
+  "value": "0 of 10 (only 3 in ZL editorial comments; 0 in IT)",
+  "control": "pre-registered permutation nulls (10,000 perms, seed 20261216)",
+  "gain": "",
+  "source": "wave1/b2-zodiac/REPORT.md"
+ },
+ {
+  "wave": 1,
+  "id": "C1",
+  "question": "Can the Naibbe verbose cipher be implemented and verified?",
+  "metric": "Naibbe encode/decode round-trip lines recovered",
+  "value": "305/305 lines, 0 failed tokens",
+  "control": "reference decoder byte-identical (Gallic + own ciphertext); published Pliny ciphertext 86.5% lines",
+  "gain": "|H1(mine) − H1(Greshko)| = 0.0024 bit; |H1 − VM| = 0.0108 bit",
+  "source": "wave1/c1-naibbe/REPORT.md"
+ },
+ {
+  "wave": 1,
+  "id": "D1",
+  "question": "What imaging material exists for MS 408?",
+  "metric": "Yale IIIF imaging inventory",
+  "value": "213 canvases, ~2.51 GP; multispectral inventory 45.16 GB",
+  "control": "pre-registered 100 MB download threshold → nothing downloaded",
+  "gain": "",
+  "source": "wave1/d1-imaging/REPORT.md"
+ },
+ {
+  "wave": 1,
+  "id": "E2",
+  "question": "What does the 2024-2026 literature claim and what has been independently replicated?",
+  "metric": "works inventoried / independent replications",
+  "value": "14 peer-reviewed + 27 preprints + 3 GitHub + 7 press clusters; 0 full replications, 1 partial, 1 underlying-observation",
+  "control": "nonsense query returned 0/20 Voynich-titled records",
+  "gain": "",
+  "source": "wave1/e2-lit/REPORT.md"
+ }
+]

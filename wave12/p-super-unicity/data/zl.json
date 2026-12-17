@@ -1,0 +1,204 @@
+{
+  "inventory_size": 25,
+  "inventory": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "x",
+    "y",
+    "z"
+  ],
+  "n_word_tokens": 41553,
+  "E3a_inventory": {
+    "P23_H1": {
+      "letters": 23,
+      "homophones": 1,
+      "glyphs_needed": 23,
+      "inventory": 25,
+      "disjoint_feasible": true,
+      "predicted_feasible": true,
+      "prediction_match": true,
+      "witness_L_star": null,
+      "expected_L_star": null,
+      "outcome_match": true
+    },
+    "P23_H2": {
+      "letters": 23,
+      "homophones": 2,
+      "glyphs_needed": 46,
+      "inventory": 25,
+      "disjoint_feasible": false,
+      "predicted_feasible": false,
+      "prediction_match": true,
+      "witness_L_star": 1,
+      "expected_L_star": 1,
+      "outcome_match": true
+    },
+    "P26_H1": {
+      "letters": 26,
+      "homophones": 1,
+      "glyphs_needed": 26,
+      "inventory": 25,
+      "disjoint_feasible": false,
+      "predicted_feasible": false,
+      "prediction_match": true,
+      "witness_L_star": 1,
+      "expected_L_star": 1,
+      "outcome_match": true
+    }
+  },
+  "E3b_naibbe_zl": {
+    "types_checked": 200,
+    "coverage_fraction": 0.83,
+    "meaningful_gate": 0.5,
+    "meaningful": true,
+    "ambiguous_fraction_among_segmentable": 0.5783132530120482,
+    "median_decodings": 2,
+    "max_decodings": 9,
+    "truncated_fraction": 0.0,
+    "examples": [
+      {
+        "word": "fachys",
+        "n": 0,
+        "truncated": false,
+        "examples": []
+      },
+      {
+        "word": "ykal",
+        "n": 2,
+        "truncated": false,
+        "examples": [
+          "in",
+          "oin"
+        ]
+      },
+      {
+        "word": "ar",
+        "n": 1,
+        "truncated": false,
+        "examples": [
+          "e"
+        ]
+      },
+      {
+        "word": "ataiin",
+        "n": 0,
+        "truncated": false,
+        "examples": []
+      },
+      {
+        "word": "shol",
+        "n": 2,
+        "truncated": false,
+        "examples": [
+          "ae",
+          "s"
+        ]
+      },
+      {
+        "word": "shory",
+        "n": 4,
+        "truncated": false,
+        "examples": [
+          "ab",
+          "aiot",
+          "aoo"
+        ]
+      },
+      {
+        "word": "cth",
+        "n": 0,
+        "truncated": false,
+        "examples": []
+      },
+      {
+        "word": "oto",
+        "n": 1,
+        "truncated": false,
+        "examples": [
+          "ui"
+        ]
+      },
+      {
+        "word": "res",
+        "n": 1,
+        "truncated": false,
+        "examples": [
+          "ol"
+        ]
+      },
+      {
+        "word": "y",
+        "n": 1,
+        "truncated": false,
+        "examples": [
+          "o"
+        ]
+      },
+      {
+        "word": "kor",
+        "n": 1,
+        "truncated": false,
+        "examples": [
+          "io"
+        ]
+      },
+      {
+        "word": "sholdy",
+        "n": 6,
+        "truncated": false,
+        "examples": [
+          "aemt",
+          "aen",
+          "aimi"
+        ]
+      },
+      {
+        "word": "sory",
+        "n": 6,
+        "truncated": false,
+        "examples": [
+          "mb",
+          "miot",
+          "moo"
+        ]
+      },
+      {
+        "word": "ckhar",
+        "n": 1,
+        "truncated": false,
+        "examples": [
+          "us"
+        ]
+      },
+      {
+        "word": "or",
+        "n": 2,
+        "truncated": false,
+        "examples": [
+          "a",
+          "dc"
+        ]
+      }
+    ]
+  }
+}

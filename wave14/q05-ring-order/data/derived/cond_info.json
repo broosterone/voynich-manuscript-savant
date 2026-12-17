@@ -1,0 +1,22 @@
+{
+ "ZL_joined": {
+  "triples": 8125,
+  "gain_bits": 1487.58,
+  "gain_per_triple": 0.183087
+ },
+ "ZL_split": {
+  "triples": 8999,
+  "gain_bits": 1620.781,
+  "gain_per_triple": 0.180107
+ },
+ "IT_joined": {
+  "triples": 9367,
+  "gain_bits": 1660.003,
+  "gain_per_triple": 0.177218
+ },
+ "IT_split": {
+  "triples": 9367,
+  "gain_bits": 1660.003,
+  "gain_per_triple": 0.177218
+ }
+}

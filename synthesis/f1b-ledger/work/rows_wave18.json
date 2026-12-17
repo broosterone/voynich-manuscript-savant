@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 18,
+  "id": "Q34",
+  "question": "Can an inflection reading have an independently verifiable grouping rule?",
+  "metric": "best face-count vs 95 and vs matched random grouping",
+  "value": "max 20/95 (threshold 48); random grouping means 38-95; root rule loses specificity under frequency-stratified null, held-out p ≥ 0.71",
+  "control": "in-sample paired control; stratified null; held-out faces",
+  "gain": "needs external anchor",
+  "source": "wave18/q34/REPORT.md"
+ },
+ {
+  "wave": 18,
+  "id": "Q35",
+  "question": "Can stroke grouping (cth/ch/ckh/cph/cfh, sh, ee/eee) be justified from text alone?",
+  "metric": "position homogeneity p",
+  "value": "p < 1e-4 for the groups (not ii/iii); no purely textual criterion justifies grouping",
+  "control": "model selection prefers merging o+k — a control that is certainly not a unit",
+  "gain": "v101 supports ch/cth/ckh single glyphs, splits sh into 7; open",
+  "source": "wave18/q35/REPORT.md"
+ },
+ {
+  "wave": 18,
+  "id": "Q36",
+  "question": "Can the S127 anagram hypothesis be stated and tested without the language?",
+  "metric": "bag-channel Markov gain G",
+  "value": "ZL 0.038; IT 0.025 bits",
+  "control": "Hebrew 0.85; Latin 0.44; Italian 0.67; exact H witness passes calibration (C1 p=0.35/0.84/0.72); manuscript fails C1 (h2 z=−603)",
+  "gain": "refuted for every known natural language",
+  "source": "wave18/q36/REPORT.md"
+ },
+ {
+  "wave": 18,
+  "id": "Q37",
+  "question": "Can letters of known value transfer from non-parallel texts without tuning?",
+  "metric": "frozen-key char/token accuracy on Naibbe control",
+  "value": "0.2277 / 0.0359 (bar 0.33 / 0.60); tuning inflation Δ = −0.0002 (P2 ≥ 0.05 refuted)",
+  "control": "C2 Naibbe control with true segmentation: even true segmentation reaches 0.052 token accuracy",
+  "gain": "oracle staircase k* = none, k** only at all 23 letters (0.6222)",
+  "source": "wave18/q37/REPORT.md"
+ },
+ {
+  "wave": 18,
+  "id": "Q39",
+  "question": "Is the Hebrew-like repetition distance driven by length or by repetition?",
+  "metric": "within share of distance",
+  "value": "length is the larger component in all 7 readings (50-75%); within-length residual 0.008-0.020",
+  "control": "anchor replicates to 6.6e-17; English/Latin controls 3.4-10x farther than Hebrew",
+  "gain": "ZL/IT/GC char readings REPETITION-SURVIVES (rank 1); unit readings AMBIGUOUS (rank 36-47)",
+  "source": "wave18/q39/REPORT.md"
+ },
+ {
+  "wave": 18,
+  "id": "Q40",
+  "question": "Can a mark every eight words be traced on the lines?",
+  "metric": "share of interior signs explained by the best mark family",
+  "value": "0.12% [0.10-0.14%] ZL; 0 in IT (only b h u admissible; none in IT)",
+  "control": "planted mark control 27%; study 122 simulations 25.6-40.2%; decoy preserving finals/lengths destroys trace (E 0→1,380)",
+  "gain": "closed negatively for the literal mechanism",
+  "source": "wave18/q40/REPORT.md"
+ }
+]

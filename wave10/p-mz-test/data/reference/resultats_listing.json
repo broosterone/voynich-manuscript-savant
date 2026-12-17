@@ -1,0 +1,18 @@
+[
+  {
+    "name": "summary.json",
+    "path": "research/2026-12-14-distributional-grammar-audit/resultats/summary.json",
+    "sha": "75dc2a1ac7536b888852a4094fd0c2617c9c0a06",
+    "size": 100853,
+    "url": "https://api.github.com/repos/marceloadryao/voynich-research/contents/research/2026-12-14-distributional-grammar-audit/resultats/summary.json?ref=contrib/distributional-grammar-audit",
+    "html_url": "https://github.com/marceloadryao/voynich-research/blob/contrib/distributional-grammar-audit/research/2026-12-14-distributional-grammar-audit/resultats/summary.json",
+    "git_url": "https://api.github.com/repos/marceloadryao/voynich-research/git/blobs/75dc2a1ac7536b888852a4094fd0c2617c9c0a06",
+    "download_url": "https://raw.githubusercontent.com/marceloadryao/voynich-research/contrib/distributional-grammar-audit/research/2026-12-14-distributional-grammar-audit/resultats/summary.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/marceloadryao/voynich-research/contents/research/2026-12-14-distributional-grammar-audit/resultats/summary.json?ref=contrib/distributional-grammar-audit",
+      "git": "https://api.github.com/repos/marceloadryao/voynich-research/git/blobs/75dc2a1ac7536b888852a4094fd0c2617c9c0a06",
+      "html": "https://github.com/marceloadryao/voynich-research/blob/contrib/distributional-grammar-audit/research/2026-12-14-distributional-grammar-audit/resultats/summary.json"
+    }
+  }
+]

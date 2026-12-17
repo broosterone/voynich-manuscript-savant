@@ -1,0 +1,34 @@
+== ZL ==
+  CHAIN: N=533 (3.8s)
+  CHAIN_ADJ: N=495 (1.6s)
+  FF: N=533 (1.8s)
+  LL: N=533 (1.8s)
+  WI: N=740 (4.7s)
+  LINE: N=3377 (4.7s)
+  ADJ: N=34027 (39.7s)
+  CHAIN_nullS done (59s)
+  done ZL at 62s
+== IT ==
+  CHAIN: N=566 (4.0s)
+  CHAIN_ADJ: N=529 (1.9s)
+  FF: N=566 (1.9s)
+  LL: N=566 (1.9s)
+  WI: N=772 (5.0s)
+  LINE: N=3345 (4.8s)
+  ADJ: N=33639 (37.8s)
+  CHAIN_nullS done (120s)
+  done IT at 123s
+saved /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave5/b9-paragraph-chain/data/voynich_results.json
+Caesar paragraphs 459 Augustine 1105
+  Caesar CHAIN: N=457 (2.9s)
+  Caesar CHAIN_ADJ: N=457 (1.1s)
+  Caesar FF: N=457 (1.1s)
+  Caesar LL: N=457 (1.1s)
+  Caesar WI: N=459 (1.2s)
+  Caesar LINE: N=5080 (6.2s)
+  Caesar ADJ: N=50646 (54.6s)
+  CaesarPP CHAIN: N=274 (2.5s)
+  CaesarPP CHAIN_ADJ: N=274 (1.3s)
+  CaesarPP FF: N=274 (1.4s)
+  CaesarPP LL: N=274 (1.4s)
+  CaesarPP WI: N=459 (1.7s)

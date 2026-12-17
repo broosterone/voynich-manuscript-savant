@@ -1,0 +1,430 @@
+{
+ "ZL": {
+  "V": 0.113008,
+  "chi2": 1694.9,
+  "N": 33180,
+  "NMI": 0.011816,
+  "MI_bits": 0.036634,
+  "H_suffix": 3.100522,
+  "name": "ZL",
+  "lines": 3642,
+  "shuffle_global": {
+   "max": 0.022806,
+   "p99": 0.020934,
+   "mean": 0.016324
+  },
+  "line_order": {
+   "max_abs_diff": 2.43065e-07
+  },
+  "within_line_shuffle": {
+   "max": 0.025958,
+   "mean": 0.01968
+  },
+  "replicates": true,
+  "line_final_odds_ratios": {
+   "edy": 0.4217,
+   "dy": 1.5903,
+   "aiin": 0.868,
+   "ey": 0.2712,
+   "ol": 0.4135,
+   "ar": 0.6662,
+   "al": 1.1072,
+   "or": 0.5129,
+   "in": 0.8213,
+   "other": 2.882
+  },
+  "table": {
+   "edy": {
+    "first": 356,
+    "second": 443,
+    "middle": 2456,
+    "penult": 469,
+    "last": 219
+   },
+   "dy": {
+    "first": 156,
+    "second": 174,
+    "middle": 1240,
+    "penult": 224,
+    "last": 371
+   },
+   "aiin": {
+    "first": 470,
+    "second": 321,
+    "middle": 1844,
+    "penult": 460,
+    "last": 317
+   },
+   "ey": {
+    "first": 372,
+    "second": 518,
+    "middle": 2195,
+    "penult": 307,
+    "last": 127
+   },
+   "ol": {
+    "first": 384,
+    "second": 426,
+    "middle": 1822,
+    "penult": 300,
+    "last": 156
+   },
+   "ar": {
+    "first": 266,
+    "second": 230,
+    "middle": 1321,
+    "penult": 305,
+    "last": 176
+   },
+   "al": {
+    "first": 115,
+    "second": 160,
+    "middle": 1051,
+    "penult": 219,
+    "last": 226
+   },
+   "or": {
+    "first": 365,
+    "second": 276,
+    "middle": 994,
+    "penult": 186,
+    "last": 102
+   },
+   "in": {
+    "first": 251,
+    "second": 173,
+    "middle": 1080,
+    "penult": 211,
+    "last": 175
+   },
+   "other": {
+    "first": 907,
+    "second": 921,
+    "middle": 4609,
+    "penult": 961,
+    "last": 1773
+   }
+  }
+ },
+ "IT": {
+  "V": 0.121667,
+  "chi2": 1944.0,
+  "N": 32832,
+  "NMI": 0.013464,
+  "MI_bits": 0.042028,
+  "H_suffix": 3.121598,
+  "name": "IT",
+  "lines": 3636,
+  "shuffle_global": {
+   "max": 0.022797,
+   "p99": 0.020532,
+   "mean": 0.016531
+  },
+  "line_order": {
+   "max_abs_diff": 1.72395e-07
+  },
+  "within_line_shuffle": {
+   "max": 0.02427,
+   "mean": 0.019811
+  },
+  "replicates": true,
+  "line_final_odds_ratios": {
+   "edy": 0.395,
+   "dy": 1.5593,
+   "aiin": 0.8276,
+   "ey": 0.2608,
+   "ol": 0.3983,
+   "ar": 0.6626,
+   "al": 1.0729,
+   "or": 0.4593,
+   "in": 0.8164,
+   "other": 3.2308
+  },
+  "table": {
+   "edy": {
+    "first": 355,
+    "second": 454,
+    "middle": 2461,
+    "penult": 466,
+    "last": 210
+   },
+   "dy": {
+    "first": 155,
+    "second": 175,
+    "middle": 1257,
+    "penult": 219,
+    "last": 375
+   },
+   "aiin": {
+    "first": 454,
+    "second": 335,
+    "middle": 1818,
+    "penult": 483,
+    "last": 304
+   },
+   "ey": {
+    "first": 375,
+    "second": 538,
+    "middle": 2188,
+    "penult": 299,
+    "last": 124
+   },
+   "ol": {
+    "first": 406,
+    "second": 435,
+    "middle": 1877,
+    "penult": 311,
+    "last": 158
+   },
+   "ar": {
+    "first": 254,
+    "second": 227,
+    "middle": 1285,
+    "penult": 295,
+    "last": 173
+   },
+   "al": {
+    "first": 121,
+    "second": 151,
+    "middle": 1042,
+    "penult": 223,
+    "last": 221
+   },
+   "or": {
+    "first": 377,
+    "second": 297,
+    "middle": 1024,
+    "penult": 204,
+    "last": 96
+   },
+   "in": {
+    "first": 272,
+    "second": 168,
+    "middle": 1093,
+    "penult": 221,
+    "last": 179
+   },
+   "other": {
+    "first": 867,
+    "second": 856,
+    "middle": 4243,
+    "penult": 915,
+    "last": 1796
+   }
+  }
+ },
+ "GCnative": {
+  "V": 0.015665,
+  "chi2": 34.3,
+  "N": 34910,
+  "NMI": 0.056403,
+  "MI_bits": 0.000527,
+  "H_suffix": 0.009339,
+  "name": "GCnative",
+  "lines": 3673,
+  "shuffle_global": {
+   "max": 0.015028,
+   "p99": 0.012395,
+   "mean": 0.007378
+  },
+  "line_order": {
+   "max_abs_diff": 3.37485e-07
+  },
+  "within_line_shuffle": {
+   "max": 0.011656,
+   "mean": 0.007129
+  },
+  "replicates": false,
+  "line_final_odds_ratios": {
+   "edy": 5.5039,
+   "dy": 5.5039,
+   "aiin": 5.5039,
+   "ey": 6.0971,
+   "ol": 5.5039,
+   "ar": 5.5039,
+   "al": 5.5039,
+   "or": 5.5039,
+   "in": 0.6114,
+   "other": 0.2331
+  },
+  "table": {
+   "edy": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "dy": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "aiin": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "ey": {
+    "first": 1,
+    "second": 1,
+    "middle": 9,
+    "penult": 0,
+    "last": 10
+   },
+   "ol": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "ar": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "al": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "or": {
+    "first": 0,
+    "second": 0,
+    "middle": 0,
+    "penult": 0,
+    "last": 0
+   },
+   "in": {
+    "first": 0,
+    "second": 0,
+    "middle": 4,
+    "penult": 1,
+    "last": 0
+   },
+   "other": {
+    "first": 3672,
+    "second": 3672,
+    "middle": 20205,
+    "penult": 3672,
+    "last": 3663
+   }
+  }
+ },
+ "GCmapped": {
+  "V": 0.103876,
+  "chi2": 1505.9,
+  "N": 34889,
+  "NMI": 0.010246,
+  "MI_bits": 0.031435,
+  "H_suffix": 3.067957,
+  "name": "GCmapped",
+  "lines": 3672,
+  "shuffle_global": {
+   "max": 0.023128,
+   "p99": 0.02047,
+   "mean": 0.015985
+  },
+  "line_order": {
+   "max_abs_diff": 3.83183e-07
+  },
+  "within_line_shuffle": {
+   "max": 0.024708,
+   "mean": 0.019434
+  },
+  "replicates": true,
+  "line_final_odds_ratios": {
+   "edy": 0.4368,
+   "dy": 1.7148,
+   "aiin": 0.9249,
+   "ey": 0.3057,
+   "ol": 0.4323,
+   "ar": 0.6928,
+   "al": 1.0692,
+   "or": 0.5056,
+   "in": 0.8833,
+   "other": 2.4948
+  },
+  "table": {
+   "edy": {
+    "first": 336,
+    "second": 416,
+    "middle": 2533,
+    "penult": 440,
+    "last": 216
+   },
+   "dy": {
+    "first": 139,
+    "second": 167,
+    "middle": 1268,
+    "penult": 219,
+    "last": 378
+   },
+   "aiin": {
+    "first": 420,
+    "second": 313,
+    "middle": 1939,
+    "penult": 454,
+    "last": 328
+   },
+   "ey": {
+    "first": 374,
+    "second": 496,
+    "middle": 2264,
+    "penult": 280,
+    "last": 136
+   },
+   "ol": {
+    "first": 418,
+    "second": 434,
+    "middle": 2010,
+    "penult": 321,
+    "last": 167
+   },
+   "ar": {
+    "first": 242,
+    "second": 233,
+    "middle": 1402,
+    "penult": 314,
+    "last": 180
+   },
+   "al": {
+    "first": 104,
+    "second": 158,
+    "middle": 1133,
+    "penult": 235,
+    "last": 219
+   },
+   "or": {
+    "first": 356,
+    "second": 280,
+    "middle": 1054,
+    "penult": 209,
+    "last": 99
+   },
+   "in": {
+    "first": 249,
+    "second": 158,
+    "middle": 1110,
+    "penult": 205,
+    "last": 179
+   },
+   "other": {
+    "first": 1034,
+    "second": 1017,
+    "middle": 5488,
+    "penult": 995,
+    "last": 1770
+   }
+  }
+ }
+}

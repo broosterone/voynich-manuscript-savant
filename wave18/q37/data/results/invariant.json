@@ -1,0 +1,39 @@
+{
+  "ZL": {
+    "words": 34780,
+    "distinct_signs": 31,
+    "top_sign": "e",
+    "top_sign_words": 4548,
+    "top_sign_share": 0.13076480736055204,
+    "any_repeat_words": 12688,
+    "any_repeat_share": 0.3648073605520414,
+    "fixed_key_violations": 0,
+    "parity_decoy_violations": 8900,
+    "parity_decoy_violation_share": 0.25589419206440484
+  },
+  "IT": {
+    "words": 34411,
+    "distinct_signs": 27,
+    "top_sign": "e",
+    "top_sign_words": 4552,
+    "top_sign_share": 0.13228328150881985,
+    "any_repeat_words": 12871,
+    "any_repeat_share": 0.3740373717706547,
+    "fixed_key_violations": 0,
+    "parity_decoy_violations": 8929,
+    "parity_decoy_violation_share": 0.2594809799192119
+  },
+  "GC": {
+    "words": 36658,
+    "distinct_signs": 133,
+    "top_sign": "o",
+    "top_sign_words": 2351,
+    "top_sign_share": 0.06413334060778002,
+    "any_repeat_words": 6055,
+    "any_repeat_share": 0.1651754050957499,
+    "fixed_key_violations": 0,
+    "parity_decoy_violations": 3147,
+    "parity_decoy_violation_share": 0.08584756396966556
+  },
+  "note": "fixed key f: a word with a repeated sign always maps to a word with a repeated letter (violations 0 by definition); the parity decoy is not a fixed key and violates the invariant."
+}

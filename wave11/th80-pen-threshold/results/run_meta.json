@@ -1,0 +1,13 @@
+{
+ "placements": 7701,
+ "clusters": 453,
+ "amplitudes": [
+  0.0,
+  0.25,
+  0.5,
+  0.75
+ ],
+ "boot": 2000,
+ "seed": 20261216,
+ "profile": "/home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave11/th80-pen-threshold/data/161/resultats/calibrage.tsv"
+}

@@ -1,0 +1,42 @@
+data table written: data/f103r_stars.csv
+loci of stars: [1, 5, 8, 9, 13, 16, 18, 21, 24, 27, 30, 33, 35, 37, 40, 42, 44, 48, 52]
+points: [7, 8, 8, 6, 8, 8, 7, 7, 7, 7, 8, 7, 7, 7, 8, 7, 7, 8, 8]
+visual: RCCRCRCCRCCRCRCCRCC
+line counts: [4, 3, 1, 4, 3, 2, 3, 3, 3, 3, 3, 2, 2, 3, 2, 2, 4, 4, 3]
+word counts: [50, 36, 13, 49, 30, 21, 28, 29, 31, 28, 28, 14, 18, 24, 23, 15, 33, 37, 25]
+
+E0: total 7-subsets 50388 | maximally even 19 | rotations of Metonic 19 | rotations of observed 19
+E0: all three families equal: True
+E0: observed is maximally even: True
+
+T1: M(observed, Metonic, year1=top) = 3
+T1: match distribution over rotations: [0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7]
+T1: one-sided p = 0.47368421052631576
+T1 PC1 (observed := Metonic): M = 7 p = 0.05263157894736842
+T1 secondary (post hoc, bottom-up): M = 6 p = 0.15789473684210525
+
+T2a: S(observed) = 50.70  rank = 9/19  p = 0.4737
+T2a: best rotation S = 18.16 at frozenset({2, 5, 8, 10, 13, 16, 18})
+T2a: S values by rotation: ['0:50.7', '1:45.4', '2:65.3', '3:58.4', '4:18.2', '5:33.5', '6:44.0', '7:59.5', '8:58.7', '9:69.7', '10:68.3', '11:56.5', '12:37.3', '13:44.0', '14:33.7', '15:54.7', '16:31.0', '17:63.8', '18:71.5']
+T2b: min RMS over all 50388 = 12.88, argmin(s) = [[1, 3, 5, 7, 9, 11, 13]]
+T2b: observed RMS percentile among all subsets = 1.0%
+T2b: observed is argmin: False
+T2c: line-space S(observed) = 1.10 rank = 13/19 p = 0.6842
+C1: permuted-geometry rank of observed: mean 9.98, P(rank<=3) = 0.154, P(rank=1) = 0.051
+
+T3: table [[red7,red8],[clear7,clear8]] = [[5, 1], [5, 7]] Fisher two-sided p = 0.1516
+T3: mean points red 7.00 clear 7.58 diff -0.58, permutation two-sided p = 0.0555
+T3: Spearman(points, rank) rho = 0.048 p = 0.846
+T4: n_lines red mean 3.14 clear mean 2.67 U = 54.5 exact two-sided p = 0.3402
+T4: n_words red mean 31.71 clear mean 25.83 U = 52.0 exact two-sided p = 0.4320
+
+T5: pages 23 stars total 323 main stars on other pages 304
+T5: continuous best error = 144 (phase 3, direction +)
+T5: per-page reset best error = 98
+T5: alternation error = 32
+T5: decision (continuous>2*alt and reset>2*alt): True
+T5: pages exactly matching alternation (excluding f103r): 17
+T5: pages with 19 stars (page, n, red): [('f103r', 19, 7), ('f111v', 19, 10)]
+
+T6: k=7 on n=19. P under alternation = 0; P under uniform k = 1/18 = 0.0556; P under Metonic = 1
+T6: likelihood ratios (Metonic : alternation) = infinite; (Metonic : uniform k) = 18; (uniform k : alternation) = infinite

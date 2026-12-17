@@ -1,0 +1,17 @@
+{
+ "same_currier": {
+  "n_conjoint": 39,
+  "n_facing": 59,
+  "mean_conjoint": 0.1868600099103583,
+  "mean_facing": 0.17206666822880007,
+  "diff": 0.014793341681558242,
+  "p_two_sided": 0.5962403759624038
+ },
+ "diff_currier": {
+  "n_conjoint": 1,
+  "n_facing": 22,
+  "mean_conjoint": 0.4993335320604956,
+  "mean_facing": 0.04306235583500401,
+  "diff": 0.45627117622549157
+ }
+}

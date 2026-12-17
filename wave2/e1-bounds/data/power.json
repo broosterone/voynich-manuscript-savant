@@ -1,0 +1,102 @@
+{
+  "config": {
+    "tokens": "../../wave1/b1-corpus/data/tokens_zl.jsonl",
+    "n_words": 38000,
+    "seed": 20261216,
+    "n_null": 2000,
+    "n_power": 200,
+    "n_perm_null": 49,
+    "n_perm_power": 19,
+    "out": "data/power.json"
+  },
+  "targets": [
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "stats": {
+    "edge": {
+      "alphabet_size": 32,
+      "null_delta_mean": -9.118253571831111e-06,
+      "null_delta_sd": 0.0010456307213561847,
+      "alpha_0.01_threshold_bits": 0.002374413615743463,
+      "power": {
+        "0.005": {
+          "lambda": 0.005935162305831909,
+          "power": 0.855,
+          "n_units": 33381
+        },
+        "0.01": {
+          "lambda": 0.00927707552909851,
+          "power": 1.0,
+          "n_units": 33381
+        },
+        "0.02": {
+          "lambda": 0.0147799551486969,
+          "power": 1.0,
+          "n_units": 33381
+        },
+        "0.05": {
+          "lambda": 0.028027385473251343,
+          "power": 1.0,
+          "n_units": 33381
+        },
+        "0.1": {
+          "lambda": 0.04617765545845032,
+          "power": 1.0,
+          "n_units": 33381
+        },
+        "0.2": {
+          "lambda": 0.07692262530326843,
+          "power": 1.0,
+          "n_units": 33381
+        }
+      },
+      "mde_bits": 0.005,
+      "mde_note": "le"
+    },
+    "dep": {
+      "alphabet_size": 32,
+      "null_delta_mean": 2.851844411283109e-06,
+      "null_delta_sd": 0.0005949617100484724,
+      "alpha_0.01_threshold_bits": 0.0014610844376054136,
+      "power": {
+        "0.005": {
+          "lambda": 0.005665868520736694,
+          "power": 0.885,
+          "n_units": 32718
+        },
+        "0.01": {
+          "lambda": 0.009411543607711792,
+          "power": 1.0,
+          "n_units": 32718
+        },
+        "0.02": {
+          "lambda": 0.015656977891921997,
+          "power": 1.0,
+          "n_units": 32718
+        },
+        "0.05": {
+          "lambda": 0.030648082494735718,
+          "power": 1.0,
+          "n_units": 32718
+        },
+        "0.1": {
+          "lambda": 0.050870031118392944,
+          "power": 1.0,
+          "n_units": 32718
+        },
+        "0.2": {
+          "lambda": 0.08442702889442444,
+          "power": 1.0,
+          "n_units": 32718
+        }
+      },
+      "mde_bits": 0.005,
+      "mde_note": "le"
+    }
+  }
+}

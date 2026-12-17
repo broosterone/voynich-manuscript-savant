@@ -1,0 +1,260 @@
+{
+ "reference_natural": {
+  "S": [
+   0.0,
+   0.017899408284023702
+  ],
+  "F_norm": [
+   0.0,
+   0.01853650125240501
+  ],
+  "D_sym": [
+   0.0675,
+   0.09369999999999998
+  ],
+  "G2_cv": [
+   -0.03800001550751291,
+   0.007432246478167381
+  ]
+ },
+ "corpora": {
+  "ZL": {
+   "features": {
+    "S": [
+     0.0,
+     0.02381656804733731
+    ],
+    "F_norm": [
+     0.0,
+     0.006756756756756757
+    ],
+    "D_sym": [
+     0.07789250000000002,
+     0.102925
+    ],
+    "G2_cv": [
+     -0.017753995592392414,
+     -0.01001521820492803
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": true,
+    "G2_cv": true
+   },
+   "n_inside": 4,
+   "distance_to_generated": {
+    "NAIBBE": 3.573846065583291,
+    "TIMM": 4.665907641395817,
+    "SHUF_V": 3.0775045562297785
+   },
+   "nearest_generated": "SHUF_V",
+   "verdict": "natural-like"
+  },
+  "IT": {
+   "features": {
+    "S": [
+     0.0,
+     0.023668639053254437
+    ],
+    "F_norm": [
+     0.0,
+     0.006711409395973154
+    ],
+    "D_sym": [
+     0.07888500000000001,
+     0.10340250000000001
+    ],
+    "G2_cv": [
+     -0.021018165436568394,
+     -0.0076954020312513085
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": true,
+    "G2_cv": true
+   },
+   "n_inside": 4,
+   "distance_to_generated": {
+    "NAIBBE": 3.594857670180731,
+    "TIMM": 4.714148260376126,
+    "SHUF_V": 3.125854738705353
+   },
+   "nearest_generated": "SHUF_V",
+   "verdict": "natural-like"
+  },
+  "LATIN": {
+   "features": {
+    "S": [
+     0.0,
+     0.005917159763313609
+    ],
+    "F_norm": [
+     0.0,
+     0.005917159763313609
+    ],
+    "D_sym": [
+     0.0726725,
+     0.09109999999999999
+    ],
+    "G2_cv": [
+     -0.03800001550751291,
+     -0.0316456569011986
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": true,
+    "G2_cv": true
+   },
+   "n_inside": 4,
+   "distance_to_generated": {
+    "NAIBBE": 2.3261135797422026,
+    "TIMM": 4.687196906683025,
+    "SHUF_V": 2.372699175718378
+   },
+   "nearest_generated": "NAIBBE",
+   "verdict": "natural-like"
+  },
+  "ITALIAN": {
+   "features": {
+    "S": [
+     0.0,
+     0.017899408284023702
+    ],
+    "F_norm": [
+     0.0,
+     0.01853650125240501
+    ],
+    "D_sym": [
+     0.0675,
+     0.09369999999999998
+    ],
+    "G2_cv": [
+     0.006653652484422358,
+     0.007432246478167381
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": true,
+    "G2_cv": true
+   },
+   "n_inside": 4,
+   "distance_to_generated": {
+    "NAIBBE": 3.9294232814526477,
+    "TIMM": 4.535044633699712,
+    "SHUF_V": 2.816232134222421
+   },
+   "nearest_generated": "SHUF_V",
+   "verdict": "natural-like"
+  },
+  "NAIBBE": {
+   "features": {
+    "S": [
+     0.0,
+     0.005917159763313609
+    ],
+    "F_norm": [
+     0.0,
+     0.0
+    ],
+    "D_sym": [
+     0.054285,
+     0.064205
+    ],
+    "G2_cv": [
+     -0.07490883090283315,
+     -0.06396325120421861
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": false,
+    "G2_cv": false
+   },
+   "n_inside": 2,
+   "distance_to_generated": {
+    "NAIBBE": 0.0,
+    "TIMM": 4.042343396704375,
+    "SHUF_V": 2.0525986051507674
+   },
+   "nearest_generated": "NAIBBE",
+   "verdict": "undetermined/mixed"
+  },
+  "TIMM": {
+   "features": {
+    "S": [
+     0.011834319526627219,
+     0.05325443786982249
+    ],
+    "F_norm": [
+     0.0,
+     0.010641157629832991
+    ],
+    "D_sym": [
+     0.03089500000000001,
+     0.046099999999999995
+    ],
+    "G2_cv": [
+     -0.038292383269090395,
+     -0.02768364614130269
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": false,
+    "G2_cv": true
+   },
+   "n_inside": 3,
+   "distance_to_generated": {
+    "NAIBBE": 4.042343396704375,
+    "TIMM": 0.0,
+    "SHUF_V": 3.216395392466987
+   },
+   "nearest_generated": "TIMM",
+   "verdict": "natural-like"
+  },
+  "SHUF_V": {
+   "features": {
+    "S": [
+     0.0,
+     0.011834319526627219
+    ],
+    "F_norm": [
+     0.0,
+     0.0
+    ],
+    "D_sym": [
+     0.042097499999999996,
+     0.061702500000000014
+    ],
+    "G2_cv": [
+     -0.028531467068610743,
+     -0.021899170335683286
+    ]
+   },
+   "inside_natural": {
+    "S": true,
+    "F_norm": true,
+    "D_sym": false,
+    "G2_cv": true
+   },
+   "n_inside": 3,
+   "distance_to_generated": {
+    "NAIBBE": 2.0525986051507674,
+    "TIMM": 3.216395392466987,
+    "SHUF_V": 0.0
+   },
+   "nearest_generated": "SHUF_V",
+   "verdict": "natural-like"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "ZL|vert": {
+  "pages": 119,
+  "unites": 338,
+  "ecart_max": 3.667,
+  "unite_en_tete": "debut aii",
+  "part_moyenne_avec": 0.0145,
+  "part_moyenne_sans": 0.0048,
+  "p_cahier_langue": 0.06,
+  "p_bifeuillet": 0.078,
+  "cinq_premiers": [
+   [
+    "debut aii",
+    3.67
+   ],
+   [
+    "debut ai",
+    3.54
+   ],
+   [
+    "fin ls",
+    2.72
+   ],
+   [
+    "debut a",
+    2.58
+   ],
+   [
+    "debut dl",
+    2.57
+   ]
+  ],
+  "puissance": {
+   "0.05/0.01": 1.0,
+   "0.03/0.01": 1.0,
+   "0.02/0.005": 0.99
+  }
+ },
+ "ZL|dessin_grand": {
+  "pages": 119,
+  "unites": 338,
+  "ecart_max": 3.072,
+  "unite_en_tete": "debut aii",
+  "part_moyenne_avec": 0.0138,
+  "part_moyenne_sans": 0.0055,
+  "p_cahier_langue": 0.5217,
+  "p_bifeuillet": 0.5547,
+  "cinq_premiers": [
+   [
+    "debut aii",
+    3.07
+   ],
+   [
+    "debut ai",
+    2.97
+   ],
+   [
+    "debut de",
+    -2.91
+   ],
+   [
+    "fin he",
+    -2.7
+   ],
+   [
+    "fin e",
+    -2.61
+   ]
+  ],
+  "puissance": {
+   "0.05/0.01": 1.0,
+   "0.03/0.01": 1.0,
+   "0.02/0.005": 1.0
+  }
+ },
+ "IT|vert": {
+  "pages": 119,
+  "unites": 332,
+  "ecart_max": 2.833,
+  "unite_en_tete": "fin ody",
+  "part_moyenne_avec": 0.027,
+  "part_moyenne_sans": 0.0451,
+  "p_cahier_langue": 0.7531,
+  "p_bifeuillet": 0.8506,
+  "cinq_premiers": [
+   [
+    "fin ody",
+    -2.83
+   ],
+   [
+    "debut ai",
+    2.81
+   ],
+   [
+    "debut aii",
+    2.8
+   ],
+   [
+    "debut sai",
+    2.63
+   ],
+   [
+    "debut or",
+    2.59
+   ]
+  ]
+ },
+ "IT|dessin_grand": {
+  "pages": 119,
+  "unites": 332,
+  "ecart_max": 3.117,
+  "unite_en_tete": "fin e",
+  "part_moyenne_avec": 0.0014,
+  "part_moyenne_sans": 0.0055,
+  "p_cahier_langue": 0.4468,
+  "p_bifeuillet": 0.4538,
+  "cinq_premiers": [
+   [
+    "fin e",
+    -3.12
+   ],
+   [
+    "debut de",
+    -2.96
+   ],
+   [
+    "debut ai",
+    2.68
+   ],
+   [
+    "debut aii",
+    2.61
+   ],
+   [
+    "debut otc",
+    -2.54
+   ]
+  ]
+ }
+}

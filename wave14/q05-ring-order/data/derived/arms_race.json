@@ -1,0 +1,26 @@
+{
+ "ZL": {
+  "R0": {
+   "positive": 971,
+   "tied": 0,
+   "negative": 29
+  },
+  "R1": {
+   "positive": 992,
+   "tied": 0,
+   "negative": 8
+  }
+ },
+ "s159_decoy": {
+  "R0": {
+   "positive": 1000,
+   "tied": 0,
+   "negative": 0
+  },
+  "R1": {
+   "positive": 341,
+   "tied": 40,
+   "negative": 619
+  }
+ }
+}

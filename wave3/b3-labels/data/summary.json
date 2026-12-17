@@ -1,0 +1,50 @@
+{
+  "ZL": {
+    "pages_total": 226,
+    "pages_with_labels": 56,
+    "label_loci": 557,
+    "tokens": 602,
+    "unique_token_types": 467,
+    "single_char_tokens": 75,
+    "tokens_with_question_mark": 11,
+    "multiword_loci": 43,
+    "empty_cleaned_loci": 9,
+    "loci_by_section": {
+      "herbal": 87,
+      "astronomical": 120,
+      "balneological": 115,
+      "pharmaceutical": 234,
+      "text": 1
+    },
+    "tokens_by_section": {
+      "herbal": 87,
+      "astronomical": 141,
+      "balneological": 125,
+      "pharmaceutical": 247,
+      "text": 2
+    }
+  },
+  "IT": {
+    "pages_total": 225,
+    "pages_with_labels": 52,
+    "label_loci": 547,
+    "tokens": 603,
+    "unique_token_types": 461,
+    "single_char_tokens": 80,
+    "tokens_with_question_mark": 16,
+    "multiword_loci": 50,
+    "empty_cleaned_loci": 0,
+    "loci_by_section": {
+      "herbal": 83,
+      "astronomical": 118,
+      "balneological": 115,
+      "pharmaceutical": 231
+    },
+    "tokens_by_section": {
+      "herbal": 87,
+      "astronomical": 137,
+      "balneological": 127,
+      "pharmaceutical": 252
+    }
+  }
+}

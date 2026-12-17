@@ -1,0 +1,30 @@
+{
+ "ZL": {
+  "two_p<-k_f<-k": 16.387,
+  "full_3df": 16.025,
+  "two_p<-t_f<-k": 15.63,
+  "pair_f<-k": 14.705,
+  "pair_p<-k": 13.057,
+  "two_p<-k_f<-t": 12.737,
+  "oneleg_vs_twoleg": 10.685,
+  "pair_t<-k": 5.695,
+  "pair_p<-f": 1.436,
+  "pair_p<-t": 0.73,
+  "null": 0.0,
+  "pair_f<-t": -0.501
+ },
+ "IT": {
+  "full_3df": 16.461,
+  "two_p<-t_f<-k": 16.211,
+  "two_p<-k_f<-k": 15.676,
+  "pair_f<-k": 14.67,
+  "two_p<-k_f<-t": 14.375,
+  "pair_p<-k": 13.462,
+  "oneleg_vs_twoleg": 12.369,
+  "pair_t<-k": 5.0,
+  "pair_p<-t": 1.219,
+  "pair_f<-t": 0.602,
+  "pair_p<-f": 0.264,
+  "null": 0.0
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "ZL": {
+    "pages": 226,
+    "label_loci_all": 892,
+    "label_tokens_all": 1029,
+    "label_loci_strict_b3": 557,
+    "label_tokens_strict_b3": 602
+  },
+  "IT": {
+    "pages": 225,
+    "label_loci_all": 882,
+    "label_tokens_all": 1039,
+    "label_loci_strict_b3": 547,
+    "label_tokens_strict_b3": 603
+  }
+}

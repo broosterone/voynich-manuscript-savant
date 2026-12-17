@@ -1,0 +1,593 @@
+Huth's reading of f116v: "gâs" as "ganz" confirmed in medieval German corpus
+
+Forums & research tools Forums
+
+Blogosphere reader
+
+Folio browser
+
+Image extractor
+
+Portal
+
+Curated threads
+
+Search
+
+Help
+
+Connections
+
+Hello There, Guest! Login Register
+
+Login
+
+Username/Email:
+
+Password:
+
+Lost Password?
+
+Remember me
+
+The Voynich Ninja
+›
+
+Voynich Research
+›
+
+Marginalia
+
+« Previous
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Next »
+
+Huth's reading of f116v: "gâs" as "ganz" confirmed in medieval German corpus
+
+Pages (5):
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Next »
+
+Thread modes
+
+Huth's reading of f116v: "gâs" as "ganz" confirmed in medieval German corpus
+
+Torsten
+
+Scriba Praepositus
+
+Posts: 694 Threads: 43
+Member details
+
+Posts: 694
+
+Threads: 43
+
+Thanks Received: 450 in 221 posts
+
+Thanks Given: 30
+
+Thanks Received: 450 in 221 posts
+
+Thanks Given: 30
+-->
+Joined: Jan 2016
+
+Reputation:
+3
+
+Location: Germany
+
+Country:
+
+#1
+
+14-03-2026, 10:46 PM
+(This post was last modified: 15-03-2026, 12:54 AM by Torsten .)
+
+In his presentation at the Voynich Zoom on March 11, Volkhard Huth proposed reading part of You are not allowed to view links. Register or Login to view. as "so nim gâs mich," interpreting "gâs" as an East Central German dialectal form of "ganz" (wholly, completely), yielding "so nimm mich ganz."
+
+I was able to verify this reading using the Reference Corpus of Middle High German / Early New High German (Referenzkorpus Mittelhochdeutsch) hosted at Ruhr-Universität Bochum. The corpus contains three instances of "gâs" used as an adverb meaning "ganz":
+
+1. "den vrouwin Und îlte des gâs zouwin"
+
+2. "den hiez er bindin Und bat im gâs ir uindin"
+
+3. "Sie azin gâs un̄ quamin"
+
+Notably, all three instances are spelled with a long-s in word-final position.
+
+In each case, "gâs" functions as the adverb "ganz" (wholly, entirely, completely). All three instances come from the same text, classified as "omd" — ostmitteldeutsch (East Central German). This is the dialect region that includes Thuringia, Saxony, and the area around Prague and Vienna. The corpus evidence shows that "gâs" with word-final long-s is attested. This means "gâs mich" can be read as two separate words — the adverb "gâs" (ganz, wholly) and the pronoun "mich" (me) — yielding "so nim gâs mich": "so take me wholly."
+
+The form "gâs" for "ganz" is therefore attested in medieval East Central German — the dialect region consistent with Huth's proposed geographical origin of the manuscript.
+
+Sources:
+
+You are not allowed to view links. Register or Login to view.
+
+You are not allowed to view links. Register or Login to view.
+
+You are not allowed to view links. Register or Login to view.
+
+Reply
+
+The following 1 user says Thank You to Torsten for this post: 1 user says Thank You to Torsten for this post
+
+• JustAnotherTheory
+
+Find
+
+Reply
+
+oeesordy
+
+Banned
+
+Posts: 133 Threads: 11
+Member details
+
+Posts: 133
+
+Threads: 11
+
+Thanks Received: 11 in 7 posts
+
+Thanks Given: 27
+
+Thanks Received: 11 in 7 posts
+
+Thanks Given: 27
+-->
+Joined: Mar 2026
+
+Location: United States
+
+#2
+
+15-03-2026, 01:13 AM
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+oeesordy
+
+Banned
+
+Posts: 133 Threads: 11
+Member details
+
+Posts: 133
+
+Threads: 11
+
+Thanks Received: 11 in 7 posts
+
+Thanks Given: 27
+
+Thanks Received: 11 in 7 posts
+
+Thanks Given: 27
+-->
+Joined: Mar 2026
+
+Location: United States
+
+#3
+
+15-03-2026, 01:43 AM
+(This post was last modified: 15-03-2026, 02:10 AM by oeesordy .)
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+Bernd
+
+Scriba Praepositus
+
+Posts: 490 Threads: 14
+Member details
+
+Posts: 490
+
+Threads: 14
+
+Thanks Received: 384 in 218 posts
+
+Thanks Given: 136
+
+Thanks Received: 384 in 218 posts
+
+Thanks Given: 136
+-->
+Joined: Aug 2021
+
+Reputation:
+1
+
+Country:
+
+#4
+
+15-03-2026, 01:44 AM
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+ReneZ
+
+Armoire
+
+Posts: 4,494 Threads: 170
+Member details
+
+Posts: 4,494
+
+Threads: 170
+
+Thanks Received: 3,324 in 1,870 posts
+
+Thanks Given: 579
+
+Thanks Received: 3,324 in 1,870 posts
+
+Thanks Given: 579
+-->
+Joined: Jan 2016
+
+Reputation:
+10
+
+Country:
+
+#5
+
+15-03-2026, 02:10 AM
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+Torsten
+
+Scriba Praepositus
+
+Posts: 694 Threads: 43
+Member details
+
+Posts: 694
+
+Threads: 43
+
+Thanks Received: 450 in 221 posts
+
+Thanks Given: 30
+
+Thanks Received: 450 in 221 posts
+
+Thanks Given: 30
+-->
+Joined: Jan 2016
+
+Reputation:
+3
+
+Location: Germany
+
+Country:
+
+#6
+
+15-03-2026, 02:11 AM
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+Torsten
+
+Scriba Praepositus
+
+Posts: 694 Threads: 43
+Member details
+
+Posts: 694
+
+Threads: 43
+
+Thanks Received: 450 in 221 posts
+
+Thanks Given: 30
+
+Thanks Received: 450 in 221 posts
+
+Thanks Given: 30
+-->
+Joined: Jan 2016
+
+Reputation:
+3
+
+Location: Germany
+
+Country:
+
+#7
+
+15-03-2026, 02:23 AM
+(This post was last modified: 15-03-2026, 09:38 AM by Torsten .)
+
+Register or login to view the content
+
+Reply
+
+The following 1 user says Thank You to Torsten for this post: 1 user says Thank You to Torsten for this post
+
+• oeesordy
+
+Find
+
+Reply
+
+oeesordy
+
+Banned
+
+Posts: 133 Threads: 11
+Member details
+
+Posts: 133
+
+Threads: 11
+
+Thanks Received: 11 in 7 posts
+
+Thanks Given: 27
+
+Thanks Received: 11 in 7 posts
+
+Thanks Given: 27
+-->
+Joined: Mar 2026
+
+Location: United States
+
+#8
+
+15-03-2026, 03:42 AM
+(This post was last modified: 15-03-2026, 03:51 AM by oeesordy .)
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+Koen G
+
+Moderator
+
+Posts: 10,719 Threads: 442
+Member details
+
+Posts: 10,719
+
+Threads: 442
+
+Thanks Received: 5,203 in 2,919 posts
+
+Thanks Given: 5048
+
+Thanks Received: 5,203 in 2,919 posts
+
+Thanks Given: 5048
+-->
+Joined: Mar 2016
+
+Reputation:
+11
+
+Country:
+
+#9
+
+15-03-2026, 11:17 AM
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+Bernd
+
+Scriba Praepositus
+
+Posts: 490 Threads: 14
+Member details
+
+Posts: 490
+
+Threads: 14
+
+Thanks Received: 384 in 218 posts
+
+Thanks Given: 136
+
+Thanks Received: 384 in 218 posts
+
+Thanks Given: 136
+-->
+Joined: Aug 2021
+
+Reputation:
+1
+
+Country:
+
+#10
+
+15-03-2026, 11:31 AM
+(This post was last modified: 15-03-2026, 11:41 AM by Bernd .)
+
+Register or login to view the content
+
+Reply
+
+•
+
+Find
+
+Reply
+
+« Next Oldest | Next Newest »
+
+Pages (5):
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Next »
+
+Possibly Related Threads…
+
+Thread
+Author
+Replies
+Views
+Last Post
+
+How is [x] used in medieval German?
+Koen G
+28
+28,925
+
+30-09-2023, 07:03 PM
+
+Last Post : Battler
+
+View a Printable Version
+
+Forum Jump:
+
+Private Messages
+User Control Panel
+Who's Online
+Search
+Forum Home
+
+Voynich Research
+
+-- News
+
+-- Curated threads
+
+-- Theories & Solutions
+
+---- The Slop Bucket
+
+-- Astrology & Astronomy
+
+-- Analysis of the text
+
+-- Marginalia
+
+-- Physical material
+
+-- Imagery
+
+-- Provenance & history
+
+-- Voynich Talk
+
+Water Cooler
+
+-- Fiction, Comics, Films & Videos, Games & other Media
+
+Users browsing this thread: 1 Guest(s)
+
+Contact Us
+
+The Voynich Ninja
+
+Return to Top
+
+Lite (Archive) Mode
+
+Mark all forums read
+
+RSS Syndication
+
+Current time: 16-12-2026, 05:19 PM
+
+Powered By MyBB , © 2002-2026 MyBB Group .
+
+Linear Mode
+Threaded Mode

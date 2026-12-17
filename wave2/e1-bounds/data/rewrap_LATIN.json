@@ -1,0 +1,57 @@
+{
+  "name": "LATIN",
+  "input": "data/latin_pg218.txt",
+  "config": {
+    "name": "LATIN",
+    "input": "data/latin_pg218.txt",
+    "format": "text",
+    "out": "data/rewrap_LATIN.json",
+    "seed": 20261216,
+    "n_perm": 999,
+    "n_boot": 200,
+    "n_perm_boot": 5,
+    "truncate": 0,
+    "rewrap_lengths": "data/zl_line_lengths.txt",
+    "rewrap_seed": 20261216
+  },
+  "full": {
+    "n_words": 20547,
+    "n_lines": 3123,
+    "stats": {
+      "edge": {
+        "kind": "edge",
+        "n": 17657,
+        "n_perm": 999,
+        "obs_mi": 0.6327968637976056,
+        "null_mean": 0.05264163675241765,
+        "null_sd": 0.0018699019495875438,
+        "delta": 0.580155227045188,
+        "p": 0.001,
+        "normalised": 0.1890026414977572,
+        "bootstrap": {
+          "boot_mean": 0.6080614904304376,
+          "ci99_lo": 0.5884747518517376,
+          "ci99_median": 0.6084005037709446,
+          "ci99_hi": 0.6302428637656494
+        }
+      },
+      "dep": {
+        "kind": "dep",
+        "n": 17424,
+        "n_perm": 999,
+        "obs_mi": 0.0518375402476405,
+        "null_mean": 0.022731061858282886,
+        "null_sd": 0.0014940944852745491,
+        "delta": 0.029106478389357614,
+        "p": 0.001,
+        "normalised": 0.008835720099030156,
+        "bootstrap": {
+          "boot_mean": 0.039445130703773895,
+          "ci99_lo": 0.030941347656640535,
+          "ci99_median": 0.03903741697255264,
+          "ci99_hi": 0.048594052724332044
+        }
+      }
+    }
+  }
+}

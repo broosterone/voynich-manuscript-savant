@@ -1,0 +1,2 @@
+temoin {"test_bits": 7.02971, "train_bits": 4.43855, "symboles": 3243, "gardes": 164, "fenetres_test": 149, "lettres_train": 11125, "mots_exacts_parmi_lus": 0.0143, "part_lue": 0.559, "extrait": "l e t ? ? ? ? ? ? i ? g x ? u i m ? ? ? ? e ? ? ?"}
+saved /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave15/q54/src/../data/solver_mot_1000.json

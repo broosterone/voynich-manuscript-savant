@@ -1,0 +1,63 @@
+IT-strict suf1 K 13 M22 95 95 null 94.11 p 0.4079601990049751
+IT-strict suf2 K 13 M22 92 92 null 92.87 p 0.8805970149253731
+IT-strict suf3 K 13 M22 88 88 null 86.4 p 0.36318407960199006
+IT-strict stem2 K 13 M22 65 66 null 37.56 p 0.004975124378109453
+IT-strict pref2 K 13 M22 94 94 null 92.06 p 0.21393034825870647
+IT-strict edit1 K 13 M22 86 86 null 94.2 p 1.0
+IT-strict suf2-short K 13 M22 91 91 null 91.64 p 0.7412935323383084
+ZL-strict suf1 K 13 M22 93 95 null 94.96 p 0.9601990049751243
+ZL-strict suf2 K 13 M22 87 95 null 94.98 p 0.9800995024875622
+ZL-strict suf3 K 13 M22 87 93 null 94.08 p 0.9701492537313433
+ZL-strict stem2 K 13 M22 63 86 null 82.25 p 0.05472636815920398
+ZL-strict pref2 K 13 M22 94 95 null 94.73 p 0.7611940298507462
+ZL-strict edit1 K 13 M22 84 95 null 94.88 p 0.8905472636815921
+ZL-strict suf2-short K 13 M22 88 95 null 94.92 p 0.9253731343283582
+ZL-join suf1 K 13 M22 93 95 null 94.81 p 0.8159203980099502
+ZL-join suf2 K 13 M22 89 94 null 94.53 p 0.9552238805970149
+ZL-join suf3 K 13 M22 88 91 null 91.82 p 0.8059701492537313
+ZL-join stem2 K 13 M22 63 78 null 62.57 p 0.004975124378109453
+ZL-join pref2 K 13 M22 94 94 null 93.89 p 0.6965174129353234
+ZL-join edit1 K 13 M22 89 92 null 94.89 p 1.0
+ZL-join suf2-short K 13 M22 90 93 null 93.94 p 0.945273631840796
+ZL-split suf1 K 13 M22 93 95 null 94.72 p 0.7562189054726368
+ZL-split suf2 K 13 M22 88 93 null 94.25 p 0.9800995024875622
+ZL-split suf3 K 13 M22 86 91 null 90.97 p 0.6119402985074627
+ZL-split stem2 K 13 M22 64 79 null 64.52 p 0.014925373134328358
+ZL-split pref2 K 13 M22 94 94 null 93.86 p 0.6368159203980099
+ZL-split edit1 K 13 M22 83 86 null 94.55 p 1.0
+ZL-split suf2-short K 13 M22 89 93 null 93.76 p 0.9353233830845771
+K20 IT-strict suf2 {'M22_wild0': 89, 'M22_wild0_p': 0.9601990049751243, 'M22_wild0_null_mean': 91.4, 'M22_wild0_witness': [[0, 3], [1, 4]], 'M22_wild1': 89, 'M22_wild1_p': 0.9751243781094527, 'M22_wild1_null_mean': 91.6, 'M22_wild1_witness': [[0, 3], [1, 4]]}
+K20 IT-strict stem2 {'M22_wild0': 65, 'M22_wild0_p': 0.004975124378109453, 'M22_wild0_null_mean': 37.72, 'M22_wild0_witness': [[0, 1], [2, 19]], 'M22_wild1': 66, 'M22_wild1_p': 0.004975124378109453, 'M22_wild1_null_mean': 39.3, 'M22_wild1_witness': [[0, 1], [2, 19]]}
+K20 IT-strict edit1 {'M22_wild0': 85, 'M22_wild0_p': 1.0, 'M22_wild0_null_mean': 93.94, 'M22_wild0_witness': [[0, 1], [3, 19]], 'M22_wild1': 85, 'M22_wild1_p': 1.0, 'M22_wild1_null_mean': 93.86, 'M22_wild1_witness': [[0, 1], [3, 19]]}
+K20 ZL-strict suf2 {'M22_wild0': 84, 'M22_wild0_p': 1.0, 'M22_wild0_null_mean': 88.81, 'M22_wild0_witness': [[0, 2], [1, 3]], 'M22_wild1': 94, 'M22_wild1_p': 1.0, 'M22_wild1_null_mean': 94.94, 'M22_wild1_witness': [[0, 2], [1, 3]]}
+K20 ZL-strict stem2 {'M22_wild0': 63, 'M22_wild0_p': 0.004975124378109453, 'M22_wild0_null_mean': 35.87, 'M22_wild0_witness': [[0, 1], [2, 19]], 'M22_wild1': 86, 'M22_wild1_p': 0.07462686567164178, 'M22_wild1_null_mean': 82.93, 'M22_wild1_witness': [[0, 1], [2, 19]]}
+K20 ZL-strict edit1 {'M22_wild0': 82, 'M22_wild0_p': 1.0, 'M22_wild0_null_mean': 93.32, 'M22_wild0_witness': [[0, 1], [4, 19]], 'M22_wild1': 95, 'M22_wild1_p': 0.8706467661691543, 'M22_wild1_null_mean': 94.86, 'M22_wild1_witness': [[0, 1], [5, 19]]}
+PRED IT-strict suf1 {'fit_max': 45, 'check_cov': 38, 'witness': [[0, 2], [1, 3]], 'null_mean': 39.92, 'null_max': 47, 'p_check': 0.79, 'draws': 199}
+PRED IT-strict suf2 {'fit_max': 45, 'check_cov': 39, 'witness': [[0, 2], [1, 12]], 'null_mean': 38.48, 'null_max': 47, 'p_check': 0.64, 'draws': 199}
+PRED IT-strict suf3 {'fit_max': 42, 'check_cov': 32, 'witness': [[0, 2], [1, 12]], 'null_mean': 36.19, 'null_max': 44, 'p_check': 0.895, 'draws': 199}
+PRED IT-strict stem2 {'fit_max': 33, 'check_cov': 32, 'witness': [[0, 1], [2, 12]], 'null_mean': 33.2, 'null_max': 41, 'p_check': 0.715, 'draws': 199}
+PRED IT-strict pref2 {'fit_max': 44, 'check_cov': 41, 'witness': [[0, 2], [1, 12]], 'null_mean': 40.72, 'null_max': 48, 'p_check': 0.535, 'draws': 199}
+PRED IT-strict edit1 {'fit_max': 42, 'check_cov': 48, 'witness': [[0, 1], [2, 12]], 'null_mean': 49.9, 'null_max': 50, 'p_check': 1.0, 'draws': 199}
+PRED IT-strict suf2-short {'fit_max': 45, 'check_cov': 39, 'witness': [[0, 1], [2, 12]], 'null_mean': 40.01, 'null_max': 47, 'p_check': 0.74, 'draws': 199}
+PRED ZL-strict suf1 {'fit_max': 45, 'check_cov': 44, 'witness': [[0, 1], [2, 3]], 'null_mean': 47.69, 'null_max': 50, 'p_check': 1.0, 'draws': 199}
+PRED ZL-strict suf2 {'fit_max': 45, 'check_cov': 40, 'witness': [[0, 2], [1, 3]], 'null_mean': 46.05, 'null_max': 50, 'p_check': 0.995, 'draws': 199}
+PRED ZL-strict suf3 {'fit_max': 45, 'check_cov': 45, 'witness': [[0, 2], [1, 12]], 'null_mean': 46.11, 'null_max': 50, 'p_check': 0.79, 'draws': 199}
+PRED ZL-strict stem2 {'fit_max': 43, 'check_cov': 43, 'witness': [[0, 1], [2, 12]], 'null_mean': 46.01, 'null_max': 50, 'p_check': 0.965, 'draws': 199}
+PRED ZL-strict pref2 {'fit_max': 45, 'check_cov': 46, 'witness': [[0, 1], [2, 12]], 'null_mean': 46.65, 'null_max': 50, 'p_check': 0.695, 'draws': 199}
+PRED ZL-strict edit1 {'fit_max': 45, 'check_cov': 49, 'witness': [[0, 1], [2, 12]], 'null_mean': 49.97, 'null_max': 50, 'p_check': 1.0, 'draws': 199}
+PRED ZL-strict suf2-short {'fit_max': 45, 'check_cov': 40, 'witness': [[0, 1], [2, 3]], 'null_mean': 46.14, 'null_max': 50, 'p_check': 0.995, 'draws': 199}
+PRED ZL-join suf1 {'fit_max': 45, 'check_cov': 42, 'witness': [[0, 3], [1, 2]], 'null_mean': 45.86, 'null_max': 50, 'p_check': 0.96, 'draws': 199}
+PRED ZL-join suf2 {'fit_max': 44, 'check_cov': 43, 'witness': [[0, 1], [3, 12]], 'null_mean': 44.01, 'null_max': 50, 'p_check': 0.66, 'draws': 199}
+PRED ZL-join suf3 {'fit_max': 44, 'check_cov': 42, 'witness': [[0, 1], [2, 12]], 'null_mean': 44.51, 'null_max': 49, 'p_check': 0.9, 'draws': 199}
+PRED ZL-join stem2 {'fit_max': 39, 'check_cov': 39, 'witness': [[0, 1], [2, 12]], 'null_mean': 42.86, 'null_max': 48, 'p_check': 0.98, 'draws': 199}
+PRED ZL-join pref2 {'fit_max': 45, 'check_cov': 45, 'witness': [[0, 2], [1, 12]], 'null_mean': 45.95, 'null_max': 50, 'p_check': 0.785, 'draws': 199}
+PRED ZL-join edit1 {'fit_max': 44, 'check_cov': 49, 'witness': [[0, 1], [2, 12]], 'null_mean': 49.97, 'null_max': 50, 'p_check': 1.0, 'draws': 199}
+PRED ZL-join suf2-short {'fit_max': 44, 'check_cov': 43, 'witness': [[0, 1], [2, 12]], 'null_mean': 44.69, 'null_max': 50, 'p_check': 0.79, 'draws': 199}
+PRED ZL-split suf1 {'fit_max': 45, 'check_cov': 47, 'witness': [[0, 2], [1, 3]], 'null_mean': 45.78, 'null_max': 50, 'p_check': 0.37, 'draws': 199}
+PRED ZL-split suf2 {'fit_max': 45, 'check_cov': 43, 'witness': [[0, 2], [1, 12]], 'null_mean': 43.88, 'null_max': 50, 'p_check': 0.685, 'draws': 199}
+PRED ZL-split suf3 {'fit_max': 43, 'check_cov': 44, 'witness': [[0, 1], [2, 12]], 'null_mean': 43.88, 'null_max': 49, 'p_check': 0.59, 'draws': 199}
+PRED ZL-split stem2 {'fit_max': 39, 'check_cov': 39, 'witness': [[0, 1], [2, 12]], 'null_mean': 42.68, 'null_max': 48, 'p_check': 0.935, 'draws': 199}
+PRED ZL-split pref2 {'fit_max': 45, 'check_cov': 45, 'witness': [[0, 2], [1, 12]], 'null_mean': 45.62, 'null_max': 50, 'p_check': 0.73, 'draws': 199}
+PRED ZL-split edit1 {'fit_max': 41, 'check_cov': 49, 'witness': [[0, 1], [4, 12]], 'null_mean': 49.96, 'null_max': 50, 'p_check': 0.995, 'draws': 199}
+PRED ZL-split suf2-short {'fit_max': 45, 'check_cov': 45, 'witness': [[0, 2], [1, 12]], 'null_mean': 44.27, 'null_max': 49, 'p_check': 0.54, 'draws': 199}
+saved

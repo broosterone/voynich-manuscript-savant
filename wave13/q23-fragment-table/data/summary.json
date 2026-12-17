@@ -1,0 +1,77 @@
+{
+  "n_latin": 8999,
+  "n_voynich": 38983,
+  "n_voynich_prose": 37615,
+  "n_voynich_types": 8164,
+  "n_latin_types": 4177,
+  "latin_H_word": 10.770922582207575,
+  "latin_H_call": 2.9836899802866763,
+  "latin_residual_bits_per_word": 7.787232601920898,
+  "voynich_H_word": 10.40861600002558,
+  "voynich_H_call": 1.9778740391555956,
+  "voynich_residual_bits_per_word": 8.430741960869984,
+  "codex_table_unique_decipherable": true,
+  "prefix_free_unique_decipherable": true,
+  "voynich_top_calls": [
+    {
+      "call": "('o', False)",
+      "tokens": 18974,
+      "types": 4069,
+      "top_words": "ol; chol; or; qokeey; qokeedy"
+    },
+    {
+      "call": "('e', False)",
+      "tokens": 8049,
+      "types": 1831,
+      "top_words": "chedy; shedy; chey; shey; cheey"
+    },
+    {
+      "call": "('a', False)",
+      "tokens": 7270,
+      "types": 1330,
+      "top_words": "daiin; aiin; ar; dar; al"
+    },
+    {
+      "call": "('-', False)",
+      "tokens": 3204,
+      "types": 387,
+      "top_words": "y; dy; l; chy; r"
+    },
+    {
+      "call": "('o', True)",
+      "tokens": 577,
+      "types": 271,
+      "top_words": "chos; os; oteos; ols; okees"
+    },
+    {
+      "call": "('-', True)",
+      "tokens": 423,
+      "types": 33,
+      "top_words": "s; chs; ls; shs; dys"
+    },
+    {
+      "call": "('e', True)",
+      "tokens": 349,
+      "types": 143,
+      "top_words": "ches; chees; cheos; shes; sheos"
+    },
+    {
+      "call": "('a', True)",
+      "tokens": 96,
+      "types": 61,
+      "top_words": "as; dals; als; das; ais"
+    },
+    {
+      "call": "('i', False)",
+      "tokens": 35,
+      "types": 34,
+      "top_words": "ih; cthiar; lchiody; iiin; ithor"
+    },
+    {
+      "call": "('u', False)",
+      "tokens": 4,
+      "types": 3,
+      "top_words": "du; tu; u"
+    }
+  ]
+}

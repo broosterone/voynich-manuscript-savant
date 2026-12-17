@@ -1,0 +1,101 @@
+{
+ "cut": "trois",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "balayages": 1000,
+ "shuffle": null,
+ "transcription": "IT",
+ "temoin": {
+  "test_bits": 5.31459,
+  "train_bits": 4.80989,
+  "symboles": 1155,
+  "gardes": 301,
+  "fenetres_test": 1946,
+  "lettres_train": 22426,
+  "graines": [
+   [
+    1,
+    4.80989,
+    5.31459
+   ],
+   [
+    5,
+    4.91023,
+    5.81894
+   ],
+   [
+    2,
+    4.91933,
+    5.85338
+   ],
+   [
+    6,
+    4.92376,
+    5.80103
+   ],
+   [
+    4,
+    4.92842,
+    5.79099
+   ],
+   [
+    3,
+    4.93295,
+    5.70378
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.6909,
+  "part_lue": 0.783,
+  "extrait": "hi ?u de ta ?u r?i u s n te r u r? tc s t? t u ?u re n i n m ti"
+ },
+ "voynich": {
+  "test_bits": 5.71351,
+  "train_bits": 4.982,
+  "symboles": 1254,
+  "gardes": 298,
+  "fenetres_test": 2416,
+  "lettres_train": 22420,
+  "graines": [
+   [
+    3,
+    4.982,
+    5.71351
+   ],
+   [
+    1,
+    4.98271,
+    5.65091
+   ],
+   [
+    6,
+    4.98756,
+    5.72406
+   ],
+   [
+    2,
+    5.00042,
+    5.75684
+   ],
+   [
+    4,
+    5.00306,
+    5.74928
+   ],
+   [
+    5,
+    5.01424,
+    5.79509
+   ]
+  ],
+  "extrait": "?e dq ?i ?i ?? ?? i ?i t ?i t a ri ?i ? sq ne s ?e mi u a s i re"
+ },
+ "secondes": 133.3
+}

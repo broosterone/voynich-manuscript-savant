@@ -1,0 +1,52 @@
+[
+ {
+  "wave": 16,
+  "id": "Q08",
+  "question": "How weak an effect could still hide in the line-final comparison?",
+  "metric": "power at calibration weight 1.25",
+  "value": "0.32 (ZL), 0.46 (IT); 80% only at weight 1.4-1.5",
+  "control": "S155 counts reproduced exactly: 104 points vs 101.63575 (p=0.40115); calibration 22/353/1000",
+  "gain": "data exclude weight > 1.29-1.32; 2.6-2.8 manuscript copies needed",
+  "source": "wave16/q08/REPORT.md"
+ },
+ {
+  "wave": 16,
+  "id": "Q09",
+  "question": "Which information would justify restarting the decipherment?",
+  "metric": "false-positive rate of demonstrated alignment levels",
+  "value": "naive L1 'demonstrates' alignment on unrelated text in 100% of both negative witnesses; corrected L3 is calibrated (0-4%) and detects a true relation 93-100%",
+  "control": "positive control + two negative witnesses; exact power table",
+  "gain": "A (gloss alignment) is decisive only as a special case of B (held-out prediction); no candidate reaches B",
+  "source": "wave16/q09/REPORT.md"
+ },
+ {
+  "wave": 16,
+  "id": "Q12",
+  "question": "Can the scribe's reserved space be predicted from the line above?",
+  "metric": "alignment Z over 7,615 tall letters",
+  "value": "Z = 0.049 (p=0.963); blank presence 0.144 above vs 0.142 below (0.152/0.150 expected)",
+  "control": "calibrated power 0.876 for a 10%-of-lines mechanism, 1.000 at 25%; Allen glyph boxes",
+  "gain": "closed negatively",
+  "source": "wave16/q12/REPORT.md"
+ },
+ {
+  "wave": 16,
+  "id": "Q18",
+  "question": "Does the space above a first line follow the end of the previous paragraph (p f choice)?",
+  "metric": "sum of centred products S",
+  "value": "ZL S=146.36 vs null 96.32±8.32 (p=0.00005); IT S=137.97 vs 88.48 (p=0.00005); 6/6 sextiles positive",
+  "control": "neighbouring line ends p=0.92/0.99; simulated calibration 0.2% false alarms, 98.4% detection at OR 4",
+  "gain": "stratified OR 3.60 [2.48-5.05]",
+  "source": "wave16/q18/REPORT.md"
+ },
+ {
+  "wave": 16,
+  "id": "Q20",
+  "question": "Is the circle-presence word-table association selective, and can lines be assigned to hands?",
+  "metric": "AT table feasible in sign-inventory reallocations",
+  "value": "68,256/80,640 = 84.6% vs random-table median 93.2% (5th pct 77.6%); exclusive variant 0/80,640",
+  "control": "random role-set control; local f72 control 120/120",
+  "gain": "line-level hand 67.5% vs chance 32.6% (p=0.002); f72r underpowered (n=10)",
+  "source": "wave16/q20/REPORT.md"
+ }
+]

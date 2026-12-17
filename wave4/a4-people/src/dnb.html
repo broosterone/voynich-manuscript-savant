@@ -1,0 +1,163 @@
+
+
+
+
+
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>layout</title>
+</head>
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ověření přístupu</title>
+    <meta charset="UTF-8"/>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            max-width: 450px;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        #status {
+            color: #666;
+        }
+        #statusNote1 {
+            color: #666;
+            font-weight: bolder;
+        }
+        #statusNote2 {
+            color: #666;
+            font-weight: lighter;
+        }
+        .spinner {
+            margin: 20px auto;
+            width: 40px;
+            height: 40px;
+            border: 4px solid #e0e0e0;
+            border-top: 4px solid #3b82f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+
+</head>
+<body>
+<div class="container">
+    <h3>Probíhá ověření přístupu…</h3>
+    <div class="spinner"></div>
+    <p id="statusNote1">Ověřujeme, že jste člověk. Může to několik sekund trvat.</p>
+    <p id="statusNote2">Tato stránka používá službu zabezpečení k ochraně proti škodlivým botům. Zobrazuje se, než web ověří, že nejste bot.</p>
+    <p id="status">Počkejte prosím.</p>
+
+    <form id="powForm" method="post" action="/proarchiv_vade/human/verify">
+        <input type="hidden" name="nonce" value="2gRytin-KBYZ05vgpJJyng" />
+        <input type="hidden" id="solution" name="solution" value="" />
+    </form>
+</div>
+<script type="text/javascript">
+    (async function () {
+        const nonce = "2gRytin-KBYZ05vgpJJyng";
+        const bits = Number("15");
+        const statusEl = document.getElementById("status");
+        const solutionEl = document.getElementById("solution");
+        const form = document.getElementById("powForm");
+
+        // Jasná diagnostika pro mobil/HTTP:
+        // WebCrypto (crypto.subtle) je ve většině prohlížečů dostupné pouze v secure contextu (HTTPS nebo localhost).
+        if (!window.isSecureContext) {
+            statusEl.textContent = "Ověření nelze spustit: stránka není načtena přes HTTPS (secure context). Otevřete prosím aplikaci přes https://";
+            return;
+        }
+        if (!window.crypto || !crypto.subtle) {
+            statusEl.textContent = "Ověření nelze spustit: prohlížeč nemá dostupné WebCrypto (crypto.subtle). Zkuste aktualizovat prohlížeč nebo otevřít v plném Chrome.";
+            return;
+        }
+        if (typeof TextEncoder === "undefined") {
+            statusEl.textContent = "Ověření nelze spustit: prohlížeč nemá TextEncoder. Zkuste aktualizovat prohlížeč.";
+            return;
+        }
+        if (!nonce || !Number.isFinite(bits) || bits <= 0) {
+            statusEl.textContent = "Ověření nelze spustit: chybí parametry ověření (nonce/bits). Obnovte stránku.";
+            return;
+        }
+
+        function hasLeadingZeroBits(bytes, bits) {
+            const fullBytes = Math.floor(bits / 8);
+            const remBits = bits % 8;
+
+            for (let i = 0; i < fullBytes; i++) {
+                if (bytes[i] !== 0) return false;
+            }
+            if (remBits === 0) return true;
+
+            const mask = 0xFF << (8 - remBits);
+            return (bytes[fullBytes] & mask) === 0;
+        }
+
+        async function sha256(text) {
+            const enc = new TextEncoder();
+            const data = enc.encode(text);
+            const hashBuf = await crypto.subtle.digest("SHA-256", data);
+            return new Uint8Array(hashBuf);
+        }
+
+        statusEl.textContent = "Ověřuji…";
+
+        let i = 0;
+        while (true) {
+            const sol = String(i);
+            const h = await sha256(nonce + ":" + sol);
+            if (hasLeadingZeroBits(h, bits)) {
+                solutionEl.value = sol;
+                statusEl.textContent = "Hotovo, pokračuji…";
+                form.submit();
+                return;
+            }
+            i++;
+
+            // UI yield, ať to v mobilu nezamrzne
+            if (i % 200 === 0) {
+                statusEl.textContent = "Ověřuji… (" + i + ")";
+                await new Promise(r => setTimeout(r, 0));
+            }
+        }
+    })().catch(function (e) {
+        const statusEl = document.getElementById("status");
+        const msg = (e && e.message) ? e.message : String(e);
+        statusEl.textContent = "Ověření se nezdařilo: " + msg;
+    });
+</script>
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,48 @@
+== validation ==
+[synthetic topic       ] I_w=+0.2077 null=+0.0007+-0.0075 p=0.005 CI=[+0.172,+0.208] types=338 (4.6s)
+[synthetic iid Zipf    ] I_w=+0.0115 null=-0.0005+-0.0065 p=0.045 CI=[-0.009,+0.015] types=150 (5.4s)
+validation gate: PASS
+== primary: N=10000, 200-token segments, min_freq=10 ==
+[ZL                    ] I_w=+0.2574 null=+0.0003+-0.0095 p=0.005 CI=[+0.196,+0.288] types=172 (4.6s)
+[IT                    ] I_w=+0.2900 null=-0.0000+-0.0082 p=0.005 CI=[+0.218,+0.322] types=166 (4.7s)
+[LATIN                 ] I_w=+0.1397 null=-0.0000+-0.0105 p=0.005 CI=[+0.098,+0.154] types=158 (4.0s)
+[ITALIAN               ] I_w=+0.1088 null=-0.0008+-0.0071 p=0.005 CI=[+0.072,+0.122] types=143 (5.3s)
+[MACER                 ] I_w=+0.0541 null=+0.0003+-0.0096 p=0.005 CI=[+0.015,+0.068] types=180 (3.7s)
+[NAIBBE                ] I_w=-0.0324 null=-0.0001+-0.0110 p=1.000 CI=[-0.062,-0.023] types=116 (5.0s)
+== sensitivity: min_freq ==
+  mf=5 ZL       I_w=+0.2381
+  mf=5 IT       I_w=+0.2614
+  mf=5 LATIN    I_w=+0.1409
+  mf=5 ITALIAN  I_w=+0.1129
+  mf=5 MACER    I_w=+0.0562
+  mf=5 NAIBBE   I_w=-0.0248
+  mf=20 ZL       I_w=+0.2794
+  mf=20 IT       I_w=+0.3025
+  mf=20 LATIN    I_w=+0.1240
+  mf=20 ITALIAN  I_w=+0.0903
+  mf=20 MACER    I_w=+0.0535
+  mf=20 NAIBBE   I_w=-0.0321
+== sensitivity: segment size ==
+  seg=100 ZL       I_w=+0.2560
+  seg=100 IT       I_w=+0.2615
+  seg=100 LATIN    I_w=+0.1124
+  seg=100 ITALIAN  I_w=+0.1073
+  seg=100 MACER    I_w=+0.0418
+  seg=100 NAIBBE   I_w=-0.0275
+  seg=500 ZL       I_w=+0.2040
+  seg=500 IT       I_w=+0.1854
+  seg=500 LATIN    I_w=+0.1619
+  seg=500 ITALIAN  I_w=+0.1214
+  seg=500 MACER    I_w=+0.0562
+  seg=500 NAIBBE   I_w=-0.0104
+== sensitivity: page-matched segmentation ==
+  pages ZL       I_w=+0.2650 segs=110
+  pages IT       I_w=+0.2787 segs=111
+  pages LATIN    I_w=+0.0966 segs=110
+  pages ITALIAN  I_w=+0.1053 segs=110
+  pages MACER    I_w=+0.0632 segs=110
+  pages NAIBBE   I_w=-0.0190 segs=110
+== replication: full ZL/IT, real pages, min_freq=15, unweighted mean ==
+  ZL: mean=+0.3481 weighted=+0.4767 tokens=38623
+  IT: mean=+0.3545 weighted=+0.4920 tokens=37759
+wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave10/p-mz-test/data/results.json and /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave10/p-mz-test/data/results_primary.csv

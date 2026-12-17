@@ -1,0 +1,395 @@
+{
+ "R1": {
+  "ink_L5": {
+   "max_abs_z_delta": 0.6075929236821248,
+   "median_abs_z_delta": 0.08809222758117015,
+   "resolution_sensitive": false,
+   "median_ratio": 1.0085417195606845
+  },
+  "contrast": {
+   "max_abs_z_delta": 0.2870911976333548,
+   "median_abs_z_delta": 0.06195645779666156,
+   "resolution_sensitive": false,
+   "median_ratio": 0.9988481754707841
+  },
+  "stroke_radius": {
+   "max_abs_z_delta": null,
+   "median_abs_z_delta": null,
+   "resolution_sensitive": false,
+   "median_ratio": 1.0
+  },
+  "coverage": {
+   "max_abs_z_delta": 0.13903374530066204,
+   "median_abs_z_delta": 0.029823674169562546,
+   "resolution_sensitive": false,
+   "median_ratio": 1.0043332435305052
+  },
+  "ink_b": {
+   "max_abs_z_delta": 3612202.4590337262,
+   "median_abs_z_delta": 1080.0659262724762,
+   "resolution_sensitive": true,
+   "median_ratio": 1.0
+  },
+  "wash_b": {
+   "max_abs_z_delta": 0.8155825642850374,
+   "median_abs_z_delta": 0.14249533030180936,
+   "resolution_sensitive": false,
+   "median_ratio": 1.0121197212664543
+  },
+  "deep_frac": {
+   "max_abs_z_delta": 0.5297906994622644,
+   "median_abs_z_delta": 0.03229111688483798,
+   "resolution_sensitive": false,
+   "median_ratio": 0.9967286078269807
+  },
+  "stroke_radius25": {
+   "max_abs_z_delta": null,
+   "median_abs_z_delta": null,
+   "resolution_sensitive": false,
+   "median_ratio": 1.0
+  },
+  "cov25": {
+   "max_abs_z_delta": 0.3742587021842746,
+   "median_abs_z_delta": 0.03165999415651041,
+   "resolution_sensitive": false,
+   "median_ratio": 1.003782369944159
+  },
+  "bg_tile_sd": {
+   "max_abs_z_delta": 1.4268750957253429,
+   "median_abs_z_delta": 0.13585329813467087,
+   "resolution_sensitive": false,
+   "median_ratio": 1.0027035974182166
+  }
+ },
+ "D2_calls_restricted_12pages": {
+  "A1": [
+   {
+    "label": "40v",
+    "section": "herbal",
+    "metric": "coverage",
+    "value": 0.22162703154875718,
+    "z": 3.9803891822042985,
+    "dev": 0.11967209313094572,
+    "noise_floor": 0.006186156302431731,
+    "bg_L": 73.85926869590885
+   },
+   {
+    "label": "40v",
+    "section": "herbal",
+    "metric": "ink_b",
+    "value": 12.684079477325882,
+    "z": 194552541.7682698,
+    "dev": 13.635167340993053,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 73.85926869590885
+   },
+   {
+    "label": "75v",
+    "section": "balneological",
+    "metric": "ink_b",
+    "value": 6.231900206365488,
+    "z": 102490020.95593165,
+    "dev": 7.18298807003266,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 73.9274141051309
+   },
+   {
+    "label": "82v",
+    "section": "balneological",
+    "metric": "ink_b",
+    "value": 0.7901416715359821,
+    "z": 24844625.915026326,
+    "dev": 1.7412295352031537,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 72.60888224273488
+   },
+   {
+    "label": "93v",
+    "section": "pharmaceutical",
+    "metric": "ink_b",
+    "value": -0.19417585081775712,
+    "z": 10799952.234694462,
+    "dev": 0.7569120128494145,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 72.62701725668073
+   },
+   {
+    "label": "95v",
+    "section": "pharmaceutical",
+    "metric": "coverage",
+    "value": 0.22121311180422265,
+    "z": 3.966621881655429,
+    "dev": 0.11925817338641119,
+    "noise_floor": 0.006186156302431731,
+    "bg_L": 74.50991418129227
+   },
+   {
+    "label": "95v",
+    "section": "pharmaceutical",
+    "metric": "ink_b",
+    "value": 12.030900532206633,
+    "z": 185232698.3938201,
+    "dev": 12.981988395873804,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 74.50991418129227
+   },
+   {
+    "label": "104r",
+    "section": "recipes",
+    "metric": "ink_b",
+    "value": 0.014045002928830819,
+    "z": 13770938.606366487,
+    "dev": 0.9651328665960024,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 76.05533640219973
+   },
+   {
+    "label": "116r",
+    "section": "recipes",
+    "metric": "ink_b",
+    "value": -0.20407237328012306,
+    "z": 10658744.316113843,
+    "dev": 0.7470154903870485,
+    "noise_floor": 0.008750312255240145,
+    "bg_L": 69.0141708491492
+   }
+  ],
+  "A3": [
+   {
+    "label": "40v",
+    "section": "herbal",
+    "dark_tail": 0.2752476982597091,
+    "BC": 0.8454968399210633,
+    "valley_depth": 0.5571726255307081
+   }
+  ],
+  "A4": [
+   "3r",
+   "75v",
+   "82v",
+   "95v",
+   "104r",
+   "116r"
+  ],
+  "S2_A1": [],
+  "S2_A3": [],
+  "S2_A4": []
+ },
+ "D6_calls": {
+  "A1": [
+   {
+    "label": "40v",
+    "section": "herbal",
+    "metric": "coverage",
+    "value": 0.22193921374358813,
+    "z": 5.206692175820887,
+    "dev": 0.10652374726723633,
+    "noise_floor": 2.6613911978917715e-05,
+    "bg_L": 73.82007304351768
+   },
+   {
+    "label": "40v",
+    "section": "herbal",
+    "metric": "ink_b",
+    "value": 12.683977411881264,
+    "z": 11.475834641872614,
+    "dev": 12.878153404513576,
+    "noise_floor": 0.0,
+    "bg_L": 73.82007304351768
+   },
+   {
+    "label": "68r",
+    "section": "astronomical",
+    "metric": "ink_L5",
+    "value": 1.5468589356736366,
+    "z": -4.500305115392928,
+    "dev": 1.105071346242859,
+    "noise_floor": 0.0,
+    "bg_L": 72.62701725668073
+   },
+   {
+    "label": "75v",
+    "section": "balneological",
+    "metric": "ink_b",
+    "value": 6.143423064600917,
+    "z": 5.647489707787294,
+    "dev": 6.337599057233229,
+    "noise_floor": 0.0,
+    "bg_L": 73.90110182615315
+   },
+   {
+    "label": "95v",
+    "section": "pharmaceutical",
+    "metric": "coverage",
+    "value": 0.22185664509421674,
+    "z": 5.202656366419895,
+    "dev": 0.10644117861786494,
+    "noise_floor": 2.6613911978917715e-05,
+    "bg_L": 74.48621963497092
+   },
+   {
+    "label": "95v",
+    "section": "pharmaceutical",
+    "metric": "ink_b",
+    "value": 12.201654833107401,
+    "z": 11.046032791856565,
+    "dev": 12.395830825739713,
+    "noise_floor": 0.0,
+    "bg_L": 74.48621963497092
+   }
+  ],
+  "A3": [
+   {
+    "label": "40v",
+    "section": "herbal",
+    "dark_tail": 0.2746348559645689,
+    "BC": 0.8427364526777794,
+    "valley_depth": 0.5879551850991535
+   }
+  ],
+  "A4": [
+   {
+    "canvas_index": 120,
+    "label": "67r",
+    "n_flagged": 22
+   },
+   {
+    "canvas_index": 135,
+    "label": "75v",
+    "n_flagged": 13
+   },
+   {
+    "canvas_index": 167,
+    "label": "93v",
+    "n_flagged": 9
+   },
+   {
+    "canvas_index": 171,
+    "label": "95v",
+    "n_flagged": 9
+   },
+   {
+    "canvas_index": 184,
+    "label": "104r",
+    "n_flagged": 22
+   },
+   {
+    "canvas_index": 204,
+    "label": "116r",
+    "n_flagged": 12
+   }
+  ],
+  "S2_A1": [
+   {
+    "label": "68r",
+    "section": "astronomical",
+    "metric": "bg_tile_sd",
+    "value": 5.924074074711801,
+    "z": 4.171197917179415,
+    "dev": 2.6214769344338125,
+    "bg_L": 72.62701725668073
+   },
+   {
+    "label": "95v",
+    "section": "pharmaceutical",
+    "metric": "cov25",
+    "value": 0.21220031936451914,
+    "z": 3.8277687130774067,
+    "dev": 0.07623230731531691,
+    "bg_L": 74.48621963497092
+   }
+  ],
+  "S2_A3": [],
+  "S2_A4": [
+   {
+    "label": "68r",
+    "bg_tile_sd": 5.924074074711801,
+    "z": 4.171197917179415
+   }
+  ]
+ },
+ "synthetic_flagged": {
+  "D2_A3": false,
+  "D2_S2_A3": false,
+  "D6_A3": {
+   "synthetic_retouch_3r_full": false,
+   "synthetic_retouch_3r_full_halo": false
+  },
+  "D6_S2_A3": {
+   "synthetic_retouch_3r_full": false,
+   "synthetic_retouch_3r_full_halo": false
+  }
+ },
+ "R2_families": {
+  "A1": {
+   "d2": [
+    "('104r', 'ink_b')",
+    "('116r', 'ink_b')",
+    "('40v', 'coverage')",
+    "('40v', 'ink_b')",
+    "('75v', 'ink_b')",
+    "('82v', 'ink_b')",
+    "('93v', 'ink_b')",
+    "('95v', 'coverage')",
+    "('95v', 'ink_b')"
+   ],
+   "d6": [
+    "('40v', 'coverage')",
+    "('40v', 'ink_b')",
+    "('68r', 'ink_L5')",
+    "('75v', 'ink_b')",
+    "('95v', 'coverage')",
+    "('95v', 'ink_b')"
+   ],
+   "changed": true
+  },
+  "A3": {
+   "d2": [
+    "('40v', None)"
+   ],
+   "d6": [
+    "('40v', None)"
+   ],
+   "changed": false
+  },
+  "A4": {
+   "d2": [
+    "104r",
+    "116r",
+    "3r",
+    "75v",
+    "82v",
+    "95v"
+   ],
+   "d6": [
+    "('104r', None)",
+    "('116r', None)",
+    "('67r', None)",
+    "('75v', None)",
+    "('93v', None)",
+    "('95v', None)"
+   ],
+   "changed": true
+  },
+  "S2_A1": {
+   "d2": [],
+   "d6": [
+    "('68r', 'bg_tile_sd')",
+    "('95v', 'cov25')"
+   ],
+   "changed": true
+  },
+  "S2_A3": {
+   "d2": [],
+   "d6": [],
+   "changed": false
+  },
+  "S2_A4": {
+   "d2": [],
+   "d6": [
+    "('68r', None)"
+   ],
+   "changed": true
+  }
+ }
+}

@@ -1,0 +1,26 @@
+id,person,repository,city,country,fond_or_collection,shelfmark,item,what_it_holds,grade,verification
+B1,Baresch,APUG (Archivio Storico della Pontificia Università Gregoriana),Rome,Italy,Carteggio Kircheriano,ms. 557 f. 353r-354v,Baresch letter 1639,Only extant Baresch letter; includes attached script lines mention,A,EMLO record 901633 live 2026-12-16; faces described in A2 finding aid
+B2,Baresch,Národní knihovna ČR,Prague,Czech Republic,ms. VI B 12b,f. 73r-v,Kircher reply to Moretus 12 Mar 1639,Kircher's answer about the steganographic booklet,A,via A1 anchors and A2 finding aid
+B3,Baresch,Archiv hlavního města Prahy,Prague,Czech Republic,Kniha měšťanských práv,sign. 536,Prague citizenship entry 1624,Registration as Prague citizen; recommendation 1616,A,Zandbergen curricula F.12; online copy reported by voynich.nu
+B4,Baresch,Archiv hlavního města Prahy (to confirm),Prague,Czech Republic,court records of the Highest Burgrave court,unknown,Records 1630-1646 and estate,His tenure as relator and possibly his estate inventory,A/S,Teige 1893 via Zandbergen F.14; repository not verified
+T1,Tepenec,Národní archiv,Prague,Czech Republic,Jesuitica,XLVI 4,Autograph testament 1619,Testament; no book list inside; Mělník estate to Jesuits,A,Guzy 2023 n.29 and n.39 (scans from archivist Kateřina Zenklová)
+T2,Tepenec,Národní archiv,Prague,Czech Republic,Stará manipulace,S 209 h 187,Letter requesting nobilitation 1608,Request to Rudolf II with coat of arms,A,Zandbergen D.6; Smolka and Purš 2014
+T3,Tepenec,Národní archiv,Prague,Czech Republic,Česká dvorská komora I-IV,registered 1622 correspondence,Mělník handover to the Jesuits,Registered letter of Prince Liechtenstein 14 Dec 1622,A,Guzy 2023 n.38
+T4,Tepenec,Österreichisches Staatsarchiv - Finanz- und Hofkammerarchiv,Vienna,Austria,Alte Hofkammer / Hoffinanz Österreich,Bücher 687 f. 2v and 134r-v; 689 f. 3r; 699 f. 552r,Index-book entries 1619-1622,His own letters on finances and prison; Mělník registration,A,Guzy 2023 n.38
+T5,Tepenec,Strahov Monastery Library,Prague,Czech Republic,historic holdings,V1 and V2,Books with his ex libris (nos. 7 and 18),Two printed books from his library,A,Zandbergen extra/sinapius_books
+T6,Tepenec,Národní knihovna ČR,Prague,Czech Republic,historic holdings,V4 V5 V7,Books with his ex libris (nos. 14 4 33),Three printed books from his library,A,Zandbergen extra/sinapius_books
+T7,Tepenec,Charles University Library,Prague,Czech Republic,historic holdings,V8,Book with his ex libris (no. 40),Czech-translation manuscript of Albertanus,A,Zandbergen extra/sinapius_books
+T8,Tepenec,Olomouc Research Library,Olomouc,Czech Republic,historic holdings,V3,Book with his ex libris (no. 24 struck out),Printed book given to a Jesuit before his death,A,Zandbergen extra/sinapius_books
+T9,Tepenec,Beinecke Rare Book and Manuscript Library,New Haven,USA,Voynich MS,MS 408,V6 ex libris no. 19,The Voynich manuscript itself,D,the object (multispectral legible)
+T10,Tepenec,City archive of Třebenice,Třebenice,Czech Republic,local archive,two books,Vineyard registries of St George's convent,Possibly his writings on viticulture,A/S,Zandbergen D.18 (identification uncertain)
+M1,Marci,APUG,Rome,Italy,Carteggio Kircheriano,ms. 555-568 esp. 557 562 577,Marci letters to Kircher 1640-1666,38 letters printed in the 2024 edition,A,APUG via 2024 edition TOC and A2 finding aid
+M2,Marci,Strahov Monastery Library,Prague,Czech Republic,diplomatary,unknown,Original of the 1666 will,Last will and testament 31 Dec 1666,A,Ryba 1969 title via Zandbergen G.31; exact shelfmark not seen
+M3,Marci,Archiv Univerzity Karlovy,Prague,Czech Republic,university records,unknown,Rectorate 1662 and medical faculty records,Rector term 1662; deanship; 1654 union,A/S,repository named; catalogue not accessible in this run
+M4,Marci,Národní knihovna ČR,Prague,Czech Republic,printed holdings,e.g. Thaumantias 1648,Printed works by Marci,Thaumantias etc.,D,NKP Aleph author search 2026-12-16 (4 records)
+M5,Marci,Augustinian monastery Sagan (Żagań) and successor archives,Żagań,Poland,Johannes Ludwig's deposit,unknown,Marci library including Baresch remains,Disappeared without trace,A,Smolka 2016 p. 744 n.23 via Zandbergen G.34
+M6,Marci,Beinecke Rare Book and Manuscript Library,New Haven,USA,MS 408A,folder A,Marci cover letter 1665 or 1666,Letter presenting the Voynich MS to Kircher,D,Yale EAD 13090; A2 finding aid
+K1,Kircher,APUG,Rome,Italy,Carteggio Kircheriano,ms. 555-568,2259 letters to or from Kircher,Main body of his correspondence,D,EMLO catalogue page counts
+K2,Kircher,various European archives,many,many,scattered,indexed in EMLO,422 further letters,Remainder of his correspondence,D,EMLO catalogue page
+K3,Kircher,APUG,Rome,Italy,APUG,3225 and 3289,Collegio Romano collection catalogues,Relevant to the 1912 sale question,A,A1 anchors; A2 finding aid
+K4,Kircher,Museo delle Civiltà (former Pigorini),Rome,Italy,ethnographic collections,many,Kircherian objects,Surviving objects from the museum,A,it.wikipedia Museo kircheriano
+K5,Kircher,ARSI (Archivum Romanum Societatis Iesu),Rome,Italy,Jesuit central archive,lead only,Possible duplicates of Kircher letters,Not verified,S,lead only - not verified in this run

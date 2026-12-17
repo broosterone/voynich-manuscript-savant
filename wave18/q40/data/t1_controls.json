@@ -1,0 +1,76 @@
+{
+ "positive": {
+  "1.0": {
+   "success_best": 1.0,
+   "E_zero": 1.0,
+   "unique_E_zero": 1.0,
+   "median_E": 0.0
+  },
+  "0.9": {
+   "success_best": 1.0,
+   "E_zero": 0.0,
+   "unique_E_zero": 0.0,
+   "median_E": 361.0
+  },
+  "0.75": {
+   "success_best": 1.0,
+   "E_zero": 0.0,
+   "unique_E_zero": 0.0,
+   "median_E": 896.0
+  },
+  "0.5": {
+   "success_best": 0.0,
+   "E_zero": 0.0,
+   "unique_E_zero": 0.0,
+   "median_E": 1335.0
+  }
+ },
+ "ordinary": {
+  "success_best": 1.0,
+  "E_zero": 1.0,
+  "multiple_E_zero": 0.0,
+  "mean_E_zero_signs": 1.0
+ },
+ "H4_null": {
+  "sign": "y",
+  "observed_cov": 0.9621845296624058,
+  "observed_E": 297,
+  "null_cov_mean": 0.9664104041767102,
+  "null_cov_p975": 0.9696841199606686,
+  "p_above": 0.988988988988989,
+  "null_minE_mean": 274.5577889447236,
+  "null_minE_p025": 256.95,
+  "p_minE": 0.9597989949748744
+ },
+ "decoys": {
+  "marked_latin": {
+   "original": {
+    "best": "\u00a7",
+    "E": 0
+   },
+   "D1": {
+    "best": "s",
+    "E": 1380
+   },
+   "D2": {
+    "best": "e",
+    "E": 1789
+   },
+   "final_dist_equal_D1": true
+  },
+  "ZL": {
+   "original": {
+    "best": "y",
+    "E": 297
+   },
+   "D1": {
+    "best": "y",
+    "E": 310
+   },
+   "D2": {
+    "best": "o",
+    "E": 1585
+   }
+  }
+ }
+}

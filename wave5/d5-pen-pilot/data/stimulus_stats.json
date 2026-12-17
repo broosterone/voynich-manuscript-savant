@@ -1,0 +1,120 @@
+{
+  "clean_tokens": {
+    "ZL": 36033,
+    "IT": 36074,
+    "GC": 9067
+  },
+  "distinct_clean": {
+    "ZL": 7075,
+    "IT": 7664,
+    "GC": 737
+  },
+  "selected": 64,
+  "by_glyph_count": {
+    "2": 16,
+    "3": 24,
+    "4": 24
+  },
+  "freq_range": [
+    24,
+    546
+  ],
+  "initials": {
+    "o": 16,
+    "a": 7,
+    "d": 8,
+    "ch": 4,
+    "qo": 4,
+    "sh": 4,
+    "cth": 3,
+    "ckh": 1,
+    "k": 6,
+    "s": 6,
+    "t": 2,
+    "l": 2,
+    "y": 1
+  },
+  "templates": [
+    [
+      "otol",
+      "dchor",
+      "shey",
+      "oty",
+      "aiin",
+      "sor",
+      "qol",
+      "air"
+    ],
+    [
+      "dain",
+      "tedy",
+      "kchol",
+      "am",
+      "sair",
+      "os",
+      "ckhy",
+      "keey"
+    ],
+    [
+      "chol",
+      "oly",
+      "cthol",
+      "chy",
+      "olor",
+      "ky",
+      "sal",
+      "qoty"
+    ],
+    [
+      "sol",
+      "ol",
+      "dy",
+      "kain",
+      "oldy",
+      "qokal",
+      "otar",
+      "kedy"
+    ],
+    [
+      "okol",
+      "tol",
+      "shy",
+      "dar",
+      "al",
+      "or",
+      "sho",
+      "cthey"
+    ],
+    [
+      "dal",
+      "kar",
+      "ody",
+      "sar",
+      "qoky",
+      "oky",
+      "aiir",
+      "ain"
+    ],
+    [
+      "otal",
+      "dor",
+      "dam",
+      "lkar",
+      "okal",
+      "cthy",
+      "oiin",
+      "ykar"
+    ],
+    [
+      "shol",
+      "okar",
+      "dol",
+      "chl",
+      "cho",
+      "ar",
+      "lchey",
+      "sain"
+    ]
+  ],
+  "GC_note": "GC2a-n.txt uses the v101 alphabet; string-level comparison with EVA is not meaningful."
+}

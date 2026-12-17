@@ -1,0 +1,83 @@
+{
+  "pre_tip": {
+    "got": 0.39211686684455327,
+    "expected": 0.3921168668,
+    "ok": true
+  },
+  "pre_upper": {
+    "got": 0.9186034938042998,
+    "expected": 0.9186034938,
+    "ok": true
+  },
+  "pre_total": {
+    "got": 0.7431079514843844,
+    "expected": 0.7431079515,
+    "ok": true
+  },
+  "rest_tip": {
+    "got": 0.5676124091644688,
+    "expected": 0.5676124092,
+    "ok": true
+  },
+  "rest_upper": {
+    "got": 0.830855722644342,
+    "expected": 0.8308557226,
+    "ok": true
+  },
+  "rest_total": {
+    "got": 0.7431079514843844,
+    "expected": 0.7431079515,
+    "ok": true
+  },
+  "bin0_rest_nL": {
+    "got": 20.798981684314192,
+    "expected": 20.7989816843,
+    "ok": true
+  },
+  "bin0_zero_nL": {
+    "got": 14.935346110217857,
+    "expected": 14.9353461102,
+    "ok": true
+  },
+  "bin0_full_nL": {
+    "got": 35.87987075787703,
+    "expected": 35.8798707579,
+    "ok": true
+  },
+  "cum_excess_100mm_nL": {
+    "got": 11.430251025733595,
+    "expected": 11.4302510257,
+    "ok": true
+  },
+  "max_cum_excess_nL": {
+    "got": 15.64204990968237,
+    "expected": 15.6420499097,
+    "ok": true
+  },
+  "bin70_75_diff_nL": {
+    "got": -0.39900411378045897,
+    "expected": -0.3990041138,
+    "ok": true
+  },
+  "essai_bin70_75_rest_nL": {
+    "got": 6.668230912006806,
+    "expected": 6.668,
+    "ok": true
+  },
+  "essai_bin70_75_zero_nL": {
+    "got": 7.067235025787265,
+    "expected": 7.067,
+    "ok": true
+  },
+  "essai_rel_margin_70_75": {
+    "got": 0.029049186652093974,
+    "expected": 0.02905,
+    "ok": true
+  },
+  "essai_rel_margin_bin0": {
+    "got": 0.1640897124975041,
+    "expected": 0.1641,
+    "ok": true
+  },
+  "all_ok": true
+}

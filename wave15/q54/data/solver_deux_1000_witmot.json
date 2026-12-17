@@ -1,0 +1,61 @@
+{
+ "cut": "deux",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "balayages": 1000,
+ "shuffle": null,
+ "transcription": "ZL",
+ "witness_cut": "mot",
+ "temoin": {
+  "test_bits": 5.69009,
+  "train_bits": 4.91411,
+  "symboles": 1240,
+  "gardes": 294,
+  "fenetres_test": 2066,
+  "lettres_train": 22936,
+  "graines": [
+   [
+    5,
+    4.91411,
+    5.69009
+   ],
+   [
+    6,
+    4.93586,
+    5.62161
+   ],
+   [
+    1,
+    4.95045,
+    5.75797
+   ],
+   [
+    4,
+    4.95097,
+    5.63216
+   ],
+   [
+    3,
+    4.95953,
+    5.79837
+   ],
+   [
+    2,
+    4.96736,
+    5.68826
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.2011,
+  "part_lue": 0.786,
+  "extrait": "u c o si ?e ? ? se ti m ?e i s si u s x l? ?i ?i t? a ri ? ni"
+ },
+ "secondes": 33.2
+}

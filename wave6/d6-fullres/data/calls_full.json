@@ -1,0 +1,413 @@
+{
+ "noise_floor_stage1": {
+  "ink_L5": 0.0,
+  "contrast": 0.0033336677524857805,
+  "stroke_radius": 0.0,
+  "coverage": 2.6613911978917715e-05,
+  "ink_b": 0.0
+ },
+ "noise_floor_stage2": {
+  "wash_b": 0.0040670798122626195,
+  "deep_frac": 5.674983688463975e-05,
+  "stroke_radius25": 0.0,
+  "cov25": 2.4248230914125646e-05,
+  "bg_tile_sd": 0.001231729333812659
+ },
+ "A1": [
+  {
+   "label": "40v",
+   "section": "herbal",
+   "metric": "coverage",
+   "value": 0.22193921374358813,
+   "z": 5.206692175820887,
+   "dev": 0.10652374726723633,
+   "noise_floor": 2.6613911978917715e-05,
+   "bg_L": 73.82007304351768
+  },
+  {
+   "label": "40v",
+   "section": "herbal",
+   "metric": "ink_b",
+   "value": 12.683977411881264,
+   "z": 11.475834641872614,
+   "dev": 12.878153404513576,
+   "noise_floor": 0.0,
+   "bg_L": 73.82007304351768
+  },
+  {
+   "label": "68r",
+   "section": "astronomical",
+   "metric": "ink_L5",
+   "value": 1.5468589356736366,
+   "z": -4.500305115392928,
+   "dev": 1.105071346242859,
+   "noise_floor": 0.0,
+   "bg_L": 72.62701725668073
+  },
+  {
+   "label": "75v",
+   "section": "balneological",
+   "metric": "ink_b",
+   "value": 6.143423064600917,
+   "z": 5.647489707787294,
+   "dev": 6.337599057233229,
+   "noise_floor": 0.0,
+   "bg_L": 73.90110182615315
+  },
+  {
+   "label": "95v",
+   "section": "pharmaceutical",
+   "metric": "coverage",
+   "value": 0.22185664509421674,
+   "z": 5.202656366419895,
+   "dev": 0.10644117861786494,
+   "noise_floor": 2.6613911978917715e-05,
+   "bg_L": 74.48621963497092
+  },
+  {
+   "label": "95v",
+   "section": "pharmaceutical",
+   "metric": "ink_b",
+   "value": 12.201654833107401,
+   "z": 11.046032791856565,
+   "dev": 12.395830825739713,
+   "noise_floor": 0.0,
+   "bg_L": 74.48621963497092
+  }
+ ],
+ "A2_descriptive": [
+  {
+   "section": "astronomical",
+   "metric": "ink_a",
+   "n": 2,
+   "median": 0.9419433493646212,
+   "global_median": 1.0737815716398842,
+   "z_descriptive": -0.66554289954434
+  },
+  {
+   "section": "balneological",
+   "metric": "ink_a",
+   "n": 2,
+   "median": 2.017285679714431,
+   "global_median": 1.0737815716398842,
+   "z_descriptive": 4.762977298866022
+  },
+  {
+   "section": "herbal",
+   "metric": "ink_a",
+   "n": 2,
+   "median": 1.3123177055981219,
+   "global_median": 1.0737815716398842,
+   "z_descriptive": 1.2041730197878302
+  },
+  {
+   "section": "pharmaceutical",
+   "metric": "ink_a",
+   "n": 2,
+   "median": 1.4164496977970358,
+   "global_median": 1.0737815716398842,
+   "z_descriptive": 1.7298499200625803
+  },
+  {
+   "section": "recipes",
+   "metric": "ink_a",
+   "n": 2,
+   "median": 1.6036621141415006,
+   "global_median": 1.0737815716398842,
+   "z_descriptive": 2.6749316441202007
+  },
+  {
+   "section": "zodiac",
+   "metric": "ink_a",
+   "n": 2,
+   "median": 0.951960029287699,
+   "global_median": 1.0737815716398842,
+   "z_descriptive": -0.6149769097671584
+  },
+  {
+   "section": "astronomical",
+   "metric": "ink_b",
+   "n": 2,
+   "median": -0.9510878873029316,
+   "global_median": -0.19417589808927438,
+   "z_descriptive": -0.6744907594765952
+  },
+  {
+   "section": "balneological",
+   "metric": "ink_b",
+   "n": 2,
+   "median": 3.471478852639487,
+   "global_median": -0.19417589808927438,
+   "z_descriptive": 3.266496358931528
+  },
+  {
+   "section": "herbal",
+   "metric": "ink_b",
+   "n": 2,
+   "median": 5.8664447741070465,
+   "global_median": -0.19417589808927438,
+   "z_descriptive": 5.400671013727802
+  },
+  {
+   "section": "pharmaceutical",
+   "metric": "ink_b",
+   "n": 2,
+   "median": 6.003739514780582,
+   "global_median": -0.19417589808927438,
+   "z_descriptive": 5.523015533604202
+  },
+  {
+   "section": "recipes",
+   "metric": "ink_b",
+   "n": 2,
+   "median": -0.0863343632037411,
+   "global_median": -0.19417589808927438,
+   "z_descriptive": 0.09609851581771277
+  },
+  {
+   "section": "zodiac",
+   "metric": "ink_b",
+   "n": 2,
+   "median": -0.9510878873029316,
+   "global_median": -0.19417589808927438,
+   "z_descriptive": -0.6744907594765952
+  }
+ ],
+ "A3": [
+  {
+   "label": "40v",
+   "section": "herbal",
+   "dark_tail": 0.2746348559645689,
+   "BC": 0.8427364526777794,
+   "valley_depth": 0.5879551850991535
+  }
+ ],
+ "A3_threshold": 0.0,
+ "A3_synthetic_flagged": {
+  "synthetic_retouch_3r_full": false,
+  "synthetic_retouch_3r_full_halo": false
+ },
+ "A4": [
+  {
+   "canvas_index": 120,
+   "label": "67r",
+   "n_flagged": 22
+  },
+  {
+   "canvas_index": 135,
+   "label": "75v",
+   "n_flagged": 13
+  },
+  {
+   "canvas_index": 167,
+   "label": "93v",
+   "n_flagged": 9
+  },
+  {
+   "canvas_index": 171,
+   "label": "95v",
+   "n_flagged": 9
+  },
+  {
+   "canvas_index": 184,
+   "label": "104r",
+   "n_flagged": 22
+  },
+  {
+   "canvas_index": 204,
+   "label": "116r",
+   "n_flagged": 12
+  }
+ ],
+ "C4_halves": [
+  6,
+  24
+ ],
+ "S2_A1": [
+  {
+   "label": "68r",
+   "section": "astronomical",
+   "metric": "bg_tile_sd",
+   "value": 5.924074074711801,
+   "z": 4.171197917179415,
+   "dev": 2.6214769344338125,
+   "bg_L": 72.62701725668073
+  },
+  {
+   "label": "95v",
+   "section": "pharmaceutical",
+   "metric": "cov25",
+   "value": 0.21220031936451914,
+   "z": 3.8277687130774067,
+   "dev": 0.07623230731531691,
+   "bg_L": 74.48621963497092
+  }
+ ],
+ "S2_A2_descriptive": [
+  {
+   "section": "astronomical",
+   "metric": "wash_db",
+   "n": 2,
+   "median": 0.3845415722543706,
+   "global_median": 2.5925438474635847,
+   "z_descriptive": -2.2247728610794546
+  },
+  {
+   "section": "balneological",
+   "metric": "wash_db",
+   "n": 2,
+   "median": 2.332069212150077,
+   "global_median": 2.5925438474635847,
+   "z_descriptive": -0.26245303555683686
+  },
+  {
+   "section": "herbal",
+   "metric": "wash_db",
+   "n": 2,
+   "median": 3.359955055941848,
+   "global_median": 2.5925438474635847,
+   "z_descriptive": 0.77323997763945
+  },
+  {
+   "section": "pharmaceutical",
+   "metric": "wash_db",
+   "n": 2,
+   "median": 3.5321133006627594,
+   "global_median": 2.5925438474635847,
+   "z_descriptive": 0.9467058272748938
+  },
+  {
+   "section": "recipes",
+   "metric": "wash_db",
+   "n": 2,
+   "median": 0.5413577394331517,
+   "global_median": 2.5925438474635847,
+   "z_descriptive": -2.0667656176834788
+  },
+  {
+   "section": "zodiac",
+   "metric": "wash_db",
+   "n": 2,
+   "median": 2.24710881554687,
+   "global_median": 2.5925438474635847,
+   "z_descriptive": -0.3480587374854962
+  },
+  {
+   "section": "astronomical",
+   "metric": "wash_da",
+   "n": 2,
+   "median": 0.22400910803246887,
+   "global_median": 2.1096080120505265,
+   "z_descriptive": -1.4296653547564697
+  },
+  {
+   "section": "balneological",
+   "metric": "wash_da",
+   "n": 2,
+   "median": 2.2298243505037703,
+   "global_median": 2.1096080120505265,
+   "z_descriptive": 0.09114829977681968
+  },
+  {
+   "section": "herbal",
+   "metric": "wash_da",
+   "n": 2,
+   "median": 2.7852375512448657,
+   "global_median": 2.1096080120505265,
+   "z_descriptive": 0.5122638450722046
+  },
+  {
+   "section": "pharmaceutical",
+   "metric": "wash_da",
+   "n": 2,
+   "median": 2.1425144120403026,
+   "global_median": 2.1096080120505265,
+   "z_descriptive": 0.024949706915342457
+  },
+  {
+   "section": "recipes",
+   "metric": "wash_da",
+   "n": 2,
+   "median": 1.7172485869089704,
+   "global_median": 2.1096080120505265,
+   "z_descriptive": -0.29748780376448253
+  },
+  {
+   "section": "zodiac",
+   "metric": "wash_da",
+   "n": 2,
+   "median": 2.302350348975274,
+   "global_median": 2.1096080120505265,
+   "z_descriptive": 0.14613767589115623
+  }
+ ],
+ "S2_A3": [],
+ "S2_A3_threshold": 0.8275191584647701,
+ "S2_A3_synthetic_flagged": {
+  "synthetic_retouch_3r_full": false,
+  "synthetic_retouch_3r_full_halo": false
+ },
+ "S2_A4": [
+  {
+   "label": "68r",
+   "bg_tile_sd": 5.924074074711801,
+   "z": 4.171197917179415
+  }
+ ],
+ "C3_paper_dbic_gt10": [
+  "3r",
+  "40v",
+  "67r",
+  "68r",
+  "71r",
+  "73v",
+  "75v",
+  "82v",
+  "93v",
+  "95v",
+  "104r",
+  "116r"
+ ],
+ "C3_paper_dbic_median": 21156.047798766813,
+ "C4_corr_deepfrac_bgL": -0.4570389064963289,
+ "S2_A1_local_variant": [
+  {
+   "label": "67r",
+   "metric": "wash_db_loc",
+   "value": -2.6276512206554266,
+   "z": -5.018509420616308
+  },
+  {
+   "label": "68r",
+   "metric": "deep_frac_loc",
+   "value": 0.8943240479293116,
+   "z": 4.918210932844259
+  },
+  {
+   "label": "73v",
+   "metric": "deep_frac_loc",
+   "value": 0.8265299774949403,
+   "z": 3.8435929946519347
+  }
+ ],
+ "stage1_flat_variant": [
+  {
+   "label": "67r",
+   "metric": "ink_L5_flat",
+   "value": 6.055366209295002,
+   "z": -4.5769931838998055
+  },
+  {
+   "label": "67r",
+   "metric": "contrast_flat",
+   "value": 64.86258816395289,
+   "z": 3.8833776397116564
+  },
+  {
+   "label": "68r",
+   "metric": "ink_L5_flat",
+   "value": 9.20920054489296,
+   "z": -3.5632154915650056
+  }
+ ]
+}

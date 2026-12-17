@@ -1,0 +1,6 @@
+=== wave2/c2-solver/REPORT.md ===
+TITLE: C2 solver - calibration on Naibbe
+PRE-REG-FILE: True
+RESULTS-EXCERPT: Held-out eval split (194 lines), identical configuration: | run | char accuracy | token accuracy | LM score | |---|---|---|---| | **solver (3 restarts)** | **0.228** | **0.035** | -30,580 | | control: random mapping | 0.123 | 0.014 | - | | control: marginal-frequency mapping (no LM) | 0.126 | 0.021 | - | Dev split, for reference: char accuracy 0.245, token accuracy 0.063. **Verdict against the pre-registered criteria: NOT VALIDATED.** Token accuracy 0.035 < 0.60 and character accuracy 0.228 < 0.80. The descriptive "partial signal" flag (char accuracy >= 0.33) is not met either. Per the pre-registration, the solver is **not** applied to ZL3b-n.txt; a negative calibration is reported instead.
+PREREG-LINES: **Fixed search budget** (pre-registered, unchanged for every run): | ## Pre-registration | `PRE-REGISTRATION.md` (sha256 | **Verdict against the pre-registered criteria: NOT VALIDATED.**
+CTRL-LINES: | control: random mapping | 0.123 | 0.014 | - | | | control: marginal-frequency mapping (no LM) | 0.126 | 0.021 | - | | ## Controls and diagnostics (where it fails) | accuracy, and on the BPE segmentation the marginal-frequency control

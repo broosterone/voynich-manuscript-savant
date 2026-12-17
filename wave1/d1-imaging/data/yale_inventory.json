@@ -1,0 +1,14 @@
+{
+ "manifest": "https://collections.library.yale.edu/manifests/2002046",
+ "catalog": "https://collections.library.yale.edu/catalog/2002046",
+ "pdf": "https://collections.library.yale.edu/pdfs/2002046.pdf",
+ "canvases": 213,
+ "folio_like_canvases": 204,
+ "cover_binding_canvases": 9,
+ "total_pixels": 2507397713,
+ "min_width": 1030,
+ "max_width": 9078,
+ "min_height": 1221,
+ "max_height": 7268,
+ "iiif_profile": "Image API 2, level2; JPEG and TIFF output"
+}

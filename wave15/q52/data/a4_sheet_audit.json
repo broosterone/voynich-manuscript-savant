@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "checks": {
+    "essai_34_cards": true,
+    "groups_16_6_12": true,
+    "answers_34_blank": true,
+    "atelier_no_answers": true
+  },
+  "cards": 34,
+  "groups": {
+    "paired": 16,
+    "local": 6,
+    "probe": 12
+  },
+  "answers_rows": 34,
+  "atelier_needle_counts": {
+    "okain": 0,
+    "akain": 0,
+    "ahan": 0,
+    "ohan": 0
+  },
+  "public_key_caveat": {
+    "V.csv_transcription_nonempty": 34,
+    "decisions_ref_nonempty": 34,
+    "note": "reference answers are public in the same repository the sheet links to"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "dev_unresolved_tokens": 0,
+    "dev_tokens": 10266,
+    "eval_unresolved_tokens": 0,
+    "eval_tokens": 7017,
+    "dev_atoms": 333,
+    "eval_atoms": 333,
+    "seed_init": 20261216,
+    "seed_decoy": 20261217,
+    "dev_glyphs_multi_letter": 43,
+    "effective_alphabet": "abcdefghilmnopqrstuvxy",
+    "known_letter_order": [
+      "e",
+      "i",
+      "u",
+      "a",
+      "t",
+      "s",
+      "m",
+      "n",
+      "r",
+      "o",
+      "c",
+      "l",
+      "d",
+      "p",
+      "q",
+      "v",
+      "b",
+      "f",
+      "g",
+      "h",
+      "x",
+      "y"
+    ],
+    "runtime_seconds": 127.77754044532776
+  },
+  "T1_frozen": {
+    "dev_lm_score": -44273.85384838076,
+    "unseen_eval_atoms": 6,
+    "char_accuracy": 0.22769953051643194,
+    "token_accuracy": 0.03591278324070116,
+    "lm_score_per_letter": -2.837680265843016
+  },
+  "T2_tuned": {
+    "eval_lm_score": -30221.270096743767,
+    "char_accuracy": 0.2275117370892019,
+    "token_accuracy": 0.03591278324070116,
+    "lm_score_per_letter": -2.8376779433562223,
+    "delta_char_vs_frozen": -0.00018779342723004855
+  },
+  "T3_staircase": {
+    "0": {
+      "known_letters": [],
+      "clamped_atoms": 0,
+      "char_accuracy": 0.1272300469483568,
+      "token_accuracy": 0.029784808322645004,
+      "lm_score_per_letter": -3.2702890392509207
+    },
+    "3": {
+      "known_letters": [
+        "e",
+        "i",
+        "u"
+      ],
+      "clamped_atoms": 42,
+      "char_accuracy": 0.29699530516431927,
+      "token_accuracy": 0.1738634744192675,
+      "lm_score_per_letter": -3.1072790278163667
+    },
+    "6": {
+      "known_letters": [
+        "a",
+        "e",
+        "i",
+        "s",
+        "t",
+        "u"
+      ],
+      "clamped_atoms": 80,
+      "char_accuracy": 0.44610328638497654,
+      "token_accuracy": 0.3257802479692176,
+      "lm_score_per_letter": -3.0242528043224666
+    },
+    "9": {
+      "known_letters": [
+        "a",
+        "e",
+        "i",
+        "m",
+        "n",
+        "r",
+        "s",
+        "t",
+        "u"
+      ],
+      "clamped_atoms": 112,
+      "char_accuracy": 0.552018779342723,
+      "token_accuracy": 0.43736639589568194,
+      "lm_score_per_letter": -2.9849062627818945
+    },
+    "12": {
+      "known_letters": [
+        "a",
+        "c",
+        "e",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u"
+      ],
+      "clamped_atoms": 148,
+      "char_accuracy": 0.6145539906103287,
+      "token_accuracy": 0.49921618925466726,
+      "lm_score_per_letter": -2.9352893780891405
+    },
+    "17": {
+      "known_letters": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v"
+      ],
+      "clamped_atoms": 219,
+      "char_accuracy": 0.6953990610328639,
+      "token_accuracy": 0.5944135670514464,
+      "lm_score_per_letter": -2.9091961654408114
+    },
+    "23": {
+      "known_letters": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "x",
+        "y"
+      ],
+      "clamped_atoms": 284,
+      "char_accuracy": 0.7184037558685445,
+      "token_accuracy": 0.6222032207496081,
+      "lm_score_per_letter": -2.9375213012825308
+    }
+  },
+  "T4_acceptance": {
+    "0": {
+      "candidate_npl": -3.2707191768716157,
+      "best_decoy_npl": -3.2822139355404354,
+      "margin": 0.01149475866881966,
+      "rank": 1,
+      "valid": false
+    },
+    "6": {
+      "candidate_npl": -3.0250500253868102,
+      "best_decoy_npl": -2.9705893111954333,
+      "margin": -0.05446071419137688,
+      "rank": 3,
+      "valid": false
+    },
+    "12": {
+      "candidate_npl": -2.93507816210035,
+      "best_decoy_npl": -2.8677183025389423,
+      "margin": -0.06735985956140755,
+      "rank": 5,
+      "valid": false
+    },
+    "17": {
+      "candidate_npl": -2.909208040988756,
+      "best_decoy_npl": -2.877984037269706,
+      "margin": -0.031224003719049875,
+      "rank": 8,
+      "valid": false
+    }
+  }
+}

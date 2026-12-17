@@ -1,0 +1,19 @@
+{
+  "seed": 20261216,
+  "dev_fraction": 0.6,
+  "splits": {
+    "dev": {
+      "lines": 287,
+      "tokens": 10266,
+      "letters": 15654,
+      "cipher_chars": 54058
+    },
+    "eval": {
+      "lines": 194,
+      "tokens": 7017,
+      "letters": 10650,
+      "cipher_chars": 37163
+    }
+  },
+  "source": "data/latin_plain.txt"
+}

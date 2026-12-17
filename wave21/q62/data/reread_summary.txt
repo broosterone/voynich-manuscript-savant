@@ -1,0 +1,65 @@
+REPRODUCTION
+  v3_B               printed  9  ours  9  OK
+  v3t_B              printed  8  ours  8  OK
+  v4_B               printed 10  ours 10  OK
+  v4b_B              printed  7  ours  7  OK
+  v4_A_untouched     printed 10  ours 10  OK
+  v4_A_tuned         printed  9  ours  9  OK
+  v3_A               printed  7  ours  7  OK
+  v7_A               printed  8  ours  8  OK
+  v7_B               printed 11  ours 11  OK
+
+GAP COUNTS (30 draws)
+  v3_B               B   9  ['voisins', 'debut', 'fin', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v3_A               A   7  ['voisins', 'debut', 'fin', 'types/mot', 'uniques', 'entropie', 'formes-ex']
+  v3t_B              B   8  ['voisins', 'debut', 'fin', 'types/mot', 'uniques', 'longueur', 'entropie', 'formes-ex']
+  v4_B               B  10  ['repet', 'voisins', 'fin', 'suites', 'sens', 'types/mot', 'uniques', 'entropie', 'mots-ex', 'formes-ex']
+  v4b_B              B   7  ['repet', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v4_A_untouched     A  10  ['repet', 'voisins', 'debut', 'vertical', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v4_A_tuned         A   9  ['repet', 'voisins', 'vertical', 'suites', 'types/mot', 'uniques', 'entropie', 'mots-ex', 'formes-ex']
+  v5_A               A   9  ['repet', 'fin', 'vertical', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v5_B               B  10  ['repet', 'voisins', 'debut', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v6_A               A   9  ['repet', 'voisins', 'fin', 'vertical', 'sens', 'uniques', 'longueur', 'entropie', 'formes-ex']
+  v6_B               B  10  ['repet', 'voisins', 'fin', 'suites', 'sens', 'types/mot', 'uniques', 'entropie', 'mots-ex', 'formes-ex']
+  v7_A               A   8  ['fin', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v7_B               B  11  ['repet', 'voisins', 'debut', 'fin', 'vertical', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie', 'formes-ex']
+
+3-SEED VERSIONS (weak range rule, reported separately)
+  v1_B         B seeds 3   9  ['repet', 'debut', 'fin', 'vertical', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie']
+  v1_A         A seeds 3   8  ['repet', 'debut', 'vertical', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie']
+  v2_B         B seeds 3  10  ['repet', 'voisins', 'debut', 'fin', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v2_A_no      A seeds 3  13  ['repet', 'voisins', 'debut', 'fin', 'vertical', 'suites', 'sens', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v2_A_3r      A seeds 3  10  ['voisins', 'debut', 'fin', 'vertical', 'suites', 'types/mot', 'uniques', 'entropie', 'mots-ex', 'formes-ex']
+  v3_B_3       B seeds 3  11  ['voisins', 'debut', 'fin', 'vertical', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+  v3_A_3       A seeds 3  12  ['repet', 'voisins', 'debut', 'fin', 'vertical', 'suites', 'types/mot', 'uniques', 'longueur', 'entropie', 'mots-ex', 'formes-ex']
+
+FLIPS
+ B chain
+  v3_B            ->v3t_B             9-> 8  closed ['mots-ex']  opened []  adm(a,b)=True,True
+  v3t_B           ->v4_B              8->10  closed ['debut', 'longueur']  opened ['mots-ex', 'repet', 'sens', 'suites']  adm(a,b)=False,False
+  v4_B            ->v4b_B            10-> 7  closed ['fin', 'voisins', 'sens', 'suites']  opened ['longueur']  adm(a,b)=True,False
+  v4b_B           ->v5_B              7->10  closed []  opened ['debut', 'voisins', 'suites']  adm(a,b)=False,False
+  v5_B            ->v6_B             10->10  closed ['debut', 'longueur']  opened ['fin', 'sens']  adm(a,b)=False,False
+  v6_B            ->v7_B             10->11  closed ['mots-ex', 'sens']  opened ['vertical', 'debut', 'longueur']  adm(a,b)=False,False
+ A chain
+  v3_A            ->v4_A_untouched    7->10  closed ['fin']  opened ['vertical', 'longueur', 'mots-ex', 'repet']  adm(a,b)=False,False
+  v4_A_untouched  ->v4_A_tuned       10-> 9  closed ['debut', 'longueur']  opened ['suites']  adm(a,b)=True,False
+  v4_A_tuned      ->v5_A              9-> 9  closed ['voisins', 'suites']  opened ['fin', 'longueur']  adm(a,b)=False,False
+  v5_A            ->v6_A              9-> 9  closed ['mots-ex', 'types/mot']  opened ['voisins', 'sens']  adm(a,b)=False,False
+  v6_A            ->v7_A              9-> 8  closed ['vertical', 'repet', 'voisins', 'sens']  opened ['mots-ex', 'suites', 'types/mot']  adm(a,b)=True,False
+
+GEOMETRY
+  v3_B       |d|^2   102.38  vocab share 0.57
+  v3t_B      |d|^2   278.82  vocab share 0.06
+  v4_B       |d|^2   172.91  vocab share 0.20
+  v4b_B      |d|^2    62.75  vocab share 0.72
+  v5_B       |d|^2    92.80  vocab share 0.47
+  v6_B       |d|^2   221.88  vocab share 0.14
+  v7_B       |d|^2   174.27  vocab share 0.09
+  cosines: {'v3_B|v4_B': 0.49, 'v4_B|v4b_B': 0.49, 'v4b_B|v6_B': 0.36, 'v6_B|v7_B': 0.79, 'v3_B|v7_B': 0.05}
+  admissible v3_B->v3t_B: a=True b=True c=True all=True
+  admissible v3t_B->v4_B: a=False b=False c=False all=False
+  admissible v4_B->v4b_B: a=True b=False c=False all=False
+  admissible v4b_B->v5_B: a=False b=False c=True all=False
+  admissible v5_B->v6_B: a=False b=False c=True all=False
+  admissible v6_B->v7_B: a=False b=False c=True all=False

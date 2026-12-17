@@ -1,0 +1,500 @@
+{
+ "A": {
+  "ZL": {
+   "n_commas": 3,
+   "n_vectors": 8,
+   "matching_vectors": [
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "scans": [
+    {
+     "C_min": 10,
+     "best_orientation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "best_detail": {
+      "qokeey": [
+       "cum",
+       "oculorum"
+      ],
+      "shedy": [
+       "ejus",
+       "idem",
+       "lacrymas",
+       "non",
+       "variis"
+      ],
+      "chedy": [
+       "facta",
+       "recenter"
+      ],
+      "ol": [
+       "etiam",
+       "tritaque"
+      ],
+      "olchedy": [
+       "fit",
+       "medetur"
+      ],
+      "qokedy": [
+       "et",
+       "modicum",
+       "solet"
+      ],
+      "daiin": [
+       "cum",
+       "mansa",
+       "oculorum"
+      ],
+      "okedy": [
+       "lympha",
+       "vel"
+      ],
+      "qokey": [
+       "hac",
+       "metuenda"
+      ],
+      "otal": [
+       "ruta",
+       "si"
+      ]
+     },
+     "n_zero_conflict_orientations": 0,
+     "n_orientations": 1024,
+     "comma_bits": [
+      1,
+      0,
+      1
+     ]
+    }
+   ],
+   "C_min_over_all_conventions": 10,
+   "n_zero_conflict_over_all": 0,
+   "groups": [
+    [
+     [
+      "qokeey",
+      "olkaiin",
+      "okol",
+      "shedy",
+      "cthy",
+      "korol",
+      "oror"
+     ],
+     [
+      "ycheey",
+      "okeedy",
+      "olkain",
+      "olchey",
+      "saiin",
+      "oly"
+     ],
+     [
+      "qokain",
+      "okain",
+      "olol",
+      "okal",
+      "chedy",
+      "chedy"
+     ],
+     [
+      "ol",
+      "qokar",
+      "shdy",
+      "qol",
+      "otedy",
+      "olchedy"
+     ],
+     [
+      "y",
+      "or",
+      "shedy",
+      "qolkeedy",
+      "olchedy",
+      "olkal"
+     ],
+     [
+      "dal",
+      "shedy",
+      "qokedy",
+      "shedy",
+      "dain",
+      "daiin"
+     ],
+     [
+      "sain",
+      "shedy",
+      "qokeey",
+      "daiin",
+      "okedy",
+      "oldy"
+     ],
+     [
+      "qokey",
+      "ol",
+      "keed",
+      "qokedy",
+      "qokey",
+      "qokeoly"
+     ],
+     [
+      "chal",
+      "daiin",
+      "otal",
+      "chdy",
+      "otal",
+      "chckhor",
+      "aly"
+     ],
+     [
+      "qokedy",
+      "shey",
+      "kal",
+      "okedy",
+      "yfchedy",
+      "tedy",
+      "lolor"
+     ]
+    ]
+   ]
+  },
+  "IT": {
+   "n_commas": 0,
+   "n_vectors": 1,
+   "matching_vectors": [
+    []
+   ],
+   "scans": [
+    {
+     "C_min": 10,
+     "best_orientation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "best_detail": {
+      "qokeey": [
+       "cum",
+       "oculorum"
+      ],
+      "shedy": [
+       "capitis",
+       "ejus",
+       "idem",
+       "lacrymas",
+       "non",
+       "variis"
+      ],
+      "chedy": [
+       "facta",
+       "recenter"
+      ],
+      "ol": [
+       "etiam",
+       "tritaque"
+      ],
+      "olchedy": [
+       "fit",
+       "medetur"
+      ],
+      "qokedy": [
+       "et",
+       "modicum",
+       "solet"
+      ],
+      "daiin": [
+       "cum",
+       "mansa",
+       "oculorum"
+      ],
+      "okedy": [
+       "lympha",
+       "vel"
+      ],
+      "qokey": [
+       "hac",
+       "metuenda"
+      ],
+      "otal": [
+       "ruta",
+       "si"
+      ]
+     },
+     "n_zero_conflict_orientations": 0,
+     "n_orientations": 1024,
+     "comma_bits": []
+    }
+   ],
+   "C_min_over_all_conventions": 10,
+   "n_zero_conflict_over_all": 0,
+   "groups": [
+    [
+     [
+      "qokeey",
+      "oltaiin",
+      "okol",
+      "shedy",
+      "cthy",
+      "korol",
+      "oror"
+     ],
+     [
+      "ycheey",
+      "okeedy",
+      "olkain",
+      "olchey",
+      "saiin",
+      "oly"
+     ],
+     [
+      "qokaiin",
+      "okaiin",
+      "olol",
+      "okal",
+      "chedy",
+      "chedy"
+     ],
+     [
+      "ol",
+      "qokar",
+      "shedy",
+      "qol",
+      "otedy",
+      "olchedy"
+     ],
+     [
+      "y",
+      "or",
+      "shedy",
+      "qolkeedy",
+      "olchedy",
+      "olkal"
+     ],
+     [
+      "dal",
+      "shedy",
+      "qokedy",
+      "shedy",
+      "dain",
+      "daiin"
+     ],
+     [
+      "soin",
+      "shedy",
+      "qokeey",
+      "daiin",
+      "okedy",
+      "oldy"
+     ],
+     [
+      "qokey",
+      "ol",
+      "keed",
+      "qokedy",
+      "qokey",
+      "qokeoly"
+     ],
+     [
+      "cheel",
+      "daiin",
+      "otal",
+      "chdy",
+      "otal",
+      "chckhor",
+      "aly"
+     ],
+     [
+      "qokedy",
+      "shey",
+      "kal",
+      "okedy",
+      "yfchedy",
+      "tedy",
+      "lolor"
+     ]
+    ]
+   ]
+  }
+ },
+ "A_control": {
+  "trials": 100,
+  "substitution_C_min_zero": 100,
+  "merged_token_C_min_ge1": 100
+ },
+ "B": {
+  "all10": {
+   "ZL": {
+    "n_ms_windows": 1831,
+    "n_verse_windows": 1590,
+    "exact": {
+     "observed": 0,
+     "null_mean": 0.315,
+     "null_sd": 0.5707670277792858,
+     "null_max": 3,
+     "p": 1.0
+    },
+    "within_ranges": {
+     "observed": 1,
+     "null_mean": 3.585,
+     "null_sd": 2.3393962896439757,
+     "null_max": 14,
+     "p": 0.9651741293532339
+    }
+   },
+   "IT": {
+    "n_ms_windows": 1821,
+    "n_verse_windows": 1590,
+    "exact": {
+     "observed": 1,
+     "null_mean": 0.325,
+     "null_sd": 0.5994789404140899,
+     "null_max": 3,
+     "p": 0.26865671641791045
+    },
+    "within_ranges": {
+     "observed": 1,
+     "null_mean": 0.325,
+     "null_sd": 0.5994789404140899,
+     "null_max": 3,
+     "p": 0.26865671641791045
+    }
+   }
+  },
+  "s115_18": {
+   "ZL": {
+    "n_ms_windows": 1086,
+    "n_verse_windows": 1052,
+    "exact": {
+     "observed": 0,
+     "null_mean": 0.13,
+     "null_sd": 0.391279950930277,
+     "null_max": 3,
+     "p": 1.0
+    },
+    "within_ranges": {
+     "observed": 1,
+     "null_mean": 1.255,
+     "null_sd": 1.1874236817581163,
+     "null_max": 9,
+     "p": 0.7313432835820896
+    }
+   },
+   "IT": {
+    "n_ms_windows": 1068,
+    "n_verse_windows": 1052,
+    "exact": {
+     "observed": 1,
+     "null_mean": 0.115,
+     "null_sd": 0.34896274872828476,
+     "null_max": 2,
+     "p": 0.10945273631840796
+    },
+    "within_ranges": {
+     "observed": 1,
+     "null_mean": 0.115,
+     "null_sd": 0.34896274872828476,
+     "null_max": 2,
+     "p": 0.10945273631840796
+    }
+   }
+  }
+ },
+ "C": {
+  "ZL": {
+   "23-32_vs_441-450": {
+    "n_commas": 3,
+    "n_vectors": 8,
+    "matching_vectors": 1,
+    "target": [
+     7,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     7,
+     7
+    ]
+   },
+   "23-40_vs_441-452": {
+    "n_commas": 7,
+    "n_vectors": 128,
+    "matching_vectors": 0,
+    "target": [
+     7,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     7,
+     7,
+     6,
+     6
+    ]
+   }
+  },
+  "IT": {
+   "23-32_vs_441-450": {
+    "n_commas": 0,
+    "n_vectors": 1,
+    "matching_vectors": 1,
+    "target": [
+     7,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     7,
+     7
+    ]
+   },
+   "23-40_vs_441-452": {
+    "n_commas": 0,
+    "n_vectors": 1,
+    "matching_vectors": 0,
+    "target": [
+     7,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     7,
+     7,
+     6,
+     6
+    ]
+   }
+  }
+ }
+}

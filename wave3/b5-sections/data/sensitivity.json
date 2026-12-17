@@ -1,0 +1,167 @@
+{
+  "prior": {
+    "ZL": {
+      "100": {
+        "herbal": 10,
+        "astronomical": 10,
+        "cosmological": 10,
+        "biological": 10,
+        "pharmaceutical": 10,
+        "recipes": 10
+      },
+      "10000": {
+        "herbal": 10,
+        "astronomical": 10,
+        "cosmological": 10,
+        "biological": 10,
+        "pharmaceutical": 10,
+        "recipes": 10
+      }
+    },
+    "IT": {
+      "100": {
+        "herbal": 10,
+        "astronomical": 10,
+        "cosmological": 10,
+        "biological": 10,
+        "pharmaceutical": 10,
+        "recipes": 10
+      },
+      "10000": {
+        "herbal": 10,
+        "astronomical": 10,
+        "cosmological": 10,
+        "biological": 10,
+        "pharmaceutical": 10,
+        "recipes": 10
+      }
+    }
+  },
+  "map_S2": {
+    "ZL": {
+      "herbal": {
+        "sig_S1": 66,
+        "sig_S2": 63,
+        "overlap": 55,
+        "jaccard": 0.743,
+        "top10_overlap": 10
+      },
+      "astronomical": {
+        "sig_S1": 6,
+        "sig_S2": 10,
+        "overlap": 6,
+        "jaccard": 0.6,
+        "top10_overlap": 7
+      },
+      "cosmological": {
+        "sig_S1": 3,
+        "sig_S2": 12,
+        "overlap": 1,
+        "jaccard": 0.071,
+        "top10_overlap": 5
+      },
+      "biological": {
+        "sig_S1": 50,
+        "sig_S2": 58,
+        "overlap": 50,
+        "jaccard": 0.862,
+        "top10_overlap": 9
+      },
+      "pharmaceutical": {
+        "sig_S1": 16,
+        "sig_S2": 18,
+        "overlap": 14,
+        "jaccard": 0.7,
+        "top10_overlap": 7
+      },
+      "recipes": {
+        "sig_S1": 64,
+        "sig_S2": 54,
+        "overlap": 52,
+        "jaccard": 0.788,
+        "top10_overlap": 9
+      }
+    },
+    "IT": {
+      "herbal": {
+        "sig_S1": 58,
+        "sig_S2": 65,
+        "overlap": 53,
+        "jaccard": 0.757,
+        "top10_overlap": 9
+      },
+      "astronomical": {
+        "sig_S1": 6,
+        "sig_S2": 11,
+        "overlap": 6,
+        "jaccard": 0.545,
+        "top10_overlap": 7
+      },
+      "cosmological": {
+        "sig_S1": 0,
+        "sig_S2": 11,
+        "overlap": 0,
+        "jaccard": 0.0,
+        "top10_overlap": 3
+      },
+      "biological": {
+        "sig_S1": 53,
+        "sig_S2": 57,
+        "overlap": 52,
+        "jaccard": 0.897,
+        "top10_overlap": 8
+      },
+      "pharmaceutical": {
+        "sig_S1": 14,
+        "sig_S2": 20,
+        "overlap": 13,
+        "jaccard": 0.619,
+        "top10_overlap": 8
+      },
+      "recipes": {
+        "sig_S1": 57,
+        "sig_S2": 57,
+        "overlap": 50,
+        "jaccard": 0.781,
+        "top10_overlap": 9
+      }
+    }
+  },
+  "fRos": {
+    "fRos_tokens": 526,
+    "sig_with": 3,
+    "sig_without": 3,
+    "overlap": 2,
+    "without_words": [
+      "aiir",
+      "ar",
+      "yteey"
+    ]
+  },
+  "tokens_by_section": {
+    "herbal": {
+      "ZL": 11467,
+      "IT": 11365
+    },
+    "astronomical": {
+      "ZL": 2158,
+      "IT": 2136
+    },
+    "cosmological": {
+      "ZL": 2193,
+      "IT": 1673
+    },
+    "biological": {
+      "ZL": 6351,
+      "IT": 6356
+    },
+    "pharmaceutical": {
+      "ZL": 2543,
+      "IT": 2529
+    },
+    "recipes": {
+      "ZL": 10820,
+      "IT": 10673
+    }
+  }
+}

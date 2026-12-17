@@ -1,0 +1,333 @@
+{
+  "priors": {
+    "uniform": {
+      "NL": 0.16666666666666666,
+      "CONLANG": 0.16666666666666666,
+      "CIPHER": 0.16666666666666666,
+      "HOAX": 0.16666666666666666,
+      "SHORTHAND": 0.16666666666666666,
+      "GLOSSOLALIA": 0.16666666666666666
+    },
+    "status": {
+      "NL": 0.15,
+      "CONLANG": 0.2,
+      "CIPHER": 0.15,
+      "HOAX": 0.15,
+      "SHORTHAND": 0.2,
+      "GLOSSOLALIA": 0.15
+    }
+  },
+  "tests": [
+    {
+      "id": "T01",
+      "name": "S_dep robustness across glyph inventories",
+      "target": [
+        "NL",
+        "CIPHER"
+      ],
+      "effort_days": 0.5,
+      "outcomes": [
+        "survives",
+        "partial",
+        "collapses"
+      ],
+      "eig_uniform": 0.0501,
+      "eig_status": 0.0467,
+      "eig_per_day_uniform": 0.1003,
+      "eig_per_day_status": 0.0935,
+      "target_shift_status": 0.0442,
+      "top5_frequency_perturbed": 0.06,
+      "median_rank_perturbed": 10
+    },
+    {
+      "id": "T02",
+      "name": "Does S_dep survive conditioning on line position?",
+      "target": [
+        "HOAX",
+        "CONLANG",
+        "SHORTHAND"
+      ],
+      "effort_days": 1.0,
+      "outcomes": [
+        "explained",
+        "partial",
+        "survives"
+      ],
+      "eig_uniform": 0.0516,
+      "eig_status": 0.0494,
+      "eig_per_day_uniform": 0.0516,
+      "eig_per_day_status": 0.0494,
+      "target_shift_status": 0.038,
+      "top5_frequency_perturbed": 0.015,
+      "median_rank_perturbed": 10
+    },
+    {
+      "id": "T05",
+      "name": "Position-conditioned homophone cipher calibrated to F7b",
+      "target": [
+        "CIPHER"
+      ],
+      "effort_days": 2.0,
+      "outcomes": [
+        "matches",
+        "partial",
+        "fails"
+      ],
+      "eig_uniform": 0.0815,
+      "eig_status": 0.0744,
+      "eig_per_day_uniform": 0.0408,
+      "eig_per_day_status": 0.0372,
+      "target_shift_status": 0.0885,
+      "top5_frequency_perturbed": 0.41,
+      "median_rank_perturbed": 6
+    },
+    {
+      "id": "T15",
+      "name": "Anomaly concentration on ZL/IT disagreement lines",
+      "target": [
+        "NL",
+        "CIPHER"
+      ],
+      "effort_days": 1.0,
+      "outcomes": [
+        "concentrated",
+        "uniform",
+        "absent_on_agree"
+      ],
+      "eig_uniform": 0.0374,
+      "eig_status": 0.0363,
+      "eig_per_day_uniform": 0.0374,
+      "eig_per_day_status": 0.0363,
+      "target_shift_status": 0.0397,
+      "top5_frequency_perturbed": 0.015,
+      "median_rank_perturbed": 11
+    },
+    {
+      "id": "T06",
+      "name": "Chaining generator sweep calibrated to F4 = 0.18",
+      "target": [
+        "HOAX",
+        "CONLANG"
+      ],
+      "effort_days": 2.0,
+      "outcomes": [
+        "reaches",
+        "partial",
+        "fails"
+      ],
+      "eig_uniform": 0.0608,
+      "eig_status": 0.0562,
+      "eig_per_day_uniform": 0.0304,
+      "eig_per_day_status": 0.0281,
+      "target_shift_status": 0.043,
+      "top5_frequency_perturbed": 0.09,
+      "median_rank_perturbed": 9
+    },
+    {
+      "id": "T10",
+      "name": "Glossolalia corpus battery (10+ speakers)",
+      "target": [
+        "GLOSSOLALIA"
+      ],
+      "effort_days": 4.0,
+      "outcomes": [
+        "inside",
+        "near",
+        "outside"
+      ],
+      "eig_uniform": 0.1041,
+      "eig_status": 0.0966,
+      "eig_per_day_uniform": 0.026,
+      "eig_per_day_status": 0.0242,
+      "target_shift_status": 0.1042,
+      "top5_frequency_perturbed": 0.8,
+      "median_rank_perturbed": 4
+    },
+    {
+      "id": "T13",
+      "name": "Class-level paragraph chaining (B9 next test, power-boosted)",
+      "target": [
+        "NL"
+      ],
+      "effort_days": 2.0,
+      "outcomes": [
+        "detected",
+        "not_detected"
+      ],
+      "eig_uniform": 0.0519,
+      "eig_status": 0.0476,
+      "eig_per_day_uniform": 0.026,
+      "eig_per_day_status": 0.0238,
+      "target_shift_status": 0.0585,
+      "top5_frequency_perturbed": 0.03,
+      "median_rank_perturbed": 11
+    },
+    {
+      "id": "T07",
+      "name": "Natural-language register/language band (12+ matched corpora)",
+      "target": [
+        "NL"
+      ],
+      "effort_days": 6.0,
+      "outcomes": [
+        "inside",
+        "near",
+        "outside"
+      ],
+      "eig_uniform": 0.1444,
+      "eig_status": 0.1332,
+      "eig_per_day_uniform": 0.0241,
+      "eig_per_day_status": 0.0222,
+      "target_shift_status": 0.1275,
+      "top5_frequency_perturbed": 0.975,
+      "median_rank_perturbed": 2
+    },
+    {
+      "id": "T12",
+      "name": "Strongest meaningless generator with a parameter budget",
+      "target": [
+        "HOAX"
+      ],
+      "effort_days": 5.0,
+      "outcomes": [
+        "reaches_few_params",
+        "reaches_many_params",
+        "fails"
+      ],
+      "eig_uniform": 0.1098,
+      "eig_status": 0.0998,
+      "eig_per_day_uniform": 0.022,
+      "eig_per_day_status": 0.02,
+      "target_shift_status": 0.1215,
+      "top5_frequency_perturbed": 0.88,
+      "median_rank_perturbed": 3
+    },
+    {
+      "id": "T03",
+      "name": "A/B and section decomposition of the anomaly triple",
+      "target": [
+        "HOAX",
+        "CONLANG"
+      ],
+      "effort_days": 1.0,
+      "outcomes": [
+        "uniform",
+        "register-carried",
+        "section-carried"
+      ],
+      "eig_uniform": 0.0208,
+      "eig_status": 0.0197,
+      "eig_per_day_uniform": 0.0208,
+      "eig_per_day_status": 0.0197,
+      "target_shift_status": 0.0259,
+      "top5_frequency_perturbed": 0.0,
+      "median_rank_perturbed": 14
+    },
+    {
+      "id": "T11",
+      "name": "MDL model comparison: language vs cipher+plaintext vs generator",
+      "target": [
+        "NL",
+        "CIPHER",
+        "HOAX"
+      ],
+      "effort_days": 8.0,
+      "outcomes": [
+        "language wins",
+        "cipher wins",
+        "generator wins",
+        "inconclusive"
+      ],
+      "eig_uniform": 0.1555,
+      "eig_status": 0.1448,
+      "eig_per_day_uniform": 0.0194,
+      "eig_per_day_status": 0.0181,
+      "target_shift_status": 0.072,
+      "top5_frequency_perturbed": 0.995,
+      "median_rank_perturbed": 1
+    },
+    {
+      "id": "T08",
+      "name": "Conlang battery incl. paradigm-regularity statistic",
+      "target": [
+        "CONLANG"
+      ],
+      "effort_days": 6.0,
+      "outcomes": [
+        "inside",
+        "near",
+        "outside"
+      ],
+      "eig_uniform": 0.0672,
+      "eig_status": 0.0736,
+      "eig_per_day_uniform": 0.0112,
+      "eig_per_day_status": 0.0123,
+      "target_shift_status": 0.101,
+      "top5_frequency_perturbed": 0.28,
+      "median_rank_perturbed": 7
+    },
+    {
+      "id": "T04",
+      "name": "Resegmentation grid: cut Latin/cipher/generator streams into Voynich-like words",
+      "target": [
+        "CIPHER",
+        "HOAX"
+      ],
+      "effort_days": 2.0,
+      "outcomes": [
+        "reaches",
+        "partial",
+        "fails"
+      ],
+      "eig_uniform": 0.0247,
+      "eig_status": 0.0231,
+      "eig_per_day_uniform": 0.0123,
+      "eig_per_day_status": 0.0115,
+      "target_shift_status": 0.0349,
+      "top5_frequency_perturbed": 0.0,
+      "median_rank_perturbed": 14
+    },
+    {
+      "id": "T14",
+      "name": "Second homophonic control + more cipher families",
+      "target": [
+        "CIPHER"
+      ],
+      "effort_days": 3.0,
+      "outcomes": [
+        "new_family_matches",
+        "no_change",
+        "worse"
+      ],
+      "eig_uniform": 0.0278,
+      "eig_status": 0.0261,
+      "eig_per_day_uniform": 0.0093,
+      "eig_per_day_status": 0.0087,
+      "target_shift_status": 0.0487,
+      "top5_frequency_perturbed": 0.045,
+      "median_rank_perturbed": 11
+    },
+    {
+      "id": "T09",
+      "name": "Shorthand/abbreviature battery (5+ corpora)",
+      "target": [
+        "SHORTHAND"
+      ],
+      "effort_days": 10.0,
+      "outcomes": [
+        "inside",
+        "near",
+        "outside"
+      ],
+      "eig_uniform": 0.0668,
+      "eig_status": 0.0743,
+      "eig_per_day_uniform": 0.0067,
+      "eig_per_day_status": 0.0074,
+      "target_shift_status": 0.108,
+      "top5_frequency_perturbed": 0.405,
+      "median_rank_perturbed": 6
+    }
+  ],
+  "h_prior_uniform": 2.585,
+  "h_prior_status": 2.571
+}

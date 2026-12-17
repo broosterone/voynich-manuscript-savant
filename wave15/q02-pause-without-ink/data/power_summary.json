@@ -1,0 +1,13 @@
+{
+  "sigma_rel_5s": 0.12093433236184412,
+  "sigma_rel_15s": 0.21163508163322595,
+  "sigma_rel_joint": 0.3038437496399563,
+  "joint_over_single_ratio": 2.5124689052802163,
+  "predicted_ratio": 2.5125,
+  "P7_pass": true,
+  "d5_central_sigma_rel": 0.127,
+  "d5_pessimistic_sigma_rel": 0.2089,
+  "decision_5pct": "profile-only possible on scans",
+  "decision_1pct": "ordinary precision sufficient",
+  "note_decision_rule": "The PRE-REGISTRATION stated the 5% rule with the inequality backwards; this JSON applies the intended reading (a larger tolerated error means an easier measurement). The pre-registered wording is quoted in REPORT.md and both readings are reported."
+}

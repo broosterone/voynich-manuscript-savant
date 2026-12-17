@@ -1,0 +1,19 @@
+[18:19:25] ZL: sample tokens~20002 kept_lines=2558
+[18:19:25] ZL: V=4512 N=19976 lines=2558 pairs=17418 breaks=2557
+[18:20:10] ZL: 50/200 replicates
+[18:20:52] ZL: 100/200 replicates
+[18:21:33] ZL: 150/200 replicates
+[18:22:15] ZL: 200/200 replicates
+[18:22:17] GCm: sample tokens~20003 kept_lines=2523
+[18:22:17] GCm: V=4083 N=19978 lines=2523 pairs=17455 breaks=2522
+[18:23:02] GCm: 50/200 replicates
+[18:23:43] GCm: 100/200 replicates
+[18:24:25] GCm: 150/200 replicates
+[18:25:07] GCm: 200/200 replicates
+[18:25:08] GCn: sample tokens~20002 kept_lines=2522
+[18:25:08] GCn: V=5344 N=19977 lines=2522 pairs=17455 breaks=2521
+[18:25:55] GCn: 50/200 replicates
+[18:26:38] GCn: 100/200 replicates
+[18:27:23] GCn: 150/200 replicates
+[18:28:08] GCn: 200/200 replicates
+[18:28:10] wrote /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave8/h3-gc/data/g3_results_main.json

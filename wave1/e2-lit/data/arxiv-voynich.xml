@@ -1,0 +1,425 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/vdLKnYUsq6+SKwvMGDW1gNHmEH0</id>
+  <title>arXiv Query: search_query=all:Voynich&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-16T09:53:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Voynich&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>22</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.21159v1</id>
+    <title>Unsupervised Copy-Transform Rule Mining for the Voynich Manuscript: Quantitative Comparison with Natural-Language Baselines</title>
+    <updated>2026-12-13T21:12:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.21159v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.21159v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce an unsupervised method for mining copy-transform rules in the Voynich manuscript. It scores exact and edited copies of nearby words against a character Markov background. Three synthetic controls yielded 95.6-99.0% frequency-weighted rule recall. In a 20-corpus study, unrestricted bigram fits to the EVA and v101 transcriptions retained 84 and 69 rules, including exact copying. The rules reproduced medial filler edits and prefix changes. Families described by Timm, Stolfi and others carried 56% and 49% of edit weight. Edited copies received 34.7% and 24.5% of held-out weight, versus 1.5-8.9% in eleven natural-language texts. Word-internal edits carried 49.6% and 48.1% of edit weight, versus at most 14.0%. Both contrasts persisted with trigrams and stroke-based encoding. The Naibbe cipher of Latin shared both patterns. Across three surrogate models, 35-128 of 199 draws per model matched or exceeded its bigram score gain, versus none for either unrestricted transcription or Timm's generator. Holm-adjusted block bootstrap tests linked the dynamic copy-transform profile to scribal hand and illustration topic (p&lt;0.05), in line with work by Davis and by Sterneck, Polish and Bowern. Copy weight was higher at folio ends than at starts. Its decline at line edges accords with Currier's view of lines as functional units. Copy simulations exaggerated spatial keyword clustering. These results constrain copying and cipher hypotheses.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-13T21:12:04Z</published>
+    <arxiv:comment>100 pages, 25 figures, 70 tables, including appendices</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Petr Chunaev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17262v1</id>
+    <title>Combinatorial grammar without lexical conservation in the Voynich codex</title>
+    <updated>2026-12-10T18:34:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.17262v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17262v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because word-frequency scaling and character entropies resemble natural language whereas decipherments fail. Here, an analysis of a locked single-codex partition leaving 125 of 226 indexed pages (55.3%) unopened shows that the script reduces to eleven functional sign classes governed by a shared two-dimensional transition graph, yet its scribes systematically overwrite the remaining word-distinguishing slots to satisfy physical page layout. Unsupervised distributional clustering retains 91.9% of within-word spelling predictability at eleven classes (88.1% blind test), and a 24-link planar topology accounts for 98.3% of recurring vocabulary on unseen validation pages (97.8% blind test), unifying all five scribes along one routing gradient (P = 2.2 x 10^-9). Across page-top headroom, wrapped right margins (38.5-fold enrichment versus 0.97-fold across 108,836 medieval Latin manuscript words), vertically alternating left margins and pre-drawn illustration outlines, scribes alter or truncate load-bearing word positions without contextual recoverability, and word-boundary memory resets across every line break in all five hands. These findings indicate rule-governed visual composition rather than conservation of an encoded linguistic text.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T18:34:50Z</published>
+    <arxiv:comment>40 pages (28-page main article including 6 figures, 1 table, Methods, and 10 Extended Data items; plus 12-page Supplementary Information with 5 supplementary figures and 5 tables)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Per E. Kummervold</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.34499v2</id>
+    <title>Can Statistics Tell Whether an Undeciphered Text Is Language? Calibrated Tests on the Voynich Manuscript</title>
+    <updated>2026-11-04T19:19:18Z</updated>
+    <link href="https://arxiv.org/abs/2610.34499v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.34499v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Statistics are often the only evidence of whether a text in an unread script records a language, but meaningless text shares many of them. A test means little until it is run on texts whose answer is known. We build such tests and apply them to the Voynich manuscript, whose text may be meaningless copying or a language hidden by a cipher. We write both accounts as programs, fit them with the same search budget and check them on held-out statistics. The copying process of Timm and Schinner predicts these statistics better than any cipher with one key, but ciphers with two keys, or that encode only the word classes of a real text, do equally well. A trace of language that needs no decipherment says more. In 28 texts in 16 natural languages the same word pairs keep sharing a line, and the manuscript shows this at half the strength of the weakest. Word codes fall to this level only with heavy miscopying or a plaintext whose word pairs recur weakly, such as abbreviated Latin. Solvers that read enciphered controls find nothing readable in the manuscript under letter ciphers, word codes or codes with one word per letter or syllable. One cipher remains, a nomenclator with two keys, which writes frequent words whole and spells the rest, and whose scribe miscopies more than half of the words. Our tests exclude it in all languages but Arabic and Hebrew. Planted messages show that a short message could still hide.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-25T18:55:32Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xin Zhang</name>
+    </author>
+    <author>
+      <name>Victor S. Sheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.08861v1</id>
+    <title>Reconstruction of Geometric and Structural Aspects of Undeciphered Messages by Information-theoretic Methods</title>
+    <updated>2026-10-05T18:45:26Z</updated>
+    <link href="https://arxiv.org/abs/2610.08861v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.08861v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In previous work, we established sufficient conditions for recovering geometry and topology from non-random information, demonstrating reconstruction with the Arecibo message. Undeciphered historical records present a related problem: one-way communication without access to their makers' intentions or encoding conventions. Here we extend this framework to the Phaistos Disc, Andean khipu, Rongorongo, Indus inscriptions and the Voynich manuscript, using Egyptian layouts and Arecibo as controls. Algorithmic information dynamics (AID) guides structural perturbations, combining classical information measures, predictive coding, compression and algorithmic-probability-based estimates. Phaistos retains 0.714 bits of excess adjacent-sign mutual information after positional controls; its authentic segmentation lies within a broad information basin, and cross-face boundary prediction achieves AUCs of 0.76 and 0.86. Repetition explains its principal recurrence, while the tested spiral embeddings provide no evidence of additional cross-winding structure. Across several corpora, comparative transfer persists beyond exact shared local pairs. Khipu knot forms distinguish authentic attachments after controlling for degree, depth, fibre and twist (adjusted $p=0.009$); constrained assignment recovers 8.75\% of concealed parents against 7.87\% expected by chance. Row-alignment tests yield no comparable evidence after correction. Calibrated BDM recovers Arecibo's 23-column width (search-corrected $p=0.005$), while executable controls detect spatial dependence and eliminate it through interventions on the generator. These findings connect information-based structural reconstruction with interventional reasoning, distinguishing recoverable organisation from semantic decipherment.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-05T18:45:26Z</published>
+    <arxiv:comment>56 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Hector Zenil</name>
+    </author>
+    <author>
+      <name>Abicumaran Uthamacumaran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.17096v1</id>
+    <title>A Glyph Is Not a Letter, a Token Is Not a Word, a Space Is Not a Space: What the Units of Voynichese Are Not</title>
+    <updated>2026-08-17T20:05:12Z</updated>
+    <link href="https://arxiv.org/abs/2608.17096v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.17096v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Voynich manuscript (Beinecke MS 408) is usually analysed on three unstated assumptions: that its glyphs are letters, that the strings between blanks are words, and that every blank is a word space. We test all three against the Zandbergen-Landini transliteration with matched prose, cipher, and pseudo-text controls and quire-level resampling. None holds, and the failures share a shape: the order in Voynichese sits at the edges of tokens and at graded boundaries between them, not in the succession of tokens themselves. Glyph regularity is too strong for one-to-one substitution of any tested plaintext (conditional entropy 2.7 bits against about 3.5 for Latin, Italian, and English) and resolves instead onto a quire-stable scale of recurrent multi-symbol units. Tokens form a plausible vocabulary, yet the identity of one token predicts the next by under 1% of token entropy, below every matched control (2-10%), while the glyphs at token edges share 0.2 bits of mutual information, more than in any prose control. Blanks fall into two regimes: the separators transcribers marked uncertain behave like word-internal junctures, are physically narrower on the page (AUC 0.905 from independent image coordinates, with the same sign in a small blind ink audit), and are crossed by learned units even when every space is erased before learning. This profile is also what discriminates. A published Voynich-imitating cipher and a self-citation text generator both reproduce the low entropy, the unit scale, the weak token order, and the null result of a calibrated substitution attack; neither reproduces the edge-glyph coupling or the open, hapax-rich vocabulary (70% singleton types against 41% and 59-60%). Any account of the manuscript must therefore earn, rather than assume, the step from glyphs, tokens, and separators to letters, words, and word spaces, and these are the measurements on which to do so.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-17T20:05:12Z</published>
+    <arxiv:comment>33 pages, 7 figures, 3 appendices. Analysis code and data are included as ancillary files and mirrored at https://github.com/lrozanova/voynich-units</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Liudmila Rozanova</name>
+    </author>
+    <author>
+      <name>Alexander Temerev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.20835v1</id>
+    <title>A Generative Grammar Underlying the Voynich Manuscript, the Pastiche Hypothesis: Evidence from Large Language Models</title>
+    <updated>2026-07-28T16:51:57Z</updated>
+    <link href="https://arxiv.org/abs/2609.20835v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.20835v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Background: The Voynich Manuscript is a fifteenth-century codex written in an unknown script whose content remains undeciphered. Previous studies suggest that its statistical properties resemble those of natural languages, while its illustrations - primarily plants - recall medieval herbals.
+  Methods: We present a multidisciplinary analysis combining probabilistic modeling, phonetic decomposition, rare-event detection, and multimodal image analysis, based on a newly transliterated corpus. Word- and letter-level distributions are modeled using position-dependent probabilistic grammars, while phonetic patterns are compared across Indo-European, Semitic, and Asian languages. Image-text alignment methods based on large language models are applied to identify potential botanical correspondences.
+  Results: The results indicate that Voynich symbols behave as letters rather than syllabic units, while word-length distributions resemble syllabic structures. Phonetic analyses show closer alignment with consonant-heavy languages such as Hebrew or Arabic than with Indo-European languages. Probabilistic modeling reproduces Zipf-like distributions and reveals extremely low probabilities for repeated initial-letter sequences, indicating a structured imitation of natural language. Image analysis suggests strong correspondences between Voynich plant illustrations and those found in Pseudo-Apuleius herbals from the Mediterranean tradition, consistent with an imitation of medieval medicinal books.
+  Perspectives: These findings support the hypothesis that the Voynich Manuscript follows a structured generative system combining linguistic regularities and herbal knowledge, and demonstrate the value of integrating probabilistic and AI-assisted approaches in the analysis of historical manuscripts.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-28T16:51:57Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Nicolas Turenne</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.25979v2</id>
+    <title>A Quantitative Confirmation of the Currier Language Distinction</title>
+    <updated>2026-05-05T15:54:58Z</updated>
+    <link href="https://arxiv.org/abs/2604.25979v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.25979v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a unified quantitative analysis of the Currier A/B language distinction in the Voynich Manuscript, proceeding in two stages.
+  First, we confirm that the distinction is genuine: a Beta-Binomial mixture model applied to character-pair substitution ratios across 185 folios, without access to Currier's labels, selects 2 by BIC and predicts held-out folio labels at 89% accuracy.
+  Second, we show that the A/B contrast is not primitive but is a low-resolution projection of a higher-dimensional generative system. Its dominant component is a discrete boolean "switch" set once per folio, governing the vowel following the digraphs ch and sh. A two-state binomial mixture achieves Delta\ AIC = 2,549 over a single-state model and assigns 195 of 197 folios unambiguously. This switch does not operate uniformly: word templates divide into fixed contexts and switchable contexts, with template identity accounting for 92% of variance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-28T14:18:38Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Christophe Parisel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.19762v2</id>
+    <title>Evidence of Layered Positional and Directional Constraints in the Voynich Manuscript: Implications for Cipher-Like Structure</title>
+    <updated>2026-06-16T14:18:30Z</updated>
+    <link href="https://arxiv.org/abs/2604.19762v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.19762v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Voynich Manuscript (VMS) exhibits a script of uncertain origin whose grapheme sequences have resisted linguistic analysis. We present a systematic analysis of its grapheme sequences, revealing two complementary structural layers: a character-level right-to-left optimization in word-internal sequences and a left-to-right dependency at word boundaries, a directional dissociation not observed in any of our four comparison languages (English, French, Hebrew, Arabic).
+  We further evaluate two classes of structured generator against a four-signature joint criterion: a parametric slot-based generator and a Cardan grille implementing Rugg's (2004) gibberish hypothesis. Across their full tested parameter spaces, neither class reproduces all four signatures simultaneously.
+  While these results do not rule out generator classes we have not tested, they provide the first quantitative benchmarks against which any future generative or cryptanalytic model of the VMS can be evaluated, and they suggest that the VMS exhibits cipher-like structural constraints that are difficult to reproduce from simple positional or frequency-based mechanisms alone.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-26T14:01:19Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Christophe Parisel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10573v4</id>
+    <title>Directionality of the Voynich Script</title>
+    <updated>2025-09-24T15:35:24Z</updated>
+    <link href="https://arxiv.org/abs/2509.10573v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10573v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While the Voynich Manuscript was almost certainly written left-to-right (LTR), the question whether the underlying script or cipher reads LTR or right-to-left (RTL) has received little quantitative attention. We introduce a statistical method that leverages n-gram perplexity asymmetry to determine directional bias in character sequences.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-11T15:05:52Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Christophe Parisel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.02261v1</id>
+    <title>The Voynich Codex Decoded: Statistical Symbolism and Scroll-Wide Logic</title>
+    <updated>2025-04-14T08:41:30Z</updated>
+    <link href="https://arxiv.org/abs/2505.02261v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.02261v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces a structured decoding framework for the Voynich Manuscript, based on mathematical rhythm, symbolic transformation, and glyph-level recursion. Rather than interpret symbols phonetically, this method decodes them by structural roles and spatial pacing. Using scroll-wide sequencing, the system tracks prime number grouping, Fibonacci clustering, and golden ratio alignment. These symbolic structures are validated using a ten-part chi-squared test suite and Boolean logic. The method is falsifiable and reproducible. Scroll sections like f57v, f88v, and f91r are used to demonstrate glyph flow, breath-segment patterns, and tri-dot alignment. This decoding strategy challenges assumptions about pre-phonetic manuscripts and proposes a new lens for interpreting symbolic logic.</summary>
+    <category term="cs.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-14T08:41:30Z</published>
+    <arxiv:comment>29 pages; includes glyph mapping, golden ratio alignment, and boolean-chi-squared validation protocols</arxiv:comment>
+    <arxiv:primary_category term="cs.SC"/>
+    <author>
+      <name>Suhaib A. Jama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.13069v1</id>
+    <title>Subtle Signs of Scribal Intent in the Voynich Manuscript</title>
+    <updated>2024-04-14T14:54:01Z</updated>
+    <link href="https://arxiv.org/abs/2404.13069v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.13069v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study explores the cryptic Voynich Manuscript, by looking for subtle signs of scribal intent hidden in overlooked features of the "Voynichese" script. The findings indicate that distributions of tokens within paragraphs vary significantly based on positions defined not only by elements intrinsic to the script such as paragraph and line boundaries but also by extrinsic elements, namely the hand-drawn illustrations of plants.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-14T14:54:01Z</published>
+    <arxiv:comment>Submitted to Histocrypt 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Andrew Steckley</name>
+    </author>
+    <author>
+      <name>Noah Steckley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.05381v1</id>
+    <title>Can Evolutionary Computation Help us to Crib the Voynich Manuscript ?</title>
+    <updated>2021-07-07T23:39:59Z</updated>
+    <link href="https://arxiv.org/abs/2107.05381v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.05381v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Departing from the postulate that Voynich Manuscript is not a hoax but rather encodes authentic contents, our article presents an evolutionary algorithm which aims to find the most optimal mapping between voynichian glyphs and candidate phonemic values. Core component of the decoding algorithm is a process of maximization of a fitness function which aims to find most optimal set of substitution rules allowing to transcribe the part of the manuscript -- which we call the Calendar -- into lists of feminine names. This leads to sets of character subsitution rules which allow us to consistently transcribe dozens among three hundred calendar tokens into feminine names: a result far surpassing both ``popular'' as well as "state of the art" tentatives to crack the manuscript. What's more, by using name lists stemming from different languages as potential cribs, our ``adaptive'' method can also be useful in identification of the language in which the manuscript is written.
+  As far as we can currently tell, results of our experiments indicate that the Calendar part of the manuscript contains names from baltoslavic, balkanic or hebrew language strata. Two further indications are also given: primo, highest fitness values were obtained when the crib list contains names with specific infixes at token's penultimate position as is the case, for example, for slavic \textbf{feminine diminutives} (i.e. names ending with -ka and not -a). In the most successful scenario, 240 characters contained in 35 distinct Voynichese tokens were successfully transcribed. Secundo, in case of crib stemming from Hebrew language, whole adaptation process converges to significantly better fitness values when transcribing voynichian tokens whose order of individual characters have been reversed, and when lists feminine and not masculine names are used as the crib.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-07T23:39:59Z</published>
+    <arxiv:comment>16 pages, 3 figures, 2 source code snippets</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Daniel Devatman Hromada</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.02858v1</id>
+    <title>Topic Modeling in the Voynich Manuscript</title>
+    <updated>2021-07-06T19:50:03Z</updated>
+    <link href="https://arxiv.org/abs/2107.02858v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.02858v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article presents the results of investigations using topic modeling of the Voynich Manuscript (Beinecke MS408). Topic modeling is a set of computational methods which are used to identify clusters of subjects within text. We use latent dirichlet allocation, latent semantic analysis, and nonnegative matrix factorization to cluster Voynich pages into `topics'. We then compare the topics derived from the computational models to clusters derived from the Voynich illustrations and from paleographic analysis. We find that computationally derived clusters match closely to a conjunction of scribe and subject matter (as per the illustrations), providing further evidence that the Voynich Manuscript contains meaningful text.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-06T19:50:03Z</published>
+    <arxiv:comment>See https://lingbuzz.net/lingbuzz/006068 for a version that has the Voynich font (and better figure placement), since arxiv does not allow xelatex compilation</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Rachel Sterneck</name>
+    </author>
+    <author>
+      <name>Annie Polish</name>
+    </author>
+    <author>
+      <name>Claire Bowern</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.12548v1</id>
+    <title>The Cardan grille approach to the Voynich MS taken to the next level</title>
+    <updated>2021-04-11T06:32:15Z</updated>
+    <link href="https://arxiv.org/abs/2104.12548v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.12548v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Voynich MS is an illustrated 15th century manuscript, whose text is written in an unknown alphabet, which has not been translated until today. In 2004 Gordon Rugg published a paper in which he proposed that this text is likely to be meaningless, and could have been composed by an alternative application of a so-called Cardan Grille, namely by moving a piece of cardboard with holes over a large table of word fragments, and writing down the words that thus appear. This paper caused considerable discussion in the circles of people interested in the Voynich MS text, but it has not found many followers, even until today. The present paper takes a closer look at the mechanics of this method. Based on this, a more generic method is proposed, which is considerably simpler, both to set up and to execute. It is shown that the unusual word length distribution of the Voynich MS, which is very close to binomial, could be a consequence of the application of such a method. Furthermore, it is argued that this method could not only be used to create meaningless text, but also to encode meaningful text. A first high-level analysis looks at whether such a method could indeed have been applied to create the Voynich MS text, but this is certainly far from conclusive. The main aim of this paper is to inspire further research of the Voynich MS text into a new direction that has not yet been explored in great detail.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-11T06:32:15Z</published>
+    <arxiv:comment>17 pages, 7 figures, 9 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>René Zandbergen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.14697v2</id>
+    <title>Character Entropy in Modern and Historical Texts: Comparison Metrics for an Undeciphered Manuscript</title>
+    <updated>2021-05-18T23:33:40Z</updated>
+    <link href="https://arxiv.org/abs/2010.14697v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.14697v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper outlines the creation of three corpora for multilingual comparison and analysis of the Voynich manuscript: a corpus of Voynich texts partitioned by Currier language, scribal hand, and transcription system, a corpus of 294 language samples compiled from Wikipedia, and a corpus of eighteen transcribed historical texts in eight languages. These corpora will be utilized in subsequent work by the Voynich Working Group at Yale University.
+  We demonstrate the utility of these corpora for studying characteristics of the Voynich script and language, with an analysis of conditional character entropy in Voynichese. We discuss the interaction between character entropy and language, script size and type, glyph compositionality, scribal conventions and abbreviations, positional character variants, and bigram frequency.
+  This analysis characterizes the interaction between script compositionality, character size, and predictability. We show that substantial manipulations of glyph composition are not sufficient to align conditional entropy levels with natural languages. The unusually predictable nature of the Voynichese script is not attributable to a particular script or transcription system, underlying language, or substitution cipher. Voynichese is distinct from every comparison text in our corpora because character placement is highly constrained within the word, and this may indicate the loss of phonemic distinctions from the underlying language.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-28T01:53:59Z</published>
+    <arxiv:comment>Updated following updates to corpus files (see paper for details)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Luke Lindemann</name>
+    </author>
+    <author>
+      <name>Claire Bowern</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.08467v1</id>
+    <title>Paragraph-based complex networks: application to document classification and authenticity verification</title>
+    <updated>2018-06-22T01:58:44Z</updated>
+    <link href="https://arxiv.org/abs/1806.08467v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.08467v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing number of texts made available on the Internet, many applications have relied on text mining tools to tackle a diversity of problems. A relevant model to represent texts is the so-called word adjacency (co-occurrence) representation, which is known to capture mainly syntactical features of texts.In this study, we introduce a novel network representation that considers the semantic similarity between paragraphs. Two main properties of paragraph networks are considered: (i) their ability to incorporate characteristics that can discriminate real from artificial, shuffled manuscripts and (ii) their ability to capture syntactical and semantic textual features. Our results revealed that real texts are organized into communities, which turned out to be an important feature for discriminating them from artificial texts. Interestingly, we have also found that, differently from traditional co-occurrence networks, the adopted representation is able to capture semantic features. Additionally, the proposed framework was employed to analyze the Voynich manuscript, which was found to be compatible with texts written in natural languages. Taken together, our findings suggest that the proposed methodology can be combined with traditional network models to improve text classification tasks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-22T01:58:44Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Information Processing &amp; Management 56 (3) 479-494, 2019</arxiv:journal_ref>
+    <author>
+      <name>Henrique F. de Arruda</name>
+    </author>
+    <author>
+      <name>Vanessa Q. Marinho</name>
+    </author>
+    <author>
+      <name>Luciano da F. Costa</name>
+    </author>
+    <author>
+      <name>Diego R. Amancio</name>
+    </author>
+    <arxiv:doi>10.1016/j.ipm.2018.12.008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ipm.2018.12.008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.01634v2</id>
+    <title>The Voynich Manuscript is Written in Natural Language: The Pahlavi Hypothesis</title>
+    <updated>2017-10-06T16:52:11Z</updated>
+    <link href="https://arxiv.org/abs/1709.01634v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.01634v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The late medieval Voynich Manuscript (VM) has resisted decryption and was considered a meaningless hoax or an unsolvable cipher. Here, we provide evidence that the VM is written in natural language by establishing a relation of the Voynich alphabet and the Iranian Pahlavi script. Many of the Voynich characters are upside-down versions of their Pahlavi counterparts, which may be an effect of different writing directions. Other Voynich letters can be explained as ligatures or departures from Pahlavi with the intent to cope with known problems due to the stupendous ambiguity of Pahlavi text. While a translation of the VM text is not attempted here, we can confirm the Voynich-Pahlavi relation at the character level by the transcription of many words from the VM illustrations and from parts of the main text. Many of the transcribed words can be identified as terms from Zoroastrian cosmology which is in line with the use of Pahlavi script in Zoroastrian communities from medieval times.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-06T00:15:37Z</published>
+    <arxiv:comment>23 pages, 15 figures, 4 tables. Second version: one reference added, duplicate text removed from introduction</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>J. Michael Herrmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.09122v1</id>
+    <title>Statistical Properties of European Languages and Voynich Manuscript Analysis</title>
+    <updated>2016-11-18T03:48:04Z</updated>
+    <link href="https://arxiv.org/abs/1611.09122v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.09122v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The statistical properties of letters frequencies in European literature texts are investigated. The determination of logarithmic dependence of letters sequence for one-language and two-language texts are examined. The pare of languages is suggested for Voynich Manuscript. The internal structure of Manuscript is considered. The spectral portraits of two-letters distribution are constructed.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-18T03:48:04Z</published>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Andronik Arutyunov</name>
+    </author>
+    <author>
+      <name>Leonid Borisov</name>
+    </author>
+    <author>
+      <name>Sergey Fedorov</name>
+    </author>
+    <author>
+      <name>Anastasiya Ivchenko</name>
+    </author>
+    <author>
+      <name>Elizabeth Kirina-Lilinskaya</name>
+    </author>
+    <author>
+      <name>Yurii Orlov</name>
+    </author>
+    <author>
+      <name>Konstantin Osminin</name>
+    </author>
+    <author>
+      <name>Sergey Shilin</name>
+    </author>
+    <author>
+      <name>Dmitriy Zeniuk</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.04149v10</id>
+    <title>Voynich Manuscript or Book of Dunstan coding and decoding methods</title>
+    <updated>2018-06-29T15:00:00Z</updated>
+    <link href="https://arxiv.org/abs/1604.04149v10" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.04149v10" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Voynich manuscript is the book initially dated as fifteenth century book. It written using specific and smart coding methods. This article describes the methods how it was analyzed and how coding keys were found. The last manuscript page decoding. Correlation of the last VMS page content with John Dee notes dedicated to 12th of December 1587. The proof that the Voynich manuscript and the "Book of Dunstan" - the same manuscripts. This article contains Engish version(pages 1-86) and equal Russian (pages 87 - 192) version. The new chapter (#13) is dedicated to Christian symbolics in VMS as well as for the solution of the riddle of 3 queens in astrological part and the riddle of diagram with 2 cancers (red and white) as additional proof of John Dee authorship of manuscript.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-13T15:14:04Z</published>
+    <arxiv:comment>192 pages, (pages 1 - 86 with original English version, pages 87 - 192 with original Russian version, both versions are equal), 159 figures, 55 coding keys, 17 coded numerals. Logic in philosophy of Science. Logic of the natural language. Cryptology. History of cryptology</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Alexander Ulyanenkov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1601.07435v2</id>
+    <title>Co-Occurrence Patterns in the Voynich Manuscript</title>
+    <updated>2016-02-08T08:18:24Z</updated>
+    <link href="https://arxiv.org/abs/1601.07435v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1601.07435v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Voynich Manuscript is a medieval book written in an unknown script. This paper studies the distribution of similarly spelled words in the Voynich Manuscript. It shows that the distribution of words within the manuscript is not compatible with natural languages.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-01-27T16:37:08Z</published>
+    <arxiv:comment>19 pages; tables for sections of the VMS added; 'The Towneley plays' as example for English poetry added; revised version</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Torsten Timm</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1407.6639v3</id>
+    <title>How the Voynich Manuscript was created</title>
+    <updated>2015-12-09T23:38:21Z</updated>
+    <link href="https://arxiv.org/abs/1407.6639v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.6639v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Voynich manuscript is a medieval book written in an unknown script. This paper studies the relation between similarly spelled words in the Voynich manuscript. By means of a detailed analysis of similar spelled words it was possible to reveal the text generation method used for the Voynich manuscript.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-24T16:26:45Z</published>
+    <arxiv:comment>96 pages, 17 figures, revised version</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Torsten Timm</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1303.0347v1</id>
+    <title>Probing the statistical properties of unknown texts: application to the Voynich Manuscript</title>
+    <updated>2013-03-02T03:57:15Z</updated>
+    <link href="https://arxiv.org/abs/1303.0347v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1303.0347v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While the use of statistical physics methods to analyze large corpora has been useful to unveil many patterns in texts, no comprehensive investigation has been performed investigating the properties of statistical measurements across different languages and texts. In this study we propose a framework that aims at determining if a text is compatible with a natural language and which languages are closest to it, without any knowledge of the meaning of the words. The approach is based on three types of statistical measurements, i.e. obtained from first-order statistics of word properties in a text, from the topology of complex networks representing text, and from intermittency concepts where text is treated as a time series. Comparative experiments were performed with the New Testament in 15 different languages and with distinct books in English and Portuguese in order to quantify the dependency of the different measurements on the language and on the story being told in the book. The metrics found to be informative in distinguishing real texts from their shuffled versions include assortativity, degree and selectivity of words. As an illustration, we analyze an undeciphered medieval manuscript known as the Voynich Manuscript. We show that it is mostly compatible with natural languages and incompatible with random texts. We also obtain candidates for key-words of the Voynich Manuscript which could be helpful in the effort of deciphering it. Because we were able to identify statistical measurements that are more dependent on the syntax than on the semantics, the framework may also serve for text analysis in language-dependent applications.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-03-02T03:57:15Z</published>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <arxiv:journal_ref>PLoS ONE 8(7): e67310 (2013)</arxiv:journal_ref>
+    <author>
+      <name>Diego R. Amancio</name>
+    </author>
+    <author>
+      <name>Eduardo G. Altmann</name>
+    </author>
+    <author>
+      <name>Diego Rybski</name>
+    </author>
+    <author>
+      <name>Osvaldo N. Oliveira</name>
+    </author>
+    <author>
+      <name>Luciano da F. Costa</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0067310</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0067310" title="doi"/>
+  </entry>
+</feed>

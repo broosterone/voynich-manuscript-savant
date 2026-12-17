@@ -1,0 +1,13 @@
+transcription,test,statistic,p,note,verdict
+ZL,A1,K=1/9,p=0.69908,threshold K>=5,NEGATIVE
+ZL,A2,LCSubstr=4,p=0.39825,threshold >=6,NEGATIVE
+ZL,B1,M=3.300,p=1.00000,null mean 4.224,NEGATIVE
+ZL,B2,linked=0,,threshold >=2,NEGATIVE
+ZL,B3,recurrence=2,p=0.98090,null mean 5.06,NEGATIVE
+ZL,B4,D=-0.450,p=0.45475,null mean -0.503,NEGATIVE
+IT,A1,K=1/9,p=0.70986,threshold K>=5,NEGATIVE
+IT,A2,LCSubstr=3,p=0.98040,threshold >=6,NEGATIVE
+IT,B1,M=3.450,p=0.99980,null mean 3.931,NEGATIVE
+IT,B2,linked=0,,threshold >=2,NEGATIVE
+IT,B3,recurrence=2,p=0.97640,null mean 4.89,NEGATIVE
+IT,B4,D=-0.450,p=0.04150,null mean -0.742,NEGATIVE

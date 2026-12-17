@@ -1,0 +1,11 @@
+calib 0 {'stat': 2.816, 'indice': 283, 'p_cahier_langue': 0.1564, 'p_bifeuillet': 0.1784}
+calib 1 {'stat': 1.761, 'indice': 67, 'p_cahier_langue': 0.8911, 'p_bifeuillet': 0.9415}
+calib 2 {'stat': 2.162, 'indice': 50, 'p_cahier_langue': 0.6057, 'p_bifeuillet': 0.6152}
+calib 3 {'stat': 1.545, 'indice': 288, 'p_cahier_langue': 0.9665, 'p_bifeuillet': 0.977}
+calib 4 {'stat': 2.064, 'indice': 162, 'p_cahier_langue': 0.6317, 'p_bifeuillet': 0.6472}
+calib 5 {'stat': 1.538, 'indice': 17, 'p_cahier_langue': 0.957, 'p_bifeuillet': 0.95}
+calib 6 {'stat': 1.839, 'indice': 142, 'p_cahier_langue': 0.8096, 'p_bifeuillet': 0.8046}
+calib 7 {'stat': 2.663, 'indice': 78, 'p_cahier_langue': 0.1924, 'p_bifeuillet': 0.2829}
+calib 8 {'stat': 2.082, 'indice': 290, 'p_cahier_langue': 0.5637, 'p_bifeuillet': 0.6637}
+calib 9 {'stat': 1.766, 'indice': 189, 'p_cahier_langue': 0.8756, 'p_bifeuillet': 0.9175}
+saved data/q59_calib.json

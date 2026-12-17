@@ -1,0 +1,260 @@
+Books once owned by Jacobus Horčický 
+ Books once owned by Jacobus Horčický / Sinapius / de Tepenec
+ Introduction
+The Voynich MS bears the ex libris of of Jacobus Horčický 
+de Tepenec on its first folio. In recent years, several additional books and manuscripts have surfaced 
+which bear his ex libris with one version or another of his name. 
+They are described on this page.
+For more information about Horčický, see his
+ biography .
+ Overview
+The following Table presents an overview of the books and manuscripts that are known today, 
+including the Voynich MS.
+ ID. Type Author Title 
+ Published Preserved at 
+ V1 Print 
+ Bartolomeus Anglicus 
+ De Proprietatu Rerum 
+ Lugduni, 1480 
+ Strahov Monastery Library, Prague 
+ V2 Print 
+ Petrus de Crescentiis 
+ Opus Ruralium Commodorum 
+ Argentinae, 1486 
+ Strahov Monastery Library, Prague 
+ V3 Print 
+ Hartmann Beyer 
+ Quaestiones Novae in Libellum de Sphaera Ioannis de Sacrobusto... 
+ Francoforti, 1542 
+ Olomouc Library 
+ V4 Print 
+ F. Renatus Hensaeus 
+ Facilis et simplex introductio ad meditandum 
+ Olomucii, 1608 
+ Czech National Library (Clementinum, Prague) 
+ V5 Print 
+ Boethius Severinus (Interprete) 
+ Dialectica Aristotelis 
+ Lugduni, 1553 
+ Czech National Library (Clementinum, Prague) 
+ V6 MS 
+ (unknown) 
+ (Voynich MS) 
+ (unknown), early 15th C 
+ Beinecke Rare Book and MS Library, New Haven 
+ V7 Print 
+ (Anon) 
+ Constitutiones Patrum Congregationis Casinensis 
+ Parisiis, 1603 
+ Czech National Library (Clementinum, Prague) 
+ V8 MS 
+ Albertanus Brixiensis
+ (1) 
+ De doctrina dicendi et tacendi (Czech translation)
+ (2) 
+ (dated to 1493) 
+ Charles University Library, Prague 
+ Sequence Numbers
+One conspicuous aspect of Jacobus' ex libris is that each book has been assigned a 
+sequence number. From these numbers it is clear that, so far, we have only found a relatively small part
+of his library. 
+Until now, the reasoning behind the numbering has remained a mystery. Based on the different versions of his
+name, which sometimes includes his noble predicate and sometimes does not, we know that the 
+ ex libris were added over a time span of many years. Also, one of his later books 
+has a lower number than his earlier books.
+The hypothesis was formulated
+ (3) 
+that the numbers can be subdivided into two series. These are also identified by different versions of the 
+abbreviation for "number", which are "N" with a single slanted stroke, or "No" with a double slanted stroke.
+This hypothesis became more plausible after two books were found (recently) that have two numbers,
+where one of the two has been struck out. In particular, one of these shows both styles of abbreviation.
+The following table lists each of these features.
+ ID Written Name N/ No// 
+ V1 
+ Jacobi Synapij inscriptus Anno 1602 
+ 7 
+ V2 
+ Jacobi Synapij anno 1602 inscriptus 
+ 18 
+ V3 
+ Jacobi Sinapij 
+ [probably added later:]
+ à Tepenecz
+ 24 [struck out] 
+ [probably added later:] ?? 
+ V4 
+ Jacobj a Tepenecz 
+ 16? [struck out] 
+ 14 
+ V5 
+ Jacobj à Tepenecz 
+ 4 
+ V6 
+ Jacobj à Tepenecz 
+ 19 
+ V7 
+ Jacobj a Tepenecz 
+ 33 
+ V8 
+ Jakuba z Tepeneze 
+ 40 
+Book V3 has both a "N" with one stroke and a "No" with two strokes,
+one before each of the numbers. The second number has been made essentially illegible as
+a stamp from the library was placed on top of it.
+Book V4 only has the version with "No" and there appears
+to be a double stroke, but this is not very clear. 
+The numbers strongly suggest that a list of his books should have existed. Such a list or catalogue 
+may have been made as part of his testament. Stefan Guzy reports 
+ (4) 
+that his testament has been found, but it does not include a list of books. Material related to the 
+execution of the testament must have been destroyed, and so probably any list of books. It would have been 
+of great interest to see the description of the Voynich MS in this list.
+Upon Horčický's death his possessions were left to the Jesuits in his last will and 
+testament, but a letter written after his death indicates that he gave some of his possessions to 
+friends before his death.
+Consequently, most of his books should have entered the library of the Clementinum. 
+ Other annotations
+Other annotations on the pages that bear the ex libris include
+names of other (earlier) owners, and (later) ownership marks of libraries.
+Furthermore, on books V1 and V2 Horčický added 
+ inscriptus / Anno 1602 , which almost certainly refers to his entry 
+in the Clementinum college in the course of that year
+ (5) ,
+and suggests that he obtained these books shortly after, perhaps in relation to his studies.
+Among the 8 books listed above, several bear an ownership note of the 
+ Caesarea Bibl. Soc. Jesu , the library of the Jesuit College, 
+which has now become the Czech National Library (NL CR). 
+ ID Earlier owner Jesuit Library Still in NL CR 
+ V1 
+ Yes 
+ No 
+ V2 
+ Yes 
+ No 
+ V3 
+ "I.B.M" and "D.C.T" 
+ No 
+ No 
+ V4 
+ Yes 
+ Yes 
+ V5 
+ A. Wroblicius 
+ Yes 
+ Yes 
+ V6 
+ Rudolf II (6) 
+ No 
+ No 
+ V7 
+ Yes 
+ Yes 
+ V8 
+ Jiri Barthold Pontanus von Breitenberg 
+ No 
+ No 
+Books V1 and V2 must have passed to the Strahov monastery at a later date. 
+I have personally scrutinused the entire first page of the Voynich MS (V6) under UV light, 
+and can state that it has no reference to the Jesuit library.
+Book V3 was given to a Jesuit in Olomouc, and is still in that city's library. This is 
+a definite example of Horčický giving the book away before his death, and 
+it seems very likely that the same happened to the Voynich MS. This also proves that the
+numbers were not added after the books entered the Jesuit Library, but before that,
+during Horčický's lifetime.
+ Illustrations
+V1: Bartolomeus Anglicus: De Proprietatu Rerum, Strahov
+V2: Petrus de Crescentiis: Opus Ruralium Commodorum, Strahov
+V3: Hartmann Beyer: Questiones Novea ..., Olomouc
+V4: R. Hensaeus: Facilis et Simplex Introductio ..., Clementinum, Prague
+V5: Dialecta Aristotelis, Clementinum, Prague
+V6: Voynich MS, Yale, New Haven
+V7: Constitutiones Patrum Congregationis Casinensis, Clementinum, Prague
+V8: Albertanus Brixiensis, De doctrina dicendi et tacendi, 
+Charles Univ., Prague
+The number on the Voynich MS has only become fully legible after the availability of Multi-Spectral
+scans, and reads 19
+ (7) .
+ Additional signatures
+Several additional signatures of Horčický survive on legal documents. 
+The earliest was found by K. Slajsna and J. Hurych, already before the above 
+ ex libris . 
+It dates from 1617, and is written manu propria . 
+Several additional signatures have been found since, and are expected to be published in the near future
+ (8) .
+ Some further remarks
+There are some obvious similarities and some obvious differences between the various forms of his 
+ ex libris . Even V1 and V2, which are almost identical and appear to have been 
+written close together in time, show different forms of the initial capital J, which are also observed 
+in his other ex libris . These two are both early forms, while all others 
+must have been written after 1608, given his use of 'de Tepenec'. 
+The ex libris on V5 is of special interest, as this is essentially identical 
+to that on the Voynich MS. The struck out name on this book
+indicates that the previous owner was called Wroblicius. Given that the year (1604) is surrounded
+by the initials A.W., we may assume that this is Albertus Wroblicius, co-author of "Disputatio Theologica 
+De Verbo Incarnato" (1611). 
+The year 1604 written on the Aristoteles book appears in contradiction with the use of the title 'de Tepenec', 
+but a false colour representation of the page 
+ (9) 
+demonstrates that this year is written with the same ink as the 
+ ex libris that has been struck out, not in the ink of Jacobus' 
+ ex libris . The initials "A.W." are best visible in this false colour image.
+ Acknowledgments
+In addition to the acknowledgments in the main text and footnotes, I am grateful to 
+the Czech National Library and the Strahov Monastery Library who kindly made available
+images of these books, and permitted their publication here. 
+Images of the Voynich MS were kindly made available by the Beinecke Rare Book and MS Library 
+of Yale University, New Haven. 
+The ex libris in books V3, V4 and V7 were found by D. Henke. 
+The ex libris in book V5 was found by A. Sulzer. 
+The ex libris in book V8 was found by R. Prinke and photographed by P.Kazil. 
+The ex libris in book V2 was found by myself. 
+The search for material related to Jacobus Horcicky de Tepenec has been on-going for many years
+and remains quite active. I wish to acknowledge the valuable contributions to this from
+Fabien Fischer,
+Stefan Guzy,
+Dirk Henke,
+Jan Hurych,
+Claus Müller,
+Rafał Prinke.
+ Notes
+ 1 
+ The author was previously known only as "Mistra Albertana", and I am grateful to Jan Hadrava 
+ of the Czech republic for identifying him.
+ 2 
+ Based on its incipit, the book title was previously listed as 
+ "Knihy Mistra Albertana" , but Jan Hadrava identified it as 
+ a translation of several of his tractates including 
+ De doctrina dicendi et tacendi .
+ Another copy is preserved in the National Library of the Czech Repulic with shelf mark
+ XVII.E.11, and this may be browsed
+ >>here .
+ 3 
+ By Fabien Fischer, in the course of 2026.
+ 4 
+ See
+ Guzy (2023) ,
+ pp. 74-75.
+ 5 
+ His depositio in October 1602 was recorded in 
+ Truc (1968) ,
+ see also his
+ biography 
+ 6 
+ This is not written on the title page, but in a letter found
+ in the MS
+ 7 
+ I had already favoured 19 after a visual inspection with UV light in 2009. For the 
+ Multi-Spectral images, see 
+ >>This 
+ blog post by Lisa Fagin Davis .
+ The orginal images were made by Roger Easton. The image shown here was post-processed by an anonymous user
+ on the Ninja Forum.
+ 8 
+ As part of unpublished research of Stefan Guzy. 
+ One of these signatures is visible approx. 55 seconds into 
+ >>this video .
+ 9 
+ I am grateful to Gabriel Landini for creating this image.
+ Copyright René Zandbergen, 2026
+ Comments, questions, suggestions? Your feedback is welcome.
+ Latest update: 16/12/2026

@@ -1,0 +1,3 @@
+null {'rate': 0.002, 'hits': 1, 'n': 500, 'median_p': 0.503}
+positive {'rate': 0.984, 'hits': 492, 'n': 500, 'median_p': 0.001}
+inverse {'rate': 0.0, 'hits': 0, 'n': 500, 'median_p': 1.0}

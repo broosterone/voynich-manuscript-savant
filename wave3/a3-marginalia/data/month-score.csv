@@ -1,0 +1,6 @@
+language,mean_edit_distance_all12,mean_edit_distance_diagnostic4,forms_with_dist_le1_all,forms_with_dist_le1_diagnostic
+French,1.5,2.6,6,0
+Occitan,1.33,1.8,7,2
+Catalan,1.75,2.2,6,2
+German,1.92,2.2,6,1
+Latin,3.0,4.0,2,0

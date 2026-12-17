@@ -1,0 +1,57 @@
+{
+  "name": "ZL",
+  "input": "../../wave1/b1-corpus/data/tokens_zl.jsonl",
+  "config": {
+    "name": "ZL",
+    "input": "../../wave1/b1-corpus/data/tokens_zl.jsonl",
+    "format": "jsonl",
+    "out": "data/rewrap_ZL.json",
+    "seed": 20261216,
+    "n_perm": 999,
+    "n_boot": 200,
+    "n_perm_boot": 5,
+    "truncate": 0,
+    "rewrap_lengths": "data/zl_line_lengths.txt",
+    "rewrap_seed": 20261216
+  },
+  "full": {
+    "n_words": 38718,
+    "n_lines": 5357,
+    "stats": {
+      "edge": {
+        "kind": "edge",
+        "n": 34073,
+        "n_perm": 999,
+        "obs_mi": 0.2706758882070773,
+        "null_mean": 0.030658478594126584,
+        "null_sd": 0.000995746098156713,
+        "delta": 0.2400174096129507,
+        "p": 0.001,
+        "normalised": 0.09936178669846905,
+        "bootstrap": {
+          "boot_mean": 0.2583244208363081,
+          "ci99_lo": 0.24783043101916608,
+          "ci99_median": 0.2584291111474867,
+          "ci99_hi": 0.26817567957957683
+        }
+      },
+      "dep": {
+        "kind": "dep",
+        "n": 33361,
+        "n_perm": 999,
+        "obs_mi": 0.17900820043386262,
+        "null_mean": 0.022262092546616433,
+        "null_sd": 0.0010916084819616331,
+        "delta": 0.1567461078872462,
+        "p": 0.001,
+        "normalised": 0.06206431206996824,
+        "bootstrap": {
+          "boot_mean": 0.1628424918099271,
+          "ci99_lo": 0.1526920896578185,
+          "ci99_median": 0.16271971098416216,
+          "ci99_hi": 0.17290055027641202
+        }
+      }
+    }
+  }
+}

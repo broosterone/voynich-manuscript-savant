@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+  <meta http-equiv="imagetoolbar" content="no">
+  <meta name="author" content="Bach systems s.r.o.">
+  <meta name="copyright" content="">
+  <meta name="ROBOTS" content="NONE">
+  <title>Národní archiv</title>
+  <link href='https://fonts.googleapis.com/css?family=Parisienne' rel='stylesheet' type='text/css'>
+  <link type="text/css" href="/vademecum/css/screen.css?id=">
+  <link rel="stylesheet" type="text/css" href="/vademecum/css/font.css" />
+  <link rel="stylesheet" type="text/css" href="/vademecum/css/jquery-ui.css" />
+  <link rel="stylesheet" type="text/css" href="/vademecum/css/screen.css" />
+  <link rel="stylesheet/less" type="text/css" media="print" href="/vademecum/css/print.css">
+  
+  <link rel="stylesheet/less" type="text/css" href="/vademecum/css/style.less"> 
+  <link rel="shortcut icon" href="/vademecum/images/favicon.ico">   
+  <script type="text/javascript" src="/vademecum/js/jquery.min.2.1.1.js"></script>
+  <script type="text/javascript" src="/vademecum/js/jquery-ui.min.js"></script>
+  <script type="text/javascript" src="/vademecum/js/less-1.7.5.min.js"></script>
+
+  <script type="text/javascript">
+      jQuery.noConflict();
+      //<![CDATA[
+        jQuery(window).load(function() { // makes sure the whole site is loaded
+        window.name = "vademecum";
+        jQuery('#status').fadeOut(); // will first fade out the loading animation
+        jQuery('#preloader').delay(350).fadeOut('fast'); // will fade out the white DIV that covers the website.
+        jQuery('body').delay(350).css({'overflow':'visible'});
+      })      
+      //]]>
+    </script>
+  
+  <script type="text/javascript">
+    function noBack(){
+        window.history.forward(); 
+    }
+  </script> 
+ 
+</head>
+<body onload="noBack();" onpageshow="if (event.persisted) noBack();" id="body">  
+  <div id="preloader">
+      <div id="status">&nbsp;</div>
+  </div>   
+  <!-- #header -->
+  <header id="header">
+    
+         
+  <div id="headerContent">
+    <h1 id="logoHeader">      	
+      <a href="/vademecum/MenuBar.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?clearSession=" class="logo" target="_self"><img src="/vademecum/images/logo_na_cs.png" alt="LOGO NA"/> 
+        <span>Archivní VadeMeCum</span></a> 	           
+    </h1>		
+    <div id="helpBlocks" class="data-block no01">
+     
+      <a href="https://vademecum.nacr.cz/vademecum/napoveda.jsp" class="linkTooltip" tooltip='Nápověda'><i class="icon icon-question iconHelp"></i></a>
+      
+    </div><!-- #helpBlocks -->
+    
+  <ul id="langMenu">   
+    <li class="activeShow"><span></span></li>
+    <li class="lng cz">
+      <a href="/vademecum/MenuBar.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?langChange=&amp;_sourcePage=brrcdFR7_JxhZ9qKsW-_Jn7CAeDcVDXiEDBkRFs6GSonGd7VVrgBsGvHzYsZZeRHyAc-GaNNIq5UfIlOPkFELMt2WxouIq6U&amp;lang=cs_CZ" title="Čeština" class="langImg">cs<span></span></a>
+    </li>
+    <li class="lng en active">  
+      <a href="/vademecum/MenuBar.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?langChange=&amp;_sourcePage=IP5TIdJlicD5MywqzQDG_fOazAE1EEhnUCgHXcxR8GUVm6R4crWGHkZ2xWVXdAp89aUGZbfUnP1Zi8g6euPQFeCq75aapKYp&amp;lang=en_US" title="English" class="langImg">en<span></span></a>
+    </li>
+  </ul>
+ 
+  <div class="debugInfo" template-debug="ZAO core/langMenu.jspf" template-info="Chybí jazyky" template-status="completebut"></div><!-- Status: complete|completebut|noncomplete   -->  
+
+  </div>      
+  <div class="debugInfo" template-debug="ZAO layouts/header.jspf" template-info="hlavička" template-status="complete"></div><!-- Status: complete|noncomplet  -->   
+
+  </header><!-- /#header -->
+  
+  <!-- #container -->
+  <div id="container" class="row">
+     
+    
+  
+   
+    
+  <form method="post" action="/vademecum/SearchBean.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8" id="searchBar">   
+    <div id="formPanelSearchField" class="formSearchBlock mainSearchBox data-block no03">     
+      <div class="innerForm"> 
+        <div class="searchInputBlock fulltextsearch flex">
+          <div id="selectBarFilter" class="column col1">         
+            <i class="icon-attachment icon linkTooltip attachment" tooltip='Only records with digitized attachments'></i> 
+            <i class="icon-home icon linkTooltip home" tooltip='použit výběr ARCHIVŮ'></i> 
+            <i class="icon-cabinet icon linkTooltip cabinet" tooltip='použit výběr DATABÁZÍ'></i> 
+            <i class="icon-location icon linkTooltip location" tooltip='použit výběr ČASU'></i> 
+            <i class="icon-filter2 icon linkTooltip filter2" tooltip='použit SPECIFICKÝ VÝBĚR'></i>
+          </div><!-- #selectBarFilter -->
+                      
+          <input name="patternFulltext" type="text" class="inputForm searchInput fulltextField column col2" value="" />
+          
+          <div class="button searchButtonDiv column col6">          
+            <i class="icon-search icon"></i>
+             
+          </div> 
+          
+          <a onclick="fulltextResetJS();" name="searchFulltextReset" href="/vademecum/MenuBar.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?clearSession=" title="" class="searchFulltextReset column col5" target="_self"><span id="formPanelReset" class="button searchButtonDiv">
+              <i class="icon-close icon linkTooltip" tooltip='Vymazání veškerého nastavení'></i>
+            </span></a>
+           
+          <i class="icon-cog2 icon settings linkTooltip hoverEfect column col4" tooltip='Nastavení a způsob vyhledávání'></i> 
+                     
+          <div id="infoPanelCountRecord" class="column col3">
+            <span class="count top">0&nbsp;záznamů</span>
+            <span class="count bottom">0&nbsp;dig. příloh</span>
+          </div> 
+           
+        </div>             
+      </div>      
+      
+
+  <div id="contentSearchIco" class="contentSearchIco">
+    <strong class="title">Nastavení hledání - funkce</strong> 
+    <div class="searchAdvancedBlock">                       
+      <fieldset class="fieldset place">
+        <legend class="titleRadio">Umístění hledaného výrazu v rámci slova:</legend>
+        <div class="inputHiddenBlock radio" id="wordPosition0">
+          <input name="wordPosition0" id="wordPosition210" type="radio" value="1" /><label for="wordPosition210" data-vazba="wordPosition211">Kdekoliv</label>
+          <input name="wordPosition0" id="wordPosition220" type="radio" value="2" /><label for="wordPosition220" data-vazba="wordPosition221">Na začátku</label>
+          <input name="wordPosition0" id="wordPosition230" type="radio" value="3" /><label for="wordPosition230" data-vazba="wordPosition231">Na konci</label>
+          <input name="wordPosition0" id="wordPosition240" type="radio" value="4" /><label for="wordPosition240" data-vazba="wordPosition241">Celé slovo</label>
+        </div>
+      </fieldset>
+          
+      <fieldset class="logic">
+        <legend class="titleRadio">Logická funkce pro vyhledávání více výrazů:</legend>
+          <div class="inputHiddenBlock radio" id="wordOperator0">          
+            <input name="wordOperator0" id="wordOperator210" type="radio" value="1" /><label for="wordOperator210" data-vazba="wordOperator211">a zároveň</label>
+            <input name="wordOperator0" id="wordOperator220" type="radio" value="2" /><label for="wordOperator220" data-vazba="wordOperator221">alespoň jeden</label>
+            <input name="wordOperator0" id="wordOperator230" type="radio" value="3" /><label for="wordOperator230" data-vazba="wordOperator231">jako fráze</label>
+          </div>
+        </fieldset> 
+      <input name="searchFrom" type="hidden" value="(0)(((3c223ab6d20e4c6e8bef9420a7d5a891)(93f440a683ca4d399dcf8bb1f7309335))(1))" /> 
+    </div>
+        
+    
+    <i class="icon-close icon"></i>
+  </div><!-- #contentSearchIco -->
+
+
+  <div class="debugInfo" template-debug="ZAO core/contentSearchIco.jspf" template-info="Rozsirene vyhledavani pod ikonou ozubeneho kola" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->
+
+    </div><!-- #formPanelSearchField -->
+      
+  <div style="display: none;"><input type="hidden" name="_sourcePage" value="u5b6l39LT636vDyqDZBG4HNh3L0rYuNQRmj7kzFf63vdcuA0n80UKk6Wlyku8_Phx2HfGXPY8KFvAhSZlGECWhTFcupu3l4L" /><input type="hidden" name="__fp" value="9gsV0PMy8rkLZuj3gVTmlet1rDGM8x4DT9d6kbKYg--CT0cU0mzYi4AvMJZEfu-S" /></div></form><!-- #searchBar -->
+
+  <div class="debugInfo" template-debug="ZAO core/mainSearch.jspf" template-info="Horní panel vyhledávání - Chybí informace počtu prohledaných záznamů" template-status="completebut"></div><!-- Status: complete|completebut|noncomplete  -->
+
+    
+    <!-- #content -->
+    <article id="content" class="content data-block no02">
+      
+  	
+  
+  <ul id="pageBookmark" class="data-block no13">                                               
+    
+      
+	  <li class="menuItem menuItemActiv ">
+	    
+	      
+	      <div class="menuLinkActiv" >	
+	      <a href="/vademecum/MenuBar.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?_sourcePage=3dx8p5Ead3judayEvH6xSu6DhtY2V9x7iLF20cKOq3HcDZ0kyGUa38FJwcBnj5QN6AIGE0qdL0kNIrx9DasXC1U3WCsxTqwx&amp;activ=OBLIBENE">Úvod</a>
+	      	  
+		  </div>
+	    
+	      
+	  </li>
+	  
+	
+      
+	
+      
+	
+      
+	
+      
+	
+      
+	
+      
+	
+      
+	
+      
+	     
+  </ul>  
+  <div id="sidebarNavig">
+    <p class="toggle">
+      <span class="show"><i class="icon-forward icon"></i></span>
+      <span class="hide"><i class="icon-reply icon"></i></span>
+    </p>
+  </div>   
+  <div class="debugInfo" template-debug="core/menu.jspf" template-info="Hlavní horizontální menu - Nalezené záznamy a Pomocný pohled - nenastylované" template-status="completebut"></div><!-- Status: complete|completebut|noncomplete  -->  
+ 
+      	
+    
+   
+    <div id="hpIntro">
+      <div class="hpBlock">
+	      <ul>        
+	        <li class="homepageli colorFond">
+	        	<a href="/vademecum/searchlink;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?fcDb=10060" class="link">Archivní fondy</a>	
+	        </li> 
+	        
+	         
+	        <li class="homepageli colorPomucka">
+	        	<a href="https://vademecum.nacr.cz/vademecum/searchlink?myQuery=d57ef146720e7bae42efc3e66aa8969a&modeView=LIST" class="link">
+	        		Pomůcky v analogové podobě
+	        	</a>
+	        </li> 
+	        <li class="homepageli colorPomucka">
+	        	<a href="https://vademecum.nacr.cz/vademecum/searchlink?myQuery=ccf3e3aa3ea2ab32c6a993b318ebc8e8&modeView=LIST" class="link">
+	        		Pomůcky v elektronické podobě
+	        	</a>
+	        </li>  
+	        
+	        
+	        <li class="homepageli colorInventarni">
+	        	<a href="/vademecum/searchlink;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?fcDb=9019" class="link">Inventární záznamy</a>
+	        </li>         
+	      </ul>
+      </div>
+      <div class="hpBlockIntro">
+      	Vademecum NA
+ 
+      </div>
+    </div>
+   
+    <div id="hpNews" class="data-block no09">
+      <ul>
+        
+        
+                    
+                    
+            <li class="homepageli">
+              <i class="icon icon-bullhorn"></i>
+              <strong></strong>
+              <span></span>
+            </li>
+          
+          
+        
+      </ul> 
+    
+
+  
+    </article><!-- /#content -->  
+    
+    <!-- #sidebar -->
+    <section id="sidebar">
+      
+      
+  	
+  <ul id="sidebarTabs" class="data-block no04">
+    <li id="vyber" onClick="clickedTab('vyber')" class=""><a href="#tabVyber" class="tab">Výběr</a></li>
+    
+    
+    <li id="souvisejici" onClick="clickedTab('souvisejici')" class="hide" ><a href="#tabSouvisejici" class="tab">Související</a></li>
+    <li id="textShower" class=" iconReShow"><i class="icon-paragraph-justify2 icon linkTooltip" tooltip='Zobrazit textové popisky'></i></li>
+    <li id="iconShower" class=" iconReShow data-block no17"><i class="icon-table2 icon linkTooltip" tooltip='Zobrazit ikony'></i></li>
+  </ul>
+    
+
+    
+    
+  <div id="tabVyber">
+     
+    
+  
+  <div id="mainSearch" class="formSearchBlock ">
+    <form method="post" action="/vademecum/SearchBean.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?searchType=basic" id="mainFormSide">
+      
+       
+  
+  
+  
+          
+	<div id="selectBar" class="blockSrch" class="data-block no06">
+      <div class="headerSwitcher">
+        <i class="icon-cabinet icon iconSwitcher"></i>
+        <p class="textSwitcher">          
+          Databáze
+        </p>
+        <ul id="blockThemeTotalSet" class="checkSwitcher plusMinus">    
+          <li class="iconPlus">
+            <a href="#" class="linkTooltip" tooltip='Označit všechny'><i class="icon icon-checkmark"></i></a>
+          </li>
+          <li class="iconMinus">
+            <a href="#" class="linkTooltip" tooltip='Zrušit označení všech'><i class="icon icon-close"></i></a>  
+          </li>
+          
+        </ul><!-- #blockThemeTotalSet --> 
+      </div> 
+             
+	  <ul class="blockTheme blockIcon">
+	        	
+ 	    
+          <li class="liTheme linkTooltip" tooltip="Archivní fondy">
+        	<input name="10060" checked="checked" id="entity_checkbox_10060" type="checkbox" class="checkbox" value="true" />
+        	<label for="entity_checkbox_10060">
+        	  <i class="instIconArchivniFondy icon"></i>
+		      
+        	  
+        	      
+              <span class="attrText">Archivní fondy</span>  	  
+            </label>            
+            
+            
+            
+            
+          </li>
+        
+          <li class="liTheme linkTooltip" tooltip="Pomůcky (inventáře, katalogy, soupisy)">
+        	<input name="10026" checked="checked" id="entity_checkbox_10026" type="checkbox" class="checkbox" value="true" />
+        	<label for="entity_checkbox_10026">
+        	  <i class="instIconPomucky icon"></i>
+		      
+        	  
+        	      
+              <span class="attrText">Pomůcky (inventáře, katalogy, soupisy)</span>  	  
+            </label>            
+            
+            
+            
+            
+          </li>
+        
+          <li class="liTheme linkTooltip" tooltip="Inventární záznamy">
+        	<input name="9019" checked="checked" id="entity_checkbox_9019" type="checkbox" class="checkbox" value="true" />
+        	<label for="entity_checkbox_9019">
+        	  <i class="instIconInventarniZaznamy icon"></i>
+		      
+        	  
+        	      
+              <span class="attrText">Inventární záznamy</span>  	  
+            </label>            
+            
+            
+            
+            
+          </li>
+        
+      </ul>      
+             
+	</div><!-- #selectBar -->
+     
+  <div class="debugInfo" template-debug="ZAO core/selectBar.jspf" template-info="Horizontální panel s ikonami" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->
+  
+
+    
+      <div class="blockSrch">
+        <div id="selectBarDigit" class="headerSwitcher data-block no05">
+          <i class="icon-attachment icon iconSwitcher"></i>
+          <p class="textSwitcher">          
+            Pouze s digitalizovanými přílohami
+          </p>
+          <div class="checkbox checkbox-slider--b checkbox-slider-lg checkSwitcher"> 
+            <label for="digiCheck1">  
+              <input name="digiCheck" id="digiCheck1" type="checkbox" class="checkbox" value="true" />           
+              <span>&nbsp;</span>             
+            </label>
+          </div>          
+        </div><!-- #selectBarDigit -->    
+      </div><!-- .blockSrch -->       
+      
+                
+      
+
+
+  <div class="debugInfo" template-debug="ZAO core/searchControlInstitutions.jspf" template-info="Instituce" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->  
+
+        
+      
+
+
+
+
+<script type="text/javascript" src="/vademecum/js/coreRejstriky.js"></script>
+
+<div id="searchAdvancedBlock3Full" class=" openCloseTab searchByRejstriky">
+    <div id="searchRejstriky" class="headerSwitcher">
+      <div class="panel sTR">
+      	<i class="icon-tag icon iconSwitcher"></i>
+	    <p class="textSwitcher">Rejstříky</p>      
+      </div>
+      
+      <div class="checkbox checkbox-slider--b checkbox-slider-lg checkSwitcher"> 
+         <label for="searchByRejstriky">  
+         <input name="searchByRejstriky" id="searchByRejstriky" type="checkbox" class="checkbox" value="true" />        
+          <span>&nbsp;</span>             
+        </label>
+      </div>
+    </div><!-- #searchByRejstriky -->
+     
+    <div id="searchAdvancedBlock3"> 
+    	<a id="resetRejstrikyFilter" class="linkTooltip" tooltip='Vyčistit rejstříky' href="#"><i class="icon icon-close"></i></a>
+		<div class="listItemForm input">
+			
+			
+			
+			
+			
+			
+			<a href="/vademecum/Rejstriky.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?_sourcePage=Lc7Z3ZQ-HYRxkSbFLcyBe-0vUfWfld3KnG_XR-pfmoR7ntOt1W5k1diHKKuPx2BUbGXZ9YmG0zeF1a_hoqWlVl_9E4FIhMig&amp;indexTypeKey=nastavRejstrikMistoId4Search" title="" class="buttonRejstrik"><i class="icon icon-point-right"></i></a>
+			
+			    <i class="icon-info2 icon linkTooltip" tooltip="Rejstřík zeměpisný info"></i>
+		    
+			<label for="Rejstřík zeměpisný">Rejstřík zeměpisný</label>
+			<input name="rejstrikMistoId" id="rejstrikMistoId" type="text" class="inputForm searchInput rejstrikInput" />
+		
+			
+			<a href="/vademecum/Rejstriky.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?_sourcePage=ix8zzfkp06uHHJQ5LZ3hQK2N9e_G7TzV9PIjEia-zY4UO1Lfd-aj0xwwSfohHq_2zwcuXa-Aoho-xjGrVwRYt8CLfjpqa2Jq&amp;indexTypeKey=nastavRejstrikOsobaId4Search" title="" class="buttonRejstrik"><i class="icon icon-point-right"></i></a>
+			
+		    	<i class="icon-info2 icon linkTooltip" tooltip="Rejstřík osobní info"></i>
+		    
+			<label for="Rejstřík osobní">Rejstřík osobní</label>
+			<input name="rejstrikOsobaId" id="rejstrikOsobaId" type="text" class="inputForm searchInput rejstrikInput" />
+		
+			
+			<a href="/vademecum/Rejstriky.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?_sourcePage=wx0aSgQMLlUaCKAr7gr2WKq7Yz8r6ShOYZV2t1nZnRRC8oRtY7Hq1uEY78F9pHPOpJLZ0J79tt_Gi4H8oe4Rwr6Lp7PcxhdJ&amp;indexTypeKey=nastavRejstrikVecId4Search" title="" class="buttonRejstrik"><i class="icon icon-point-right"></i></a>
+			
+		    	<i class="icon-info2 icon linkTooltip" tooltip="Rejstřík věcný info"></i>
+		    
+			<label for="Rejstřík věcný">Rejstřík věcný</label>
+			<input name="rejstrikVecId" id="rejstrikVecId" type="text" class="inputForm searchInput rejstrikInput" />
+		
+			
+			<a href="/vademecum/Rejstriky.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8?_sourcePage=qEyQ9wqzJd-VEG6IJvCoJ5cVZOx-NkvHICZ7_JYH24Mh24xhCP9izl8HdVTH1fwiH0z5jybzUNwjZ-fJs1lrmRMyLT3KTZtk&amp;indexTypeKey=nastavRejstrikObjektId4Search" title="" class="buttonRejstrik"><i class="icon icon-point-right"></i></a>
+			
+		    	<i class="icon-info2 icon linkTooltip" tooltip="Rejstřík korporací info"></i>
+		    
+			<label for="Rejstřík objektů">Rejstřík korporací</label>
+			<input name="rejstrikObjektId" id="rejstrikObjektId" type="text" class="inputForm searchInput rejstrikInput" />
+			
+		</div>
+		<div class="button fakeSendForm"><i class="icon-search icon"></i></div>
+	</div>
+</div>  
+
+  <div class="debugInfo" template-debug="core/searchControlRejstriky.jspf" template-info="Vyhledávání v rejstricich" template-status="noncomplete"></div><!-- Status: complete|completebut|noncomplete  -->  
+  
+        
+                
+  
+  <div id="searchAdvancedBlock1Full" class=" openCloseTab">
+    <div id="searchTimeRange" class="headerSwitcher">
+      <div class="panel sTR">
+      	<i class="icon-location icon iconSwitcher"></i>
+	    <p class="textSwitcher">          
+	      Určení času
+	    </p>      
+      </div>
+      
+      <div class="checkbox checkbox-slider--b checkbox-slider-lg checkSwitcher"> 
+        <label for="searchByTimeRange">  
+          <input name="searchByTimeRange" id="searchByTimeRange" type="checkbox" class="checkbox" value="true" />        
+          <span>&nbsp;</span>             
+        </label>
+      </div>
+    </div><!-- #searchByTimeRange -->
+     
+    <div id="searchAdvancedBlock1">  
+      <a id="resetTimeRangeFilter" class="linkTooltip" tooltip='Clear Selection time' href="#"><i class="icon icon-close"></i></a>  
+           
+      <legend>Zvolte časové období</legend>
+      <div class="listItemForm">
+        <i class="icon-info2 icon linkTooltip" tooltip='Define time range (only whole years). To find a single year (e.g. 1900) fill From / To with the same data (e.g. From: 1900 / To: 1900).'></i><label for="dateFromInput">Od:</label>
+        <input name="timeRangeFrom" id="timeRangeFrom" type="text" class="dateFromInput" />
+      </div>
+      <div class="listItemForm">  
+        <i class="icon-info2 icon linkTooltip" tooltip='Define time range (only whole years). To find a single year (e.g. 1900) fill From / To with the same data (e.g. From: 1900 / To: 1900).'></i><label for="dateToInput">Do:</label>
+        <input name="timeRangeTo" id="timeRangeTo" type="text" class="dateToInput" />       
+      </div>  
+    </div>
+  </div>  
+
+    
+    
+  <div class="debugInfo" template-debug="ZAO core/searchControlTimeRange.jspf" template-info="Časový rozsah" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->  
+ 
+      
+      
+      <div id="searchAdvancedBlock2Full" class=" selectBlock set openCloseTab data-block no08">        
+        <div id="searchByEntityField" class="headerSwitcher">        
+          <div class="panel">
+	          <i class="icon-filter2 icon iconSwitcher"></i>
+	          <p class="textSwitcher">          
+	            Specific selection
+	          </p>
+          </div>
+          <div class="checkbox checkbox-slider--b checkbox-slider-lg checkSwitcher"> 
+            <label for="searchByEntityFields">  
+              <input name="searchByEntityFields" id="searchByEntityFields" type="checkbox" class="checkbox" value="true" />        
+              <span>&nbsp;</span>
+            </label>
+          </div>
+        </div>
+        
+        
+        
+        <div id="searchAdvancedBlock2" class="searchAdvancedBlock input">          
+        <a id="resetSpecificFilter" class="linkTooltip" tooltip='Clean up specific selection' href="#"><i class="icon icon-close"></i></a>
+          
+          <fieldset class="inputHiddenBlock">
+             
+            
+            
+  
+	
+	
+	
+	
+	
+	
+	
+	
+        
+          
+          
+          
+	          <div class="listItemForm input">
+	        		
+	     			
+	     			
+	     			
+	     				<i class="icon-info2 icon linkTooltip" tooltip="Zvolte místo"></i>
+	     			
+	     			<label for="Zvolte místo">Zvolte místo</label>
+	     				<input name="place" id="place" type="text" class="inputForm searchInput" value="" />
+	      	  </div>
+      	  
+        
+	
+  <div class="debugInfo" template-debug="core/searchControl4BasicFields.jspf" template-info="Vyhledávání základní pole z configu, ktere je pro všechny záznamy stejné" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->  
+
+      		            
+            
+            
+  
+  
+  
+  
+  
+  <div class="debugInfo" template-debug="core/searchControlEntityFields.jspf" template-info="Vyhledávání pokročilé pole z configu, které je z určité kategorie" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->  
+
+            
+            
+  
+    
+  <div class="debugInfo" template-debug="ZAO core/searchControlEntityComboBoxes.jspf" template-info="Specifický filtr - doplnit zadání o rozdělení a postavení inputů" template-status="completebut"></div><!-- Status: complete|completebut|noncomplete  -->  
+
+          
+            
+            <div class="fondAjaxWrap">
+           	          
+  
+  
+  <div class="listItemForm input">
+  
+  	
+    	<i class="icon-info2 icon linkTooltip" tooltip='Název fondu'></i>
+    
+    <label for="pevaFond">Name of Fond: (start typing and select ...)</label>
+    <input name="pevaFond" id="pevaFond" type="text" />
+  </div>
+  <div class="listItemForm input">
+    
+    
+    	<i class="icon-info2 icon linkTooltip" tooltip="Číslo listu NAD"></i>
+    	
+    <label for="pevaCNAD">NAD sheet No.: (Start typing and select ...)</label>
+    <input name="pevaCNAD" id="pevaCNAD" type="text" />
+  </div>
+  <div class="listItemForm input">
+  
+  	
+    	<i class="icon-info2 icon linkTooltip" tooltip="Název archivu"></i>
+    
+    <label for="pevaInstitution">Název archivu</label>
+    <input name="pevaInstitution" disabled="disabled" id="pevaInstitution" type="text" />
+  </div>
+  
+   
+  <div class="debugInfo" template-debug="core/searchControlPeva.jspf" template-info="Vyhledávání v PEVA - fondy, cnad atd..." template-status="noncomplete"></div><!-- Status: complete|completebut|noncomplete  -->
+
+            </div>
+            
+              
+          </fieldset>
+          <div class="button fakeSendForm"><i class="icon-search icon"></i></div>
+        </div>
+      </div> 
+	
+
+      <div class="searchInputBlock blockSrch" id="searchBasigBlock">
+        <input name="patternFulltext" type="text" class="inputForm searchInput" value="" />       
+        <div class="button searchButtonDiv">          
+          <i class="icon-search icon"></i>
+          <input name="searchFulltext" id="searchFulltextEnter" type="submit" value="Search" /> 
+        </div>               
+      </div>
+      
+      <div class="searchHiddenBlock">  
+        
+  
+        <fieldset class="hiddenInput wordPosition1" id="wordPosition1">
+          <input name="wordPosition" checked="checked" id="wordPosition211" type="radio" value="1" /><label for="wordPosition211">Kdekoliv</label>
+          <input name="wordPosition" id="wordPosition221" type="radio" value="2" /><label for="wordPosition221">Na začátku</label>
+          <input name="wordPosition" id="wordPosition231" type="radio" value="3" /><label for="wordPosition231">Na konci</label>
+          <input name="wordPosition" id="wordPosition241" type="radio" value="4" /><label for="wordPosition241">Celé slovo</label>
+        </fieldset>
+          
+        <fieldset class="hiddenInput wordOperator1" id="wordOperator1">
+          <input name="wordOperator" checked="checked" id="wordOperator211" type="radio" value="1" /><label for="wordOperator211">a zároveň</label>
+          <input name="wordOperator" id="wordOperator221" type="radio" value="2" /><label for="wordOperator221">alespoň jeden</label>
+          <input name="wordOperator" id="wordOperator231" type="radio" value="3" /><label for="wordOperator231">jako fráze</label>
+        </fieldset>
+      </div>
+      <input name="searchFrom" type="hidden" value="(0)(((3c223ab6d20e4c6e8bef9420a7d5a891)(93f440a683ca4d399dcf8bb1f7309335))(1))" />
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="WGQWb3orpJMkWgIC7Rb6YQHePKpQaOC_Qy5MAKQXEWaolDVhWVpb1maSsNJewZ69wWjMEyNgb5eR1I0yPyMeW8iiYKTDIAfg" /><input type="hidden" name="__fp" value="Da4C_gmZGXIT-NcsApgxci_rTSbiqXwBMCpUvPPtwzAcvi6AAo9yeUWaWvzoTiICEzzakILX6EObN8fViygWpEyJNm9syBfYDklLyaBMh-PREgurgSCDyC3Ac2P8flYb-N91DVB3qeV3x1Z5ZqecOgsuTcO0MqCvjfcQMW-AfzmxSMmkSMn-XQ==" /></div></form>
+      
+    
+
+  </div>
+  <div class="debugInfo" template-debug="core/sideBarSearch.jspf" template-info="Hlavní vyhledávání včetně pokročilého vyhledávání, skyté c pravo" template-status="complete"></div><!-- Status: complete|completebut|noncomplete -->
+  
+  </div><!-- #tabVyber -->
+  
+    
+  <div id="tabSouvisejici">
+      
+  </div><!-- #tabSouvisejici -->
+  
+  
+  <script>
+    function clickedTab(value) {
+    	// var myClass = document.getElementById(value).getAttribute('class');
+    	var active = jQuery("#sidebar").tabs( "option", "active" );
+    	var action = 'SearchBean.action?_eventName=nastavActiveSidebarTab';
+        var xhr = jQuery.get(action,
+                {sitebarActiveTab : active},
+                 function (data) {
+                	 try{
+                	//	 myResult += data 
+                	 }catch(err){}            	
+        });
+		if(value=='souvisejici'){
+			//alert('souvisejici');
+			jQuery("#sidebar #textShower").addClass("hide");
+			jQuery("#sidebar #iconShower").addClass("hide");
+		}else{
+			jQuery("#sidebar #textShower").removeClass("hide");
+			jQuery("#sidebar #iconShower").removeClass("hide");
+		}
+    }
+  </script>
+  
+  <script>
+    function afterLoad(){
+    	var myActive =  0;
+    	// alert('myActive: ' + myActive);
+    	// inicializace tabs
+    	jQuery("#sidebar").tabs();
+    	// nastaveni aktivniho tab
+    	jQuery("#sidebar").tabs( "option", "active", myActive );
+    	// alert('After LOAD');
+    }
+    // var body = document.getElementsByTagName("body")[0];
+    jQuery(document).ready(afterLoad());
+  </script>
+   
+
+  <div class="debugInfo" template-debug="ZAO core/sidebar.jspf" template-info="Pravý panel pro Vyhledávání, jen obalovací" template-status="complete"></div><!-- Status: complete|completebut|noncomplete  -->
+
+          
+    </section><!-- /#sidebar -->
+
+  </div><!-- /#container -->
+
+  <!-- #footer -->
+  <footer id="footer" class="data-block no10">  
+        
+  
+  <!-- #copyrightBlock -->
+  <div id="copyrightBlock" class="column first">
+    © <a class="stdLink" href="https://www.nacr.cz/" target="_blank">Národní archiv</a> &amp; <a class="stdLink" href="http://www.bach.cz" target="_blank">Bach systems, s.r.o.</a> - Archivní Vademecum <span id="getFullYear"></span><br>
+    Aplikace je určena pro <a class="stdLink" href="http://firefox.cz" target="_blank">Firefox</a>, <a class="stdLink" href="http://www.google.com/chrome" target="_blank">Chrome</a><br>
+      
+  </div><!-- #copyrightBlock -->  
+  
+     
+  <div class="column middle">
+    Poslední aktualizace: <strong>2026-08-21 10:34:05</strong><br>
+    Publikování jakékoliv textové i obrazové části databáze je podmíněno souhlasem Národního archivu a uvedením řádné citace.
+  </div>
+  
+  <div class="column last">
+   Celkový počet záznamů: <strong class="start_stat_num">277305</strong><br>
+    The total number of dig. attachments: <strong class="start_stat_num">398127</strong><br>
+    Currently connected users: <strong class="start_stat_num">304</strong><br>
+   
+   	
+	
+	Provozní server: <strong>ver. 2.2.5-1
+</strong>
+  </div>
+
+
+<script>
+    var d = new Date();
+    var n = d.getFullYear();
+    document.getElementById("getFullYear").innerHTML = n;
+
+</script>
+<div class="debugInfo" template-debug="ZAO layouts/footer.jspf" template-info="Patička" template-status="complete"></div><!-- Status: complete|noncomplet  -->   
+
+  </footer><!-- /#footer -->
+  
+  
+  
+  
+  <div class="debugInfo" template-debug="ZAO layouts/standart.jspf" template-info="layout" template-status="complete"></div><!-- Status: complete|noncomplet  -->   
+
+  
+  
+  <div id="statBlock">
+  <!-- <script type="text/javascript" src="/vademecum/js/zaoCore.js"></script> -->
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+    
+      
+  
+  
+  
+  
+  
+  
+  
+  
+  <script type="text/javascript">		
+    jQuery("#statBlockClick").click(function(){ 
+      jQuery("#showStats4Query .button").click();
+              
+      var htmlText = "";
+      htmlText += "<p class='values'><span class='label'>Hledaný výraz: </span> ";
+      if(jQuery("#formPanelSearchField .fulltextField").val()){    
+    	var textVal = jQuery("#formPanelSearchField .fulltextField").val(); 
+    	htmlText += "<span class='field long text'>" + textVal + "</span>";
+    	htmlText += "</p><p class='values'><span class='label'>Logický výraz: </span>";    	 
+    	htmlText += "<span class='field long text marginLeft'>";
+        var logic = jQuery("#wordOperator0 .ui-state-active").attr("for");
+        if(jQuery("#wordOperator0 .ui-state-active").attr("for") != "wordOperator230") {
+          var logicinter = "<span class='bolded'>(nebo)</span>";
+          if(logic == "wordOperator210")
+            logicinter = "<span class='bolded'>(a)</span> ";        
+          var subresult = textVal.split(' ');
+          jQuery.each( subresult, function( key, value ) {
+            if(key==0)
+              htmlText += "<span class='underline'>" + value + "</span> ";
+            else
+              htmlText +=  logicinter + "<span class='underline'>" + value + "</span> ";
+          });
+          
+          if(jQuery("#wordPosition0 .ui-state-active").attr("for") != "wordPosition240"){
+            htmlText += "<span> - umístěný</span> <span class='bolded'>" + jQuery("#wordPosition0 .ui-state-active").text() + "</span> ";
+          } else {
+            htmlText += "<span> - jako</span> <span class='bolded'>Celé slovo</span> ";
+          }  
+                
+        } else {
+          htmlText += jQuery("#formPanelSearchField .fulltextField").val() + " <span class='bolded'>jako fráze</span>";
+        }        
+        
+        htmlText += "</span>";
+      } else {
+        htmlText += "<span class='field long'></span>";
+      }
+      htmlText += "</p>";
+     
+      //digitalizovane
+      htmlText += "<p class='values'><span class='label'>Pouze s digitalizovanými přílohami: </span>";
+      var htmlDigit = "<span class='field short text xne'>Ne</span>";		
+       if(jQuery("#selectBarDigit #digiCheck1").prop("checked"))
+    	  htmlDigit = "<span class='field short text'>Ano</span>";
+      if(htmlDigit.length > 0)
+          htmlText += htmlDigit + "</p>";
+              
+          
+      //urceni casu a mista
+      var htmlTextTime = "";
+      var i = 0;
+      var classe = "";
+      jQuery("#searchAdvancedBlock1 .listItemForm").each(function(){
+        i++;
+        if(i==3)
+        	classe = " last";   
+        var positionThis = this;
+        if(jQuery("input" ,positionThis).val().length > 0)
+          htmlTextTime += "<span class='label short" + classe +"'>" + jQuery("label" ,positionThis).text() + "</span> <span class='field short text" + classe +"'>" + jQuery("input" ,positionThis).val() + "</span>"; 
+        else
+          htmlTextTime += "<span class='label short" + classe +"'>" + jQuery("label" ,positionThis).text() + "</span> <span class='field short" + classe +"'></span>";  
+      });
+      if(jQuery(htmlTextTime).text().length > 0)
+        htmlText += "<p class='values'><span class='label'>Určení času: </span><span class='field long noBg'> " + htmlTextTime + "</span></p>";
+
+
+      //specialni filtr
+      var htmlTextSpecInput = "";      
+      jQuery("#searchAdvancedBlock2 .listItemForm.input").each(function(){    
+    	var positionThis = jQuery("label" ,this).text();  
+        if(jQuery("input" ,this).val().length > 0)
+          htmlTextSpecInput += "<span class='label noBold'>" + positionThis + "</span> <span class='bolded'>" + jQuery("input" ,this).val() + "</span>";
+      });
+
+      var htmlTextSpecSelect = "";
+      jQuery("#searchAdvancedBlock2 .listItemForm.select").each(function(){
+    	  var positionThis = jQuery("label" ,this).text();
+    	  htmlTextSpecSelect += "<span class='label noBold'>" + positionThis + "</span> <span class='bolded'>" + jQuery("option:selected" ,this).text() + "</span>";
+      });
+      
+      //alert(htmlTextSpecInput.length);
+      //alert(htmlTextSpecInput.length);
+      if(jQuery(htmlTextSpecInput).text().length > 0 || jQuery(htmlTextSpecSelect).text().length > 0)
+        htmlText += "<p class='values spec'><span class='label'>Specifický výběr: </span><span class='field long noBg'>" + htmlTextSpecInput + htmlTextSpecSelect +"</span></p>";
+      else
+    	htmlText += "<p class='values'><span class='label'>Specifický výběr: </span><span class='field long'></span></p>";    
+      
+      jQuery("#selectQuery .textBlock").html(htmlText);
+      //
+
+    });
+
+      function textParser(text) {
+    	  var textTr = text.substring(0,text.indexOf("("));
+    	  return textTr;
+      }
+            
+  </script>
+        
+    <form method="post" name="addToStock" action="/vademecum/searchlink;jsessionid=F6D055BC54E061C02DDFEF9531E047C8" id="addToStock">
+      <div id="searchUrlDetailClick" class="buttonSaveAsk linkTooltip" tooltip="Přímý odkaz na výběr">
+          <i class="icon icon-link"></i>
+            <input onclick="mySearchLinkQueryUrl('https://vademecum.nacr.cz/vademecum', this.name, '#searchPopupTextarea');" name="addToStock" type="button" class="button saveAsk" value="Uložit výběr" /> 
+      </div>
+      
+      <div id="searchLink4QueryResult"></div>
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="9ktYv24lpXfvH2LQr2TNUn5q9zmmFNQvoE8j1iSoyDguMRsxKSG4_kxrdz7BzROuu8x_W0A2B47Xow7Ecryo80U5lAK8tu1t" /><input type="hidden" name="__fp" value="GP0VbPydJ0Vk0kdjyyyVFOXge3D1Gi74SIrGsJe7j4XjX2Rz51N4uAIkzrUpEqR7" /></div></form>  	  
+    
+    <form id="searchPopup" class="popupBox">
+         <h2>Přímý odkaz na výběr</h2>
+         <textarea class="textareaPermalink" id="searchPopupTextarea" onclick="this.focus();this.select();" readonly="readonly"></textarea>
+         <p>Kliknutím na pole s URL adresou označíte text. Následným stiskem kláves Ctrl+C jej zkopírujete do schránky a můžete použít dle potřeby jako trvale platný URL odkaz na výběr.</p>
+         <i class="popupBoxClose icon icon-close"></i>
+    </form>
+
+     
+		  
+    <form method="post" name="showStats4Query" action="/vademecum/ZaoStatistics.action;jsessionid=F6D055BC54E061C02DDFEF9531E047C8" id="showStats4Query">
+  	  <input onclick="myStats4Query(this.form, this.name, '#stats4QueryResult');" name="showStats4Query" type="button" class="button" value="Show Stats 4 Query" />
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="f0ATDbtfVmkn91EhD30GtfIgoc1CF70y_TVHmpwE_gGtFYsgOy1GzmULQo8_jMOw7yjEO3Ra6CC4SYZFAGERIWguqe_0rK3H" /><input type="hidden" name="__fp" value="4YzPUnRWNPaeTK9GY6zqRtJDfX8ihiu9KHgO97dXOZxnnDFUetwFFoABdLRQ4aP1" /></div></form>
+  	<p class="titleTime">
+      <span class="okr">Datum a čas: </span>
+      2026-08-21 10:34:05
+    </p>  
+	
+	<div id="selectQuery">
+      <div class="textBlock">      
+      </div>    
+    </div>    
+
+	<div style="overflow: auto;">
+	<h3>Nalezené záznamy</h3>
+    <div id="stats4QueryResult" class="overflowTable"></div>  
+    </div>
+    
+    <br><br>
+    
+
+  <h3>Kompletní záznamy</h3>
+  <div class="overflowTable" id="stats4QueryResultFull">
+  
+  
+  
+  <html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style>				
+					body {
+                        
+					    font-family: Verdana, sans-serif; 
+	    				font-size: 8pt;
+					}
+                                        table {
+                                            font-size: inherit;
+                                            font-weight: inherit;
+                                            font-style: inherit;
+                                            font-variant: inherit;
+                                        }
+					div.infoResult {
+						margin-top: 30px;
+						font-size: 14px;
+					}
+					div.infoResult span {
+						font-size: 12px;
+					}
+                                        td {
+                                            white-space: nowrap;
+                                        }
+					tr.headerTr:first-child {
+						font-weight: bold;
+					}
+					tr.headerTr {
+                        #background-color: #d0d0f0;
+						background-color: #9b9cdf;
+					}
+					tr.summaryTr {
+                        #background-color: #d0d0c0;
+						background-color: #90d486;
+						font-weight: bold;
+					}
+					tr.summaryTr td {
+					}
+					tr.globalSummaryTr {
+						background-color: #cccf61;
+						font-weight: bold;
+					}
+					tr.globalSummaryTr td {
+					}
+					tr.basicTr:nth-child(even) {
+                        #background-color: #e0ffe0;
+						background-color: #dcdceb;
+					}			
+					tr.headerTr td {
+						text-align: center;
+					}	
+					td.cell {
+						text-align: right;					
+						padding-left: 6px;
+						padding-right: 3px;
+					}
+                                        td.sken {
+                                            color: #800000;
+                                        }
+                                        div.title {
+					    font-family: Arial, sans-serif; 
+	    				    font-size: 16pt;
+                                            font-weight: bold;
+                                            margin-top: 5px;
+                                        }
+				</style>
+</head>
+<body>
+<div class="title">
+                Přehled obsahu aplikace Archivn&iacute; vademecum St&aacute;tn&iacute; oblastn&iacute; archiv v Litoměřic&iacute;ch
+           </div>
+<div class="infoResult">
+                    Generov&aacute;no 2026-08-21 10:34:05</div>
+<table>
+<tr class="headerTr">
+<td class="rightBorder">N&aacute;zev archivu</td><td class="rightBorder">Fondy</td><td class="rightBorder">Pomůcky</td><td colspan="3" class="rightBorder">Invent&aacute;ře</td>
+</tr>
+<tr class="headerTr">
+<td class="rightBorder"></td><td class="rightBorder"></td><td class="rightBorder"></td><td>knihy</td><td>kap. + z&aacute;z.</td><td class="sken rightBorder">skeny</td>
+</tr>
+<tr class="basicTr">
+<td class="headerTd">
+									N&aacute;rodn&iacute; archiv
+								</td><td class="cell">2 735</td><td class="cell">1 561</td><td class="cell">273 009</td><td class="cell sken">398 127</td>
+</tr>
+<tr class="summaryTr">
+<td class="headerTd">Celkem</td><td class="cell">2 735</td><td class="cell">1 561</td><td class="cell">0</td><td class="cell">273 009</td><td class="cell sken">398 127</td>
+</tr>
+<tr>
+<td></td>
+</tr>
+<tr class="globalSummaryTr">
+<td class="headerTd">Počet všech z&aacute;znamů</td><td class="cell">277 305</td>
+</tr>
+<tr class="globalSummaryTr">
+<td class="headerTd">Počet všech skenů</td><td class="cell sken">398 127</td>
+</tr>
+</table>
+</body>
+</html>
+
+ 
+  
+  
+  
+  </div>
+  <i class='icon icon-print printButton' onclick="window.print()"></i>
+  <i class='icon icon-close close'></i>
+</div>
+  <div id="permalinkPopup"><div></div><i class="popupBoxClose icon icon-close"></i></div>
+  <div id="tourBlockPopup" data-url="https://vademecum.nacr.cz/vademecum-na/web_info/en/i-napoveda.xml"></div>
+  
+  <div id="preloaderBg"></div>
+  
+  
+  
+  <script type="text/javascript" src="/vademecum/js/jquery.mobilemenu.min.js"></script>
+  
+  <script type="text/javascript" src="/vademecum/js/core.js"></script>
+
+  <script type="text/javascript" src="/vademecum/js/zaoCore.js"></script>
+   <script type="text/javascript" src="/vademecum/js/core2.js"></script> 
+</body>
+</html>

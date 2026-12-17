@@ -1,0 +1,191 @@
+{
+ "n_circular_loci_zl": 84,
+ "n_circular_loci_it": 71,
+ "n_vocab": 730,
+ "desc": {
+  "AR": {
+   "panels": [
+    "f70v1",
+    "f71r"
+   ],
+   "n_zl": 108,
+   "n_it": 106,
+   "n_joint": 81
+  },
+  "TA": {
+   "panels": [
+    "f71v",
+    "f72r1"
+   ],
+   "n_zl": 119,
+   "n_it": 119,
+   "n_joint": 99
+  },
+  "GE": {
+   "panels": [
+    "f72r2"
+   ],
+   "n_zl": 67,
+   "n_it": 65,
+   "n_joint": 48
+  },
+  "CA": {
+   "panels": [
+    "f72r3"
+   ],
+   "n_zl": 103,
+   "n_it": 96,
+   "n_joint": 68
+  },
+  "LE": {
+   "panels": [
+    "f72v3"
+   ],
+   "n_zl": 71,
+   "n_it": 72,
+   "n_joint": 35
+  },
+  "VI": {
+   "panels": [
+    "f72v2"
+   ],
+   "n_zl": 69,
+   "n_it": 68,
+   "n_joint": 39
+  },
+  "LI": {
+   "panels": [
+    "f72v1"
+   ],
+   "n_zl": 65,
+   "n_it": 63,
+   "n_joint": 46
+  },
+  "SC": {
+   "panels": [
+    "f73r"
+   ],
+   "n_zl": 57,
+   "n_it": 56,
+   "n_joint": 39
+  },
+  "SA": {
+   "panels": [
+    "f73v"
+   ],
+   "n_zl": 63,
+   "n_it": 63,
+   "n_joint": 46
+  },
+  "PI": {
+   "panels": [
+    "f70v2"
+   ],
+   "n_zl": 86,
+   "n_it": 84,
+   "n_joint": 65
+  }
+ },
+ "candidates_identity_joint": {
+  "T_fle": {
+   "n": 1,
+   "words": [
+    "oteos"
+   ]
+  },
+  "T_mel": {
+   "n": 9,
+   "words": [
+    "aiin",
+    "al",
+    "ar",
+    "cheol",
+    "okal",
+    "okeey",
+    "otaiin",
+    "oteos",
+    "otey"
+   ]
+  },
+  "A_luna": {
+   "n": 4,
+   "words": [
+    "al",
+    "ar",
+    "oteey",
+    "oteos"
+   ]
+  },
+  "A_merc": {
+   "n": 6,
+   "words": [
+    "air",
+    "ar",
+    "chey",
+    "chy",
+    "otey",
+    "otoar"
+   ]
+  },
+  "A_venus": {
+   "n": 7,
+   "words": [
+    "aiin",
+    "cheedy",
+    "otar",
+    "oteey",
+    "oteos",
+    "otey",
+    "oto"
+   ]
+  }
+ },
+ "complete_tables_identity": 624,
+ "exclusive": {
+  "tables_identity": 0,
+  "n_pass": 0,
+  "frac_pass": 0.0
+ },
+ "main_joint": {
+  "model": "joint_strict",
+  "n_perm": 80640,
+  "n_pass": 68256,
+  "frac_pass": 0.8464285714285714,
+  "forced_oteos": 0
+ },
+ "main_zl": {
+  "model": "zl_only",
+  "n_perm": 80640,
+  "n_pass": 80640,
+  "frac_pass": 1.0,
+  "forced_oteos": 0
+ },
+ "main_it": {
+  "model": "it_only",
+  "n_perm": 80640,
+  "n_pass": 70272,
+  "frac_pass": 0.8714285714285714,
+  "forced_oteos": 0
+ },
+ "local_f72": {
+  "n_pass": 120,
+  "n": 120,
+  "forced_oteos": 60
+ },
+ "random_roleset_control": {
+  "sizes": [
+   4,
+   3,
+   3,
+   2,
+   2
+  ],
+  "n_configs": 200,
+  "perms_per_config": 500,
+  "median": 0.932,
+  "p05": 0.776,
+  "p95": 0.998,
+  "min": 0.696,
+  "max": 1.0
+ }
+}

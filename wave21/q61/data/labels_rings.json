@@ -1,0 +1,3043 @@
+[
+{
+"page": "f70v2",
+"locus": "2",
+"ring": "exterieur",
+"clock": "09:00",
+"words": [
+"otalalg"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "3",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"ykary"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "4",
+"ring": "exterieur",
+"clock": "10:30",
+"words": [
+"otar?"
+],
+"readable": false
+},
+{
+"page": "f70v2",
+"locus": "5",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"oty"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "6",
+"ring": "exterieur",
+"clock": "11:30",
+"words": [
+"oky",
+"ody"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "7",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"oty",
+"ar"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "8",
+"ring": "exterieur",
+"clock": "00:30",
+"words": [
+"okala"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "9",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"otody"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "10",
+"ring": "exterieur",
+"clock": "01:30",
+"words": [
+"otald"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "11",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"otaldar"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "12",
+"ring": "exterieur",
+"clock": "02:45",
+"words": [
+"okody"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "13",
+"ring": "exterieur",
+"clock": "03:15",
+"words": [
+"opysam"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "14",
+"ring": "exterieur",
+"clock": "04:00",
+"words": [
+"chckhhy"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "15",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"otaly"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "16",
+"ring": "exterieur",
+"clock": "05:30",
+"words": [
+"otal",
+"arar"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "17",
+"ring": "exterieur",
+"clock": "06:30",
+"words": [
+"otaldy"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "18",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"okeoly"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "19",
+"ring": "exterieur",
+"clock": "08:00",
+"words": [
+"okydy"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "20",
+"ring": "exterieur",
+"clock": "08:30",
+"words": [
+"okees"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "22",
+"ring": "interieur",
+"clock": "10:00",
+"words": [
+"otar",
+"am"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "23",
+"ring": "interieur",
+"clock": "11:00",
+"words": [
+"otar",
+"al"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "24",
+"ring": "interieur",
+"clock": "00:00",
+"words": [
+"otalar"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "25",
+"ring": "interieur",
+"clock": "01:30",
+"words": [
+"otalam"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "26",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"dolaram"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "27",
+"ring": "interieur",
+"clock": "04:00",
+"words": [
+"okaram"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "28",
+"ring": "interieur",
+"clock": "05:00",
+"words": [
+"oteosal"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "29",
+"ring": "interieur",
+"clock": "06:30",
+"words": [
+"salols"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "30",
+"ring": "interieur",
+"clock": "08:00",
+"words": [
+"okaldal"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "31",
+"ring": "interieur",
+"clock": "09:00",
+"words": [
+"ykolaiin"
+],
+"readable": true
+},
+{
+"page": "f70v2",
+"locus": "33",
+"ring": "centre",
+"clock": null,
+"words": [
+"otolal"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "2",
+"ring": "exterieur",
+"clock": "10:30",
+"words": [
+"otalchy",
+"tar",
+"am",
+"dy"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "3",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"opchey",
+"sal"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "4",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"otakaizan"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "5",
+"ring": "exterieur",
+"clock": "02:30",
+"words": [
+"okalal"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "6",
+"ring": "exterieur",
+"clock": "03:30",
+"words": [
+"otaly"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "7",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"oalcheg"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "8",
+"ring": "exterieur",
+"clock": "06:00",
+"words": [
+"otchodals"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "9",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"okolshy"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "10",
+"ring": "exterieur",
+"clock": "08:00",
+"words": [
+"otshshdy"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "11",
+"ring": "exterieur",
+"clock": "09:00",
+"words": [
+"otal",
+"ypsharal"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "13",
+"ring": "interieur",
+"clock": "10:30",
+"words": [
+"okoly"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "14",
+"ring": "interieur",
+"clock": "00:00",
+"words": [
+"otalaiin"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "15",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"oteo",
+"alals",
+"araly"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "16",
+"ring": "interieur",
+"clock": "05:00",
+"words": [
+"oteoeey",
+"otal",
+"okealar"
+],
+"readable": true
+},
+{
+"page": "f70v1",
+"locus": "17",
+"ring": "interieur",
+"clock": "08:00",
+"words": [
+"otear",
+"araydy"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "2",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"oteos",
+"arar"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "3",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"okldam"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "4",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"oteoaldy"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "5",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"oteolar"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "6",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"okeoaly"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "7",
+"ring": "exterieur",
+"clock": "03:00",
+"words": [
+"otaleky"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "8",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"otalsar"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "9",
+"ring": "exterieur",
+"clock": "05:30",
+"words": [
+"cheary"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "10",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"oteotey",
+"rary"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "11",
+"ring": "exterieur",
+"clock": "08:30",
+"words": [
+"otalaly"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "13",
+"ring": "interieur",
+"clock": "11:00",
+"words": [
+"otolchdy"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "14",
+"ring": "interieur",
+"clock": "00:30",
+"words": [
+"otoloaram"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "15",
+"ring": "interieur",
+"clock": "03:30",
+"words": [
+"oteeol"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "16",
+"ring": "interieur",
+"clock": "05:30",
+"words": [
+"otolchd"
+],
+"readable": true
+},
+{
+"page": "f71r",
+"locus": "17",
+"ring": "interieur",
+"clock": "08:00",
+"words": [
+"otaldar"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "2",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"char",
+"arom"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "3",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"chfaly"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "4",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"okolar"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "5",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"otchody"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "6",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"alcphy"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "7",
+"ring": "exterieur",
+"clock": "03:00",
+"words": [
+"otaiin"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "8",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"okaraiin"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "9",
+"ring": "exterieur",
+"clock": "05:30",
+"words": [
+"otar",
+"ar",
+"aly"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "10",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"opalar",
+"am",
+"dan"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "11",
+"ring": "exterieur",
+"clock": "09:00",
+"words": [
+"opalor",
+"ar"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "13",
+"ring": "interieur",
+"clock": "10:00",
+"words": [
+"ofaifom"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "14",
+"ring": "interieur",
+"clock": "00:00",
+"words": [
+"otalody"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "15",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"otalaiin"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "16",
+"ring": "interieur",
+"clock": "05:30",
+"words": [
+"otar",
+"shar"
+],
+"readable": true
+},
+{
+"page": "f71v",
+"locus": "17",
+"ring": "interieur",
+"clock": "08:30",
+"words": [
+"sholshdy"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "2",
+"ring": "exterieur",
+"clock": "09:30",
+"words": [
+"oshodady"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "3",
+"ring": "exterieur",
+"clock": "10:30",
+"words": [
+"chdaiirdainy"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "4",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"oaiin",
+"ar",
+"ary"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "5",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"okalam"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "6",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"ytalshdy"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "7",
+"ring": "exterieur",
+"clock": "03:00",
+"words": [
+"char",
+"alif"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "8",
+"ring": "exterieur",
+"clock": "03:30",
+"words": [
+"otaraldy"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "9",
+"ring": "exterieur",
+"clock": "05:00",
+"words": [
+"otaiin",
+"otain"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "10",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"otalef",
+"ys",
+"ainam"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "11",
+"ring": "exterieur",
+"clock": "08:30",
+"words": [
+"ochol",
+"sharam"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "13",
+"ring": "interieur",
+"clock": "09:00",
+"words": [
+"ofaralar"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "14",
+"ring": "interieur",
+"clock": "00:00",
+"words": [
+"otchoshy"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "15",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"otchdal"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "16",
+"ring": "interieur",
+"clock": "04:00",
+"words": [
+"okeey",
+"ary"
+],
+"readable": true
+},
+{
+"page": "f72r1",
+"locus": "17",
+"ring": "interieur",
+"clock": "07:00",
+"words": [
+"otainy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "1",
+"ring": "haut",
+"clock": "10:30",
+"words": [
+"ofchdamy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "2",
+"ring": "haut",
+"clock": "11:00",
+"words": [
+"oklairdy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "3",
+"ring": "haut",
+"clock": "00:00",
+"words": [
+"okaram"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "4",
+"ring": "haut",
+"clock": "00:30",
+"words": [
+"okairy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "5",
+"ring": "haut",
+"clock": "01:00",
+"words": [
+"okealar"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "7",
+"ring": "milieu",
+"clock": "10:00",
+"words": [
+"otaraldy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "8",
+"ring": "milieu",
+"clock": "11:00",
+"words": [
+"okalar"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "9",
+"ring": "milieu",
+"clock": "11:45",
+"words": [
+"okal"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "10",
+"ring": "milieu",
+"clock": "00:15",
+"words": [
+"okaly"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "11",
+"ring": "milieu",
+"clock": "01:00",
+"words": [
+"okal"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "12",
+"ring": "milieu",
+"clock": "02:00",
+"words": [
+"okeey",
+"ary"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "13",
+"ring": "milieu",
+"clock": "03:00",
+"words": [
+"oteeary"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "14",
+"ring": "milieu",
+"clock": "04:00",
+"words": [
+"otair",
+"dy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "15",
+"ring": "milieu",
+"clock": "05:00",
+"words": [
+"okaircham"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "16",
+"ring": "milieu",
+"clock": "06:00",
+"words": [
+"okeal"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "17",
+"ring": "milieu",
+"clock": "06:30",
+"words": [
+"otarcr"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "18",
+"ring": "milieu",
+"clock": "07:30",
+"words": [
+"okaly"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "19",
+"ring": "milieu",
+"clock": "08:00",
+"words": [
+"orary"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "20",
+"ring": "milieu",
+"clock": "09:00",
+"words": [
+"okyd"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "21",
+"ring": "milieu",
+"clock": "09:30",
+"words": [
+"otolam"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "23",
+"ring": "interieur",
+"clock": "10:30",
+"words": [
+"otal"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "24",
+"ring": "interieur",
+"clock": "11:30",
+"words": [
+"ralal"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "25",
+"ring": "interieur",
+"clock": "00:30",
+"words": [
+"okam"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "26",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"otalshy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "27",
+"ring": "interieur",
+"clock": "03:30",
+"words": [
+"okaldy"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "28",
+"ring": "interieur",
+"clock": "05:00",
+"words": [
+"chosar"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "29",
+"ring": "interieur",
+"clock": "06:30",
+"words": [
+"otam"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "30",
+"ring": "interieur",
+"clock": "08:00",
+"words": [
+"ainaly"
+],
+"readable": true
+},
+{
+"page": "f72r2",
+"locus": "31",
+"ring": "interieur",
+"clock": "09:00",
+"words": [
+"okarcham"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "2",
+"ring": "exterieur",
+"clock": "10:30",
+"words": [
+"olkalaiin"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "3",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"olalsy"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "4",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"oraiinam"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "5",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"osarsheeeo"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "6",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"oto@192;aiin"
+],
+"readable": false
+},
+{
+"page": "f72r3",
+"locus": "7",
+"ring": "exterieur",
+"clock": "02:30",
+"words": [
+"opoiiinoin",
+"al",
+"ches"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "8",
+"ring": "exterieur",
+"clock": "04:00",
+"words": [
+"ypaiin",
+"alaly"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "9",
+"ring": "exterieur",
+"clock": "05:00",
+"words": [
+"oteey",
+"daiin"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "10",
+"ring": "exterieur",
+"clock": "06:30",
+"words": [
+"oeeodaiin"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "11",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"ofsholdy"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "12",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"opoeey",
+"okaiin"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "13",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"ykolairol"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "15",
+"ring": "milieu",
+"clock": "11:00",
+"words": [
+"oralkam"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "16",
+"ring": "milieu",
+"clock": "00:00",
+"words": [
+"ytairal"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "17",
+"ring": "milieu",
+"clock": "01:00",
+"words": [
+"oeeesaiin"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "18",
+"ring": "milieu",
+"clock": "01:30",
+"words": [
+"ory"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "19",
+"ring": "milieu",
+"clock": "02:30",
+"words": [
+"ochey",
+"fydy"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "20",
+"ring": "milieu",
+"clock": "03:30",
+"words": [
+"of???",
+"o",
+"eeesaly"
+],
+"readable": false
+},
+{
+"page": "f72r3",
+"locus": "21",
+"ring": "milieu",
+"clock": "05:00",
+"words": [
+"ykaraiin",
+"airal"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "22",
+"ring": "milieu",
+"clock": "06:30",
+"words": [
+"okalar"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "23",
+"ring": "milieu",
+"clock": "08:00",
+"words": [
+"orara"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "24",
+"ring": "milieu",
+"clock": "09:00",
+"words": [
+"olaiin",
+"olaikhy"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "25",
+"ring": "milieu",
+"clock": "10:00",
+"words": [
+"olfsheoral"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "27",
+"ring": "interieur",
+"clock": "10:30",
+"words": [
+"opalal"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "28",
+"ring": "interieur",
+"clock": "00:00",
+"words": [
+"yfary"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "29",
+"ring": "interieur",
+"clock": "01:30",
+"words": [
+"oraiiral"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "30",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"ytoar",
+"shar"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "31",
+"ring": "interieur",
+"clock": "06:00",
+"words": [
+"octho"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "32",
+"ring": "interieur",
+"clock": "07:30",
+"words": [
+"aral"
+],
+"readable": true
+},
+{
+"page": "f72r3",
+"locus": "33",
+"ring": "interieur",
+"clock": "09:00",
+"words": [
+"oletal"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "2",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"ocham"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "3",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"orchey"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "4",
+"ring": "exterieur",
+"clock": "11:30",
+"words": [
+"okam"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "5",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"okey"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "6",
+"ring": "exterieur",
+"clock": "00:30",
+"words": [
+"otcheody"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "7",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"okyeeshy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "8",
+"ring": "exterieur",
+"clock": "01:30",
+"words": [
+"c'yofaiin"
+],
+"readable": false
+},
+{
+"page": "f72v3",
+"locus": "9",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"okaly"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "10",
+"ring": "exterieur",
+"clock": "02:45",
+"words": [
+"otoly"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "11",
+"ring": "exterieur",
+"clock": "03:30",
+"words": [
+"ofalals"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "12",
+"ring": "exterieur",
+"clock": "04:00",
+"words": [
+"sheeos",
+"ocfhhy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "13",
+"ring": "exterieur",
+"clock": "05:00",
+"words": [
+"daiin",
+"chepy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "14",
+"ring": "exterieur",
+"clock": "06:00",
+"words": [
+"oteey",
+"deeal"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "15",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"chealpy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "16",
+"ring": "exterieur",
+"clock": "07:30",
+"words": [
+"okeeol"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "17",
+"ring": "exterieur",
+"clock": "08:30",
+"words": [
+"okaly"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "18",
+"ring": "exterieur",
+"clock": "09:00",
+"words": [
+"okaldy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "19",
+"ring": "exterieur",
+"clock": "09:30",
+"words": [
+"okeolyd"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "21",
+"ring": "interieur",
+"clock": "10:30",
+"words": [
+"choleey"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "22",
+"ring": "interieur",
+"clock": "11:30",
+"words": [
+"oky"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "23",
+"ring": "interieur",
+"clock": "00:30",
+"words": [
+"chcthhy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "24",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"laly"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "25",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"oeedy"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "26",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"odairan"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "27",
+"ring": "interieur",
+"clock": "04:00",
+"words": [
+"okary"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "28",
+"ring": "interieur",
+"clock": "05:00",
+"words": [
+"oeesaiin"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "29",
+"ring": "interieur",
+"clock": "06:30",
+"words": [
+"oteesed"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "30",
+"ring": "interieur",
+"clock": "07:30",
+"words": [
+"opal"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "31",
+"ring": "interieur",
+"clock": "08:30",
+"words": [
+"otaly"
+],
+"readable": true
+},
+{
+"page": "f72v3",
+"locus": "32",
+"ring": "interieur",
+"clock": "09:30",
+"words": [
+"otaly",
+"yty"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "2",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"oeedey"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "3",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"oeeodaiin"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "4",
+"ring": "exterieur",
+"clock": "11:45",
+"words": [
+"okeoram"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "5",
+"ring": "exterieur",
+"clock": "00:30",
+"words": [
+"air",
+"aim"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "6",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"oshesy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "7",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"okeary"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "8",
+"ring": "exterieur",
+"clock": "02:30",
+"words": [
+"cheoetey"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "9",
+"ring": "exterieur",
+"clock": "03:00",
+"words": [
+"cheoldy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "10",
+"ring": "exterieur",
+"clock": "04:00",
+"words": [
+"sheoeky"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "11",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"oteodar"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "12",
+"ring": "exterieur",
+"clock": "05:30",
+"words": [
+"ofchdysd"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "13",
+"ring": "exterieur",
+"clock": "06:00",
+"words": [
+"oteoyd"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "14",
+"ring": "exterieur",
+"clock": "06:30",
+"words": [
+"yteody"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "15",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"okeody"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "16",
+"ring": "exterieur",
+"clock": "08:00",
+"words": [
+"okeoldy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "17",
+"ring": "exterieur",
+"clock": "08:30",
+"words": [
+"ykeeor"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "18",
+"ring": "exterieur",
+"clock": "09:00",
+"words": [
+"opaiinam"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "19",
+"ring": "exterieur",
+"clock": "09:30",
+"words": [
+"cheoldy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "21",
+"ring": "interieur",
+"clock": "10:30",
+"words": [
+"okaiin"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "22",
+"ring": "interieur",
+"clock": "11:30",
+"words": [
+"ockhol"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "23",
+"ring": "interieur",
+"clock": "00:30",
+"words": [
+"oeedy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "24",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"opalg"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "25",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"okeeom"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "26",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"olkar"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "27",
+"ring": "interieur",
+"clock": "04:00",
+"words": [
+"oeedaly"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "28",
+"ring": "interieur",
+"clock": "05:00",
+"words": [
+"cheosy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "29",
+"ring": "interieur",
+"clock": "06:30",
+"words": [
+"ofcheay"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "30",
+"ring": "interieur",
+"clock": "07:30",
+"words": [
+"yteedy"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "31",
+"ring": "interieur",
+"clock": "08:30",
+"words": [
+"onaiin"
+],
+"readable": true
+},
+{
+"page": "f72v2",
+"locus": "32",
+"ring": "interieur",
+"clock": "09:30",
+"words": [
+"okeorar"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "2",
+"ring": "exterieur",
+"clock": "08:45",
+"words": [
+"oeeoty"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "3",
+"ring": "exterieur",
+"clock": "09:30",
+"words": [
+"octhy"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "4",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"oteoly"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "5",
+"ring": "exterieur",
+"clock": "10:30",
+"words": [
+"okeoly"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "6",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"oeees"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "7",
+"ring": "exterieur",
+"clock": "11:30",
+"words": [
+"ocfh'hy"
+],
+"readable": false
+},
+{
+"page": "f72v1",
+"locus": "8",
+"ring": "exterieur",
+"clock": "01:45",
+"words": [
+"oees"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "9",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"okeeoly"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "10",
+"ring": "exterieur",
+"clock": "01:30",
+"words": [
+"odal"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "11",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"aiinod"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "12",
+"ring": "exterieur",
+"clock": "02:45",
+"words": [
+"od?dy"
+],
+"readable": false
+},
+{
+"page": "f72v1",
+"locus": "13",
+"ring": "exterieur",
+"clock": "03:15",
+"words": [
+"oteod"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "14",
+"ring": "exterieur",
+"clock": "03:45",
+"words": [
+"yteod"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "15",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"ok?ody"
+],
+"readable": false
+},
+{
+"page": "f72v1",
+"locus": "16",
+"ring": "exterieur",
+"clock": "05:00",
+"words": [
+"okal"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "17",
+"ring": "exterieur",
+"clock": "05:30",
+"words": [
+"ytaly"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "18",
+"ring": "exterieur",
+"clock": "06:00",
+"words": [
+"oeeeos"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "19",
+"ring": "exterieur",
+"clock": "06:30",
+"words": [
+"oteofy"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "20",
+"ring": "exterieur",
+"clock": "07:30",
+"words": [
+"cheoepy"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "21",
+"ring": "exterieur",
+"clock": "08:00",
+"words": [
+"ykeedy"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "23",
+"ring": "interieur",
+"clock": "08:45",
+"words": [
+"oeeoly"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "24",
+"ring": "interieur",
+"clock": "10:00",
+"words": [
+"okydy"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "25",
+"ring": "interieur",
+"clock": "11:30",
+"words": [
+"okeey"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "26",
+"ring": "interieur",
+"clock": "00:00",
+"words": [
+"oiiny"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "27",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"oeey"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "28",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"okedy"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "29",
+"ring": "interieur",
+"clock": "04:30",
+"words": [
+"ypaim"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "30",
+"ring": "interieur",
+"clock": "05:30",
+"words": [
+"okalair"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "31",
+"ring": "interieur",
+"clock": "06:30",
+"words": [
+"oeeody"
+],
+"readable": true
+},
+{
+"page": "f72v1",
+"locus": "32",
+"ring": "interieur",
+"clock": "07:30",
+"words": [
+"okeol"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "1",
+"ring": "interieur",
+"clock": "11:15",
+"words": [
+"otaly"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "2",
+"ring": "interieur",
+"clock": "11:45",
+"words": [
+"chockhy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "3",
+"ring": "interieur",
+"clock": "00:30",
+"words": [
+"otedy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "4",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"yteeody"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "6",
+"ring": "exterieur",
+"clock": "11:00",
+"words": [
+"otaly"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "7",
+"ring": "exterieur",
+"clock": "11:30",
+"words": [
+"okeody"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "8",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"oteedyl"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "9",
+"ring": "exterieur",
+"clock": "00:30",
+"words": [
+"ykeedy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "10",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"okeey"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "11",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"okeedy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "12",
+"ring": "exterieur",
+"clock": "02:30",
+"words": [
+"ykeeory"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "13",
+"ring": "exterieur",
+"clock": "03:30",
+"words": [
+"oteeosy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "14",
+"ring": "exterieur",
+"clock": "04:30",
+"words": [
+"shekal"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "15",
+"ring": "exterieur",
+"clock": "05:30",
+"words": [
+"oteedyy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "16",
+"ring": "exterieur",
+"clock": "06:30",
+"words": [
+"okedal"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "17",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"chdy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "18",
+"ring": "exterieur",
+"clock": "08:00",
+"words": [
+"dalshey"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "19",
+"ring": "exterieur",
+"clock": "08:45",
+"words": [
+"opaiin"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "20",
+"ring": "exterieur",
+"clock": "09:30",
+"words": [
+"okeos"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "21",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"otey"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "23",
+"ring": "interieur",
+"clock": "11:30",
+"words": [
+"okary"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "24",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"okeeody"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "25",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"oyteedy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "26",
+"ring": "interieur",
+"clock": "03:00",
+"words": [
+"oky"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "27",
+"ring": "interieur",
+"clock": "04:30",
+"words": [
+"chefy"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "28",
+"ring": "interieur",
+"clock": "06:00",
+"words": [
+"otal"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "29",
+"ring": "interieur",
+"clock": "07:00",
+"words": [
+"chek"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "30",
+"ring": "interieur",
+"clock": "08:30",
+"words": [
+"ar"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "31",
+"ring": "interieur",
+"clock": "09:30",
+"words": [
+"kar"
+],
+"readable": true
+},
+{
+"page": "f73r",
+"locus": "32",
+"ring": "interieur",
+"clock": "10:30",
+"words": [
+"okeeos"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "1",
+"ring": "interieur",
+"clock": "11:00",
+"words": [
+"okol"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "2",
+"ring": "interieur",
+"clock": "11:45",
+"words": [
+"oteody"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "3",
+"ring": "interieur",
+"clock": "00:30",
+"words": [
+"oteedy"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "4",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"eeeody"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "6",
+"ring": "exterieur",
+"clock": "10:00",
+"words": [
+"okeody"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "7",
+"ring": "exterieur",
+"clock": "10:30",
+"words": [
+"sheol"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "8",
+"ring": "exterieur",
+"clock": "11:30",
+"words": [
+"odees"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "9",
+"ring": "exterieur",
+"clock": "00:00",
+"words": [
+"eery"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "10",
+"ring": "exterieur",
+"clock": "01:00",
+"words": [
+"okeor"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "11",
+"ring": "exterieur",
+"clock": "01:30",
+"words": [
+"ofals"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "12",
+"ring": "exterieur",
+"clock": "02:00",
+"words": [
+"ykeody"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "13",
+"ring": "exterieur",
+"clock": "03:00",
+"words": [
+"oteody"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "14",
+"ring": "exterieur",
+"clock": "03:30",
+"words": [
+"ypaiin"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "15",
+"ring": "exterieur",
+"clock": "04:00",
+"words": [
+"yfaiin",
+"y"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "16",
+"ring": "exterieur",
+"clock": "05:00",
+"words": [
+"ofcheesy"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "17",
+"ring": "exterieur",
+"clock": "06:00",
+"words": [
+"oraiiny"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "18",
+"ring": "exterieur",
+"clock": "07:00",
+"words": [
+"ykeeody"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "19",
+"ring": "exterieur",
+"clock": "07:30",
+"words": [
+"okeos"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "20",
+"ring": "exterieur",
+"clock": "08:30",
+"words": [
+"ykeear"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "21",
+"ring": "exterieur",
+"clock": "09:00",
+"words": [
+"qokeoly"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "23",
+"ring": "interieur",
+"clock": "09:30",
+"words": [
+"otedy"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "24",
+"ring": "interieur",
+"clock": "11:00",
+"words": [
+"eeed"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "25",
+"ring": "interieur",
+"clock": "01:00",
+"words": [
+"oky"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "26",
+"ring": "interieur",
+"clock": "02:00",
+"words": [
+"oia?"
+],
+"readable": false
+},
+{
+"page": "f73v",
+"locus": "27",
+"ring": "interieur",
+"clock": "02:30",
+"words": [
+"okal"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "28",
+"ring": "interieur",
+"clock": "03:30",
+"words": [
+"ykey"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "29",
+"ring": "interieur",
+"clock": "05:00",
+"words": [
+"ykeee"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "30",
+"ring": "interieur",
+"clock": "06:00",
+"words": [
+"okeod"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "31",
+"ring": "interieur",
+"clock": "07:30",
+"words": [
+"ykey"
+],
+"readable": true
+},
+{
+"page": "f73v",
+"locus": "32",
+"ring": "interieur",
+"clock": "08:30",
+"words": [
+"ypal"
+],
+"readable": true
+}
+]

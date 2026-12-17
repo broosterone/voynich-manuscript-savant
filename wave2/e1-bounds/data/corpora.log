@@ -1,0 +1,35 @@
+[ZL] full corpus: 38718 words
+[ZL] truncated: 20007 words
+[ZL/full/edge] n=34073 delta=0.2400 bits p=0.0010 CI99=[0.2464,0.2711]
+[ZL/full/dep] n=33366 delta=0.1800 bits p=0.0010 CI99=[0.1754,0.1980]
+[ZL/truncated/edge] n=17198 delta=0.2393 bits p=0.0010 CI99=[0.2509,0.2845]
+[ZL/truncated/dep] n=16954 delta=0.1629 bits p=0.0010 CI99=[0.1584,0.1960]
+wrote data/results_ZL.json
+[IT] full corpus: 37759 words
+[IT] truncated: 20009 words
+[IT/full/edge] n=33918 delta=0.2347 bits p=0.0010 CI99=[0.2406,0.2650]
+[IT/full/dep] n=32566 delta=0.1658 bits p=0.0010 CI99=[0.1600,0.1813]
+[IT/truncated/edge] n=17537 delta=0.2326 bits p=0.0010 CI99=[0.2442,0.2790]
+[IT/truncated/dep] n=16931 delta=0.1460 bits p=0.0010 CI99=[0.1421,0.1748]
+wrote data/results_IT.json
+[NAIBBE] full corpus: 81395 words
+[NAIBBE] truncated: 20006 words
+[NAIBBE/full/edge] n=76521 delta=0.2793 bits p=0.0010 CI99=[0.2774,0.2941]
+[NAIBBE/full/dep] n=79243 delta=0.0043 bits p=0.0010 CI99=[0.0048,0.0073]
+[NAIBBE/truncated/edge] n=18823 delta=0.2772 bits p=0.0010 CI99=[0.2828,0.3160]
+[NAIBBE/truncated/dep] n=19474 delta=0.0043 bits p=0.0010 CI99=[0.0069,0.0144]
+wrote data/results_NAIBBE.json
+[TIMM] full corpus: 38000 words
+[TIMM] truncated: 20003 words
+[TIMM/full/edge] n=33589 delta=0.2040 bits p=0.0010 CI99=[0.2355,0.2633]
+[TIMM/full/dep] n=32718 delta=0.0055 bits p=0.0010 CI99=[0.0115,0.0195]
+[TIMM/truncated/edge] n=17940 delta=0.2813 bits p=0.0010 CI99=[0.3226,0.3670]
+[TIMM/truncated/dep] n=16964 delta=0.0089 bits p=0.0010 CI99=[0.0187,0.0339]
+wrote data/results_TIMM.json
+[LATIN] full corpus: 20547 words
+[LATIN] truncated: 20005 words
+[LATIN/full/edge] n=17657 delta=0.5802 bits p=0.0010 CI99=[0.5835,0.6296]
+[LATIN/full/dep] n=18395 delta=0.0318 bits p=0.0010 CI99=[0.0338,0.0504]
+[LATIN/truncated/edge] n=17205 delta=0.5806 bits p=0.0010 CI99=[0.5867,0.6344]
+[LATIN/truncated/dep] n=17911 delta=0.0308 bits p=0.0010 CI99=[0.0336,0.0491]
+wrote data/results_LATIN.json

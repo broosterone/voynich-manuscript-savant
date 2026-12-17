@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 10,
+  "id": "P-HMM",
+  "question": "Does the held-out HMM gain look like a natural language?",
+  "metric": "held-out log-likelihood gain, glyph level",
+  "value": "Voynich ≈ Naibbe ciphertext, far above Latin, Italian and Timm",
+  "control": "word-level estimator FAILED known-answer controls (descriptive only); glyph-level passed",
+  "gain": "39% of ZL word-level gain survives within-line shuffle",
+  "source": "wave10/p-hmm-gain/REPORT.md"
+ },
+ {
+  "wave": 10,
+  "id": "P-MZ",
+  "question": "Does Montemurro-Zanette I_MZ separate the Voynich from languages?",
+  "metric": "I_MZ (bits) on 10,000 tokens",
+  "value": "ZL +0.257; IT +0.290",
+  "control": "Latin +0.140; Italian +0.109; Macer +0.054; Naibbe −0.032; shuffled 0 (p=0.005)",
+  "gain": "synthetic language-free topic model reaches 0.208 → not a language measure",
+  "source": "wave10/p-mz-test/REPORT.md"
+ },
+ {
+  "wave": 10,
+  "id": "Q24",
+  "question": "Are all cuts at f56r compatible, counting each sign once?",
+  "metric": "complete assignments under cut models",
+  "value": "R2: 1 unique witness; R1/R2e/R4: 0; ZL: 0",
+  "control": "S139 example reproduced; shuffled nulls 25-33%; page scan 378 windows",
+  "gain": "raw p=0.035, not significant after Bonferroni",
+  "source": "wave10/q24-all-cuts/REPORT.md"
+ },
+ {
+  "wave": 10,
+  "id": "Q38",
+  "question": "Does a repeated sign keep one value across words?",
+  "metric": "cross-validated competence",
+  "value": "ZL +0.396; IT +0.401; GC +0.267; EVA units +0.126/+0.108",
+  "control": "Hebrew plain +0.130/+0.125; homophones +0.026-0.072; permutation ≈0; Markov/random negative",
+  "gain": "excess over own n-gram models +0.094 to +0.177",
+  "source": "wave10/q38-stable-sign/REPORT.md"
+ },
+ {
+  "wave": 10,
+  "id": "Q41",
+  "question": "Can a free-rearrangement reading predict word correspondences?",
+  "metric": "context similarity of multiset classes vs matched random pairs",
+  "value": "ZL 0.100 vs 0.087 (p=0.105); IT 0.106 vs 0.082 (p=0.033); GC 0.067 vs 0.092 (p=0.958)",
+  "control": "true anagram cipher precision 0.95-0.99; same-word ceiling 0.188/0.175/0.171",
+  "gain": "below pre-registered midpoint 0.136",
+  "source": "wave10/q41-rearrangement/REPORT.md"
+ },
+ {
+  "wave": 10,
+  "id": "Q57",
+  "question": "Is a multi-spelling repertoire possible despite the repetition statistic?",
+  "metric": "context Delta for edit-distance-1 form pairs",
+  "value": "ZL 0.050; IT 0.055",
+  "control": "Latin/Italian 0.006-0.013; calibrated multi-spelling witness; edit-merge Latin R=0.98 vs Voynich 1.04-1.16",
+  "gain": "repetition R not invariant: 2,580 up / 2,634 down of 6,246 cases",
+  "source": "wave10/q57-multi-spelling/REPORT.md"
+ }
+]

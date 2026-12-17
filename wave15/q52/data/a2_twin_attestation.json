@@ -1,0 +1,28 @@
+{
+  "alpha_types": 8002,
+  "oa_types": 2126,
+  "oa_types_with_twin": 268,
+  "oa_type_share": 0.1261,
+  "oa_token_weighted_share": 0.5204,
+  "adjacent_pairs": 301,
+  "adjacent_pair_words_oa": 34,
+  "adjacent_pair_words_oa_with_twin": 20,
+  "adjacent_pair_share": 0.5882,
+  "twin_examples": {
+    "a": "o",
+    "acthy": "octhy",
+    "adair": "odair",
+    "adal": "odal",
+    "adam": "odam",
+    "adar": "odar",
+    "adchey": "odchey",
+    "ador": "odor",
+    "ag": "og",
+    "aiiin": "oiiin",
+    "aiil": "oiil",
+    "aiin": "oiin",
+    "aiinal": "oiinal",
+    "aiiny": "oiiny",
+    "aiir": "oiir"
+  }
+}

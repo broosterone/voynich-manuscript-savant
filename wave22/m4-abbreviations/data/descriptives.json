@@ -1,0 +1,26 @@
+{
+ "CAESAR": {
+  "words": 20547,
+  "lines": 2152,
+  "changed_frac": 0.4732,
+  "suspension_frac": 0.0763,
+  "marks_per_word": 0.496,
+  "mean_len_plain": 6.004,
+  "mean_len_V1": 5.444,
+  "mean_len_V2": 5.598,
+  "mean_len_V3": 5.089,
+  "distinct_words": 5687
+ },
+ "AUGUSTINE": {
+  "words": 133529,
+  "lines": 13834,
+  "changed_frac": 0.4285,
+  "suspension_frac": 0.0617,
+  "marks_per_word": 0.437,
+  "mean_len_plain": 5.323,
+  "mean_len_V1": 4.827,
+  "mean_len_V2": 4.995,
+  "mean_len_V3": 4.572,
+  "distinct_words": 21781
+ }
+}

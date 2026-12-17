@@ -1,0 +1,20 @@
+{
+  "12": {
+    "clamped_atoms": 199,
+    "atoms": 375,
+    "char_accuracy": 0.8128638497652582,
+    "token_accuracy": 0.7232435513752316
+  },
+  "17": {
+    "clamped_atoms": 283,
+    "atoms": 375,
+    "char_accuracy": 0.9116431924882629,
+    "token_accuracy": 0.867607239561066
+  },
+  "23": {
+    "clamped_atoms": 358,
+    "atoms": 375,
+    "char_accuracy": 0.9393427230046948,
+    "token_accuracy": 0.9079378651845518
+  }
+}

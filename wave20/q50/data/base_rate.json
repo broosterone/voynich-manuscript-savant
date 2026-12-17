@@ -1,0 +1,22 @@
+{
+  "n_windows": 60,
+  "C_both_present": 25,
+  "J_both_present": 22,
+  "C_and_J_both_present": 22,
+  "p_CJ": 0.36666666666666664,
+  "P_k": {
+    "1": 0.36666666666666664,
+    "2": 0.13050847457627118,
+    "3": 0.04500292226767972,
+    "4": 0.015000974089226573,
+    "5": 0.004821741671537113,
+    "6": 0.001490356516656926
+  },
+  "alpha_per_feature": 0.0125,
+  "k_min_for_alpha": 5,
+  "okchdy_windows": [
+    "f78r.2",
+    "f83v.34"
+  ],
+  "note": "features.csv consensus columns: 1 = both masked readers present, ? = uncertain/one"
+}

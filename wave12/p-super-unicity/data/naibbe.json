@@ -1,0 +1,50 @@
+{
+  "E2a_character_model": {
+    "L_max": 4,
+    "result": {
+      "L_star": 2,
+      "witness": {
+        "p1": "a",
+        "p2": "db",
+        "ciphertext": "ol",
+        "length": 2,
+        "moves": [
+          [
+            0,
+            141
+          ],
+          [
+            null,
+            277
+          ]
+        ]
+      }
+    },
+    "predicted_L_star": 2,
+    "match": true
+  },
+  "E2b_character_windows": {
+    "w4": {
+      "w": 4,
+      "windows": 100,
+      "unique_fraction": 0.0,
+      "truth_present_fraction": 1.0,
+      "truncated_fraction": 0.35,
+      "truth_absent_untruncated": 0,
+      "median_decodings": 106,
+      "min_decodings": 6,
+      "max_decodings": 200
+    },
+    "w6": {
+      "w": 6,
+      "windows": 100,
+      "unique_fraction": 0.0,
+      "truth_present_fraction": 1.0,
+      "truncated_fraction": 0.9,
+      "truth_absent_untruncated": 0,
+      "median_decodings": 200,
+      "min_decodings": 8,
+      "max_decodings": 200
+    }
+  }
+}

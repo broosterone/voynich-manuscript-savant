@@ -1,0 +1,20 @@
+[ZL] full corpus: 38718 words
+[ZL/full/edge] n=34073 delta=0.2400 bits p=0.0010 CI99=[0.2478,0.2682]
+[ZL/full/dep] n=33361 delta=0.1567 bits p=0.0010 CI99=[0.1527,0.1729]
+wrote data/rewrap_ZL.json
+[IT] full corpus: 37759 words
+[IT/full/edge] n=33918 delta=0.2347 bits p=0.0010 CI99=[0.2409,0.2626]
+[IT/full/dep] n=32500 delta=0.1422 bits p=0.0010 CI99=[0.1379,0.1584]
+wrote data/rewrap_IT.json
+[NAIBBE] full corpus: 81395 words
+[NAIBBE/full/edge] n=76521 delta=0.2793 bits p=0.0010 CI99=[0.2758,0.2915]
+[NAIBBE/full/dep] n=70131 delta=0.0029 bits p=0.0010 CI99=[0.0034,0.0061]
+wrote data/rewrap_NAIBBE.json
+[TIMM] full corpus: 38000 words
+[TIMM/full/edge] n=33589 delta=0.2040 bits p=0.0010 CI99=[0.2361,0.2645]
+[TIMM/full/dep] n=32718 delta=0.0055 bits p=0.0010 CI99=[0.0108,0.0198]
+wrote data/rewrap_TIMM.json
+[LATIN] full corpus: 20547 words
+[LATIN/full/edge] n=17657 delta=0.5802 bits p=0.0010 CI99=[0.5885,0.6302]
+[LATIN/full/dep] n=17424 delta=0.0291 bits p=0.0010 CI99=[0.0309,0.0486]
+wrote data/rewrap_LATIN.json

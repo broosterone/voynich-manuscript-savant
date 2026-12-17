@@ -1,0 +1,59 @@
+{
+ "cut": "mot",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "balayages": 1000,
+ "shuffle": null,
+ "temoin": {
+  "test_bits": 7.02971,
+  "train_bits": 4.43855,
+  "symboles": 3243,
+  "gardes": 164,
+  "fenetres_test": 149,
+  "lettres_train": 11125,
+  "graines": [
+   [
+    1,
+    4.43855,
+    7.02971
+   ],
+   [
+    6,
+    4.57397,
+    6.86176
+   ],
+   [
+    5,
+    4.61297,
+    6.71839
+   ],
+   [
+    3,
+    4.64345,
+    7.62341
+   ],
+   [
+    2,
+    4.64596,
+    7.63018
+   ],
+   [
+    4,
+    4.69119,
+    7.22194
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.0143,
+  "part_lue": 0.559,
+  "extrait": "l e t ? ? ? ? ? ? i ? g x ? u i m ? ? ? ? e ? ? ?"
+ },
+ "secondes": 4.4
+}

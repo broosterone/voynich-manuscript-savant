@@ -1,0 +1,11 @@
+{
+  "lines": 4,
+  "tokens_total": 38,
+  "tokens_voynich_script": 2,
+  "tokens_latin_script": 23,
+  "tokens_separators": 13,
+  "glyph_slots_voynich": 9,
+  "glyph_slots_latin": 104,
+  "tokens_with_uncertain_markup": 4,
+  "tokens_with_illegible_markup": 2
+}

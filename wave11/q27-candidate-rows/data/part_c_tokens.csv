@@ -1,0 +1,579 @@
+set,locus,word,n_rows,map_row,boundaries,seps,map_hits,any_hits
+C1_all,f1v.6,cthol,1,49,"[3, 4]",[4],1,1
+C1_all,f1v.9,otcho,1,482,[2],[1],0,0
+C1_all,f2v.6,otchor,1,494,"[2, 5]",[1],0,0
+C1_all,f5v.4,okchy,1,465,"[2, 4]",[4],1,1
+C1_all,f6v.11,cthom,1,50,"[3, 4]",[4],1,1
+C1_all,f7r.2,keor,1,76,"[1, 3]",[3],1,1
+C1_all,f7r.9,olchoiin,1,512,"[2, 5]",[2],1,1
+C1_all,f7r.10,schain,2,703,"[1, 4]",[1],1,1
+C1_all,f7v.3,ol,3,508,[],[1],0,1
+C1_all,f7v.8,rcho,1,256,[1],[1],1,1
+C1_all,f7v.8,okchor,1,463,"[2, 5]","[1, 5]",1,1
+C1_all,f8r.11,ytchody,1,826,"[2, 5]",[1],0,0
+C1_all,f8r.20,okal,1,460,"[2, 3]",[1],0,0
+C1_all,f9r.3,cthod,1,45,"[3, 4]",[4],1,1
+C1_all,f9v.4,tchy,1,105,"[1, 3]",[3],1,1
+C1_all,f9v.7,qochol,2,661,"[4, 5]",[2],0,1
+C1_all,f10r.3,otchy,1,496,"[2, 4]",[1],0,0
+C1_all,f10r.7,ykchaiin,1,799,"[2, 5]",[1],0,0
+C1_all,f10v.3,olty,1,553,[3],[2],0,0
+C1_all,f11r.6,ds,1,324,[1],[1],1,1
+C1_all,f11v.6,qotchor,1,654,"[3, 6]",[3],1,1
+C1_all,f13v.4,ols,1,520,[2],"[1, 2]",1,1
+C1_all,f13v.8,ytaiin,1,828,"[2, 3]",[1],0,0
+C1_all,f14v.7,okchy,1,465,"[2, 4]",[1],0,0
+C1_all,f15v.11,soloiin,1,753,"[3, 4]",[3],1,1
+C1_all,f16r.5,ykch,1,795,[2],[1],0,0
+C1_all,f16r.7,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f16v.8,qotchar,1,654,"[3, 6]",[3],1,1
+C1_all,f17r.12,ychody,2,841,"[3, 4]",[5],0,0
+C1_all,f19r.7,qokcho,1,616,[3],[3],1,1
+C1_all,f20r.11,qotshey,1,656,"[3, 6]",[2],0,0
+C1_all,f21r.3,ol,3,508,[],[1],0,1
+C1_all,f21r.9,shcthey,1,293,"[5, 6]",[2],0,0
+C1_all,f22r.3,okchy,1,465,"[2, 4]",[1],0,0
+C1_all,f22r.9,ctheor,1,52,"[3, 5]",[5],1,1
+C1_all,f22v.5,ykcheor,1,806,"[2, 6]",[1],0,0
+C1_all,f23r.6,ykor,1,806,"[2, 3]",[1],0,0
+C1_all,f24r.13,sar,1,708,"[1, 2]",[1],1,1
+C1_all,f25v.1,qoky,1,630,[3],[2],0,0
+C1_all,f27r.8,tchol,1,100,"[1, 4]",[1],1,1
+C1_all,f27r.8,tchey,1,105,"[1, 4]",[1],1,1
+C1_all,f27v.5,shkeeo,1,295,[3],[2],0,0
+C1_all,f28r.6,okam,1,461,"[2, 3]",[1],0,0
+C1_all,f29r.2,chol,2,142,"[2, 3]",[3],1,1
+C1_all,f29v.2,schol,2,705,"[1, 4]",[1],1,1
+C1_all,f30r.4,qopchar,1,640,"[3, 6]",[3],1,1
+C1_all,f30r.4,qotchaiin,1,647,"[3, 6]",[3],1,1
+C1_all,f30r.8,rchey,1,269,"[1, 4]",[1],1,1
+C1_all,f31v.3,keody,1,68,"[1, 3]",[3],1,1
+C1_all,f31v.8,or,3,554,[],[1],0,1
+C1_all,f32r.8,qoar,1,587,"[2, 3]",[2],1,1
+C1_all,f32v.6,okchan,1,462,"[2, 5]",[1],0,0
+C1_all,f32v.10,cphol,1,38,"[3, 4]",[4],1,1
+C1_all,f33r.4,alaiiin,1,110,"[2, 3]",[2],1,1
+C1_all,f33v.10,oor,1,416,"[1, 2]",[1],1,1
+C1_all,f34r.11,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f35r.2,qotchy,1,656,"[3, 5]",[2],0,0
+C1_all,f35v.2,otchey,1,496,"[2, 5]",[1],0,0
+C1_all,f35v.12,daiin,1,316,"[1, 2]",[1],1,1
+C1_all,f35v.12,daiin,1,316,"[1, 2]",[1],1,1
+C1_all,f35v.16,daiin,1,316,"[1, 2]",[1],1,1
+C1_all,f35v.19,ykeol,1,803,"[2, 4]",[1],0,0
+C1_all,f36r.6,ykaiiin,1,798,"[2, 3]",[1],0,0
+C1_all,f36v.4,yky,1,808,[2],[1],0,0
+C1_all,f37r.2,qotchy,1,656,"[3, 5]",[2],0,0
+C1_all,f37r.3,qoshy,2,694,[4],[2],0,1
+C1_all,f38r.3,qokchol,1,625,"[3, 6]",[2],0,0
+C1_all,f38r.5,okor,1,463,"[2, 3]",[1],0,0
+C1_all,f38v.4,daiin,1,316,"[1, 2]",[1],1,1
+C1_all,f39r.13,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f39v.9,shdy,2,699,"[1, 2]",[3],0,0
+C1_all,f40v.15,okaiin,1,456,"[2, 3]",[1],0,0
+C1_all,f42v.6,dam,1,321,"[1, 2]",[1],1,1
+C1_all,f42v.11,oteol,1,491,"[2, 4]","[1, 2]",1,1
+C1_all,f44r.2,yty,1,836,[2],[1],0,0
+C1_all,f44v.1,dchor,2,323,"[1, 4]",[1],1,1
+C1_all,f44v.4,ytchy,1,836,"[2, 4]",[1],0,0
+C1_all,f44v.9,lol,1,216,"[1, 2]","[1, 2]",2,2
+C1_all,f45v.7,oty,1,496,[2],[1],0,0
+C1_all,f46v.4,ykaiir,1,800,"[2, 3]",[1],0,0
+C1_all,f48v.6,ytar,1,834,"[2, 3]",[1],0,0
+C1_all,f49r.17,olchey,1,521,"[2, 5]",[2],1,1
+C1_all,f49v.26,kchos,1,77,"[1, 4]",[4],1,1
+C1_all,f52r.8,orcheey,1,566,"[2, 6]",[2],1,1
+C1_all,f52v.10,sols,1,758,[3],[3],1,1
+C1_all,f54v.8,daim,1,311,[1],[1],1,1
+C1_all,f54v.13,ychol,2,844,"[3, 4]",[1],0,1
+C1_all,f55r.3,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f55v.10,ykal,1,803,"[2, 3]",[1],0,0
+C1_all,f56r.10,ytchor,1,834,"[2, 5]",[2],1,1
+C1_all,f56r.14,schol,2,705,"[1, 4]",[1],1,1
+C1_all,f56r.17,daiin,1,316,"[1, 2]",[1],1,1
+C1_all,f56v.5,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f56v.10,ydy,1,776,[1],[1],1,1
+C1_all,f57r.2,shkchey,1,302,"[3, 6]",[2],0,0
+C1_all,f67r1.1,oaiin,1,409,"[1, 2]",[1],1,1
+C1_all,f67r1.4,sar,1,708,"[1, 2]",[1],1,1
+C1_all,f67r2.27,okeor,1,463,"[2, 4]",[4],1,1
+C1_all,f67v1.26,okeey,1,465,"[2, 4]",[1],0,0
+C1_all,f70r2.13,chey,2,147,"[2, 3]",[3],1,1
+C1_all,f75r.1,kchedy,1,68,"[1, 4]",[1],1,1
+C1_all,f75r.33,lshedy,1,210,"[1, 4]",[1],1,1
+C1_all,f75r.33,qol,2,665,[],[2],0,1
+C1_all,f75v.42,ol,3,508,[],[1],0,1
+C1_all,f75v.68,octhey,1,441,"[4, 5]",[1],0,0
+C1_all,f76r.21,otshedy,1,485,"[2, 5]",[2],1,1
+C1_all,f76r.29,ylaiin,1,858,"[2, 3]",[1],0,0
+C1_all,f76r.44,olshedy,1,510,"[2, 5]",[2],1,1
+C1_all,f76r.49,lkar,1,237,"[2, 3]",[1],0,0
+C1_all,f76v.5,ykedy,1,797,"[2, 3]",[1],0,0
+C1_all,f77r.13,qolsheedy,1,666,"[3, 7]",[3],1,1
+C1_all,f77r.15,qokeedy,1,619,"[3, 5]",[6],0,0
+C1_all,f77r.18,qol,2,665,[],[2],0,1
+C1_all,f77r.30,saiin,1,701,"[1, 2]",[2],1,1
+C1_all,f77r.43,dchee,2,362,[3],[1],0,1
+C1_all,f77r.45,sls,1,749,[2],[2],1,1
+C1_all,f77v.1,ykal,1,803,"[2, 3]",[1],0,0
+C1_all,f77v.28,olsheor,1,519,"[2, 6]",[2],1,1
+C1_all,f78r.18,ol,3,508,[],[1],0,1
+C1_all,f78r.34,okeeal,1,460,"[2, 5]",[1],0,0
+C1_all,f78r.35,ytees,1,835,"[2, 4]",[1],0,0
+C1_all,f78r.35,oly,1,521,[2],[2],1,1
+C1_all,f78v.7,yshedy,2,872,"[3, 4]",[1],0,1
+C1_all,f78v.9,olkeedy,1,533,"[3, 5]",[1],0,0
+C1_all,f78v.16,rshedy,1,258,"[1, 4]",[1],1,1
+C1_all,f78v.20,opchedy,1,471,"[2, 5]",[2],1,1
+C1_all,f78v.23,olshedy,1,510,"[2, 5]",[2],1,1
+C1_all,f79r.3,qoy,1,589,[2],[2],1,1
+C1_all,f79r.30,yshedy,2,872,"[3, 4]",[1],0,1
+C1_all,f79v.6,olshedy,1,510,"[2, 5]",[2],1,1
+C1_all,f79v.41,olkeey,1,542,"[3, 5]",[2],0,0
+C1_all,f80v.15,saly,1,732,[3],[1],0,0
+C1_all,f80v.31,oloiin,1,512,"[2, 3]",[2],1,1
+C1_all,f80v.32,solkain,1,763,"[4, 5]",[1],0,0
+C1_all,f81r.3,lchees,1,219,"[1, 5]",[1],1,1
+C1_all,f81r.5,orain,1,559,"[2, 3]",[2],1,1
+C1_all,f81r.14,orain,1,559,"[2, 3]",[2],1,1
+C1_all,f81r.30,olkaiin,1,534,"[3, 4]",[2],0,0
+C1_all,f81v.6,ls,1,219,[1],[1],1,1
+C1_all,f81v.25,yshchey,1,878,"[3, 6]",[1],0,0
+C1_all,f82r.29,dcheey,2,372,"[3, 5]",[1],0,1
+C1_all,f82v.7,ol,3,508,[],[1],0,1
+C1_all,f82v.17,orain,1,559,"[2, 3]",[2],1,1
+C1_all,f83r.33,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f83r.42,lchedy,1,210,"[1, 4]",[1],1,1
+C1_all,f83v.18,solkeedy,1,761,"[4, 6]",[1],0,0
+C1_all,f84r.14,yshedy,2,872,"[3, 4]",[1],0,1
+C1_all,f84r.21,lshedy,1,210,"[1, 4]",[1],1,1
+C1_all,f84r.35,orair,1,560,"[2, 3]",[2],1,1
+C1_all,f84r.38,sor,1,708,"[1, 2]",[1],1,1
+C1_all,f84v.15,qokeedy,1,619,"[3, 5]",[6],0,0
+C1_all,f84v.24,ycheey,2,848,"[3, 5]",[1],0,1
+C1_all,f85r1.14,sar,1,708,"[1, 2]",[1],1,1
+C1_all,f85r1.20,pcheoy,1,91,"[1, 5]",[5],1,1
+C1_all,f85r1.35,sar,1,708,"[1, 2]",[1],1,1
+C1_all,f86v6.32,orchey,1,566,"[2, 5]",[2],1,1
+C1_all,f86v6.32,olkchedy,1,533,"[3, 6]",[2],0,0
+C1_all,f86v6.39,yaiin,1,777,"[1, 2]",[1],1,1
+C1_all,f86v5.17,ytaiin,1,828,"[2, 3]",[1],0,0
+C1_all,f86v5.35,saim,1,697,[1],[1],1,1
+C1_all,f87r.5,sal,2,705,"[1, 2]",[1],1,1
+C1_all,f87r.13,schody,2,699,"[1, 4]",[1],1,1
+C1_all,f87r.15,qockheol,1,594,"[5, 7]",[7],1,1
+C1_all,f87v.2,scth,1,712,[],[1],0,0
+C1_all,f87v.10,cheor,2,145,"[2, 4]",[4],1,1
+C1_all,f88r.20,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f88v.22,qokeor,1,628,"[3, 5]",[5],1,1
+C1_all,f89v1.11,sain,1,703,"[1, 2]",[1],1,1
+C1_all,f89v1.13,orshos,1,565,"[2, 5]",[2],1,1
+C1_all,f93v.10,scheeol,2,705,"[1, 6]",[1],1,1
+C1_all,f94r.4,olkchdy,1,533,"[3, 5]",[2],0,0
+C1_all,f95r2.8,ycheol,2,844,"[3, 5]",[1],0,1
+C1_all,f95v1.3,ychar,2,846,"[3, 4]",[1],0,1
+C1_all,f95v1.9,kshol,1,73,"[1, 4]",[1],1,1
+C1_all,f96v.2,ycheom,2,845,"[3, 5]",[1],0,1
+C1_all,f99v.22,okeeol,1,460,"[2, 5]",[1],0,0
+C1_all,f99v.22,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f99v.38,olcheey,1,521,"[2, 6]",[2],1,1
+C1_all,f100r.24,yksheey,1,808,"[2, 6]",[2],1,1
+C1_all,f102r1.14,sor,1,708,"[1, 2]",[1],1,1
+C1_all,f102v2.33,os,2,417,[1],[1],1,1
+C1_all,f102v2.33,oky,1,465,[2],[1],0,0
+C1_all,f103r.41,keeos,1,77,"[1, 4]",[4],1,1
+C1_all,f103r.47,okeeol,1,460,"[2, 5]",[5],1,1
+C1_all,f103r.50,lshey,1,220,"[1, 4]",[1],1,1
+C1_all,f103v.12,lol,1,216,"[1, 2]",[1],1,1
+C1_all,f103v.34,qokshey,1,630,"[3, 6]",[3],1,1
+C1_all,f103v.38,lchees,1,219,"[1, 5]",[1],1,1
+C1_all,f103v.45,orain,1,559,"[2, 3]",[2],1,1
+C1_all,f104r.16,shtey,1,308,"[3, 4]",[2],0,0
+C1_all,f104r.43,oteol,1,491,"[2, 4]",[4],1,1
+C1_all,f104v.7,ochedy,2,500,"[3, 4]",[1],0,1
+C1_all,f104v.29,lchedy,1,210,"[1, 4]",[1],1,1
+C1_all,f104v.29,lcheed,1,209,"[1, 5]",[1],1,1
+C1_all,f104v.44,ycheeo,2,839,[3],[1],0,1
+C1_all,f105r.11,oshedy,2,571,"[3, 4]",[1],0,1
+C1_all,f105r.12,yteeody,1,826,"[2, 5]",[5],1,1
+C1_all,f105r.20,saiin,1,701,"[1, 2]",[1],1,1
+C1_all,f105r.22,raiin,1,260,"[1, 2]",[1],1,1
+C1_all,f105r.30,yteey,1,836,"[2, 4]",[1],0,0
+C1_all,f105r.33,oraiiin,1,556,"[2, 3]",[2],1,1
+C1_all,f105v.10,lkair,1,233,"[2, 3]",[1],0,0
+C1_all,f105v.27,kol,1,73,"[1, 2]",[2],1,1
+C1_all,f106r.3,orcheos,1,565,"[2, 6]",[2],1,1
+C1_all,f106r.30,sheol,2,705,"[1, 4]",[4],1,1
+C1_all,f106v.19,rain,1,262,"[1, 2]",[1],1,1
+C1_all,f106v.35,qokchol,1,625,"[3, 6]",[6],1,1
+C1_all,f107r.10,alom,1,115,"[2, 3]",[3],1,1
+C1_all,f107r.26,olcheor,1,519,"[2, 6]",[2],1,1
+C1_all,f107r.31,raiin,1,260,"[1, 2]",[1],1,1
+C1_all,f107r.50,ytaiin,1,828,"[2, 3]",[1],0,0
+C1_all,f107r.51,olcheey,1,521,"[2, 6]",[2],1,1
+C1_all,f107v.9,ylkaiin,1,862,"[3, 4]",[1],0,0
+C1_all,f107v.26,olkeeor,1,540,"[3, 6]",[6],1,1
+C1_all,f107v.28,ycheor,2,846,"[3, 5]",[1],0,1
+C1_all,f107v.33,ykaiin,1,799,"[2, 3]",[1],0,0
+C1_all,f107v.37,okal,1,460,"[2, 3]",[1],0,0
+C1_all,f107v.41,lcheey,1,220,"[1, 5]",[1],1,1
+C1_all,f107v.41,lkeeol,1,234,"[2, 5]",[5],1,1
+C1_all,f107v.42,orain,1,559,"[2, 3]",[2],1,1
+C1_all,f107v.49,ycheey,2,848,"[3, 5]",[1],0,1
+C1_all,f108r.15,diir,1,317,[1],[1],1,1
+C1_all,f108r.25,ycheeor,2,846,"[3, 6]",[1],0,1
+C1_all,f108r.46,qokeedy,1,619,"[3, 5]",[6],0,0
+C1_all,f108r.48,qokeol,1,625,"[3, 5]",[5],1,1
+C1_all,f108v.5,okeedy,1,454,"[2, 4]",[1],0,0
+C1_all,f108v.20,raiin,1,260,"[1, 2]",[1],1,1
+C1_all,f108v.25,ctheor,1,52,"[3, 5]",[5],1,1
+C1_all,f108v.48,alkeedy,1,122,"[3, 5]",[2],0,0
+C1_all,f108v.53,olchedy,1,510,"[2, 5]",[2],1,1
+C1_all,f111r.22,lkeedy,1,228,"[2, 4]",[1],0,0
+C1_all,f111r.22,qoain,1,583,"[2, 3]",[2],1,1
+C1_all,f111r.22,qochedy,2,579,"[2, 5]",[2],1,1
+C1_all,f111r.25,qokeeos,1,629,"[3, 6]",[6],1,1
+C1_all,f111r.26,lchedy,1,210,"[1, 4]",[1],1,1
+C1_all,f111r.32,lkeey,1,239,"[2, 4]",[1],0,0
+C1_all,f111r.37,lcheeol,1,216,"[1, 6]",[1],1,1
+C1_all,f111r.37,lkeedy,1,228,"[2, 4]",[1],0,0
+C1_all,f111r.37,lkedy,1,228,"[2, 3]",[1],0,0
+C1_all,f111r.50,lchedy,1,210,"[1, 4]",[1],1,1
+C1_all,f111v.7,fcheeol,1,60,"[1, 6]",[6],1,1
+C1_all,f111v.8,lkeey,1,239,"[2, 4]",[1],0,0
+C1_all,f111v.9,lkedy,1,228,"[2, 3]",[1],0,0
+C1_all,f111v.32,lcheey,1,220,"[1, 5]",[1],1,1
+C1_all,f111v.38,oaiin,1,409,"[1, 2]",[1],1,1
+C1_all,f111v.41,lchedy,1,210,"[1, 4]",[1],1,1
+C1_all,f112r.5,okody,1,454,"[2, 3]",[1],0,0
+C1_all,f112r.43,raiin,1,260,"[1, 2]",[1],1,1
+C1_all,f112v.3,lkeeody,1,228,"[2, 5]",[1],0,0
+C1_all,f112v.25,lkeeedy,1,228,"[2, 5]",[1],0,0
+C1_all,f113r.17,qokchol,1,625,"[3, 6]",[3],1,1
+C1_all,f113r.27,yraiin,1,867,"[2, 3]",[1],0,0
+C1_all,f113r.40,qotchey,1,656,"[3, 6]",[2],0,0
+C1_all,f113r.49,lchor,1,218,"[1, 4]",[4],1,1
+C1_all,f113v.14,okaiin,1,456,"[2, 3]",[1],0,0
+C1_all,f113v.27,ycheeol,2,844,"[3, 6]","[1, 6]",1,2
+C1_all,f113v.32,sheol,2,705,"[1, 4]",[4],1,1
+C1_all,f113v.35,lor,1,218,"[1, 2]",[2],1,1
+C1_all,f113v.41,ar,1,12,[1],[1],1,1
+C1_all,f113v.43,ycheol,2,844,"[3, 5]",[5],1,1
+C1_all,f113v.46,olkaiin,1,534,"[3, 4]",[1],0,0
+C1_all,f113v.48,ycheol,2,844,"[3, 5]",[1],0,1
+C1_all,f114r.2,okedy,1,454,"[2, 3]",[1],0,0
+C1_all,f114r.2,raiin,1,260,"[1, 2]",[1],1,1
+C1_all,f114r.23,orcheo,1,554,[2],[2],1,1
+C1_all,f114r.34,olkaiin,1,534,"[3, 4]","[1, 2]",0,0
+C1_all,f114r.34,ykar,1,806,"[2, 3]",[1],0,0
+C1_all,f114v.13,soiiin,1,700,"[1, 2]",[1],1,1
+C1_all,f114v.37,okaiin,1,456,"[2, 3]",[1],0,0
+C1_all,f114v.40,cheoy,2,147,"[2, 4]",[4],1,1
+C1_all,f114v.40,cheol,2,142,"[2, 4]",[4],1,1
+C1_all,f115r.3,qolcheol,1,670,"[3, 7]",[3],1,1
+C1_all,f115r.9,cheor,2,145,"[2, 4]",[4],1,1
+C1_all,f115r.15,ycheo,2,839,[3],[1],0,1
+C1_all,f115r.20,keor,1,76,"[1, 3]",[3],1,1
+C1_all,f115r.26,qoteeos,1,655,"[3, 6]",[6],1,1
+C1_all,f115r.30,rchar,1,267,"[1, 4]",[1],1,1
+C1_all,f115r.34,lkeeey,1,239,"[2, 5]",[1],0,0
+C1_all,f115r.39,ychey,2,848,"[3, 4]",[1],0,1
+C1_all,f115v.15,rar,1,267,"[1, 2]",[1],1,1
+C1_all,f115v.28,ychey,2,848,"[3, 4]",[1],0,1
+C1_all,f115v.29,lshey,1,220,"[1, 4]",[1],1,1
+C1_all,f115v.35,alches,1,117,"[2, 5]",[2],1,1
+C1_all,f116r.18,rain,1,262,"[1, 2]",[1],1,1
+C1_all,f116r.19,oty,1,496,[2],[2],1,1
+C1_all,f116r.28,lky,1,239,[2],[1],0,0
+C1_all,f116r.39,olkeey,1,542,"[3, 5]","[1, 2]",0,0
+C1_all,f116r.41,rain,1,262,"[1, 2]",[1],1,1
+C1_all,f116r.50,chal,2,142,"[2, 3]",[2],1,1
+C1_single_row,f1v.6,cthol,1,49,"[3, 4]",[4],1,1
+C1_single_row,f1v.9,otcho,1,482,[2],[1],0,0
+C1_single_row,f2v.6,otchor,1,494,"[2, 5]",[1],0,0
+C1_single_row,f5v.4,okchy,1,465,"[2, 4]",[4],1,1
+C1_single_row,f6v.11,cthom,1,50,"[3, 4]",[4],1,1
+C1_single_row,f7r.2,keor,1,76,"[1, 3]",[3],1,1
+C1_single_row,f7r.9,olchoiin,1,512,"[2, 5]",[2],1,1
+C1_single_row,f7v.8,rcho,1,256,[1],[1],1,1
+C1_single_row,f7v.8,okchor,1,463,"[2, 5]","[1, 5]",1,1
+C1_single_row,f8r.11,ytchody,1,826,"[2, 5]",[1],0,0
+C1_single_row,f8r.20,okal,1,460,"[2, 3]",[1],0,0
+C1_single_row,f9r.3,cthod,1,45,"[3, 4]",[4],1,1
+C1_single_row,f9v.4,tchy,1,105,"[1, 3]",[3],1,1
+C1_single_row,f10r.3,otchy,1,496,"[2, 4]",[1],0,0
+C1_single_row,f10r.7,ykchaiin,1,799,"[2, 5]",[1],0,0
+C1_single_row,f10v.3,olty,1,553,[3],[2],0,0
+C1_single_row,f11r.6,ds,1,324,[1],[1],1,1
+C1_single_row,f11v.6,qotchor,1,654,"[3, 6]",[3],1,1
+C1_single_row,f13v.4,ols,1,520,[2],"[1, 2]",1,1
+C1_single_row,f13v.8,ytaiin,1,828,"[2, 3]",[1],0,0
+C1_single_row,f14v.7,okchy,1,465,"[2, 4]",[1],0,0
+C1_single_row,f15v.11,soloiin,1,753,"[3, 4]",[3],1,1
+C1_single_row,f16r.5,ykch,1,795,[2],[1],0,0
+C1_single_row,f16r.7,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f16v.8,qotchar,1,654,"[3, 6]",[3],1,1
+C1_single_row,f19r.7,qokcho,1,616,[3],[3],1,1
+C1_single_row,f20r.11,qotshey,1,656,"[3, 6]",[2],0,0
+C1_single_row,f21r.9,shcthey,1,293,"[5, 6]",[2],0,0
+C1_single_row,f22r.3,okchy,1,465,"[2, 4]",[1],0,0
+C1_single_row,f22r.9,ctheor,1,52,"[3, 5]",[5],1,1
+C1_single_row,f22v.5,ykcheor,1,806,"[2, 6]",[1],0,0
+C1_single_row,f23r.6,ykor,1,806,"[2, 3]",[1],0,0
+C1_single_row,f24r.13,sar,1,708,"[1, 2]",[1],1,1
+C1_single_row,f25v.1,qoky,1,630,[3],[2],0,0
+C1_single_row,f27r.8,tchol,1,100,"[1, 4]",[1],1,1
+C1_single_row,f27r.8,tchey,1,105,"[1, 4]",[1],1,1
+C1_single_row,f27v.5,shkeeo,1,295,[3],[2],0,0
+C1_single_row,f28r.6,okam,1,461,"[2, 3]",[1],0,0
+C1_single_row,f30r.4,qopchar,1,640,"[3, 6]",[3],1,1
+C1_single_row,f30r.4,qotchaiin,1,647,"[3, 6]",[3],1,1
+C1_single_row,f30r.8,rchey,1,269,"[1, 4]",[1],1,1
+C1_single_row,f31v.3,keody,1,68,"[1, 3]",[3],1,1
+C1_single_row,f32r.8,qoar,1,587,"[2, 3]",[2],1,1
+C1_single_row,f32v.6,okchan,1,462,"[2, 5]",[1],0,0
+C1_single_row,f32v.10,cphol,1,38,"[3, 4]",[4],1,1
+C1_single_row,f33r.4,alaiiin,1,110,"[2, 3]",[2],1,1
+C1_single_row,f33v.10,oor,1,416,"[1, 2]",[1],1,1
+C1_single_row,f34r.11,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f35r.2,qotchy,1,656,"[3, 5]",[2],0,0
+C1_single_row,f35v.2,otchey,1,496,"[2, 5]",[1],0,0
+C1_single_row,f35v.12,daiin,1,316,"[1, 2]",[1],1,1
+C1_single_row,f35v.12,daiin,1,316,"[1, 2]",[1],1,1
+C1_single_row,f35v.16,daiin,1,316,"[1, 2]",[1],1,1
+C1_single_row,f35v.19,ykeol,1,803,"[2, 4]",[1],0,0
+C1_single_row,f36r.6,ykaiiin,1,798,"[2, 3]",[1],0,0
+C1_single_row,f36v.4,yky,1,808,[2],[1],0,0
+C1_single_row,f37r.2,qotchy,1,656,"[3, 5]",[2],0,0
+C1_single_row,f38r.3,qokchol,1,625,"[3, 6]",[2],0,0
+C1_single_row,f38r.5,okor,1,463,"[2, 3]",[1],0,0
+C1_single_row,f38v.4,daiin,1,316,"[1, 2]",[1],1,1
+C1_single_row,f39r.13,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f40v.15,okaiin,1,456,"[2, 3]",[1],0,0
+C1_single_row,f42v.6,dam,1,321,"[1, 2]",[1],1,1
+C1_single_row,f42v.11,oteol,1,491,"[2, 4]","[1, 2]",1,1
+C1_single_row,f44r.2,yty,1,836,[2],[1],0,0
+C1_single_row,f44v.4,ytchy,1,836,"[2, 4]",[1],0,0
+C1_single_row,f44v.9,lol,1,216,"[1, 2]","[1, 2]",2,2
+C1_single_row,f45v.7,oty,1,496,[2],[1],0,0
+C1_single_row,f46v.4,ykaiir,1,800,"[2, 3]",[1],0,0
+C1_single_row,f48v.6,ytar,1,834,"[2, 3]",[1],0,0
+C1_single_row,f49r.17,olchey,1,521,"[2, 5]",[2],1,1
+C1_single_row,f49v.26,kchos,1,77,"[1, 4]",[4],1,1
+C1_single_row,f52r.8,orcheey,1,566,"[2, 6]",[2],1,1
+C1_single_row,f52v.10,sols,1,758,[3],[3],1,1
+C1_single_row,f54v.8,daim,1,311,[1],[1],1,1
+C1_single_row,f55r.3,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f55v.10,ykal,1,803,"[2, 3]",[1],0,0
+C1_single_row,f56r.10,ytchor,1,834,"[2, 5]",[2],1,1
+C1_single_row,f56r.17,daiin,1,316,"[1, 2]",[1],1,1
+C1_single_row,f56v.5,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f56v.10,ydy,1,776,[1],[1],1,1
+C1_single_row,f57r.2,shkchey,1,302,"[3, 6]",[2],0,0
+C1_single_row,f67r1.1,oaiin,1,409,"[1, 2]",[1],1,1
+C1_single_row,f67r1.4,sar,1,708,"[1, 2]",[1],1,1
+C1_single_row,f67r2.27,okeor,1,463,"[2, 4]",[4],1,1
+C1_single_row,f67v1.26,okeey,1,465,"[2, 4]",[1],0,0
+C1_single_row,f75r.1,kchedy,1,68,"[1, 4]",[1],1,1
+C1_single_row,f75r.33,lshedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f75v.68,octhey,1,441,"[4, 5]",[1],0,0
+C1_single_row,f76r.21,otshedy,1,485,"[2, 5]",[2],1,1
+C1_single_row,f76r.29,ylaiin,1,858,"[2, 3]",[1],0,0
+C1_single_row,f76r.44,olshedy,1,510,"[2, 5]",[2],1,1
+C1_single_row,f76r.49,lkar,1,237,"[2, 3]",[1],0,0
+C1_single_row,f76v.5,ykedy,1,797,"[2, 3]",[1],0,0
+C1_single_row,f77r.13,qolsheedy,1,666,"[3, 7]",[3],1,1
+C1_single_row,f77r.15,qokeedy,1,619,"[3, 5]",[6],0,0
+C1_single_row,f77r.30,saiin,1,701,"[1, 2]",[2],1,1
+C1_single_row,f77r.45,sls,1,749,[2],[2],1,1
+C1_single_row,f77v.1,ykal,1,803,"[2, 3]",[1],0,0
+C1_single_row,f77v.28,olsheor,1,519,"[2, 6]",[2],1,1
+C1_single_row,f78r.34,okeeal,1,460,"[2, 5]",[1],0,0
+C1_single_row,f78r.35,ytees,1,835,"[2, 4]",[1],0,0
+C1_single_row,f78r.35,oly,1,521,[2],[2],1,1
+C1_single_row,f78v.9,olkeedy,1,533,"[3, 5]",[1],0,0
+C1_single_row,f78v.16,rshedy,1,258,"[1, 4]",[1],1,1
+C1_single_row,f78v.20,opchedy,1,471,"[2, 5]",[2],1,1
+C1_single_row,f78v.23,olshedy,1,510,"[2, 5]",[2],1,1
+C1_single_row,f79r.3,qoy,1,589,[2],[2],1,1
+C1_single_row,f79v.6,olshedy,1,510,"[2, 5]",[2],1,1
+C1_single_row,f79v.41,olkeey,1,542,"[3, 5]",[2],0,0
+C1_single_row,f80v.15,saly,1,732,[3],[1],0,0
+C1_single_row,f80v.31,oloiin,1,512,"[2, 3]",[2],1,1
+C1_single_row,f80v.32,solkain,1,763,"[4, 5]",[1],0,0
+C1_single_row,f81r.3,lchees,1,219,"[1, 5]",[1],1,1
+C1_single_row,f81r.5,orain,1,559,"[2, 3]",[2],1,1
+C1_single_row,f81r.14,orain,1,559,"[2, 3]",[2],1,1
+C1_single_row,f81r.30,olkaiin,1,534,"[3, 4]",[2],0,0
+C1_single_row,f81v.6,ls,1,219,[1],[1],1,1
+C1_single_row,f81v.25,yshchey,1,878,"[3, 6]",[1],0,0
+C1_single_row,f82v.17,orain,1,559,"[2, 3]",[2],1,1
+C1_single_row,f83r.33,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f83r.42,lchedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f83v.18,solkeedy,1,761,"[4, 6]",[1],0,0
+C1_single_row,f84r.21,lshedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f84r.35,orair,1,560,"[2, 3]",[2],1,1
+C1_single_row,f84r.38,sor,1,708,"[1, 2]",[1],1,1
+C1_single_row,f84v.15,qokeedy,1,619,"[3, 5]",[6],0,0
+C1_single_row,f85r1.14,sar,1,708,"[1, 2]",[1],1,1
+C1_single_row,f85r1.20,pcheoy,1,91,"[1, 5]",[5],1,1
+C1_single_row,f85r1.35,sar,1,708,"[1, 2]",[1],1,1
+C1_single_row,f86v6.32,orchey,1,566,"[2, 5]",[2],1,1
+C1_single_row,f86v6.32,olkchedy,1,533,"[3, 6]",[2],0,0
+C1_single_row,f86v6.39,yaiin,1,777,"[1, 2]",[1],1,1
+C1_single_row,f86v5.17,ytaiin,1,828,"[2, 3]",[1],0,0
+C1_single_row,f86v5.35,saim,1,697,[1],[1],1,1
+C1_single_row,f87r.15,qockheol,1,594,"[5, 7]",[7],1,1
+C1_single_row,f87v.2,scth,1,712,[],[1],0,0
+C1_single_row,f88r.20,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f88v.22,qokeor,1,628,"[3, 5]",[5],1,1
+C1_single_row,f89v1.11,sain,1,703,"[1, 2]",[1],1,1
+C1_single_row,f89v1.13,orshos,1,565,"[2, 5]",[2],1,1
+C1_single_row,f94r.4,olkchdy,1,533,"[3, 5]",[2],0,0
+C1_single_row,f95v1.9,kshol,1,73,"[1, 4]",[1],1,1
+C1_single_row,f99v.22,okeeol,1,460,"[2, 5]",[1],0,0
+C1_single_row,f99v.22,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f99v.38,olcheey,1,521,"[2, 6]",[2],1,1
+C1_single_row,f100r.24,yksheey,1,808,"[2, 6]",[2],1,1
+C1_single_row,f102r1.14,sor,1,708,"[1, 2]",[1],1,1
+C1_single_row,f102v2.33,oky,1,465,[2],[1],0,0
+C1_single_row,f103r.41,keeos,1,77,"[1, 4]",[4],1,1
+C1_single_row,f103r.47,okeeol,1,460,"[2, 5]",[5],1,1
+C1_single_row,f103r.50,lshey,1,220,"[1, 4]",[1],1,1
+C1_single_row,f103v.12,lol,1,216,"[1, 2]",[1],1,1
+C1_single_row,f103v.34,qokshey,1,630,"[3, 6]",[3],1,1
+C1_single_row,f103v.38,lchees,1,219,"[1, 5]",[1],1,1
+C1_single_row,f103v.45,orain,1,559,"[2, 3]",[2],1,1
+C1_single_row,f104r.16,shtey,1,308,"[3, 4]",[2],0,0
+C1_single_row,f104r.43,oteol,1,491,"[2, 4]",[4],1,1
+C1_single_row,f104v.29,lchedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f104v.29,lcheed,1,209,"[1, 5]",[1],1,1
+C1_single_row,f105r.12,yteeody,1,826,"[2, 5]",[5],1,1
+C1_single_row,f105r.20,saiin,1,701,"[1, 2]",[1],1,1
+C1_single_row,f105r.22,raiin,1,260,"[1, 2]",[1],1,1
+C1_single_row,f105r.30,yteey,1,836,"[2, 4]",[1],0,0
+C1_single_row,f105r.33,oraiiin,1,556,"[2, 3]",[2],1,1
+C1_single_row,f105v.10,lkair,1,233,"[2, 3]",[1],0,0
+C1_single_row,f105v.27,kol,1,73,"[1, 2]",[2],1,1
+C1_single_row,f106r.3,orcheos,1,565,"[2, 6]",[2],1,1
+C1_single_row,f106v.19,rain,1,262,"[1, 2]",[1],1,1
+C1_single_row,f106v.35,qokchol,1,625,"[3, 6]",[6],1,1
+C1_single_row,f107r.10,alom,1,115,"[2, 3]",[3],1,1
+C1_single_row,f107r.26,olcheor,1,519,"[2, 6]",[2],1,1
+C1_single_row,f107r.31,raiin,1,260,"[1, 2]",[1],1,1
+C1_single_row,f107r.50,ytaiin,1,828,"[2, 3]",[1],0,0
+C1_single_row,f107r.51,olcheey,1,521,"[2, 6]",[2],1,1
+C1_single_row,f107v.9,ylkaiin,1,862,"[3, 4]",[1],0,0
+C1_single_row,f107v.26,olkeeor,1,540,"[3, 6]",[6],1,1
+C1_single_row,f107v.33,ykaiin,1,799,"[2, 3]",[1],0,0
+C1_single_row,f107v.37,okal,1,460,"[2, 3]",[1],0,0
+C1_single_row,f107v.41,lcheey,1,220,"[1, 5]",[1],1,1
+C1_single_row,f107v.41,lkeeol,1,234,"[2, 5]",[5],1,1
+C1_single_row,f107v.42,orain,1,559,"[2, 3]",[2],1,1
+C1_single_row,f108r.15,diir,1,317,[1],[1],1,1
+C1_single_row,f108r.46,qokeedy,1,619,"[3, 5]",[6],0,0
+C1_single_row,f108r.48,qokeol,1,625,"[3, 5]",[5],1,1
+C1_single_row,f108v.5,okeedy,1,454,"[2, 4]",[1],0,0
+C1_single_row,f108v.20,raiin,1,260,"[1, 2]",[1],1,1
+C1_single_row,f108v.25,ctheor,1,52,"[3, 5]",[5],1,1
+C1_single_row,f108v.48,alkeedy,1,122,"[3, 5]",[2],0,0
+C1_single_row,f108v.53,olchedy,1,510,"[2, 5]",[2],1,1
+C1_single_row,f111r.22,lkeedy,1,228,"[2, 4]",[1],0,0
+C1_single_row,f111r.22,qoain,1,583,"[2, 3]",[2],1,1
+C1_single_row,f111r.25,qokeeos,1,629,"[3, 6]",[6],1,1
+C1_single_row,f111r.26,lchedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f111r.32,lkeey,1,239,"[2, 4]",[1],0,0
+C1_single_row,f111r.37,lcheeol,1,216,"[1, 6]",[1],1,1
+C1_single_row,f111r.37,lkeedy,1,228,"[2, 4]",[1],0,0
+C1_single_row,f111r.37,lkedy,1,228,"[2, 3]",[1],0,0
+C1_single_row,f111r.50,lchedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f111v.7,fcheeol,1,60,"[1, 6]",[6],1,1
+C1_single_row,f111v.8,lkeey,1,239,"[2, 4]",[1],0,0
+C1_single_row,f111v.9,lkedy,1,228,"[2, 3]",[1],0,0
+C1_single_row,f111v.32,lcheey,1,220,"[1, 5]",[1],1,1
+C1_single_row,f111v.38,oaiin,1,409,"[1, 2]",[1],1,1
+C1_single_row,f111v.41,lchedy,1,210,"[1, 4]",[1],1,1
+C1_single_row,f112r.5,okody,1,454,"[2, 3]",[1],0,0
+C1_single_row,f112r.43,raiin,1,260,"[1, 2]",[1],1,1
+C1_single_row,f112v.3,lkeeody,1,228,"[2, 5]",[1],0,0
+C1_single_row,f112v.25,lkeeedy,1,228,"[2, 5]",[1],0,0
+C1_single_row,f113r.17,qokchol,1,625,"[3, 6]",[3],1,1
+C1_single_row,f113r.27,yraiin,1,867,"[2, 3]",[1],0,0
+C1_single_row,f113r.40,qotchey,1,656,"[3, 6]",[2],0,0
+C1_single_row,f113r.49,lchor,1,218,"[1, 4]",[4],1,1
+C1_single_row,f113v.14,okaiin,1,456,"[2, 3]",[1],0,0
+C1_single_row,f113v.35,lor,1,218,"[1, 2]",[2],1,1
+C1_single_row,f113v.41,ar,1,12,[1],[1],1,1
+C1_single_row,f113v.46,olkaiin,1,534,"[3, 4]",[1],0,0
+C1_single_row,f114r.2,okedy,1,454,"[2, 3]",[1],0,0
+C1_single_row,f114r.2,raiin,1,260,"[1, 2]",[1],1,1
+C1_single_row,f114r.23,orcheo,1,554,[2],[2],1,1
+C1_single_row,f114r.34,olkaiin,1,534,"[3, 4]","[1, 2]",0,0
+C1_single_row,f114r.34,ykar,1,806,"[2, 3]",[1],0,0
+C1_single_row,f114v.13,soiiin,1,700,"[1, 2]",[1],1,1
+C1_single_row,f114v.37,okaiin,1,456,"[2, 3]",[1],0,0
+C1_single_row,f115r.3,qolcheol,1,670,"[3, 7]",[3],1,1
+C1_single_row,f115r.20,keor,1,76,"[1, 3]",[3],1,1
+C1_single_row,f115r.26,qoteeos,1,655,"[3, 6]",[6],1,1
+C1_single_row,f115r.30,rchar,1,267,"[1, 4]",[1],1,1
+C1_single_row,f115r.34,lkeeey,1,239,"[2, 5]",[1],0,0
+C1_single_row,f115v.15,rar,1,267,"[1, 2]",[1],1,1
+C1_single_row,f115v.29,lshey,1,220,"[1, 4]",[1],1,1
+C1_single_row,f115v.35,alches,1,117,"[2, 5]",[2],1,1
+C1_single_row,f116r.18,rain,1,262,"[1, 2]",[1],1,1
+C1_single_row,f116r.19,oty,1,496,[2],[2],1,1
+C1_single_row,f116r.28,lky,1,239,[2],[1],0,0
+C1_single_row,f116r.39,olkeey,1,542,"[3, 5]","[1, 2]",0,0
+C1_single_row,f116r.41,rain,1,262,"[1, 2]",[1],1,1
+C2_multi_row,f7r.10,schain,2,703,"[1, 4]",[1],1,1
+C2_multi_row,f7v.3,ol,3,508,[],[1],0,1
+C2_multi_row,f9v.7,qochol,2,661,"[4, 5]",[2],0,1
+C2_multi_row,f17r.12,ychody,2,841,"[3, 4]",[5],0,0
+C2_multi_row,f21r.3,ol,3,508,[],[1],0,1
+C2_multi_row,f29r.2,chol,2,142,"[2, 3]",[3],1,1
+C2_multi_row,f29v.2,schol,2,705,"[1, 4]",[1],1,1
+C2_multi_row,f31v.8,or,3,554,[],[1],0,1
+C2_multi_row,f37r.3,qoshy,2,694,[4],[2],0,1
+C2_multi_row,f39v.9,shdy,2,699,"[1, 2]",[3],0,0
+C2_multi_row,f44v.1,dchor,2,323,"[1, 4]",[1],1,1
+C2_multi_row,f54v.13,ychol,2,844,"[3, 4]",[1],0,1
+C2_multi_row,f56r.14,schol,2,705,"[1, 4]",[1],1,1
+C2_multi_row,f70r2.13,chey,2,147,"[2, 3]",[3],1,1
+C2_multi_row,f75r.33,qol,2,665,[],[2],0,1
+C2_multi_row,f75v.42,ol,3,508,[],[1],0,1
+C2_multi_row,f77r.18,qol,2,665,[],[2],0,1
+C2_multi_row,f77r.43,dchee,2,362,[3],[1],0,1
+C2_multi_row,f78r.18,ol,3,508,[],[1],0,1
+C2_multi_row,f78v.7,yshedy,2,872,"[3, 4]",[1],0,1
+C2_multi_row,f79r.30,yshedy,2,872,"[3, 4]",[1],0,1
+C2_multi_row,f82r.29,dcheey,2,372,"[3, 5]",[1],0,1
+C2_multi_row,f82v.7,ol,3,508,[],[1],0,1
+C2_multi_row,f84r.14,yshedy,2,872,"[3, 4]",[1],0,1
+C2_multi_row,f84v.24,ycheey,2,848,"[3, 5]",[1],0,1
+C2_multi_row,f87r.5,sal,2,705,"[1, 2]",[1],1,1
+C2_multi_row,f87r.13,schody,2,699,"[1, 4]",[1],1,1
+C2_multi_row,f87v.10,cheor,2,145,"[2, 4]",[4],1,1
+C2_multi_row,f93v.10,scheeol,2,705,"[1, 6]",[1],1,1
+C2_multi_row,f95r2.8,ycheol,2,844,"[3, 5]",[1],0,1
+C2_multi_row,f95v1.3,ychar,2,846,"[3, 4]",[1],0,1
+C2_multi_row,f96v.2,ycheom,2,845,"[3, 5]",[1],0,1
+C2_multi_row,f102v2.33,os,2,417,[1],[1],1,1
+C2_multi_row,f104v.7,ochedy,2,500,"[3, 4]",[1],0,1
+C2_multi_row,f104v.44,ycheeo,2,839,[3],[1],0,1
+C2_multi_row,f105r.11,oshedy,2,571,"[3, 4]",[1],0,1
+C2_multi_row,f106r.30,sheol,2,705,"[1, 4]",[4],1,1
+C2_multi_row,f107v.28,ycheor,2,846,"[3, 5]",[1],0,1
+C2_multi_row,f107v.49,ycheey,2,848,"[3, 5]",[1],0,1
+C2_multi_row,f108r.25,ycheeor,2,846,"[3, 6]",[1],0,1
+C2_multi_row,f111r.22,qochedy,2,579,"[2, 5]",[2],1,1
+C2_multi_row,f113v.27,ycheeol,2,844,"[3, 6]","[1, 6]",1,2
+C2_multi_row,f113v.32,sheol,2,705,"[1, 4]",[4],1,1
+C2_multi_row,f113v.43,ycheol,2,844,"[3, 5]",[5],1,1
+C2_multi_row,f113v.48,ycheol,2,844,"[3, 5]",[1],0,1
+C2_multi_row,f114v.40,cheoy,2,147,"[2, 4]",[4],1,1
+C2_multi_row,f114v.40,cheol,2,142,"[2, 4]",[4],1,1
+C2_multi_row,f115r.9,cheor,2,145,"[2, 4]",[4],1,1
+C2_multi_row,f115r.15,ycheo,2,839,[3],[1],0,1
+C2_multi_row,f115r.39,ychey,2,848,"[3, 4]",[1],0,1
+C2_multi_row,f115v.28,ychey,2,848,"[3, 4]",[1],0,1
+C2_multi_row,f116r.50,chal,2,142,"[2, 3]",[2],1,1

@@ -1,0 +1,3523 @@
+[
+ {
+  "id": "1r0FWOBJfKEeKVdJdhubprsHzC7Wv3yQb",
+  "name": "Lab_true_color_TIFF",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Lab_true_color_TIFF"
+ },
+ {
+  "id": "1nJw5Kj4smYIQRn6aUvi3s6e00dyW6zwv",
+  "name": "Voynich_08r_PSC.tif",
+  "mime": "image/tiff",
+  "size": 86512966,
+  "path": "Lab_true_color_TIFF/Voynich_08r_PSC.tif"
+ },
+ {
+  "id": "1anraKf3N1yuv3ww7wO4Mm3MvvwbYjyUG",
+  "name": "Voynich_70v1_PSC.tif",
+  "mime": "image/tiff",
+  "size": 84432804,
+  "path": "Lab_true_color_TIFF/Voynich_70v1_PSC.tif"
+ },
+ {
+  "id": "11aTZF_p0ayhzZgGlkICx6Lyppp9TNSu3",
+  "name": "Voynich_71r_PSC.tif",
+  "mime": "image/tiff",
+  "size": 84304402,
+  "path": "Lab_true_color_TIFF/Voynich_71r_PSC.tif"
+ },
+ {
+  "id": "1yM_ZgDG-TF__tS8s37H2LtbFQ-ZNvmSd",
+  "name": "Voynich_93r_PSC.tif",
+  "mime": "image/tiff",
+  "size": 84140714,
+  "path": "Lab_true_color_TIFF/Voynich_93r_PSC.tif"
+ },
+ {
+  "id": "1WG-4PNz1dHxCTl2OSov9c8rkYqhtdoS-",
+  "name": "Voynich_102v1_PSC.tif",
+  "mime": "image/tiff",
+  "size": 84935148,
+  "path": "Lab_true_color_TIFF/Voynich_102v1_PSC.tif"
+ },
+ {
+  "id": "1EwdxnZURhNOjLwCTiaVZVMPW0UDeNPIK",
+  "name": "Voynich_116v_PSC.tif",
+  "mime": "image/tiff",
+  "size": 82316520,
+  "path": "Lab_true_color_TIFF/Voynich_116v_PSC.tif"
+ },
+ {
+  "id": "1BFwNZTgLqvgnIU8rmXQCdW6kIuC4baS7",
+  "name": "Processed_Images",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images"
+ },
+ {
+  "id": "1_J_2ukEJwknW7a2p8NnseypSwTyM28_I",
+  "name": "Voynich_001r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_001r"
+ },
+ {
+  "id": "10DGRgF8yj-mLPntC_7KqLIY53CzfzeDV",
+  "name": "Voynich_01r_bands01-12_RF_cal_R6G4B1.tif",
+  "mime": "image/tiff",
+  "size": 150427980,
+  "path": "Processed_Images/Voynich_001r/Voynich_01r_bands01-12_RF_cal_R6G4B1.tif"
+ },
+ {
+  "id": "1rBOSvrVJfpEKbLVsr85ijN26bwsQCHbp",
+  "name": "Voynich_001r_bands01-22_RF+FL_cal_med3+box51x5_bad_20bands_noUVb+UVp_greenRoI_bottom_shiftdif_MNF_R-3_G-3_B+14_scl2_r-90.jpg",
+  "mime": "image/jpeg",
+  "size": 19030289,
+  "path": "Processed_Images/Voynich_001r/Voynich_001r_bands01-22_RF+FL_cal_med3+box51x5_bad_20bands_noUVb+UVp_greenRoI_bottom_shiftdif_MNF_R-3_G-3_B+14_scl2_r-90.jpg"
+ },
+ {
+  "id": "1nmibtm1NpKHHwZ9oCQtByGj-btBu0pt9",
+  "name": "Voynich_001r_bands01-22_RF+FL_cal_med3+box51x5_bad_20bands_noUVb+UVp_greenRoI_bottom_shiftdif_MNF_R-3_G+10_B+14_imga_r-90_hue+100_sat-50.jpg",
+  "mime": "image/jpeg",
+  "size": 19705623,
+  "path": "Processed_Images/Voynich_001r/Voynich_001r_bands01-22_RF+FL_cal_med3+box51x5_bad_20bands_noUVb+UVp_greenRoI_bottom_shiftdif_MNF_R-3_G+10_B+14_imga_r-90_hue+100_sat-50.jpg"
+ },
+ {
+  "id": "1J8Z2kaTZgLJ972hoAKIcTuEhEmqWIMXt",
+  "name": "Voynich_001r_bands01-22_RF+FL_cal_med3+box51x5_bad_22bands_blueRoI_RH_margin_shiftdif_MNF_R+3_G-4_B-5_scga.jpg",
+  "mime": "image/jpeg",
+  "size": 18969779,
+  "path": "Processed_Images/Voynich_001r/Voynich_001r_bands01-22_RF+FL_cal_med3+box51x5_bad_22bands_blueRoI_RH_margin_shiftdif_MNF_R+3_G-4_B-5_scga.jpg"
+ },
+ {
+  "id": "1oRJlmojeYA8tYKWSufq-V-nJpzEkphdG",
+  "name": "Voynich_008r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_008r"
+ },
+ {
+  "id": "1bbsZfxrvk1TCZ9_s2guaPE8BqhOzBbhU",
+  "name": "Voynich_008r_bands01-22_RF+FL_redRoI_RF+FL_cal_med3+box101x3_bad_22bands_blueRoI_TR_PCA-1_scl2.jpg",
+  "mime": "image/jpeg",
+  "size": 6199295,
+  "path": "Processed_Images/Voynich_008r/Voynich_008r_bands01-22_RF+FL_redRoI_RF+FL_cal_med3+box101x3_bad_22bands_blueRoI_TR_PCA-1_scl2.jpg"
+ },
+ {
+  "id": "17hp8Jf5PUsibjzeXaGCT1pUgoG_nJCzf",
+  "name": "Voynich_017r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_017r"
+ },
+ {
+  "id": "1vG_-oLxf1ChLhI2s5NlvQcu8JsHJRTen",
+  "name": "Voynich_17r_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_greenRoI_TC_shiftdif_MNF_R+8_G+9_B-10_scga_hue-80_sat-50.jpg",
+  "mime": "image/jpeg",
+  "size": 16263848,
+  "path": "Processed_Images/Voynich_017r/Voynich_17r_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_greenRoI_TC_shiftdif_MNF_R+8_G+9_B-10_scga_hue-80_sat-50.jpg"
+ },
+ {
+  "id": "1C7Z2sythCjTy6BoPBmUlfYIo0ckzX7dC",
+  "name": "Voynich_17r_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_yellowRoI_ink1_sam_rule_scl2.jpg",
+  "mime": "image/jpeg",
+  "size": 6262955,
+  "path": "Processed_Images/Voynich_017r/Voynich_17r_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_yellowRoI_ink1_sam_rule_scl2.jpg"
+ },
+ {
+  "id": "1KKe1v5JRsykwZtIS86PlFzH_YUYGwvAK",
+  "name": "Voynich_026r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_026r"
+ },
+ {
+  "id": "1sfa4pzDveXETHFs7uJxIHViF8-EOHddl",
+  "name": "Voynich_26r_b01-b22_RF+FL_redRoI_cal_med3+box101x3_bad_8bands_FL_greenRoI_top_shiftdif_MNF_R+1_G-4_B+6_scga.jpg",
+  "mime": "image/jpeg",
+  "size": 21969115,
+  "path": "Processed_Images/Voynich_026r/Voynich_26r_b01-b22_RF+FL_redRoI_cal_med3+box101x3_bad_8bands_FL_greenRoI_top_shiftdif_MNF_R+1_G-4_B+6_scga.jpg"
+ },
+ {
+  "id": "1ASjKW1ChHmYjXslaMv1f8vxGtWg5uCGn",
+  "name": "Voynich_26r_b01-b22_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_greenRoI_top_shiftdif_MNF_R-3_G-5_B-7_scga.jpg",
+  "mime": "image/jpeg",
+  "size": 19313910,
+  "path": "Processed_Images/Voynich_026r/Voynich_26r_b01-b22_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_greenRoI_top_shiftdif_MNF_R-3_G-5_B-7_scga.jpg"
+ },
+ {
+  "id": "1SOdM1VKQaQbLBw-QS2HadjmZlocd82gb",
+  "name": "Voynich_26r_b01-b22_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_yellowRoI_right_shiftdif_MNF_R+3_G+3_B-6_scl2.jpg",
+  "mime": "image/jpeg",
+  "size": 10999254,
+  "path": "Processed_Images/Voynich_026r/Voynich_26r_b01-b22_RF+FL_redRoI_cal_med3+box101x3_bad_22bands_yellowRoI_right_shiftdif_MNF_R+3_G+3_B-6_scl2.jpg"
+ },
+ {
+  "id": "1-JAt1byfEoW99erLyzKfS-NGTe2dOFMv",
+  "name": "Voynich_047r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_047r"
+ },
+ {
+  "id": "16CP2OAdG6Zz1tCB7w4r_XYPl16aSYY1P",
+  "name": "Voynich_47r_redRoI_RF+FL_cal_med3+box101x3_bad_22bands_greenRoI_TC_shiftdif_MNF_R+10_G-11_B-12_scga_hue180_R-G+B+.jpg",
+  "mime": "image/jpeg",
+  "size": 32281748,
+  "path": "Processed_Images/Voynich_047r/Voynich_47r_redRoI_RF+FL_cal_med3+box101x3_bad_22bands_greenRoI_TC_shiftdif_MNF_R+10_G-11_B-12_scga_hue180_R-G+B+.jpg"
+ },
+ {
+  "id": "17a4hp0lRrjzOd2DfDDc7cVTIRO_Gqh6a",
+  "name": "Voynich_47r_redRoI_RF+FL_cal_med3+box101x3_bad_R+2_G+1_B+7_scl2_subs25.jpg",
+  "mime": "image/jpeg",
+  "size": 1168538,
+  "path": "Processed_Images/Voynich_047r/Voynich_47r_redRoI_RF+FL_cal_med3+box101x3_bad_R+2_G+1_B+7_scl2_subs25.jpg"
+ },
+ {
+  "id": "1eBQ_JZ41zvTLMe4azInSahcof4XUzxBA",
+  "name": "Voynich_070v1",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_070v1"
+ },
+ {
+  "id": "1nGYzY-_TBJdP5RgT45jVXQD-KaMLmHEC",
+  "name": "Voynich_070v1_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U_enhanced.jpg",
+  "mime": "image/jpeg",
+  "size": 13540453,
+  "path": "Processed_Images/Voynich_070v1/Voynich_070v1_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U_enhanced.jpg"
+ },
+ {
+  "id": "1d_W6Q_1H6bkmDOT3XqzZNHYBYxFK80ue",
+  "name": "Voynich_070v1_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U_enhanced.tif",
+  "mime": "image/tiff",
+  "size": 73723742,
+  "path": "Processed_Images/Voynich_070v1/Voynich_070v1_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U_enhanced.tif"
+ },
+ {
+  "id": "1AG9W3iH3vb26CRpIa2VFh6wffv5pbyBj",
+  "name": "Voynich_070v1_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U.jpg",
+  "mime": "image/jpeg",
+  "size": 7768533,
+  "path": "Processed_Images/Voynich_070v1/Voynich_070v1_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U.jpg"
+ },
+ {
+  "id": "1_Xp5-GNRGIkhvx_G9yvUD8cfjc77TZqB",
+  "name": "Voynich_070v1_bands01-22_RF+FL_cal_med3_R14G16B18_FL-B.jpg",
+  "mime": "image/jpeg",
+  "size": 7703893,
+  "path": "Processed_Images/Voynich_070v1/Voynich_070v1_bands01-22_RF+FL_cal_med3_R14G16B18_FL-B.jpg"
+ },
+ {
+  "id": "1dBoj9UrPAu5-NJSJH36NzkCpzsiRFujG",
+  "name": "Voynich_070v1_bands01-22_RF+FL_med3_text_PCA_R1G2B3_zmlin.tif",
+  "mime": "image/tiff",
+  "size": 85549022,
+  "path": "Processed_Images/Voynich_070v1/Voynich_070v1_bands01-22_RF+FL_med3_text_PCA_R1G2B3_zmlin.tif"
+ },
+ {
+  "id": "1spXZwv7LVwOlSrVIJhE22OYcK8Jr_MTB",
+  "name": "Voynich_070v1_bands01-22_RF+FL_med3_text_PCA_R1G2B4.tif",
+  "mime": "image/tiff",
+  "size": 119605844,
+  "path": "Processed_Images/Voynich_070v1/Voynich_070v1_bands01-22_RF+FL_med3_text_PCA_R1G2B4.tif"
+ },
+ {
+  "id": "1TUsRlq-esPOGtqLt0Qa1TtnBIessOveP",
+  "name": "Voynich_70v1_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2889328,
+  "path": "Processed_Images/Voynich_070v1/Voynich_70v1_PSC.jpg"
+ },
+ {
+  "id": "1UYhss2aJlfVECTu9hrGzXm8if8VIUxFu",
+  "name": "Voynich_071r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_071r"
+ },
+ {
+  "id": "19VRA6ExryyvCs03URXwcQMt_5BPRBRHi",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R1G2B4.jpg",
+  "mime": "image/jpeg",
+  "size": 8959443,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R1G2B4.jpg"
+ },
+ {
+  "id": "1Y97MLpbeawJFv_f28eioLE7ZZmuKaZ1a",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R1G2B4.tif",
+  "mime": "image/tiff",
+  "size": 112469124,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R1G2B4.tif"
+ },
+ {
+  "id": "1jkQYcbW-uOXmNtmprrk6oWOqnvZp7rFH",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11_hue-100.jpg",
+  "mime": "image/jpeg",
+  "size": 11052049,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11_hue-100.jpg"
+ },
+ {
+  "id": "1qTeOVqHJ15hQbVc1MzqcEAcRozXPDF7-",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11_hue-100.tif",
+  "mime": "image/tiff",
+  "size": 114544102,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11_hue-100.tif"
+ },
+ {
+  "id": "1BGT4R_wsVm8ySYYpIK1tf9hSABJIBp2O",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11.jpg",
+  "mime": "image/jpeg",
+  "size": 10371190,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11.jpg"
+ },
+ {
+  "id": "1qAc50yN8O2N5ubrFbDNBpv_KQXs0FQVR",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11.tif",
+  "mime": "image/tiff",
+  "size": 111284710,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_PCA_stats_070v_R2G7B11.tif"
+ },
+ {
+  "id": "1iBNpthandEr4o9W76hPAysfOJZxmKpzy",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U.jpg",
+  "mime": "image/jpeg",
+  "size": 6911789,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U.jpg"
+ },
+ {
+  "id": "1pi9IG3tZTFWr2D9Qro42Q_PzSEz1pGf8",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U.tif",
+  "mime": "image/tiff",
+  "size": 85174862,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_R13G15B17_FL-U.tif"
+ },
+ {
+  "id": "1Lljz79ilYw8WpLURqa9RKKhcBy5DFq-5",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_R14G16B18_FL-B.jpg",
+  "mime": "image/jpeg",
+  "size": 6978650,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_R14G16B18_FL-B.jpg"
+ },
+ {
+  "id": "1kWKNZHiRxyH1n13GP0VowAmWR6Zv8OrT",
+  "name": "Voynich_071r_bands01-22_RF+FL_cal_med3_R14G16B18_FL-B.tif",
+  "mime": "image/tiff",
+  "size": 82937258,
+  "path": "Processed_Images/Voynich_071r/Voynich_071r_bands01-22_RF+FL_cal_med3_R14G16B18_FL-B.tif"
+ },
+ {
+  "id": "1MTH2JlL9FrQ1Q5yjY2iwisYDKVys4Wxp",
+  "name": "Voynich_71r_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2782671,
+  "path": "Processed_Images/Voynich_071r/Voynich_71r_PSC.jpg"
+ },
+ {
+  "id": "10mtdQYFvz59LRz-fvYME4YzV8lJbXwqw",
+  "name": "Voynich_093r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_093r"
+ },
+ {
+  "id": "1yMfk6PBNSQnWvbcigLpMnfUAhKFb9uBl",
+  "name": "Voynich_093r_bands01-22_RF+FL_cal_med3_R12G5B7.jpg",
+  "mime": "image/jpeg",
+  "size": 6836394,
+  "path": "Processed_Images/Voynich_093r/Voynich_093r_bands01-22_RF+FL_cal_med3_R12G5B7.jpg"
+ },
+ {
+  "id": "14KiUM1MSSLVU6qrKd_09Cnm1Y04zsxlB",
+  "name": "Voynich_102v1",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_102v1"
+ },
+ {
+  "id": "15DRSWhzyiFMnAHdqjHtaBv6A2PmwZOL6",
+  "name": "Voynich_102v1_bands01-22_RF+FL_redRoI_RF+FL_cal_med3+box101x3_bad_R+5_G+4_B+1_zml2.jpg",
+  "mime": "image/jpeg",
+  "size": 9796602,
+  "path": "Processed_Images/Voynich_102v1/Voynich_102v1_bands01-22_RF+FL_redRoI_RF+FL_cal_med3+box101x3_bad_R+5_G+4_B+1_zml2.jpg"
+ },
+ {
+  "id": "1Q3cUXX9mIs94FLPZPhLne-XbYrt25DNx",
+  "name": "Voynich_116v",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Processed_Images/Voynich_116v"
+ },
+ {
+  "id": "1Kfy4Qb-gsCMRflu-MlrtEACjEMuYGNdA",
+  "name": "Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20.tif",
+  "mime": "image/tiff",
+  "size": 125476174,
+  "path": "Processed_Images/Voynich_116v/Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20.tif"
+ },
+ {
+  "id": "17sE8Ifw9BTG2zBN721R-NKGoXiCi9Ros",
+  "name": "Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20b_r90_BW_as_L_RGB.jpg",
+  "mime": "image/jpeg",
+  "size": 6499031,
+  "path": "Processed_Images/Voynich_116v/Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20b_r90_BW_as_L_RGB.jpg"
+ },
+ {
+  "id": "16SuJ5R7RpPKXRnySPv8Pn1tNE0WouTGF",
+  "name": "Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20b_r90_BW.tif",
+  "mime": "image/tiff",
+  "size": 34485440,
+  "path": "Processed_Images/Voynich_116v/Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20b_r90_BW.tif"
+ },
+ {
+  "id": "1UoEGa6G6Ex40tnbmRAmlATqPjwkgvLSP",
+  "name": "Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20b.tif",
+  "mime": "image/tiff",
+  "size": 89623436,
+  "path": "Processed_Images/Voynich_116v/Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R-1G-2B3_hue+20b.tif"
+ },
+ {
+  "id": "1Ed7oVeeOSEawpizLi8eOu47ZFR6WYQsg",
+  "name": "Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R1G2B3.tif",
+  "mime": "image/tiff",
+  "size": 118025070,
+  "path": "Processed_Images/Voynich_116v/Voynich_116v_bands01-22_RF+FL_cal_faded_text_RB+UV_FL_8bands_PCA_R1G2B3.tif"
+ },
+ {
+  "id": "1UBQfNp3pm8KfGjGCcAOCV1QXF_qQdjyE",
+  "name": "Voynich_116v_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2474519,
+  "path": "Processed_Images/Voynich_116v/Voynich_116v_PSC.jpg"
+ },
+ {
+  "id": "1cG27kgxCsxyU4DkCKo7eLRa1Pq8XM79N",
+  "name": "Raw TIFFs (not readable by most image viewers)",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)"
+ },
+ {
+  "id": "1h6eXHnTJoo2BIuthnKBlZmtO564Q86kN",
+  "name": "Voynich_001r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r"
+ },
+ {
+  "id": "1V8-m1nJcI2mB47F470jMZI5yHupqd_cU",
+  "name": "Voynich_1r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1hsZPTDWWDorUeP3dTPd1RWLvvPnvRoV0",
+  "name": "Voynich_1r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100298965,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1XyCZxssg_sdTyMBPaFqRoiQB3RWWtc12",
+  "name": "Voynich_1r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100298965,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1ZeqB3jayhWObBQU2uXGE2HBDGkb2zZDj",
+  "name": "Voynich_1r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1V9j-B--10hF1j1KDLjkoo74BfEJheVfY",
+  "name": "Voynich_1r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1rU5w8zd7EsNdE0ZHNESfc8btgAfeVMak",
+  "name": "Voynich_1r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1oZhuQQTtmCodNar_Hw6U3Gxo2vkfSnRL",
+  "name": "Voynich_1r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1RlcYVgMYsq9CKGNSPnKgwt2rPvccg6NH",
+  "name": "Voynich_1r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1axhJDT6LBYUoSzIHguqSxhq3RTJtDVFt",
+  "name": "Voynich_1r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1jLdgTJ2IKr3oP7cbfAiDb_lmqWQJ65sq",
+  "name": "Voynich_1r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1acCURMytqO0hyKAk13oHsk12X5hCOZq8",
+  "name": "Voynich_1r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1y3kZPHYiKrPNZb2d1DOCSmrqZwlVoYpM",
+  "name": "Voynich_1r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1AA04jNcq1uLftq6WLy6XnPHrZfwFC0wO",
+  "name": "Voynich_1r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "12VzCCt66mCHK4NcCLgC4e3JYUDrfM-ZZ",
+  "name": "Voynich_1r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "142-35-nRAHj7WbOaeaEOUsvMDHZcZxyZ",
+  "name": "Voynich_1r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "13nPb5xD2aiPZwpN-D0HP7mHCfBSJx5mZ",
+  "name": "Voynich_1r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "16WWXhCV2FRDBOnDi1ILYBCvo7SXvSRzg",
+  "name": "Voynich_1r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1DSb3-l2bO_350DkW_UcbLd858LVC4ytQ",
+  "name": "Voynich_1r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1Hcp6b7zHiCxj7gcMq2DYaokl_xg9gzxH",
+  "name": "Voynich_1r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100298987,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1VB_DCvKYOTZrO25dkYqhxCbelxgJ1k8j",
+  "name": "Voynich_1r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "1hhU4nYAOp1qP3OznjXfuxcMyyAQIWK4A",
+  "name": "Voynich_1r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1HSzAwZRSyxUiwgE58zeJMBLFbuB9lM1E",
+  "name": "Voynich_1r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1RdjYuDMybKWeQSR1W0Iv8OUN66FRB0B2",
+  "name": "Voynich_1r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1Ag7Mlh1-FoAsroo3shtNJar4xdYLPh_u",
+  "name": "Voynich_1r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1crVyE_JY4_U05HqxYunHxh078ozDJHOo",
+  "name": "Voynich_1r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1xXEUjLynqGXoV6d5Sc2hIT1L98lgpPD0",
+  "name": "Voynich_1r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1T3ybZmf3tXANglbiIEhuRZuan9aKd8ck",
+  "name": "Voynich_1r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1l7kSaRhEzr16tCBP04-K8BpiZozzvTrg",
+  "name": "Voynich_1r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1sCQM5l-jbgeVpRADhT_f83Sau75FoSfR",
+  "name": "Voynich_1r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1PxXTMUc6roNsD8upR5JwYGbMCXDQi8fa",
+  "name": "Voynich_1r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "10mY5yp1hZm-0QHYzVXSRP1up3OQKCU0V",
+  "name": "Voynich_1r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "10vjmxSS2r9B1QrC5gOUVQDkGP1NC33Hi",
+  "name": "Voynich_1r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1Tos5gYsijfZXXwppmaSDVCgTqcMWdWW3",
+  "name": "Voynich_1r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1LgpTN5IUKZb4Wifgd8RhspA3T0NBNzsQ",
+  "name": "Voynich_1r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "17AMTZlpp6KI9uuixLo6cuMkEKhd5qttf",
+  "name": "Voynich_1r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1hyGustDqfUJnUQDQPz9rfu6TmMBkE2a6",
+  "name": "Voynich_1r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1mgn0mk8ElimpEz6sK-_ZLY3R4uczqd-s",
+  "name": "Voynich_1r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1u8u9EuC_6k69HGZn9HuIMx2plDslONHQ",
+  "name": "Voynich_1r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_001r/Voynich_1r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1rumPd7NCzU2laD0hyAqD50uQhbvJckJe",
+  "name": "Voynich_008r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r"
+ },
+ {
+  "id": "1TRZPMh0ZxaXQiD3-Ol1ayg8ehx-64KMM",
+  "name": "Voynich_08r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1ZhdBmEyW1R_h5mwRC3r5dskmQd2sJ99q",
+  "name": "Voynich_08r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100890541,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1BurXFlNUIaNxDqJiA7H5GlNbsmGFjwBB",
+  "name": "Voynich_08r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100890541,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "15RsLryeh_dhKcQdACIa2t48Z-02In6Zm",
+  "name": "Voynich_08r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1km-1kgcj20fo8iCqQJiXPcj88t-g6k7x",
+  "name": "Voynich_08r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1EQU5EkYSuGwLc1mCvdpZ9VdZI9WWW_YY",
+  "name": "Voynich_08r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "13AReLTHerzJmaGzvbHI11N1XNy16jtnP",
+  "name": "Voynich_08r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1MFCLTXj6LPxhUVXhTkrVEm2FvfjSL-qw",
+  "name": "Voynich_08r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1soh69JfOZ97vG2cbpO_Luir7blx4VVi-",
+  "name": "Voynich_08r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1zm9_-pwqnrdXDRwjTpdTQcs_CsbHPSQ7",
+  "name": "Voynich_08r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1CrE_mWITWZZ3zDtMjPAeMLvrGNJoE4PV",
+  "name": "Voynich_08r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1wUHNaVyOoF5D00eoWLVIonNjHq2ct2zV",
+  "name": "Voynich_08r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1rR4BW4cTPyeyiUNQEmWZDKRoq3c_zW0X",
+  "name": "Voynich_08r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1wLKDpsfVuHmqTBad9aZ3CWxctBHmoHRx",
+  "name": "Voynich_08r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "1CQvxyfbyalocTedsG4TOumuS0-eEFMeX",
+  "name": "Voynich_08r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1Y_Xkh1UktKSVRVpJpWT9rzqkhOCAzKZ7",
+  "name": "Voynich_08r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1dFX9FnDnvVQw6i-F1PEsP9aXw6KanhoS",
+  "name": "Voynich_08r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1saFM6w59JBbIX4Aq-0i5uyZ_JdcpzMwp",
+  "name": "Voynich_08r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1J7zZjFYKJqRcmp_9Ew6JCFYJwmIQKVax",
+  "name": "Voynich_08r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100890551,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1Gte-gM6XDdu6XyEZbCVaZp1MCfgawn2d",
+  "name": "Voynich_08r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "1g9rgQOyEFVzVseIi7kwcq8yqTL7KHmV2",
+  "name": "Voynich_08r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100890526,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1ssfzSeRqCL9VmAXXtRl5m82O-yvv_dBF",
+  "name": "Voynich_08r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1ZGigCO4UE4ntN5FVvNL_isWygvt6gRGG",
+  "name": "Voynich_08r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1aBQjWnt4V5b44O9_uPFin55-RXVq4swq",
+  "name": "Voynich_08r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1gXe8uCBNDVcp3v-OiKiExTITdRPbGBD8",
+  "name": "Voynich_08r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1nOVIt27VwDBPc-xbB19utj2sYXbfXEED",
+  "name": "Voynich_08r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1FD2uLCkwCOJ4I1Z9OhcEK5FxTITlZMKS",
+  "name": "Voynich_08r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1uCDcP9bOHSpUCXrmkX49tt30PQMhpGpZ",
+  "name": "Voynich_08r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1UzhERczJ-V7i3KZOfXUo-jIK1TZZxZgc",
+  "name": "Voynich_08r+TX450RB_039_F.tif",
+  "mime": "image/tiff",
+  "size": 100890526,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX450RB_039_F.tif"
+ },
+ {
+  "id": "13581n9qghjho3OAtRMVUsD0CNfyG4ZQk",
+  "name": "Voynich_08r+TX535GN_040_F.tif",
+  "mime": "image/tiff",
+  "size": 100890528,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX535GN_040_F.tif"
+ },
+ {
+  "id": "1a_K51_ucH0z6yb7OenRlHR68gzDspRKF",
+  "name": "Voynich_08r+TX570AM_041_F.tif",
+  "mime": "image/tiff",
+  "size": 100890540,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX570AM_041_F.tif"
+ },
+ {
+  "id": "1T2ZhJJdxMvqptqii9TBO9PrbaEZaYj1U",
+  "name": "Voynich_08r+TX625RD_042_F.tif",
+  "mime": "image/tiff",
+  "size": 100890526,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX625RD_042_F.tif"
+ },
+ {
+  "id": "1UI9fxvo2dZpPudFkQsb6x-6IT0WQXzkv",
+  "name": "Voynich_08r+TX700IR_043_F.tif",
+  "mime": "image/tiff",
+  "size": 100890526,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX700IR_043_F.tif"
+ },
+ {
+  "id": "1q4wTovcalXZcB6962Ma2qUovnJKkwmj2",
+  "name": "Voynich_08r+TX780IR_044_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX780IR_044_F.tif"
+ },
+ {
+  "id": "1kgcJOH_kiZkZ0_OfL0qGwMuOoSLTNjEY",
+  "name": "Voynich_08r+TX870IR_045_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX870IR_045_F.tif"
+ },
+ {
+  "id": "1ffs6i2YehsDlsoZPn4y_RegcWhF-2uXT",
+  "name": "Voynich_08r+TX940IR_046_F.tif",
+  "mime": "image/tiff",
+  "size": 100890526,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+TX940IR_046_F.tif"
+ },
+ {
+  "id": "1wN-u9k482bS35Of3Kly0RJuQoL95upUt",
+  "name": "Voynich_08r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1oaX0uWG2eO4iBgw-qTYCch7b1weChUlE",
+  "name": "Voynich_08r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "19H8vsX2Gz8OI3VY_oYOQLxvHllT5Cppn",
+  "name": "Voynich_08r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1bllP9n571aM7-FxE78s01HE0il1WVKhj",
+  "name": "Voynich_08r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100890556,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1nDFSQcDuTq_RRxpQI9TDWwjeDcFlr4x9",
+  "name": "Voynich_08r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100890556,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1_dGLFItGPEvIeKOiFVU3bk-Cv9l6pVYB",
+  "name": "Voynich_08r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1_NAdPI2sNlNGNzKryrTFbAYQB34dThBp",
+  "name": "Voynich_08r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100890556,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1m5YbCCuVJYgu0oZ7YiG9S1m33oGi1P3U",
+  "name": "Voynich_08r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1RZ8iXXox84m2ohcK4oZUh456STXWJBfD",
+  "name": "Voynich_08r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1iQLhZCVU82jOCjkZT1g8P8_Pnb8rWZE8",
+  "name": "Voynich_08r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_008r/Voynich_08r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "11D4RwcCvZUTM6F0eqt6xJaNjgg-X7Ama",
+  "name": "Voynich_017r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r"
+ },
+ {
+  "id": "13Qxw2IvaYgprVPE-mb5RWDeCN-LxdtN1",
+  "name": "Voynich_17r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1tjUlqHFFYOoP7wXhMSevC-MsDc4NqZ9Q",
+  "name": "Voynich_17r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1PVcYQimUWy49xJd1XL7jWFxGGCzNAtw4",
+  "name": "Voynich_17r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1enkoFOJKtukoBapduQcqmqyV5Xv5zzVg",
+  "name": "Voynich_17r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "19vam8XRw1hUsxNKLyfpi1j76M0A0a5zN",
+  "name": "Voynich_17r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1gCmvjFjx2F4iZt55Frh0eT3D1tutbYCQ",
+  "name": "Voynich_17r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1A7IcYbL0-fY9NLMsNSi7czAKA_VJZJnx",
+  "name": "Voynich_17r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "18NQW-2ox8YAh3MipDBVnMGscb7ilpqO_",
+  "name": "Voynich_17r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1W-fUeORC8KiBK8HuwAhs4wjtLW18fItI",
+  "name": "Voynich_17r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1TQ4wpgblqoZX_tMUxl0iERrS5uMpGNkt",
+  "name": "Voynich_17r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1GU3E8iN-jt10BmMyPfSUaENhRTMhRFBw",
+  "name": "Voynich_17r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1GhUVlMHfwh4DxFD6VqPkPSYIvnp7lmDC",
+  "name": "Voynich_17r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1AszdsofsJY9ksFvLwXiCop1HXSQuko47",
+  "name": "Voynich_17r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1WkcHrm5-T-TB_77OfR76ateBEjir5-Fw",
+  "name": "Voynich_17r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "1nFwe8VqrF2lxt_ZZ1bY3g2nISRSj0JBI",
+  "name": "Voynich_17r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1EKb6Dhz2RIOfEn-3UuoxnU-0C-gi5jrt",
+  "name": "Voynich_17r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1QYvqv1WkamRwlZPSP3qksI66UYtR9Lg8",
+  "name": "Voynich_17r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1nJNt3kF5KrMgnfqFS9dq7XMhIro0U9lQ",
+  "name": "Voynich_17r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1EDumYmwXyXKW2Jk7id9ocWhCyiI25vH5",
+  "name": "Voynich_17r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100298999,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1SL-xBbirrKX_zJj1kc2-efeZpPl4PrBF",
+  "name": "Voynich_17r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "1sX68zy1nY_u5DvKPpbcU_8mk8-3qmxh5",
+  "name": "Voynich_17r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1N4eXjx1fjYrTlsQ3cT3ytVIGkJriTwsW",
+  "name": "Voynich_17r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1b4ZlGsWOkyZ-dQGiTRIsRYHexQR5CIh5",
+  "name": "Voynich_17r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1iFNSIflQVOuCOpmVKp-2NLN59beMRgxp",
+  "name": "Voynich_17r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1VmZsWXcNgq_Y_NQtP1eCGR0gLGDtLMdk",
+  "name": "Voynich_17r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1RT_AISXeRu0jxTZxAO34H2xe9mihwBJ9",
+  "name": "Voynich_17r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1nd19omj_5_nzIV7CPHsFJl-x-Awjuy3T",
+  "name": "Voynich_17r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1nLeE282auBJxNBqxtrDFIdmU0qCdfYGF",
+  "name": "Voynich_17r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1-ukCSbUKZ-2U-F174kaVE9EV2z1uD69I",
+  "name": "Voynich_17r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1PZtD0RzDwTtvkhTLiPlaz9s6JGWvn9Qh",
+  "name": "Voynich_17r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1N56xPG5fyyLMj4B5GhrMJAuRGyphWiRb",
+  "name": "Voynich_17r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1hqBePRH_Y3qQ12rkZ7dpGf9dPkAPvn3D",
+  "name": "Voynich_17r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1LdCY-IF17g8XaI7xi_tr4lop8PYzYtEG",
+  "name": "Voynich_17r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "17vhp9tteXZmewyNW-EN9cCCKnUGetb8V",
+  "name": "Voynich_17r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1QWoClB2YvJKkX3KCSWf7sh998Mf40RYE",
+  "name": "Voynich_17r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1KFYIxBi1w2Avfw8n-2072xSg0x0rquuV",
+  "name": "Voynich_17r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1fCtSiZDl1iJGz1wy--JPczvltAej-g6B",
+  "name": "Voynich_17r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1GshGaq-0I-mvbLdDxFp04gI1yEed_VD4",
+  "name": "Voynich_17r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_017r/Voynich_17r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1T8VlR_iSBXp_G6rvOatdDnzq5yFd7qQD",
+  "name": "Voynich_026r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r"
+ },
+ {
+  "id": "1W5eMfEBDENNXRsYHFwHm_9K5v3-_emfa",
+  "name": "Voynich_26r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1J-Hu1oUQD-Bh46ZuZ1ig6m5RKCa59Vhc",
+  "name": "Voynich_26r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1ACsfgrtaO6f8vBWBT0SkgS4woXCVJxx9",
+  "name": "Voynich_26r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "12lVGaC-fAAIKpqJJTfRVOBx6MVZeoSCT",
+  "name": "Voynich_26r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1h3crLNc2l-kJrreXvga_T47hSXvp6KYw",
+  "name": "Voynich_26r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1PMJiXukEp4M-fQOOfCB1ERiukOYpfmqP",
+  "name": "Voynich_26r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "16GFZtQFEuybgn7gKLoUesN1zSyPmb7GB",
+  "name": "Voynich_26r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1dP5HcKSkZHKR6OdiW3MTPbAaAxfLVyhD",
+  "name": "Voynich_26r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1NfhyxvhAGyPN1HXSKbk2B9Bkf3sy5GUO",
+  "name": "Voynich_26r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1q0dBLDwPq_SZvYQ_YGIl7_-LVXyQje4x",
+  "name": "Voynich_26r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1jnJeeNAbyoS-7PAeCefXlexc9C2HD1Gk",
+  "name": "Voynich_26r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1di7a2CHLCALpJtJZeL6xfN86cAlNdhAN",
+  "name": "Voynich_26r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1ewcbafHGd80aemuCsRRE_RIB8M042NRi",
+  "name": "Voynich_26r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1W0Ve1d8Y7GPzCD38Dk8at-9QCZaUyyTU",
+  "name": "Voynich_26r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "1Y4CocF3--dMRL2oiGHumsNaJxJqlZmcG",
+  "name": "Voynich_26r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1WfJa5miHyCmh3azFNkRpn16Tczni4rwM",
+  "name": "Voynich_26r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1fCvAAbsPP4BM-mVgybhyTP31WJE6l5mU",
+  "name": "Voynich_26r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1c_SCQml7KbPWyg3KAsvhtdc80Slxyr1L",
+  "name": "Voynich_26r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1s7k7aCNS2dHn4FZODZl5GYFY7I9Rw8SX",
+  "name": "Voynich_26r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100298999,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1ZwKyjqudDNi3SldN_utpwr-_3ej0f3p6",
+  "name": "Voynich_26r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "1C-qttyXzkW1sjzJvYcK4z1mWNjR7w1MG",
+  "name": "Voynich_26r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1Ckp6dW4ZtMMt7CJDmH5HbbbBvm6Tib3g",
+  "name": "Voynich_26r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1TWGul5WuBkphhoF2nSIbAWJU62KyEk_p",
+  "name": "Voynich_26r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1hSOMpGqlzV5eM__QGKurC-B6W7dq-Krg",
+  "name": "Voynich_26r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1PvdZdEs7t4rdoFXUCkxdUABRbHRGKLGJ",
+  "name": "Voynich_26r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1fy0gqGf0HbFHtDVnrx1tk3g9XAbTUBqC",
+  "name": "Voynich_26r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "182eioD-Fm_L9HgCiHv_v2wPqW1Vee1ZD",
+  "name": "Voynich_26r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1x1drDU4jxuSHA2KjW5QxZSVF5TWycjel",
+  "name": "Voynich_26r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1Fv4ftfsOcMIRxpgxjXLuSZIeacADs3VU",
+  "name": "Voynich_26r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1CWfFr9xKI9ScqvpEJ1TGIvMybIYtNBC9",
+  "name": "Voynich_26r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1O-o9RiLjPDmsBRSYAnwG5QCsOTR7mUO8",
+  "name": "Voynich_26r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1m8ooY6qSDl-vzz9DGG0NXVfXHME8-xwT",
+  "name": "Voynich_26r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1lUpZ52URROeVD2fR_B6WCTih4Qqhwd_J",
+  "name": "Voynich_26r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "19DP0x_Vxzn0e9INRZxu6WYGRGqZi3j8c",
+  "name": "Voynich_26r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1SJ_3Atm0GdxgJdDM5bIOIF4VVAVYP3Gi",
+  "name": "Voynich_26r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1rKxEwpqcB7DeA4nL5C6pjQ7FxZLTpDe0",
+  "name": "Voynich_26r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1-USzNaOInDRKzhHPWR6qdlypxn9ELa-J",
+  "name": "Voynich_26r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1VKcc4vb207-rQ0tXR2C5BIhuKiPJVf5x",
+  "name": "Voynich_26r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_026r/Voynich_26r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1CuIwYrqAUnfe8SEjq4G0K1-jHls-nydd",
+  "name": "Voynich_047r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r"
+ },
+ {
+  "id": "11aNkC_Hhq6zBu24A3ZCWS6Dd2usVT5jP",
+  "name": "Voynich_47r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1LCZxMhy0B3RTWRNb4nuoC35STlydkkIL",
+  "name": "Voynich_47r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1JsUYPh5-AZEeqqQr2Dl17GAPGhya-idZ",
+  "name": "Voynich_47r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1Xboqc25I8URwLC2u-qyW5HXZV6FxZOls",
+  "name": "Voynich_47r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1RaDTLpsU9vQQ7hFxmKyHw_oh9UQJsvzq",
+  "name": "Voynich_47r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1F_jkns5mKL7h89zXC27sdGNX8e3JsI_J",
+  "name": "Voynich_47r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1awEymfhJIdzvCZZ6sp_EQYSclA6Ki-E-",
+  "name": "Voynich_47r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1VYvUl3PPLXzODnLw_S9AQVJ-ZoU5IIq5",
+  "name": "Voynich_47r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1GVt_Rb_SelFp1G6zBtOWQF8SZFi2-X6s",
+  "name": "Voynich_47r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1cYfgEPJAHQklkV6FE6Ljhv0HfT37t0Oe",
+  "name": "Voynich_47r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1UYYa_Kpsghe__yjVGEhr1XgJTZ0y2Gqu",
+  "name": "Voynich_47r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1iwjKtOtdMstJnM_HNWEmsmGFfbjm8Hcz",
+  "name": "Voynich_47r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1Qi5CrG5vrpAD4FJLAZB6ZSLJGGXwDVnD",
+  "name": "Voynich_47r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1r6VaT21Ij38j9PzNHYErmq5qFUBtG4m8",
+  "name": "Voynich_47r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "11gRx-jZn-5PUr4XrbCKdBnchf7cG5axA",
+  "name": "Voynich_47r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1sSDTAauUXwN9pMvd11KPe2HHt9TVteHX",
+  "name": "Voynich_47r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1pvujS4FZn5Z5qWccnNh2Ul5sCf9HXQRX",
+  "name": "Voynich_47r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1c86mUk6oGJ9SqsGkO8ayp8LdTDWdGS4f",
+  "name": "Voynich_47r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1sFyciHMPy9ejQmp7kMHmgyTbJCA7062Y",
+  "name": "Voynich_47r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100298999,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1K55gDgp9RaY0GMcEro0S8XSuk4cqHRQg",
+  "name": "Voynich_47r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "10VL4Wi6xYEt9D7d1MFusBA4s-q2edLqz",
+  "name": "Voynich_47r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1oqUQoOzdr5DiUQX0P9Tdr6oQUSPs1aKk",
+  "name": "Voynich_47r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1YjZbH7UW7fNagSuWVq2t06DWz7G8Tvxs",
+  "name": "Voynich_47r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1jIAvRclGgivTJzVdNE3WWB-vYef6tAUS",
+  "name": "Voynich_47r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1-_BKZV9UEJD5pcI3XbG7XqOtvmYPadJw",
+  "name": "Voynich_47r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1Wl0hsDXHuT0gXeQknYlK3hqj8T_ySbQr",
+  "name": "Voynich_47r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1gk9r-6Pna-IA93pl110vDAAlD3ql-B_5",
+  "name": "Voynich_47r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1yVjkiwD-G8468X8-gODbZRZUOx_qUbam",
+  "name": "Voynich_47r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1B2u9KGFo7-zxCaC2_FnQKMo2WLnkv6dG",
+  "name": "Voynich_47r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1C2BIjGW1LsgEKFl1z7LSgS-1MBUTRkZl",
+  "name": "Voynich_47r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1MfFsZ35gtEI9VJ5W7-ieWvqloimR8Sqp",
+  "name": "Voynich_47r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1EuDs1dKoc9dVLNReHO1-F96DZCrJELIc",
+  "name": "Voynich_47r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1_AbYjMlOqlR3WtdJL4j6-jGZj3TxGZIC",
+  "name": "Voynich_47r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1j63cWUebJjbL57i4DTDzB49tNUfMvd8t",
+  "name": "Voynich_47r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1bZVYTPi8eXtlmfAfimKizjhxqZlwZJLG",
+  "name": "Voynich_47r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1co9QSC3GpDpfym8dRAwOAYVTKccF1ZVc",
+  "name": "Voynich_47r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1n6QMEKCsCK1JyQhBZ6b-bhbvRi9TIlCg",
+  "name": "Voynich_47r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1XmpKQX8OW2_3aJaNxMyQlxj85_sgc0E9",
+  "name": "Voynich_47r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_047r/Voynich_47r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1gF285YDP_XIlCmwwJxjxF0zERwKKBkyu",
+  "name": "Voynich_070v1",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1"
+ },
+ {
+  "id": "1EbjvWL3wSD5TZp6xjfCk6H3uYcyXen2r",
+  "name": "Voynich_70v1+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1djQpOHfRIIeKneixeCo8pX72GN0cjRHj",
+  "name": "Voynich_70v1+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100890541,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1ZFjwQz_ivM_IZSOBkYXe1Rw3XKpHOWEJ",
+  "name": "Voynich_70v1+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100890529,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1c-OjmbNNgu4HUGut4ZLJ6NT0a5kf1u9J",
+  "name": "Voynich_70v1+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1YFZwv6p7m_adXUTEF50ndaLaY0MJshoQ",
+  "name": "Voynich_70v1+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1rTjJcnppBGemA54ohqbLCuts9A3Nj8h5",
+  "name": "Voynich_70v1+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1YoKAF4BRPSYndU95XYTDoKu-2i3huWZB",
+  "name": "Voynich_70v1+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1XbeFVm65oexe5TtFFFxY1VisqxtwX0Wy",
+  "name": "Voynich_70v1+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1G4qllbD4Hex6JR4_Kjk7l0aOXBQc4-Vx",
+  "name": "Voynich_70v1+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1CsSWa45aZXkYqHo2J94pyr9Utnvhlc6N",
+  "name": "Voynich_70v1+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1GE9jSYLzH_82rtARyklcAIzOPkjbIFAd",
+  "name": "Voynich_70v1+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1l8bwWcE27deap7QjXPCztHtKROtdcoZt",
+  "name": "Voynich_70v1+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1jsEsZ9NqZdluudEA8oVGduMl3CWPWfDD",
+  "name": "Voynich_70v1+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1vAMJ0--Iqj0JwYJ-FVXptWaelEv4KTAj",
+  "name": "Voynich_70v1+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB535GN_026_F.tif"
+ },
+ {
+  "id": "14pwFzT4-eQ-9G7n_HkcJewEPtbfXgvOS",
+  "name": "Voynich_70v1+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1nyX4QbmvowXUo6D3opAS7y1xAt3uqb3A",
+  "name": "Voynich_70v1+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1otvVqLavn_Gvbb39HPCNP1CCn6HO0Mbt",
+  "name": "Voynich_70v1+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1pypIbvg2IZG76xJNkD66O-noIGg07Azi",
+  "name": "Voynich_70v1+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB570AM_035_F.tif"
+ },
+ {
+  "id": "17sqg4Nbf49d_Vkw7d3nzy5PLWCP46Dtw",
+  "name": "Voynich_70v1+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100890563,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1v05XxuIh8hevBocy9_Ui-iJSs-eUzLk4",
+  "name": "Voynich_70v1+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB625RD_028_F.tif"
+ },
+ {
+  "id": "1qIixg7KqU4xxLIkCu69lw7QXAwo8Nj2w",
+  "name": "Voynich_70v1+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1mM1h9ymikozScua35N5e-Y2Ly5ljuvNB",
+  "name": "Voynich_70v1+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB700IR_008_F.tif"
+ },
+ {
+  "id": "13xldyWYZX7DeyDuXvWhhg9_icK4R3Ger",
+  "name": "Voynich_70v1+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB735IR_009_F.tif"
+ },
+ {
+  "id": "11FOqTL3NIrbDGWRPuxS-EJ32kO8d2wuU",
+  "name": "Voynich_70v1+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1V3lpaLE4AEmu-T8uVBcIej3f2GrTJT57",
+  "name": "Voynich_70v1+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1yyITCuT13ljeXcHUc7PA5VFFXERiBRLf",
+  "name": "Voynich_70v1+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1F43YAQxypL7rbJK7eNypBs1mqB9APEz6",
+  "name": "Voynich_70v1+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100890527,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1_nh98JN6ESgGH3fQdCEgCRfqeblF_XVd",
+  "name": "Voynich_70v1+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100890556,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+MB940IR_012_F.tif"
+ },
+ {
+  "id": "12mATeyvdoYRo0zOLaXbNzxLKni3EjRng",
+  "name": "Voynich_70v1+TX450RB_039_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX450RB_039_F.tif"
+ },
+ {
+  "id": "1GK_K649OKEKYuqMzvtZvkTEstynxjlQs",
+  "name": "Voynich_70v1+TX535GN_040_F.tif",
+  "mime": "image/tiff",
+  "size": 100890528,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX535GN_040_F.tif"
+ },
+ {
+  "id": "1rqeNaJA3Uy54Jin34UiUTsFF4s1Uas8u",
+  "name": "Voynich_70v1+TX570AM_041_F.tif",
+  "mime": "image/tiff",
+  "size": 100890528,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX570AM_041_F.tif"
+ },
+ {
+  "id": "1B0Pt1QZPvTFeu2yqXx73H_s_ZM2nzEWH",
+  "name": "Voynich_70v1+TX625RD_042_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX625RD_042_F.tif"
+ },
+ {
+  "id": "1Dcuj2frRNBvm46HZZ_AyeqGeSBImie2M",
+  "name": "Voynich_70v1+TX700IR_043_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX700IR_043_F.tif"
+ },
+ {
+  "id": "1viZCDZGGBPNIETeTh8z6WuCD9tgN0GoV",
+  "name": "Voynich_70v1+TX780IR_044_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX780IR_044_F.tif"
+ },
+ {
+  "id": "116OGXWzQAZB5WqZS1IdHCapn2A17WWwi",
+  "name": "Voynich_70v1+TX870IR_045_F.tif",
+  "mime": "image/tiff",
+  "size": 100890526,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX870IR_045_F.tif"
+ },
+ {
+  "id": "1J7fq_XWqxcs7-b08SoSyGvSGg9NS1c70",
+  "name": "Voynich_70v1+TX940IR_046_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+TX940IR_046_F.tif"
+ },
+ {
+  "id": "18QEmPvwOruT8GPUaGxuLlerWXTP2kh8L",
+  "name": "Voynich_70v1+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1GGtFwFiCpOorIYG5OJ25BDyBjqXCkh3b",
+  "name": "Voynich_70v1+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1Yw-kwqvN9Efef31RIAhCu8ZgfxtnYcpK",
+  "name": "Voynich_70v1+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1pY8rUxBjfH2TayXF-P7MOkSnOoeayoh6",
+  "name": "Voynich_70v1+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1LGxeX5AjVqcFaFjheEsGrwrTery03xm2",
+  "name": "Voynich_70v1+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100890556,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1-RKmAvOlNtPMYHGuQh8lQebA479PS2hC",
+  "name": "Voynich_70v1+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1WxSC5fQuGJMCJA4cwImD1U1BQOli-Ul-",
+  "name": "Voynich_70v1+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1ML-E80B2a-Pg8k5eLnfqn7feFReT-qH4",
+  "name": "Voynich_70v1+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100890556,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "10A6oysovJ_sHuxYda94owvZUBgnAA1Az",
+  "name": "Voynich_70v1+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1MU3fWa-Kb7OagzJZsG4HmoqgTB-w3K0b",
+  "name": "Voynich_70v1+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_070v1/Voynich_70v1+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1HuOgt5DWmwbzx28hpbTwllBovxr_HdkT",
+  "name": "Voynich_071r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r"
+ },
+ {
+  "id": "1AVhb3F1VQ_OpqVB6kT-h9WYKIn5uqVmy",
+  "name": "Voynich_71r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1j3LKamyOzG9XVTo17JYlp53_5gAZ2dcx",
+  "name": "Voynich_71r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100298965,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1YHw3pOJJ2r8WPfBAfOeEm0TSXccZ8HPI",
+  "name": "Voynich_71r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1kyzYjpD7fv3sINkbOkQ7VvIMEycK5yGo",
+  "name": "Voynich_71r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1rihKtBINZgwEJj5nndM3_1I3rzsL97uI",
+  "name": "Voynich_71r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1KgPrdFFxMTY3pzloUqLx-cRNiNuxlafK",
+  "name": "Voynich_71r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1L3qu-egw8UyZQg-aD218xSujc8-JGKs2",
+  "name": "Voynich_71r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "11-fe3Dl9YPGkpFo8ooETBcOLm0ioC5y0",
+  "name": "Voynich_71r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1jQiRZ8DQkXkgFA1LgiL29kbxChvWhyBn",
+  "name": "Voynich_71r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "13ETFHagsJcAi2I8_ORNmRoT_kaleGEYI",
+  "name": "Voynich_71r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1G8Mso_QXWg-Bj0hxhwLrNvtkzwCj9YEu",
+  "name": "Voynich_71r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1yoRn0nl0TWlAIEa21hmEL6tPj--XVp_4",
+  "name": "Voynich_71r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1SoSFh2CaPqrwOWpbvXD7-DaYm2GDwRus",
+  "name": "Voynich_71r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1JlY3K2swQ_VnPrSP803m-glNU03-swds",
+  "name": "Voynich_71r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "17joRiR45MSwiv_KQaaYmCt4ao-10OJaT",
+  "name": "Voynich_71r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1TMZDBt5nsI9ynZIK9K3WjhR85ip6-xh9",
+  "name": "Voynich_71r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1kC4_Apg0kOHQoxj7kf5sJuMDg4ff2u5p",
+  "name": "Voynich_71r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1fnieKl3KRuGBDojU1rbTbpNpW0VChLYO",
+  "name": "Voynich_71r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1S2gJfjdbUrYjtMz_sNZksIv45452kAnG",
+  "name": "Voynich_71r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100890575,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1Gwve2unFOheQgeuS0_xIDctoWeh7xFV8",
+  "name": "Voynich_71r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "15h1V-2ceRrUT30jl6k5CETZ8axWMwhhr",
+  "name": "Voynich_71r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1TVr_8aSx7ZGz5qBWFGUKJ86YRRsU9XHM",
+  "name": "Voynich_71r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "14fcvKR5RJUR16shOwp4WcLspHYyrf70M",
+  "name": "Voynich_71r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1Qr5BXl2y4pjULcL8a4arQtZmEMWEDh62",
+  "name": "Voynich_71r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1f0zWimHnOY8bNaIJegiZMxoTo6uNKcf8",
+  "name": "Voynich_71r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1qm1E5-Bg2wETvGDXiPy9TqPWQnKIZiWB",
+  "name": "Voynich_71r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "15P4hBYzRgD8bE_RWsQHvuLpC51qIcRNN",
+  "name": "Voynich_71r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1Xa-J2CrI5efyf0f34v6_l6eJn8Ye0432",
+  "name": "Voynich_71r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1cq6uaCYVLLaTiIB9gOSbMZXvfP4D8UIw",
+  "name": "Voynich_71r+TX450RB_039_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX450RB_039_F.tif"
+ },
+ {
+  "id": "1IDs6jW1fC1Xh_WNtpjbKWuxmwVwgIRuo",
+  "name": "Voynich_71r+TX535GN_040_F.tif",
+  "mime": "image/tiff",
+  "size": 100298976,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX535GN_040_F.tif"
+ },
+ {
+  "id": "1LOt0bKHrjbrCYpz3pgF7enf92ZzFJvix",
+  "name": "Voynich_71r+TX570AM_041_F.tif",
+  "mime": "image/tiff",
+  "size": 100298964,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX570AM_041_F.tif"
+ },
+ {
+  "id": "126rPYR1ifk7_fHEez6KMa-wvWWm6Ice2",
+  "name": "Voynich_71r+TX625RD_042_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX625RD_042_F.tif"
+ },
+ {
+  "id": "1zypU1kyfrn63TkMjjykUZjfC5d8ZLLsG",
+  "name": "Voynich_71r+TX700IR_043_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX700IR_043_F.tif"
+ },
+ {
+  "id": "1ZFq7XkObsixzKv8C_yuwKHVRR5jItuBP",
+  "name": "Voynich_71r+TX780IR_044_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX780IR_044_F.tif"
+ },
+ {
+  "id": "1fUf6KMV-QfZI4ZFjD8GlAdElvHa4-ziy",
+  "name": "Voynich_71r+TX870IR_045_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX870IR_045_F.tif"
+ },
+ {
+  "id": "1A3N4CptXBjqMs2B4bQ5jv9tSMyLNni3N",
+  "name": "Voynich_71r+TX940IR_046_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+TX940IR_046_F.tif"
+ },
+ {
+  "id": "1dKsPWGs3ozZag00ZVAToC_IEEIQdn5q1",
+  "name": "Voynich_71r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1cVdN9dB9NRgOh60Hsy39vD-tTQCr5rNs",
+  "name": "Voynich_71r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1jmpa3V4tgCQBSpoDhNXOwjPKd42zGx3U",
+  "name": "Voynich_71r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100298989,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1EZzo9I0ZXxVZUG0WiYide-wO8OzTtneF",
+  "name": "Voynich_71r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1USSx7grIGd2-3ZmAjgsAZl4nvlF8MjnD",
+  "name": "Voynich_71r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1JXedmSo9WyXOqSFfLRiDfMVYCcRrq7iq",
+  "name": "Voynich_71r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1W3k438uQN3w6nTaWJjYODqGr905S48jE",
+  "name": "Voynich_71r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1Wo9tZXgVQssnBumrtHfkBt1gA2NWGp8O",
+  "name": "Voynich_71r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1tXzo2RUXTRCqDwCzApeoSBkjwbYcjM5j",
+  "name": "Voynich_71r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1RJM2XOg6ZR7-TLtIIpHP6RMRGkWzmeJb",
+  "name": "Voynich_71r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_071r/Voynich_71r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "115DGi3U1eBrwPXxHArmS9wJFoLOY3J9S",
+  "name": "Voynich_093r",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r"
+ },
+ {
+  "id": "14KjlCUCKnH5BogkvKR4SYr9s9RpZ-Cl0",
+  "name": "Voynich_93r+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1Via6hwIYoA2rwFaSc8VXHMBEi3igO6BB",
+  "name": "Voynich_93r+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100890541,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1zoYC5dSLIN3ldmbNVST9cRgqATgFSexe",
+  "name": "Voynich_93r+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100890541,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB365UV_037_F.tif"
+ },
+ {
+  "id": "11NzQDySptToB8z-6KdYEF0QayIX8gX5L",
+  "name": "Voynich_93r+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1EFcXMQuVLP6YShp-31a0oGTQa_6cNiiI",
+  "name": "Voynich_93r+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100890551,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1W2j_-LJ1N7LhJ8vviSKSFkavwRaRuBWv",
+  "name": "Voynich_93r+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1rsE5RAcLNdQCA0hjBfaiW52XEqDzFaVL",
+  "name": "Voynich_93r+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1XzrtQhniSR6R9UMR3U_iXGMRsA2yzTOk",
+  "name": "Voynich_93r+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1eYm2XueIOm3V2Wc-4p0hNz6xNZ9V2wzd",
+  "name": "Voynich_93r+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100890551,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1H7HB9cl_kjzXSCBOaqPGrKEk0UNn03cy",
+  "name": "Voynich_93r+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1bl6OnOwkwUUFLJT6PB0r93eiaqkS5c_f",
+  "name": "Voynich_93r+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1Rtnwd6sxPeBLbBcljrHRlWnnFB7aVRMw",
+  "name": "Voynich_93r+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100890551,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1KTufIE_9RCa3YA7cD9EymLrYhyYJUSrW",
+  "name": "Voynich_93r+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1ru1lUOZlOjMXqsgOqvb7fMoV60q1uMtX",
+  "name": "Voynich_93r+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB535GN_026_F.tif"
+ },
+ {
+  "id": "1mn4RNdDcXujM-YUsvRh_PSpYwu9ltxbb",
+  "name": "Voynich_93r+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1fdO02GLHhKFew13f03IQ7oWXZMuqd8A9",
+  "name": "Voynich_93r+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1xR_gRjch1ySMxfD4FWIOrY4M9rZxa80l",
+  "name": "Voynich_93r+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1iJ6Qwvq_n1hoMq_92uHWbIvmPdBWRFF_",
+  "name": "Voynich_93r+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1hzid7_Jdq-EPlk3qVcusefeYS8RZDWyu",
+  "name": "Voynich_93r+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100890563,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1Gx_0h4HzUlZOgrFUG5FdYbnB-yeXt2Fx",
+  "name": "Voynich_93r+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB625RD_028_F.tif"
+ },
+ {
+  "id": "11II1uQfsS19YzEKzJS72h_pPoRxRZsJC",
+  "name": "Voynich_93r+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB625RD_036_F.tif"
+ },
+ {
+  "id": "14kr-zPrZXk9iXHmoSOA27lS6kaG4Fik-",
+  "name": "Voynich_93r+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB700IR_008_F.tif"
+ },
+ {
+  "id": "16Nmy3Rz_u1JhORw26L1kmB-64PHRytA1",
+  "name": "Voynich_93r+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1m3uVy9OzYM8-LzjxvaKuZFKHF74CY_-I",
+  "name": "Voynich_93r+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1xyt1cX084BDUdEZnZjvAKqXD-kEBynh4",
+  "name": "Voynich_93r+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB870IR_011_F.tif"
+ },
+ {
+  "id": "136awsbKvix1OLhvOx7rKCEgF3QWZq8_1",
+  "name": "Voynich_93r+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1HxFrfM7E-_y3nSxXRTLLY8v_qQ6ZfbYJ",
+  "name": "Voynich_93r+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1UrqIGAXCz7WbwEAruUsW_vKH5CFyvI_l",
+  "name": "Voynich_93r+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1-AEWEdcSWIYZmBQh5VpcvcMhEnZyS83R",
+  "name": "Voynich_93r+TX450RB_039_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX450RB_039_F.tif"
+ },
+ {
+  "id": "1NNUtkaR-ADS8ZUmW78VPp8RQMdRNt8OH",
+  "name": "Voynich_93r+TX535GN_040_F.tif",
+  "mime": "image/tiff",
+  "size": 100890540,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX535GN_040_F.tif"
+ },
+ {
+  "id": "1pmkZXP27CdBHSCKgRP2qhU89-PmvKAzR",
+  "name": "Voynich_93r+TX570AM_041_F.tif",
+  "mime": "image/tiff",
+  "size": 100890540,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX570AM_041_F.tif"
+ },
+ {
+  "id": "1oEf3qV8gc1qDDQCQjt3i62GO7WT_ap3v",
+  "name": "Voynich_93r+TX625RD_042_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX625RD_042_F.tif"
+ },
+ {
+  "id": "1zIa_ufWGygPw3aG9g9SoYPnEuLYvSpKK",
+  "name": "Voynich_93r+TX700IR_043_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX700IR_043_F.tif"
+ },
+ {
+  "id": "1MdzrKfyuqob01hnsVBKr01IEss4ot4EI",
+  "name": "Voynich_93r+TX780IR_044_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX780IR_044_F.tif"
+ },
+ {
+  "id": "1HelLf7Hss_BRK3wnPM6__BbXtwMAziVu",
+  "name": "Voynich_93r+TX870IR_045_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX870IR_045_F.tif"
+ },
+ {
+  "id": "16XHuFd-ZrKRo2Uc2HTZ-Xf_nX4Ime97_",
+  "name": "Voynich_93r+TX940IR_046_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+TX940IR_046_F.tif"
+ },
+ {
+  "id": "1lJmnRiFv2YiepKrKF0vlvcPbfc26VSRV",
+  "name": "Voynich_93r+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1rR1GqjFHdHCoyJAzOozMqv3GlzpfCfBR",
+  "name": "Voynich_93r+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1lFUmbhZsggjGQCDlVY4WP52a_SFjvkoG",
+  "name": "Voynich_93r+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1kFzbKmxeHgo4WkNnR6ASVHiHheLS2m-R",
+  "name": "Voynich_93r+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1C56vkeCvpZ1GORRgHoakWyOVHs3UDVyo",
+  "name": "Voynich_93r+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "189IURBiAri7COKbd5f10vETWNO71tozv",
+  "name": "Voynich_93r+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1gQfR7scihw5AOF5POPw50BzeDNYBuCgf",
+  "name": "Voynich_93r+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1tGGVglC-9p4D1H-cb3t5SP6wsU9gmmJr",
+  "name": "Voynich_93r+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1jbDDNU6susiR-clOuOyo0RibsgO0J_bi",
+  "name": "Voynich_93r+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1NH5gE6a2NeLSeFtWgm6yO9is3AP_YaR5",
+  "name": "Voynich_93r+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_093r/Voynich_93r+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1ojkY9onbbxIzUPR7bPKrh0c2pPkk--38",
+  "name": "Voynich_102v1",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1"
+ },
+ {
+  "id": "1He0jkAeoD8jBpyr04szP2WP7cC5lsBQn",
+  "name": "Voynich_102v1+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB365UV_007_F.tif"
+ },
+ {
+  "id": "1LDf_P7CeDrnGuxkfHhtFjgmxKN9KL2M-",
+  "name": "Voynich_102v1+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1xC0e96M36mKbKJm4cyzqY-J2C-0bmm8C",
+  "name": "Voynich_102v1+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100890553,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1uKrzlCvh-1rdIUBEmwjjUgAxf46B-zMp",
+  "name": "Voynich_102v1+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB450RB_001_F.tif"
+ },
+ {
+  "id": "194KXhFcZ7MobCPTbwZz_IWmp0EgTxunK",
+  "name": "Voynich_102v1+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB450RB_023_F.tif"
+ },
+ {
+  "id": "19ZSrAz6fZvtQWiXwXKBe0aiICccClQRj",
+  "name": "Voynich_102v1+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB450RB_031_F.tif"
+ },
+ {
+  "id": "1cyVmufH-5CPEM1G8-hoEFubNuu7_6JOd",
+  "name": "Voynich_102v1+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1TIu0KXbm3kPJLZ8hfUO4em_VoxdIafwA",
+  "name": "Voynich_102v1+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1k5S1HeEqnkyHvqDRdvOwTdWQL63ygmvb",
+  "name": "Voynich_102v1+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100890551,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1W_aajwPK3Tr4PnbQTlMpaJjf4GKywLsv",
+  "name": "Voynich_102v1+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1Lg9YVJ1-2BEhTSzg-X3IzuMELBuAGhRq",
+  "name": "Voynich_102v1+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100890551,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB505CN_025_F.tif"
+ },
+ {
+  "id": "138QJdXWHqHblstlR1-yMczgkB1QDct8B",
+  "name": "Voynich_102v1+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1r-lobt_D7GxdUhNAolTDtO14a8iZk18Z",
+  "name": "Voynich_102v1+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1j0m0uz7W0sMNpZSqJ0l8JMRsk5CDz1Go",
+  "name": "Voynich_102v1+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB535GN_026_F.tif"
+ },
+ {
+  "id": "1_oB6SSyvAk5OT5TYYvSEub-kv_BQKKTW",
+  "name": "Voynich_102v1+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1YtmbQgwJZ9ezb042C4boByfkvY9hMjmP",
+  "name": "Voynich_102v1+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB570AM_005_F.tif"
+ },
+ {
+  "id": "1ipIFjVi6e9NC2SRbT7kvVKktYLkqOTXu",
+  "name": "Voynich_102v1+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1igprSXehz9G0e44aMFxYiE1pfZPyInKq",
+  "name": "Voynich_102v1+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB570AM_035_F.tif"
+ },
+ {
+  "id": "10yVTLuPTXKVlMti6BfEPLPxwSSIwYonK",
+  "name": "Voynich_102v1+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100890575,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1d7PonyB-_BiaQvOkCzXQeNN-cy5bQKwK",
+  "name": "Voynich_102v1+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB625RD_028_F.tif"
+ },
+ {
+  "id": "12lZRD-1eIwgTi2u0Dja3RRJN8gL_uZ0O",
+  "name": "Voynich_102v1+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1ddYYw-igpKZGKwLoaSvfP4krPHOUPsCI",
+  "name": "Voynich_102v1+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1XLaHTEXLVw5IG6dMfE3VpcH9lTbwpxOp",
+  "name": "Voynich_102v1+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1M20vpCelWhcmREXUN1znAPLS_JIIBqYm",
+  "name": "Voynich_102v1+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1yWtBx80yNCwZGLIMK3N4dQabIlHavoax",
+  "name": "Voynich_102v1+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1Bmdrarve1tL0imGfW9H9ACh1-89K1FQB",
+  "name": "Voynich_102v1+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1yo5MnwXZsRZd0kMuFoIGw7JcdylwB-db",
+  "name": "Voynich_102v1+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100890539,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1HumGwvBZo1ow8o-FiF23QNc8cFdC9mzv",
+  "name": "Voynich_102v1+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1EGW8nCI0PiDZBEnmoSypeszsvj8VpSoB",
+  "name": "Voynich_102v1+TX450RB_039_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX450RB_039_F.tif"
+ },
+ {
+  "id": "19TZLMu7q6ulea6PugZwsseaokAYGHgO3",
+  "name": "Voynich_102v1+TX535GN_040_F.tif",
+  "mime": "image/tiff",
+  "size": 100890552,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX535GN_040_F.tif"
+ },
+ {
+  "id": "1rK14GejaT07-S0YO_yXErLObuPNFMbLQ",
+  "name": "Voynich_102v1+TX570AM_041_F.tif",
+  "mime": "image/tiff",
+  "size": 100890552,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX570AM_041_F.tif"
+ },
+ {
+  "id": "1C1edj3uy9G5cYtDTzas6nNULzdYDgvOr",
+  "name": "Voynich_102v1+TX625RD_042_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX625RD_042_F.tif"
+ },
+ {
+  "id": "1ZcIIKWm1rUd7YpwZm98F5riMOey6Yjid",
+  "name": "Voynich_102v1+TX700IR_043_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX700IR_043_F.tif"
+ },
+ {
+  "id": "1Z9aDh5x8q5XgX043efSDifHm9X1WW8Ui",
+  "name": "Voynich_102v1+TX780IR_044_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX780IR_044_F.tif"
+ },
+ {
+  "id": "1ju0Oynuj3zPmd3Sm12msVRUojVzK201X",
+  "name": "Voynich_102v1+TX870IR_045_F.tif",
+  "mime": "image/tiff",
+  "size": 100890550,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX870IR_045_F.tif"
+ },
+ {
+  "id": "1JcMxAe4xQmTs4AFV868o3qmTi439ebIY",
+  "name": "Voynich_102v1+TX940IR_046_F.tif",
+  "mime": "image/tiff",
+  "size": 100890538,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+TX940IR_046_F.tif"
+ },
+ {
+  "id": "1iX0JGAHLORhXsbroZ9jeD76eEbY57qrc",
+  "name": "Voynich_102v1+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1sfXCkbthtGYlZIDQHqDc25wUG4jh9VwA",
+  "name": "Voynich_102v1+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1tOlY2_wUYwbZm0Xio4gB7D6AlES3ll38",
+  "name": "Voynich_102v1+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1ka095ylVz5ULVXBJD3w8vnDNokAgY7fn",
+  "name": "Voynich_102v1+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "1gtyr2G9VmiCXD3XN849EEXH6_liTnxMx",
+  "name": "Voynich_102v1+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1BU0hfqnjKjZE2yOBPwlMBXT8pclFMnqJ",
+  "name": "Voynich_102v1+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "19VF7LJ375pGX4uhXHks8q9S4j1_2X-mX",
+  "name": "Voynich_102v1+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1nXr-f54w4ogLWoNfilCnNaWrFFHYiC8u",
+  "name": "Voynich_102v1+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "1_kdx09hmdbMnCF4tMfUKAFDPvIQg4zlw",
+  "name": "Voynich_102v1+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "1C1L73hhSEac7rqIa4QABkgiI9Ihb9Rgc",
+  "name": "Voynich_102v1+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_102v1/Voynich_102v1+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "18qEY-s6_y0DvVqPPEsr4B8qfsGpsTdC8",
+  "name": "Voynich_116v",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v"
+ },
+ {
+  "id": "1fFFH6lVG7UgwSj49CdI_JqsBHdhplnQX",
+  "name": "Voynich_116v+MB365UV_007_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB365UV_007_F.tif"
+ },
+ {
+  "id": "12txJIKIYVWSmaTrqX9KThj8fRMwtJQtE",
+  "name": "Voynich_116v+MB365UV_029_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB365UV_029_F.tif"
+ },
+ {
+  "id": "1n_woSHJebH1oPN67y5a5mAxao-QWtAlf",
+  "name": "Voynich_116v+MB365UV_037_F.tif",
+  "mime": "image/tiff",
+  "size": 100298977,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB365UV_037_F.tif"
+ },
+ {
+  "id": "1BM3_Cr392BPkrHKZ1FQLXUGtp6EkQLPI",
+  "name": "Voynich_116v+MB450RB_001_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB450RB_001_F.tif"
+ },
+ {
+  "id": "1FZX6evTcw3PF_rBn-xM9d4EUUEccbFRw",
+  "name": "Voynich_116v+MB450RB_023_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB450RB_023_F.tif"
+ },
+ {
+  "id": "1TvmuNyFA5CXbh6GKkZtzTJF3-ixqErQF",
+  "name": "Voynich_116v+MB450RB_031_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB450RB_031_F.tif"
+ },
+ {
+  "id": "14u86TZmNe9y2hF5EecO6Q1qZkx9hmCjo",
+  "name": "Voynich_116v+MB470LB_002_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB470LB_002_F.tif"
+ },
+ {
+  "id": "1Ztu47277GrO8Hr-CreqsPmffSRy_kMIi",
+  "name": "Voynich_116v+MB470LB_024_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB470LB_024_F.tif"
+ },
+ {
+  "id": "1-MpUBMERJ0PtF53I5KKYOPynRglv9gCe",
+  "name": "Voynich_116v+MB470LB_032_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB470LB_032_F.tif"
+ },
+ {
+  "id": "1-Lu1UZYXpj1megBz_PMtz7P5n_DYqYoE",
+  "name": "Voynich_116v+MB505CN_003_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB505CN_003_F.tif"
+ },
+ {
+  "id": "1lfGGQbaUq1w6Yp7oN09Ls4jzA8rPk10K",
+  "name": "Voynich_116v+MB505CN_025_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB505CN_025_F.tif"
+ },
+ {
+  "id": "1AHI5_aOvAovWIaXnPMPCWxRrfS4FBIe_",
+  "name": "Voynich_116v+MB505CN_033_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB505CN_033_F.tif"
+ },
+ {
+  "id": "1g42uO4dKjR4upi-JH3lKRShlBG0iia5D",
+  "name": "Voynich_116v+MB535GN_004_F.tif",
+  "mime": "image/tiff",
+  "size": 100890577,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB535GN_004_F.tif"
+ },
+ {
+  "id": "1j8nQQRNW1IkeHBXh4RqFjqmGrVnI2c_T",
+  "name": "Voynich_116v+MB535GN_026_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB535GN_026_F.tif"
+ },
+ {
+  "id": "1d4YV8-6G3OXkkbtNWoVwUAn6f1YgFwB-",
+  "name": "Voynich_116v+MB535GN_034_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB535GN_034_F.tif"
+ },
+ {
+  "id": "1EEY3_zWZOnb6yNQsCh_aF0-gREbzifQx",
+  "name": "Voynich_116v+MB570AM_005_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB570AM_005_F.tif"
+ },
+ {
+  "id": "18M8HN4-eCS5arrmG4OKHgSFXw9i874w5",
+  "name": "Voynich_116v+MB570AM_027_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB570AM_027_F.tif"
+ },
+ {
+  "id": "1-oImWbA46k49Tc5GBdHl9wb0nHPL87vE",
+  "name": "Voynich_116v+MB570AM_035_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB570AM_035_F.tif"
+ },
+ {
+  "id": "1NK4cOby79jgWBomBzLHFStT4Bcx7xr3Z",
+  "name": "Voynich_116v+MB625RD_006_F.tif",
+  "mime": "image/tiff",
+  "size": 100890575,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB625RD_006_F.tif"
+ },
+ {
+  "id": "1u5SxYcl0ZuHpEwi1qiPDhTZOszoPD8mv",
+  "name": "Voynich_116v+MB625RD_028_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB625RD_028_F.tif"
+ },
+ {
+  "id": "1CYMT0do7M8SuTEQkNGJoLobJNJXGfoU_",
+  "name": "Voynich_116v+MB625RD_036_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB625RD_036_F.tif"
+ },
+ {
+  "id": "1E0Tcgm7B8nZErRlvCAATO0bDlSRPz2Xz",
+  "name": "Voynich_116v+MB700IR_008_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB700IR_008_F.tif"
+ },
+ {
+  "id": "1nW88TTTtClgwMzJ2mbLAHTfN_DWL2G6t",
+  "name": "Voynich_116v+MB735IR_009_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB735IR_009_F.tif"
+ },
+ {
+  "id": "1jcGlP8aUmHxtE6_E4o_qXfNSUZZvtF9L",
+  "name": "Voynich_116v+MB780IR_010_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB780IR_010_F.tif"
+ },
+ {
+  "id": "1bLj_i2DWej_n7efvD66KTlLhEiW9A4Pb",
+  "name": "Voynich_116v+MB870IR_011_F.tif",
+  "mime": "image/tiff",
+  "size": 100890565,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB870IR_011_F.tif"
+ },
+ {
+  "id": "1MefC5nb_l-HSUAUmWf8XFsEZngyO2WJd",
+  "name": "Voynich_116v+MB870IR_030_F.tif",
+  "mime": "image/tiff",
+  "size": 100298975,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB870IR_030_F.tif"
+ },
+ {
+  "id": "1sMdyqha15DCv0NzgViQTyvsDUWdlvH9y",
+  "name": "Voynich_116v+MB870IR_038_F.tif",
+  "mime": "image/tiff",
+  "size": 100298963,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB870IR_038_F.tif"
+ },
+ {
+  "id": "1duzrV74dw0E3TjmPYZOfG6c3QXzoDuzp",
+  "name": "Voynich_116v+MB940IR_012_F.tif",
+  "mime": "image/tiff",
+  "size": 100890580,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+MB940IR_012_F.tif"
+ },
+ {
+  "id": "1D3NzXyalp0eREkkObOhnxED5VHhit6Hu",
+  "name": "Voynich_116v+TX450RB_039_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX450RB_039_F.tif"
+ },
+ {
+  "id": "1YMyjHSfmW_ztVkKNRCKuPROloR-ta8n1",
+  "name": "Voynich_116v+TX535GN_040_F.tif",
+  "mime": "image/tiff",
+  "size": 100298976,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX535GN_040_F.tif"
+ },
+ {
+  "id": "1KiQTQxNmwcpTe3cTHhp57Fkrg-nzYRmN",
+  "name": "Voynich_116v+TX570AM_041_F.tif",
+  "mime": "image/tiff",
+  "size": 100298976,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX570AM_041_F.tif"
+ },
+ {
+  "id": "1ReRMPHVteHqaLi9ovdiQ8tbuvCBNs-XX",
+  "name": "Voynich_116v+TX625RD_042_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX625RD_042_F.tif"
+ },
+ {
+  "id": "1YHlfgAIaZyERsN1EfkfoEr4vnWR27y0f",
+  "name": "Voynich_116v+TX700IR_043_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX700IR_043_F.tif"
+ },
+ {
+  "id": "1yEXm-Kmm8yIyutGUokcltCjpVLi-kj-9",
+  "name": "Voynich_116v+TX780IR_044_F.tif",
+  "mime": "image/tiff",
+  "size": 100298974,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX780IR_044_F.tif"
+ },
+ {
+  "id": "1XFBnhb0R-juSFds9T27MLOrMh5Hvw8kw",
+  "name": "Voynich_116v+TX870IR_045_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX870IR_045_F.tif"
+ },
+ {
+  "id": "1i8m_PULtBHNpfknm1oKda4l3Qf26KyLL",
+  "name": "Voynich_116v+TX940IR_046_F.tif",
+  "mime": "image/tiff",
+  "size": 100298962,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+TX940IR_046_F.tif"
+ },
+ {
+  "id": "1KlzDv_u8SgiaRY1GsgS7g-Jl88UFsHCj",
+  "name": "Voynich_116v+WBRBB47_018_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBRBB47_018_F.tif"
+ },
+ {
+  "id": "1rcgIzvqD-_VFM0NNrLSzR1aisnlWHaSV",
+  "name": "Voynich_116v+WBRBG58_016_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBRBG58_016_F.tif"
+ },
+ {
+  "id": "1HVH1qU_08jHsdeSGR7ZdUOK7ymdASYXj",
+  "name": "Voynich_116v+WBRBO22_021_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBRBO22_021_F.tif"
+ },
+ {
+  "id": "1zb5_Fx_ek0kAUQPRm_Ko7ejN4IsphqmF",
+  "name": "Voynich_116v+WBRBR25_014_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBRBR25_014_F.tif"
+ },
+ {
+  "id": "123DDT49JRH83H8egAGB29ydrNiBXVMKZ",
+  "name": "Voynich_116v+WBUVB47_017_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBUVB47_017_F.tif"
+ },
+ {
+  "id": "1mWUgOqH_Ez2VYeXtglKH3pT2GDKquuMP",
+  "name": "Voynich_116v+WBUVG58_015_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBUVG58_015_F.tif"
+ },
+ {
+  "id": "1ywLuFxBUmeyaEQvLZrAs3F-RQj5vuRVQ",
+  "name": "Voynich_116v+WBUVO22_020_F.tif",
+  "mime": "image/tiff",
+  "size": 100298992,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBUVO22_020_F.tif"
+ },
+ {
+  "id": "1SVJq0K_U7du4ufV6QrNybGR9ueNBOb3w",
+  "name": "Voynich_116v+WBUVR25_013_F.tif",
+  "mime": "image/tiff",
+  "size": 100890568,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBUVR25_013_F.tif"
+ },
+ {
+  "id": "111WyehzhwPuJ2vlsaPzoqOyxZtNKDVIL",
+  "name": "Voynich_116v+WBUVUVB_022_F.tif",
+  "mime": "image/tiff",
+  "size": 100299001,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBUVUVB_022_F.tif"
+ },
+ {
+  "id": "15AUFF6yeUbzFHkI-AN-hXvUGozcZAQtb",
+  "name": "Voynich_116v+WBUVUVP_019_F.tif",
+  "mime": "image/tiff",
+  "size": 100299004,
+  "path": "Raw TIFFs (not readable by most image viewers)/Voynich_116v/Voynich_116v+WBUVUVP_019_F.tif"
+ },
+ {
+  "id": "1to9QOXNrSfIUITnogjkZSTy8zN553OGi",
+  "name": "RGB_true_color_JPEG",
+  "mime": "application/vnd.google-apps.folder",
+  "size": null,
+  "path": "RGB_true_color_JPEG"
+ },
+ {
+  "id": "13I4C7wIc49UVgaVySHTuVhrl62RkHTYs",
+  "name": "Voynich_08r_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2894937,
+  "path": "RGB_true_color_JPEG/Voynich_08r_PSC.jpg"
+ },
+ {
+  "id": "1mYb8DqtiGTYxL6JiGu4cTuRZxsCGUJu3",
+  "name": "Voynich_70v1_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2888714,
+  "path": "RGB_true_color_JPEG/Voynich_70v1_PSC.jpg"
+ },
+ {
+  "id": "1_L3YY0vhk1LTFVeSh1ZEy_cXgohs_WvD",
+  "name": "Voynich_71r_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2782671,
+  "path": "RGB_true_color_JPEG/Voynich_71r_PSC.jpg"
+ },
+ {
+  "id": "1mqOwD-qwBPZXY5WIhGdDNJz_0SKnRzcG",
+  "name": "Voynich_93r_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2637655,
+  "path": "RGB_true_color_JPEG/Voynich_93r_PSC.jpg"
+ },
+ {
+  "id": "1aIZZFSwdpEwm0P5rMQmVjnV56i6nkRV0",
+  "name": "Voynich_102v1_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2980144,
+  "path": "RGB_true_color_JPEG/Voynich_102v1_PSC.jpg"
+ },
+ {
+  "id": "17hqCyh3kaBU_7Twa0N2VKRZjqfmddFVL",
+  "name": "Voynich_116v_PSC.jpg",
+  "mime": "image/jpeg",
+  "size": 2474519,
+  "path": "RGB_true_color_JPEG/Voynich_116v_PSC.jpg"
+ },
+ {
+  "id": "1nzKNlV2BqCEz3VvheAFZ_4IULFwLExng",
+  "name": "READ ME.pdf",
+  "mime": "application/pdf",
+  "size": 58338,
+  "path": "READ ME.pdf"
+ }
+]

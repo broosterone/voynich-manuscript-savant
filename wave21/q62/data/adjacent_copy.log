@@ -1,0 +1,32 @@
+ZL reference: {'s_dep': 0.1853, 'register_v': 0.1128, 'repetition': 1.2929, 'words': 35075, 'types': 7260, 'ttr': 4.8313, 'hapax': 0.6899, 'mean_len': 5.0044, 'existing_share': 0.9916}
+copy p=0.00  S_dep -0.0017 [-0.0022,-0.0010]  hapax 0.3965  TTR 6.837  repet 0.905  V 0.0160  exist 1.000
+copy p=0.02  S_dep -0.0019 [-0.0025,-0.0006]  hapax 0.4408  TTR 6.407  repet 0.896  V 0.0163  exist 0.989
+copy p=0.05  S_dep -0.0021 [-0.0037,-0.0005]  hapax 0.4911  TTR 5.873  repet 0.886  V 0.0164  exist 0.973
+copy p=0.08  S_dep -0.0019 [-0.0028,-0.0007]  hapax 0.5318  TTR 5.447  repet 0.875  V 0.0201  exist 0.957
+copy p=0.12  S_dep -0.0006 [-0.0031,+0.0009]  hapax 0.5795  TTR 4.905  repet 0.858  V 0.0209  exist 0.933
+copy p=0.20  S_dep +0.0022 [+0.0002,+0.0036]  hapax 0.6482  TTR 4.119  repet 0.811  V 0.0277  exist 0.885
+copy p=0.40  S_dep +0.0111 [+0.0099,+0.0131]  hapax 0.7274  TTR 2.984  repet 0.717  V 0.0534  exist 0.759
+agree p=0.00  S_dep -0.0020 [-0.0025,-0.0014]  hapax 0.3947  TTR 6.875  repet 0.910  V 0.0141  exist 1.000
+agree p=0.10  S_dep +0.0024 [+0.0010,+0.0043]  hapax 0.4765  TTR 5.819  repet 0.927  V 0.0169  exist 0.961
+agree p=0.25  S_dep +0.0155 [+0.0145,+0.0167]  hapax 0.5391  TTR 4.982  repet 0.958  V 0.0163  exist 0.901
+agree p=0.50  S_dep +0.0562 [+0.0496,+0.0615]  hapax 0.5971  TTR 4.239  repet 1.008  V 0.0191  exist 0.802
+agree p=1.00  S_dep +0.2214 [+0.2150,+0.2272]  hapax 0.6536  TTR 3.638  repet 1.107  V 0.0244  exist 0.600
+checks: {
+ "copy": {
+  "P8_control_zero": true,
+  "P8_effect_04": false,
+  "P9_closable_le_012": false,
+  "P11_no_joint_solution": true,
+  "p_star": null
+ },
+ "agree": {
+  "P12_control_zero": true,
+  "P12_effect_q1": true,
+  "P14_ttr_le_460_q1": true,
+  "P14_existing_lt_075_q1": true,
+  "P15_no_joint_solution": true,
+  "q_star": 1.0,
+  "P13_spearman": 0.9999999999999999,
+  "P13_confirmed": true
+ }
+}

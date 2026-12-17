@@ -1,0 +1,135 @@
+# Veille : travaux récents sur le déchiffrement de textes inconnus et sur le Voynich
+
+Décembre 2026. Relevé fait à la demande d'Alex, pour savoir s'il existe une meilleure technique pour déchiffrer le manuscrit, ou pour montrer qu'il n'est pas déchiffrable.
+
+**Ce relevé repose sur des résumés de recherche et sur les pages d'accueil de quatre dépôts GitHub.** Les articles eux-mêmes n'ont pas pu être ouverts depuis cette session (arxiv.org et frontiersin.org ne sont pas accessibles). Rien ici n'a été reproduit. Chaque affirmation est à vérifier à la source avant d'être citée.
+
+## Réponse courte
+
+- **Aucune technique publiée ne déchiffre un texte sans point d'appui.** Les méthodes qui ont réussi sur des écritures perdues ont toutes besoin d'une langue apparentée connue.
+- **Personne n'a prouvé que le Voynich est vide de sens**, et les travaux de 2026 expliquent pourquoi : les statistiques ne distinguent pas un chiffre d'un charabia.
+- **Les travaux indépendants de 2026 arrivent au même point que ce dépôt** : les chiffres simples sont écartés avec des tests puissants, les chiffres « bavards » ne sont pas testables à l'aveugle, et aucun générateur ne reproduit les effets de ligne ni la queue du vocabulaire.
+
+## Déchiffrement d'écritures inconnues en général
+
+| Travail | Ce qu'il fait | Ce qu'il lui faut |
+|---|---|---|
+| Luo et coll., *Neural Decipherment via Minimum-Cost Flow* (ougaritique, linéaire B) | apparie les mots d'une langue perdue à ceux d'une langue connue | un corpus dans une langue apparentée connue |
+| Tamburini, *Frontiers in AI*, 2025 | optimisation combinatoire par recuit couplé ; signes nuls, un-vers-plusieurs et plusieurs-vers-un | une langue apparentée ; testé sur le gotique, l'ougaritique et l'ibère |
+| Shih et coll., arXiv 2501.17785, 2025 | évalue les grands modèles de langue sur des écritures rares | les modèles échouent nettement sur le méroïtique |
+
+Le moteur de Luo a déjà été exécuté ici (phases 50 et 51). Le recuit de Tamburini est de la même famille que les solveurs de décembre. Aucune de ces méthodes ne s'applique tant que la langue du Voynich est inconnue.
+
+## Travaux de 2025–2026 sur le Voynich
+
+**Tests calibrés et contrôles**
+
+- **Zhang et Sheng, arXiv 2610.34499.** Une forêt aléatoire sépare charabia et prose (AUC 0,985) et classe le manuscrit comme charabia avec une probabilité de 0,71. Mais elle classe aussi comme charabia 53 textes chiffrés sur 54. Conclusion des auteurs, d'après les résumés : les statistiques de mots ne peuvent pas trancher.
+- **Frostbyrne, `voynich-testbench` (GitHub, prépublication Zenodo).** Tests de déchiffrabilité préenregistrés, avec courbes de puissance sur chiffres plantés.
+  - L'ordre du texte de référence décide du résultat : contre un hasard d'ordre 3, la détection d'un chiffre planté tombe à 6 %.
+  - Les chiffres de type Naibbe ne sont pas trouvés par une attaque à l'aveugle jusqu'à 20 000 unités ; l'obstacle est le découpage, pas les homophones.
+  - Sur le manuscrit : 3 tests sur 208 passent la correction, aucun ne se reproduit.
+  - Aucun générateur ni aucune langue ne reproduit les effets de position dans la ligne.
+- **Tessio22, `voynich-statistical-tests` (GitHub, produit par Claude, novembre 2026).** Douze familles d'hypothèses écartées avec contrôles positifs, sur 15 langues. Deux observations nouvelles :
+  - une ligne se comporte comme un vers : la fin d'un mot prédit le début du suivant dans la ligne, pas à travers un saut de ligne ;
+  - en fusionnant des signes interchangeables (`iin`/`in`/`ir`/`r`/`l`, `k`/`t`, `ch`/`sh`, `d`/`s`), la dépendance entre mots voisins monte de 0,039 à 0,083, niveau du latin en prose ; leur générateur ne montre pas cette hausse.
+- **Rozanova et Temerev, 2026** (cité de seconde main). Le chiffre Naibbe et le générateur par autocitation reproduisent la faible entropie et l'ordre faible des mots, pas le couplage des signes de bord ni les nombreux mots écrits une seule fois.
+
+**Propositions de mécanisme**
+
+- **Greshko, *Cryptologia*, 2025.** Le chiffre Naibbe ; l'auteur ne prétend pas avoir résolu le manuscrit.
+- **Kinnison, *Cryptologia*, 2026.** Un chiffre bavard à partir d'un texte latin reproduirait le profil statistique.
+- **Turenne, arXiv 2609.20835.** Hypothèse du pastiche : un système génératif structuré qui imite une langue et un herbier.
+- **Gaskell et Bowern, 2022.** Le Voynich ressemble plus à du charabia écrit par des volontaires qu'à du texte porteur de sens.
+- **Workwrite-Niidome (GitHub).** Analyse par agents IA, anonyme et non relue : une architecture de mots en six couches est annoncée, 0 % de traduction.
+
+**Structure du texte**
+
+- arXiv 2608.17096, *A Glyph Is Not a Letter, a Token Is Not a Word, a Space Is Not a Space*.
+- *Cryptologia* 2026, « positional entropy collapse ».
+- Parisel, arXiv 2509.10573, sur le sens d'écriture ; arXiv 2604.19762, contraintes de position en couches.
+- Davis et Layfield, sur la structure d'origine des cahiers.
+
+## Recoupements avec ce dépôt
+
+| Constat de ce dépôt | Travail indépendant qui va dans le même sens |
+|---|---|
+| Un solveur ne lit un chiffre de type Naibbe qu'avec beaucoup de texte par symbole ; en dessous, l'échec ne dit rien (8 décembre) | Frostbyrne : attaques à l'aveugle sans succès jusqu'à 20 000 unités |
+| Les substitutions avec homophones vers le latin et l'italien sont écartées avec témoins (13–15 décembre) | Frostbyrne et Tessio22, sur plus de langues |
+| Aucun procédé de fabrication ne reproduit le vocabulaire ni tout à fait les effets de ligne (19–31 décembre) | Rozanova et Temerev ; Frostbyrne |
+| La répétition immédiate et l'ordre des mots rapprochent le Voynich d'un texte sans message (16 décembre) | Gaskell et Bowern ; Zhang et Sheng, avec la réserve qu'un chiffre donne le même tableau |
+
+Un point de divergence à regarder : le 8 décembre, le solveur de ce dépôt lit à 96 % le texte Naibbe de Greshko sans ses tables, avec 41 000 lettres d'ajustement. Frostbyrne rapporte un échec jusqu'à 20 000 unités. Les deux sont compatibles si la longueur fait la différence ; le contrôle de puissance du 8 décembre échouait d'ailleurs sous 16 000 lettres.
+
+## Ce que cela suggère pour la suite
+
+1. **Vérifier ici l'observation de Tessio22 sur les signes interchangeables.** Fait le 2 janvier 2027 : [non confirmée comme signe de langue](../research/2027-01-02-signes-interchangeables/RAPPORT.md). C'est la seule piste récente qui fasse apparaître une structure de niveau « langue » que les générateurs n'ont pas. Elle est simple à tester avec les outils du dépôt, et elle peut être fausse.
+2. **Durcir le hasard de référence des solveurs.** Les « gains d'ordre » de décembre comparent à un mélange de mots. Frostbyrne montre qu'un hasard plus exigeant change les conclusions sur la détection ; cela ne touche pas les verdicts négatifs, mais limite ce que le test peut détecter.
+3. **Comparer le procédé de fabrication à leur banc de 17 signatures**, plutôt qu'à la batterie choisie ici.
+4. **Ne pas attendre une preuve.** Ni « c'est un chiffre » ni « c'est vide de sens » n'est démontrable avec le texte seul, d'après ces travaux comme d'après ceux du dépôt.
+
+## Mise à jour du 9 décembre 2026 : recherche approfondie
+
+Même réserve que plus haut : résumés de recherche et pages d'accueil, articles non ouverts, rien de reproduit. Aucune étude datée de décembre 2026 n'a été trouvée ; les plus récentes sont d'octobre et novembre.
+
+### Les travaux les plus récents, par ordre de date
+
+| Date | Travail | Ce qu'il avance | Statut |
+|---|---|---|---|
+| nov. 2025 | Greshko, *Cryptologia* : le chiffre Naibbe | un chiffre faisable à la main au XVe siècle reproduit beaucoup de statistiques du Voynich ; l'auteur ne prétend pas avoir résolu le texte | relu par les pairs |
+| avril 2026 | arXiv 2604.25979, *A Quantitative Confirmation of the Currier Language Distinction* | un modèle de mélange, sans les étiquettes de Currier, retrouve deux groupes et prédit le groupe des feuillets réservés à 89 % | prépublication |
+| avril–juin 2026 | Parisel, arXiv 2604.19762 et 2509.10573 | contraintes de position et de direction en couches ; repères chiffrés pour tester un générateur ou un chiffre | prépublications |
+| août 2026 | Rozanova et Temerev, arXiv 2608.17096 | les signes, les mots et les espaces du Voynich ne se comportent pas comme des lettres, des mots et des espaces | prépublication, lue de seconde main |
+| sept. 2026 | Kinnison, *Cryptologia* | l'entropie selon la position dans le mot s'effondre au milieu du mot ; un chiffre bavard tiré d'un texte latin reproduit ce profil, pas les langues testées | relu par les pairs ; date à confirmer |
+| sept. 2026 | Turenne, arXiv 2609.20835 | hypothèse du pastiche : un système génératif qui imite une langue et un herbier | prépublication |
+| 1er oct. 2026 | Schwartz (Harvard), *How the Voynich Manuscript was written* | le texte vient d'un procédé d'écriture sans clé : les scribes réemploient leurs mots, recopient parfois un mot récent et en forgent d'autres par habitude de lettres ; presque toutes les 22 statistiques des deux mains principales sont reproduites | prépublication produite avec un outil d'IA, non relue |
+| 19 oct. 2026 | Layfield et Davis, *Digital Medievalist* 19 : *Singulion Structure and the Voynich Manuscript* | le manuscrit aurait été fait de bifeuillets isolés, puis relié dans le mauvais ordre par quelqu'un qui ne pouvait pas le lire | relu par les pairs |
+| oct.–nov. 2026 | Zhang et Sheng, arXiv 2610.34499 (deux versions) | tests calibrés : peu de trace d'une langue ; un chiffre et un charabia ne se distinguent pas par ces statistiques | prépublication |
+| nov. 2026 | Frostbyrne et Tessio22 (GitHub) | bancs d'essai avec contrôles ; voir plus haut | dépôts, non relus |
+
+Côté matériel, rien de neuf : la datation du vélin (1404–1438) n'a pas été révisée, et les images multispectrales publiées en 2024 restent les dernières. Une lettre ouverte de février 2026 demande à la Beinecke les images du feuillet 78v.
+
+Aucun déchiffrement n'est accepté par les spécialistes fin 2026. Plusieurs annonces circulent (un article viral de mars 2026, un document « Voynich Manuscript Decoded » déposé sur Zenodo en octobre) sans évaluation indépendante.
+
+### Trois points qui touchent directement ce dépôt
+
+1. **Le procédé de Schwartz est le même que celui construit ici.** Réemployer ses mots, recopier un mot récent, forger des mots par habitude de lettres : ce sont le noyau de mots favoris, la copie et le mot neuf des versions 3 à 7. Sa prépublication précède ce travail de deux mois ; ce dépôt n'apporte donc pas l'idée, seulement une vérification indépendante et moins favorable. Il annonce presque toutes les statistiques reproduites ; ici, jugé sur le bruit de 30 tirages, il reste 7 à 10 écarts sur 13.
+2. **Le même point faible est signalé partout.** Schwartz reconnaît que son modèle ne reproduit pas le lien entre la fin d'un mot et le début du suivant. Zhang et Sheng écrivent que ni Schwartz, ni Rozanova et Temerev, ni Parisel n'ont de générateur qui le reproduise. C'est l'« accord » que ce dépôt imite par une règle simple, et la mesure « un vers » de Tessio22.
+3. **L'ordre des pages est remis en cause.** Si Layfield et Davis ont raison, toute mesure qui suppose l'ordre actuel des feuillets est à revoir. Dans ce dépôt, les découpages en moitiés (une page sur deux) et les mesures à l'intérieur d'une page n'en dépendent pas ; les mesures entre pages voisines, oui.
+
+### Où en est le débat
+
+Trois lectures coexistent, et les travaux de 2026 ne les départagent pas :
+
+- **un chiffre bavard** (Greshko, Kinnison) : faisable à l'époque, il reproduit le profil statistique, mais personne n'a su en tirer un texte ;
+- **un procédé d'écriture sans message** (Timm et Schinner, Gaskell et Bowern, Schwartz, Turenne) : il reproduit la plupart des statistiques, pas le lien entre mots voisins ni toute la richesse du vocabulaire ;
+- **une langue ou une notation** : aucune statistique ne l'exclut, aucune ne la soutient.
+
+Le constat partagé est que les statistiques seules ne trancheront pas.
+
+## Sources
+
+- https://arxiv.org/abs/2610.34499
+- https://github.com/Frostbyrne/voynich-testbench
+- https://github.com/Tessio22/voynich-statistical-tests
+- https://github.com/danielgaskell/voynich
+- https://github.com/Workwrite-Niidome/voynich-manuscript-analysis
+- https://arxiv.org/abs/2609.20835
+- https://arxiv.org/pdf/2608.17096
+- https://arxiv.org/pdf/2604.19762
+- https://arxiv.org/html/2509.10573v4
+- https://www.tandfonline.com/doi/full/10.1080/01611194.2026.2697318
+- https://www.frontiersin.org/articles/10.3389/frai.2025.1581129/full
+- https://aclanthology.org/2023.cawl-1.10
+- https://people.csail.mit.edu/j_luo/assets/publications/NeuroDecipher.pdf
+- https://arxiv.org/abs/2501.17785
+- https://huggingface.co/datasets/seancollins/voynich-eva-stats
+- https://wildhunt.org/2026/01/reading-the-unreadable-a-new-study-proposes-cipher-and-tarot-connection.html
+- https://bootloops.ai/voynich.pdf
+- https://www.voynich.ninja/thread-6147.html
+- https://arxiv.org/abs/2604.25979
+- https://archaeologymag.com/2026/10/voynich-manuscript-was-bound-in-the-wrong-order/
+- https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds
+- https://www.michaelgreshko.com/naibbe-cipher
+- https://www.neuralgrimoire.com/did-ai-decode-the-voynich-manuscript/
+- https://zenodo.org/records/18643253

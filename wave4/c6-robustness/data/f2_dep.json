@@ -1,0 +1,93 @@
+{
+ "ZL": {
+  "name": "ZL",
+  "pairs": 33275,
+  "lines": 4419,
+  "units_A": 26,
+  "units_B": 29,
+  "I_obs": 0.204934,
+  "I_perm_mean": 0.024387,
+  "Delta": 0.180547,
+  "norm": 0.07354,
+  "perm_99pct": 0.026858,
+  "p_perm": 0.001
+ },
+ "IT": {
+  "name": "IT",
+  "pairs": 32566,
+  "lines": 4389,
+  "units_A": 24,
+  "units_B": 27,
+  "I_obs": 0.188766,
+  "I_perm_mean": 0.023026,
+  "Delta": 0.16574,
+  "norm": 0.0687,
+  "perm_99pct": 0.025672,
+  "p_perm": 0.001
+ },
+ "GCmapped": {
+  "name": "GCmapped",
+  "pairs": 34911,
+  "lines": 4426,
+  "units_A": 22,
+  "units_B": 23,
+  "I_obs": 0.22652,
+  "I_perm_mean": 0.020181,
+  "Delta": 0.20634,
+  "norm": 0.081318,
+  "perm_99pct": 0.022569,
+  "p_perm": 0.001
+ },
+ "GCnative": {
+  "name": "GCnative",
+  "pairs": 34941,
+  "lines": 4426,
+  "units_A": 60,
+  "units_B": 64,
+  "I_obs": 0.26015,
+  "I_perm_mean": 0.047219,
+  "Delta": 0.212931,
+  "norm": 0.072498,
+  "perm_99pct": 0.050614,
+  "p_perm": 0.001
+ },
+ "LATIN": {
+  "name": "LATIN",
+  "pairs": 18395,
+  "lines": 2128,
+  "units_A": 22,
+  "units_B": 22,
+  "I_obs": 0.053042,
+  "I_perm_mean": 0.021182,
+  "Delta": 0.03186,
+  "norm": 0.009671,
+  "perm_99pct": 0.024945,
+  "p_perm": 0.001
+ },
+ "NAIBBE": {
+  "name": "NAIBBE",
+  "pairs": 79243,
+  "lines": 2152,
+  "units_A": 13,
+  "units_B": 19,
+  "I_obs": 0.006282,
+  "I_perm_mean": 0.002022,
+  "Delta": 0.00426,
+  "norm": 0.001676,
+  "perm_99pct": 0.002466,
+  "p_perm": 0.001
+ },
+ "TIMM": {
+  "name": "TIMM",
+  "pairs": 32718,
+  "lines": 4321,
+  "units_A": 26,
+  "units_B": 26,
+  "I_obs": 0.027076,
+  "I_perm_mean": 0.021607,
+  "Delta": 0.005469,
+  "norm": 0.001538,
+  "perm_99pct": 0.024116,
+  "p_perm": 0.001
+ }
+}

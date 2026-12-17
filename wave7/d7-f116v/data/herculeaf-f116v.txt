@@ -1,0 +1,676 @@
+F116v: most likely readings based on glyph shapes – The Voynich Temple
+
+Skip to content
+
+Search for:
+
+Search
+
+The Voynich Temple
+
+"The day will end, and Phoebus will bathe his weary horses in the deep, before my words can do justice to all that has been translated into new forms."
+
+Uncategorized
+
+F116v: most likely readings based on glyph shapes
+
+Date: 28/08/2023 Author: Koen
+
+20 Comments
+
+My Voynich research in 2023 has so far been focused on f116v, the very last folio of the manuscript. It has all the appearance of a typical blank page, which was then used for various notes and scribbles. About 20 of its words are written in the Latin alphabet, which should make them easier to read than the Voynichese of the manuscript proper.
+
+Should …
+
+Despite a century of our best efforts, we still haven’t quite figured out the meaning of the marginalia, nor the best way to read all the letterforms. And there are good reasons why this seems impossible.
+
+Why is it so difficult?
+
+Reason 1: script type
+
+The script is from a family probably best called cursiva , although paleographers don’t always agree on the best terminology and classification. Either way, we are dealing with a type of handwriting used for quick notes and glosses, not for high-end books. It is variable and not always predictable. One scribe may write an “L” with a tiny loop on one line, and a huge loop on the next. Rounded loops in one word, pointy loops in another. This is exactly what we are seeing on f116v, and while some of its variety is extreme, the variations themselves are not unexpected. This problem is made much worse by the fact that…
+
+Reason 2: short sample
+
+The sample size is really small. Normally, if we had a few pages worth of text, we should be able to draw up a profile for each letter, including its possible (positional) variants. But we simply do not have enough text to do anything like this. I suspect this shortage of material is the main reason why real paleographers tend to prefer to keep their hands off this folio.
+
+Reason 3: lack of context
+
+The short sample size does not only hinder our ability to learn how the scribe forms each letter; we are also unable to predict from context. Often, medieval handwriting is much better understood when we understand what is written. For example, sometimes it can be hard to tell apart “c” and “t”. But when we have some context, we can easily fill in the gaps. We do not get this running start on f116v because every word is a struggle.
+
+More generally, the problem is that we don’t even know what we are looking at. Why did someone write on this page? One or more people? When did they write it? While/shortly after the manuscript was written, or later? At one or more moments? Does it relate to the manuscript, to something else, or is it nonsense?
+
+Reason 4: poor material conditions
+
+Some parts of the text are faded. The parchment is uneven, wrinkled and appears to include areas where the ink didn’t take well. There are many spots, dark areas and other blemishes. This does not help our cause, especially since we rely on a 2D scan of a 3D object. Images taken under blacklight might help to see the ink, but as far as I know, these are not available.
+
+Reason 5: language issues
+
+Certain words on the page are most definitely written in a German dialect (in the strict sense, so excluding other Germanic languages like Dutch and Danish). But the page also contains fragments of Latin or pseudo-Latin or some other Romance language. Nick Pelling even argues that linguistic issues lie at the base of why the page became a bit of a mess, postulating that a later scribe attempted to “correct” the original writing to something in a language he was more familiar with. This adds a potential diachronic element to an already complex issue. My response to the possibility of one scribe altering the work of another is that it is always a valid approach to study an artefact in its current state: someone intended it to be the way it is, even if it is not original. Whatever the case may be, it is a complicating factor that the linguistic composition of the text is not entirely clear.
+
+Reason 6: the nature of last-page scribbles in general
+
+Sections of parchment that would remain blank were sometimes used by scribes to test their pens or ink, in a practice called probatio pennae . The phenomenon is not widely studied, but it happens to be somewhat better known among Dutch speakers because of a famous example: hebban olla vogala . Generations of school teachers have anchored this pen trial in the public imagination as the only surviving example of Old Dutch. Erroneously so, since thousands of verses of Old Dutch remain in various works, but the image of a lonely Flemish monk in England daydreaming about birds building nests simply made for a better story than psalms.
+
+The page contains many disjunct phrases: the alphabet, fragments of prayers and poems… And literal announcements like: “I am testing my pen”, “I am testing a new batch of ink”. Languages are Latin and Old Dutch.
+
+Scribes couldn’t just run to the store to get a new pen: they would regularly need to cut a fresh nib themselves, a somewhat complicated process. Before putting pen to parchment and potentially ruining a project, they liked to test it on a spare scrap.
+
+I think it is very likely that f116v is a bunch of pen and/or ink trials. This would explain the apparently disconnected subjects and genres present on the page. The mix of languages. The varying darkness of the ink. The sometimes awkward and unpredictable strokes. The blotting of the x in “pox”. It would explain a lot without needing to introduce one scribe messing with another scribe’s marginal scribbles: it may just be one scribe messing with his own writing implements . Cutting some more off the nib, trying again. Changing the composition of the ink, going over it again.
+
+If f116v is simply the scribe finetuning his equipment, we may expect them writing whatever was on their mind at the time. Fragments of prayers, or of whatever they were working on. If this scribe was copying recipes, he may write phrases found in recipes. The point is that we should, in my opinion, not expect some grand, coherent message from “the author” on this page, but rather fragments that make little sense without context, and indeed may not even be intended to make any sense. When testing one’s pen or ink, the act of writing is important, not what is written.
+
+Reason 7: people
+
+The final reason why it is so hard to determine a reading for the words on this page is that a hundred different Voynich researchers have a hundred different opinions on them, and many of these conflicting readings are put forward with equally great confidence. That such a range of readings is possible in the first place is obviously a consequence of the other difficulties listed above, and the fact that there are already so many held opinions does not make matters easier.
+
+How to proceed?
+
+These difficulties, and the fact that I knew next to nothing about paleography, are what withheld me from forming any strong opinions on f116v before. The page will probably never be fully understood. There are so many layers of complication, from the lack of context to the material conditions, and it is quite possible that there has never been any coherent meaning to begin with. So, can we do nothing at all?
+
+A while ago, I started a project together with Marco Ponzi, attempting to find similar scripts in other documents. We spent many hours collecting and analyzing a wide range of samples, which is still ongoing. Personally, my main goal for doing this was to see if we could find out when and where people wrote like the f116v scribe(s). This post is not about that, although we may write something about it at a later date.
+
+There are other things this data can be used for though. By rating hundreds of samples, we found at least some scribes who wrote in a very similar way to whatever happened on f116v. So I can use our top manuscripts to artificially inflate the size of our sample. The question is then no longer “how did the f116v scribe write?” but rather “how did similar scribes write?” I can use this information to make more educated guesses about letterforms.
+
+This is how I will proceed:
+
+Isolate the ten best overall matches
+
+See how these scribes write each letter
+
+Use this information to determine the most likely reading for each f116v letter
+
+The information from other manuscripts will be anonymous since I don’t want this post to be about time and place, just about the shape of letters.
+
+Even though I am writing the current post by myself and the assessments will reflect what I personally find most likely, I must add once again that much of the information presented here also derives from Marco’s work and conversations with him.
+
+Some footholds
+
+Right off the bat, we can set aside a few words as relatively unproblematic: “poxleber”, “maria” and “so nim”. To explain why these are unproblematic would require a whole separate post for each (see my previous post for “so nim”), so I will not go into that here.
+
+Next, there are a number of individual letters or groups of letters that can be read without much doubt. I will add those in the next image, as well as question marks for uncertain letters. Note that a question mark can stand for one or more letters, this is not always clear. Most of the readings will be generally accepted, though a few may be my own preference at this point. Still, I feel confident about these. Note that I am not interpreting spaces at this point; I may have merged words that were actually separate and vice versa.
+
+Some of these choices may not be evident to everyone, but this is why I made them:
+
+N: the separate letter at the end of line 2 is very likely a capital “N”. This was common in formulaic phrases (charms, spells, certain prayers). It indicates where the name of a person needed to be inserted when reciting the phrase. (There was a convincing discussion about this over at voynich.ninja, which I will link if I can find it again). It is important to note that this N is a capital, which influences its shape.
+
+abia: for the longest time I’ve read this as “ahia”, but Marco convinced me that “abia” is preferred. The bottom of the “b” is just hard to see. The most convincing part is that “h” almost always has a descender in this script family, while our glyph doesn’t.
+
+gasmich: some people try to read this as “gaf mich”. However, the scripts we are looking at tend to have a very clear, thick crossbar on “f” (see the “f” in the top line), which we can certainly rule out here. Moreover, in 15th century cursiva, long-s is not found in word-final position, so we must read “gasmich” as one word. This almost certainly eliminates the reading of “mich” as the German personal pronoun.
+
+Problematic areas
+
+Many of the remaining issues can be divided in just a few categories:
+
+Faint descenders: often on this pages, when the scribe attempted to draw a thin line, it is hardly visible, either because it faded over time or did not come through in the first place (remember the pen and/or ink trial possibility).
+
+p/u/v family: the scribe uses open-topped “p” that looks like a “v” with a descender. Because of the descender problem however, these letters can be confused. To complicate matters further, “u” and “v” were often used interchangeably in 15th century spelling. To make matters even worse, the scribe uses v-shaped “r”.
+
+long-s vs. “f”: these letters can be notoriously hard to tell apart
+
+the 8-shapes: these are really problematic in this fragment (we will soon see why)
+
+c/t confusion: this is not uncommon in these kinds of scripts. Our scribe uses a clear t-form and a clear c-form, but also something in between.
+
+minims: certain letters and letter combinations consist of a series of vertical strokes (m, n, i), which can make them impossible to decipher unless “i” is clearly dotted and/or you know which word you’re supposed to be reading.
+
+Just a mess: the vowel in the word before “te” (line 2) is likely an “o”, but it’s unclear why it got legs. To me this only makes sense as a slip. Similarly, the word after “te” is a mess, and I will ignore it.
+
+Going further
+
+Normally, I would say that this is all we can decide with some certainty and the rest is impossible to determine with this tiny sample. However, this is not a normal post, I want to try something: to artificially enlarge our sample size with the top matches Marco and I have found so far. So let’s look at each of the problems listed above in turn.
+
+1+2: faint descenders and p/u/v
+
+The problem here is that presumably the f116v scribe writes his word-initial “u/v” very similarly to “p” without the descender. Now add to that the issue that descenders often turn out very faint and on this page, and it becomes almost impossible to distinguish between “u/v” and “p”.
+
+The glyphs in the top two rows in the image above are formed very similarly: a vertical line with a serif (which can be very large) on the left, and a curved stroke (mirrored “c”) on the right. The curve touches the vertical line in the bottom, leaving the top open. The top row has clearly visible descenders. All four examples on the second row have the faintest hint of hairline descenders, but it isn’t clear whether this is just noise.
+
+For contrast, there is a certain u/v (the only certain one) on the bottom row of the image. It is formed differently: the left stroke is diagonal, with only the faintest hint of a serif, while the right stroke is straight and vertical. The presence of this form, however, is not sufficient to rule out the possibility that any of the other letters are u/v: they might simply be variants.
+
+So what do we want to ask our top manuscripts? Well, the most important question is probably whether any of them write u/v just the same as a “p” without its descender. So let’s have a look. Since ‘r’ can also be v-shaped, I will include it as well.
+
+Can we learn anything from this comparison? Well, it does look like word-initial “u/v” and “p without descender” are similar enough with some scribes. This is more or less the case in 1, 3, 8 and 9. Of those, 3 and 9 differentiate their “p” by having the right stroke cross the left one. This leaves really only one or two examples where one might argue that word-initial u/v is indistinguishable from “p without descender”. Word-medial “u” tends to be made of two minims and can always be distinguished from a hypothetical “p without descender”.
+
+Below is the updated overview based on this information. “P with faded descender” is preferred in all cases, thought v/u alternative cannot be excluded when it is word-initial.
+
+3. long-s vs. f
+
+To unexperienced readers and computers (and especially in certain scripts), “long-s and” “f” can appear almost identical: “f” is basically a long-s with a crossbar. Looking at f116v, we see four glyphs in this category: one certain “f”, one certain long-s and two cases with variable interpretations depending on one’s preferred reading of te words.
+
+In the table above, I selected and manually traced each glyph in Photoshop. It is important to note that tracing these glyphs is impossible without making assumptions and mistakes, and someone else will probably produce different tracings. Still, looking at this situation, my impression is that the top glyph is an “f” with a clear, fat crossbar, and the other three are long-s with faded and somewhat gnarled descenders. How is the situation s/f in our top 10 manuscripts?
+
+What this shows us is that in our most similar manuscripts (found so far), it is really easy to tell long-s apart from “f”, because the latter gets a clear horizontal crossbar as a separate stroke. F116v is clearly familiar with this form, as displayed in the one unambiguous “f”, so it seems most reasonable to put forward a preferred reading as “long-s” for the other three. In short, there is only one glyph on f116v that looks like the vertical base form with the express addition of a separately formed horizontal crossbar. Therefore, I consider the assessment of these four letters fairly conclusive.
+
+4. The 8-shapes
+
+The next part is going to be harder. F116v contains a number of 8-like shapes. From their context, we can deduce that they are not meant as numerals. So what are they meant as? We are looking at 5 glyphs, three of which appear in word-final position, two word-medial.
+
+Of these, only one can be read without any doubt: the ‘medial’ letter in column 1 is clearly a “d”. It is in fact a surprisingly gracefully formed example of an uncial style “d”, without the closed loop. The fact that the scribe who wrote “oladaba8” was able to form an uncial style “d” is useful knowledge: if he wanted to close the loop on “d”, as was the custom in the 15th century, he could have easily done so. But instead, we get a variable bunch of abominations. One alternative of a similarly shaped glyph is short-s. So let’s have a look at our current top 10 manuscripts: how do they write “d” and “short-s”?
+
+After studying how “d” and “short-s” are formed, the conclusion can only be that the VM 8-shapes are neither. If I really must choose, however, I would be inclined to read them as “d”. When I asked Lisa Fagin Davis about this, she agreed that it’s a mess and we really can’t tell. She does agree that “IF they are letters of the Roman alphabet, then I think it likely they’re [d]s, but it’s just too hard to say for sure.”
+
+An exception is the final letter of the word usually read as “multos”, which lacks the diagonal stroke required for “d”. Compare:
+
+The final letter of “multos” (left) is formed like a clockwise “6”, closing the loop on top, which is typical for short-s. The upper part of the diagonal for “d” (right) is missing.
+
+Therefore, we will continue with a tentative “s” for that one glyph, tentative “d” for the others. Do keep in mind that all of these are especially problematic and might turn out to be something else altogether.
+
+At this point it is probably necessary to once again point out that I am only looking at the shapes of the glyphs, not at expected words. For example, the word on the second line is usually read as “…dabas”, because an ending in “-bad” is much less common. Under normal circumstances, it would make total sense to simply read “oladabas”, if it weren’t for the fact that the word “oldadabas” doesn’t exist either.
+
+One might object that the spaces are far from clear and we ar actually looking at two existing words, ola and dabas , but this reading still doesn’t help us much. Besides, if we allow half-spaces to be read as full spaces, we could go as far as read “o la dab a 8”, or at the very least “ola daba 8”, which would be my preferred reading if half-spaces are taken into account.
+
+Finally, it is worth mentioning that the 8-shape does appear in Voynichese. If one were to argue that these marginalia were written by one of the main Voynichese scribes, this would be an argument in favor: writing a ton of Voynichese day after day took a toll on the person’s muscle memory, causing some Voynichese shapes to sneak in when he was trying to write a similar letter from the Latin alphabet.
+
+5. c/t confusion
+
+In cursiva scripts, “t” and “c” can look pretty similar, and sometimes context is needed to decide. On f116v, clear examples of both “t” and “c” can be observed. All in all, the difference is clear: if the vertical stroke ascends above the horizontal stroke, it is a “t”.
+
+It seems almost certain that the “in between” case above should be “t”, but just for the sake of continuing the format, let’s look at the difference between both letters in our top 10 manuscripts.
+
+Somewhat to my surprise, the difference is usually quite clear. “T” is usually distinguished by the ascender, just like the lower case “t” in most modern fonts. Only in manuscripts 9 and 10, it is marked by the horizontal bar, like an upper case “T”. In all cases, the difference with “c” is clear. So the rule I will apply is that if there is no extension to the top or left, we are looking at a “c”.
+
+6. minims
+
+Now we arrive to the most dreadful part of this exercise, the interpretation of minims, the basic vertical strokes that form the letters i, m, n, and u. Famously, the word “minim” itself would simply be ten vertical lines, if it weren’t for some additional pointers: i’s can be dotted, and minims can be connected in different ways.
+
+A first question we must ask is to what extent the marginalia writer dots his i’s, to what extent any dots are clearly visible, and what do they look like?
+
+Of the nine undisputed instances of “i” on the page, three are clearly dotted and two are dotted with a line. Two examples are unclear: in the left example, we cannot make out whether the “i” carries a dot because of the long-s above it. The one on the right shows an ‘i’ with a dot-shaped blemish high above it. Two undisputed i’s are undotted, or no longer bear a visible dot (which is functionally the same for us).
+
+The i’s themselves have varying forms, which does not make our job any easier. Almost all of them have a serif top left, so we may assume that this is an important property. Interestingly, the three examples with a clear dot have no serif at the bottom, while the majority of other cases do. Take note of the ‘i’ in ‘vix’, a fat, diagonal stroke. It is interesting because this is the way minims are written in Voynichese – perhaps a similar slip-up to the 8-shapes?
+
+Next, we need to focus on the way minims are connected. Luckily, there are a bunch of undisputed examples of “m” in the marginalia, as well as a valuable instance of “ni”. Let us look first at both ‘m’s and ‘ni’ in “nim gasmich”. The bottom image in purple is my best-guess reconstruction.
+
+All in all, there is hardly any difference between ‘ni’ and ‘m’; both consist of three minims after all. If anything, we can maybe say that the serif in ‘ni’ connects a bit higher to the preceding minim, which would be in line with the way ‘i’ is written in isolation. However, it is hard to draw firm conclusions based on this one example.
+
+Okay, now look at this:
+
+Traditionally, this sequence of five minims is read as “mu”, because this would allow us to read the word it is part of as ‘multos’, which at least exists in Latin. We don’t care about words in the current exercise though, just the letterforms. So, does this really look like ‘mu’?
+
+When you see this, do you really think “mu”?
+
+Now let’s be clear about this: if one were just reading a text and there was an ugly sequence of five minims like this followed by (presumably) “ltos”, the sensible thing to do would be to look at the context and derive the meaning from there. For example, if a farmer boasts “Habeo ??tos tauros”, you can be sure that the five minims are “mu”. We do not have this context on f116v . The word following the supposed “multos” is “portas”, so if this is about “many doors”, it should be “multas portas”. And even if we pretend that it reads “multas”, the phrase “multas te tere/cere portas” does not make sense. Making it make sense requires multos mentalos gymnasticos.
+
+Five minims like these can be imi, inn, nni, uni, mii… and I’m probably missing a lot. There is no way for me to solve this issue within the constraints of this exercise, so the question marks will remain on the board.
+
+Now I am writing this post as I do my research, which means that by now I know more than I did in the beginning. If “i” is not necessarily dotted (it’s not, in several cases), then might we need to revisit the following word?
+
+Currently we have this recorded as “pm?n”. But why not the common word “pinen”? The traditional reading is “m”, suggested by the spacing rather than the meaning of the word. But we know that the writer likes to cluster groups of two or three letters – just look at the supposed “en” at the end of the word. The reading “p/u-in-en” is about as likely as “p/u -m -m”.
+
+Finally – and I haven’t been looking forward to this – we get to the big one . It should really be a category of its own, but in reality it mostly involves the interpretation of strokes as minims. How do we read the left cluster of strokes below?
+
+The most cited answers are “an” or “mi”. Or maybe “m” with a big curve on its left? Maybe “ni”? The two questions at play here are:
+
+Does the smudge above the writing contain a dot/line, marking an ‘i’? Or is it just one of the many blemishes on the page? The unfortunate reality is that we won’t be able to tell this without observing the page under blacklight. I think both options are equally likely.
+
+Are the first two strokes “a” or a minim?
+
+To get a feeling for the problem, let’s consider the following table. First, a certain “m” from the marginalia, looking perfectly fine. Next, the mystery glyph(s) under investigation. Below that, a certain “a”. Unfortunately, we don’t have “a” followed by a minim in the marginalia, but I fabricated an example by putting “a” and “n” together. What this shows is that the individual building blocks we have at our disposal would allow us to form “an” that looks exactly like this. However, we do not know if the scribe would have actually connected “an” in this way, and the bottom square very much remains an artificial construction without any value as evidence.
+
+Knowing all this, which questions do we want to ask our top 10 manuscripts? Well, basically we want to compare two things:
+
+“an” ligatures
+
+word-initial n/m, preferrably “mi”
+
+I decided to also add in capital “m”, since it is likely relevant.
+
+The takeaway from this is, in my opinion, that the reading “anchiton”, is certainly possible and perhaps most likely. The way manuscripts like 1, 3 and 4 write “an” is almost identical to the f166v marginalia. I was unable to find capital “M” for all manuscripts, but where I did, the capital version is the one that can have an initial “curve”. So if we have “Mi” as an alternative reading, the “M” is almost certainy a capital. This would explain why it looks different from the other m/n’s in the marginalia, and a capital for the first word of the charm/prayer/whatever is not out of place. On the other hand, the holy name Maria is not capitalized.
+
+Adding everything up, the final result of this exercise looks like this:
+
+Conclusion
+
+A while ago, Marco Ponzi and I started collecting manuscripts with a similar script to the one used in the f116v marginalia. We did this by selecting certain readings (like the “p” in poxleber , the “g” in gasmich and many others) and rating the handwriting in other manuscripts on a range of criteria. This project is not finished (and probably never will be since the amount of data required to cover all bases is astronomical), but it has advanced to such a degree that a number of very similar scripts have been found. In this post, I decided to use the top 10 of these manuscripts to hopefully shed some light on the harder to read letters of the f116v marginalia.
+
+In this exercise, glyph shape has been the main driving factor, rather than expected readings based on context. Therefore, these results should not be seen as my definitive best guess on the reading, since context plays a role as well. Moreover, many cases are impossible to call without additional investigation. Most notably, images of the page taken under ultraviolet light may be illuminating.
+
+Anyway, this is the result using the yellow (slightly preferential) set of alternatives:
+
+poxleber pinen p?tpfer
+
++ anchiton oladabad + ???l.tos + te + cere + portad + N +
+
+six + marix + morix + vix + abia + maria +
+
+palden pbren so nim gasmich
+
+Share this:
+
+Share on Reddit (Opens in new window)
+Reddit
+
+Share on Facebook (Opens in new window)
+Facebook
+
+Share on X (Opens in new window)
+X
+
+Like Loading...
+
+Related
+
+Published by Koen
+
+View all posts by Koen
+
+Post navigation
+
+Previous Previous post: You Bastard script! Exploring paleography.
+Next Next post: What about the other marginal writings?
+
+20 thoughts on “ F116v: most likely readings based on glyph shapes ”
+
+Add Comment
+
+D.N. O'Donovan says:
+
+28/08/2023 at 22:09
+
+Two notes – first, that comment you mention by Nick Pelling. I’ve seen his argument about – specifically – the marginalia on f.17. (0nly)
+
+Also, I find it very interesting, and think it very honest of you, that you quote Lisa Fagin Davis, a specialist in medieval Latin palaeography, as saying,
+
+““IF they are letters of the Roman alphabet, then I think it likely they’re [d]s, but it’s just too hard to say for sure.”
+
+Like Like
+
+Reply
+
+MarcoP says:
+
+29/08/2023 at 08:07
+
+Thank you, Koen, I enjoyed your post. I find your tracings of long-S particularly interesting : they show that all three occurrences might include the mid-stem “spur” that occurs in so many cursiva scripts. I don’t remember noticing that detail before.
+
+Like Like
+
+Reply
+
+Koen says:
+
+29/08/2023 at 12:03
+
+Thanks Marco. I also noticed the thing about the S: they almost certainly include this ‘spur’. This explains why people could propose f-readings in stead, like “gaf mich” instead of “gasmich”. With the help of our comparative material and the clear “f” on top, however, we can safely say that “f” and “s” are constructed in a recognizably different way.
+
+Like Like
+
+Reply
+
+bi3mw says:
+
+29/08/2023 at 21:32
+
+I still find Dr. Damschen’s reading convincing because it offers a context of meaning (2016).
+
+f116v.1: + árchiton óla dabás / + multás / + #e + cárcere + pórtas + // M(ater)
+
+f116v.2: sis + maris + moris + vis + ahia + ma+ria +
+
+“You, vessel, gave (us) the ruler and many doors out of the dungeon. Be the mother of mankind, the power for morality, holy Mary. “
+
+Like Like
+
+Reply
+
+Koen says:
+
+30/08/2023 at 13:29
+
+Thanks for the reference, I had already forgotten the exact reading Dr. Damschen proposed. In a way, he is doing the opposite of what I did in this post: I looked at the shape of the letters alone, ignoring context. His reading, on the other hand, attempts to maximize a coherent meaning while ignoring letterforms 🙂 There are several big issues, like the fact that the “x” are unambiguous “x”. Also, the choice of words, like “Archicon” for Christ, is really bizarre. Why not Dominus or Rex? It doesn’t seem to connect to any known tradition. In which context was this word Archicon used, if ever? To me this feels like a stretch to find meaning in a charm that consists of mostly “magic” words.
+
+Like Like
+
+Reply
+
+Carmen says:
+
+29/08/2023 at 22:03
+
+Hi Koen,
+
+Right, the handwriting is cursiva without any doubt. Just for personal documents. In fact, that’s the meaning of “cursiva”: cursum, from curro (run) something written quickly, sometimes carelessly. However, the handwriting may show Gothic (quadrata, Textur or rotunda) together with humanist (rather rounded) traits. You can see how strokes go backwards and forwards. As you said, “Rounded loops in one word, pointy loops in another.
+
+The michitonese page… It’s frustrating. Sometimes I read “nutifer” or “nutrifer” (that has some nutrients) in the first line, or “ubrey” (udder in Latin) in the last line. The final “y” may be a lapsus calami, a phonetic slip from the German scribe. Or it may also be read as “ubrig” (meaning “remaining, left over”, with ü umlaut in modern German). I think this is also a key point in analyzing the language itself since linguistic standardisation only started in the 16th century. So we can find different realizations of a word (allomorphs), in the same way as it happened in the English language before the controversial inkhorn terms were created.
+
+Apart from this, I would like to recommend you “Writings on the Wall — A Discussion of the Voynich Manuscript Marginalia”, by Elmar Vogt (2010). It’s an in-depth analysis of the 116v. Really interesting, definitely a must read document for every Voynich student. 🙂
+
+Thanks to you and Marco Ponzi for your analysis.
+
+Like Like
+
+Reply
+
+Koen says:
+
+30/08/2023 at 13:40
+
+Thanks, Carmen, I will check it out when I have time later.
+
+What sets the approach in this post apart from the rest is that I tried to be unhindered by:
+
+– the search for meaning
+
+– unrelated scripts
+
+This can probably be used as a basis for further investigation, for example by allowing for some slips by the scribe as you say. But it should at least help us to filter out some of the more extravagant misreadings.
+
+That said, I am almost certain that the middle lines with the crosses simply contain a lot of “abracadabra” style magical words without inherent meaning. “If it looks like a duck” etc…
+
+Like Like
+
+Reply
+
+proto57 says:
+
+03/09/2023 at 17:19
+
+Hi Koen: Great post, as usual.
+
+I want to point out a couple of things which may be of interest, and help: The term “pox leber” actually dates to the 16th century, with the earliest use of it… invention of it, it seems… being in a Hans Sachs (1494 to 1576) play.
+
+Secondly, this marginalia is… according to the McCrone ink report… “contemporaneous” with the main writing of the Voynich.
+
+Both of these together mean that the Voynich was penned at least by the mid 16th century, and not soon after the manufacture of the calfskin it is inked on.
+
+For your interest, and the interest of your readers, I’ll link my 2015 blog post on this subject, which contains the reasoning… along with objections… to the above points:
+
+Inking Pox Leber
+
+Like Like
+
+Reply
+
+Koen says:
+
+03/09/2023 at 22:49
+
+Hi Rich. Indeed, the word used as an explitive is attested by the 16th century, but of course it could have been known before. Maybe the VM is just the earliest attestation, that is how these things work. In my opinion this is not very relevant though, since the use of the word as a cooking ingredient (male goat’s liver) makes much more sense in the context of f116v than an expletive that gained traction in the 16th century.
+
+Like Liked by 1 person
+
+Reply
+
+Monika Pal-Stumpp says:
+
+24/02/2024 at 18:19
+
+Due to the 2nd germanic sound shift in the upper german region (bavarian and alemanic)) there was a change b>p.
+Later this was changed again p > b. So the word
+poxleber has its origin in “ b oxleber ” (pronounced boks…)in modern German now written “Bocksleber”. It has nothing to do with the engl. word pox.
+It shows the genitiv form. “Leber des Bocks” undoubtedly means liver of a male goat. This was a kind of allround- medicin in the Middle Ages.
+You will find the word in Jacob Grimms dictionary of German Language even once spelled with x. Normally it was spelled with cks.
+The spelling with p on f 116v is a hint that it is a bavarian dialect. It cannot be alemannic since this would not match with “ gasmich” . This word is also an eastern bavarian dialect and most problably can be assigned to the Vienna region. The change from Middle High German ei > a started that early (15th century) only in Vienna according to a Germanic professor of Vienna university which I consulted. Consonant l is often omitted.
+Gas < Geis, Mich< Milch. A typical Bavarian-Austrian feature.
+
+This also refers to the word “vix” which is the common Bavarian word “Wichs” (engl. wax). It is still known today in Bavarian speaking regions (also Austria).
+
+So far many mistakes occurred in reading the gothic script and understanding the dialect words (which are sometimes written without space!) I intend to publish the results of my intense research soon. It is entirely written in a Eastern Central Bavarian dialect.
+
+On f17r the words in latin script on top read:
+“malher alber lucretz” i.e. “painter Alber Lucretz”.
+The name of the painter. The horizontal stroke represents the suspension for “re”. I do not know why the word “Maler”
+is spelled with h . Maybe it is a old spelling or the scribe was not well educated in writing. However strict orthographic rules did not yet exist in the 15th century.
+Kind regards from Black Forest Monika
+
+Like Like
+
+Reply
+
+Koen says:
+
+24/02/2024 at 21:14
+
+Hi Monika from the Black Forest,
+
+Thanks for your reply, I agree with you on many things. Since writing these posts, I have only become more convinced that “bock’s leber”, i.e. goat’s liver, is the only possible reading. People disregard the fact that “poxleber” expletives are only observed in a specific genre, uttered by boorish characters in plays. It is not something an early 15th century scribe would ever write.
+
+I was planning to write about this some more soon, but you actually seem to be much better placed to write about it than I am, so I will leave it to you. I am very much looking forward to read about your research, so be sure to let me know when it is published!
+
+About “pox” as the genitive “bock’s”, I have tried to explain before that this is a spelling choice, but people without a background in linguistics don’t always get this. Something about it still puzzles me though. The use of the letter X in medieval German seems very rare. I did a very limited survey last year, and found it mostly limited to Roman numerals, some Latin loanwords, and a few standard words like oxen, wax, bix.
+
+The use of “x” for genitives ending in “cks” seems to be much rarer still. I found one example “spex”, meaning “(a quantity of) bacon”.
+
+Now we all know that medieval spelling was not standardized, but there might be certain tendencies relating to a person’s region or background. If it is true that the spelling of genitives with -x is rare, then might this choice tell us something about the writer’s background? It is a relatively invasive spelling choice because it changes the form of the word, merging it with the genitive as it were.
+
+It’s an interesting idea to read the painter’s name after “malher”, this does not sound implausible.
+
+Like Like
+
+Reply
+
+Monika Pal-Stumpp says:
+
+26/02/2024 at 18:35
+
+Hallo Koen, thanks a lot for your reply. I saw your blog some days ago. You put a lot of work into it.
+For some years I have been working on the VM, initially focussed on analysing f116v which is now finished. The main part is in progress.
+The genitive case in German often requires s when two possessive nouns are
+compound. Bock s leber/boxleber/poxleber has various spellings (see: Der Digitale Grimm – Wörterbuch der deutschen Sprache ) whereby the spelling with x seems to be rare. Of course the devil was often shown as a billy goat, this led to false conclusions. The spelling with initial p indicates the upper German area.
+
+In some areas phonem /k/ is pronounced harshly like /kch/kchs/.
+I asked Dr. Julia Knoedler of Halle University to see if there are any clues based on the spelling as to where the author came from. She said there were variants in spelling at the time depending on regional, social background of the scribes and depending on the scriptorium. One could assume a Latin background because in f 116v phonem /k/ is always spelled c and /w/ always v. In Latin alphabeth characters k and w do not exist. But she wouldn’t commit to it. I personally assume the author was a non-German native speaker with romanic mother language who lived in a region where Centralbavarian dialect (southeast)was spoken, probably Vienna and surrounding. He might have adapted the dialect in the course of his stay. The word “ gasmich ” (Geißenmilch = goats milk)is THE keyword in this respect. Middlehigh German ei> a, milk lost consonant l.  Still today in Steyria it is pronounced” Mich” .
+The change ei> a began as early as in 15th century exclusively in Vienna! (according to an expert in dialectology studies at Vienna University). Much later this form spread to other cities.
+There are extreme abnormalities in orthography, particularly wrong word spaces. Nevertheless the author uses Latin expressions therefore he/she must have been literate. The text is a quick note of a recipe for an ointment probably noted during manufacturing it.
+
+six = s(al)ix (willow bark), rc = ricinus oil, vix = bee wax,
+m(not n!) = misce (mix), ma via (not maria!) = ma(nare) vi(tr)a *( pour into glasses) etc. etc.
+*My local pharmacist remembered this expression.
+
+I do not know how and where to publish my research. Approx. 30 pages A4. Can you give me some advice? I am not familiar with publishing texts. This would be very kind of you.
+
+We are making progress! Please do not yet publish my findings.
+
+Kind regards from Monika, Black Forest (retired translator)
+
+Like Like
+
+Koen says:
+
+26/02/2024 at 19:24
+
+There are several ways to publish your research, depending on what your expectations are and how much effort you are willing to go through. I think academic publication is almost excluded since 30 pages is a lot for a journal. Also, Voynich research is very often more speculative than what they’d like, since there are so many unknowns.
+
+One thing several Voynich researchers do (when they don’t have their own blog or website) is set up a profile at academia.edu. You can then upload any papers there.
+
+If you want to reach your intended audience directly, you should definitely post about your paper on the voynich.ninja forum, where I am a moderator. You can either upload it there directly, or share your academia.edu link.
+
+I will warn you though that many people already have some opinion about f116v, lots of which will be in conflict with your findings. This is one of (if not the) most studied pages in the MS, so expect some disagreement.
+
+In particular, I think there is sufficient evidence to see the lines with crosses as a charm, some kind of religious spell. The crosses are a common part in those, as is the capital N: this is when the person speaking the charm should insert the name of the target (the person to be healed, for example). And comparing the letter forms on the page, I think “Maria” can only be read as “Maria”. The addition of a cross here further underlines the holy name. But some people over at Voynich.ninja know more about this than I do.
+
+Like Like
+
+Monika Pal-Stumpp says:
+
+04/03/2024 at 19:03
+
+Hello Koen, thanks for your advice regarding my forthcoming publication. Academia.edu might be a good way.
+I can understand that people who do not speak the dialect of f116v tend to regard the text being religious and believe the crosses mean some sort of spell.
+This is definitely not the case. Luckily I understand the ingredients of the recipe and managed to manufacture the ointment with success. The “crosses” are nothing but plus-signs. I discussed the ingredients with the chairman of Austrian Chamber of Pharmacists. Also I showed it to to my local pharmacist.
+E.g. salix plus wax plus ricinus plus povtas (= pottash/pottassium, not portas!) plus M (misce= mix). His opinion: Many abbreviations but a logical production sequence and plausible ingredients.
+If you compare once more letter r in the words poxleber and rc with the word
+ma via you will notice that the author’s r is not open but closed. It has a stem and looks like an umbrella. At the time character v represented phonem u (e.g. vmen = around) also phonem f and german w , the meaning depended on the content. But not r! I admit some scribes had the tendency to write r more open particularly when writing quickly.
+I did the complete text, not just few words. The “Voynichese” word is the Latin name of the disease the ointment was meant for.
+Referring to a publication at voynich.ninja of course there will be opposition. However I strongly doubt if there is a member who is able to evaluate my research professionally. Since I have identified the language as Austrian- Bavarian with Middle High German/Early Modern High German touch this person should be well versed in these languages to be able to make a judgement.
+Perhaps Beinecke is the best first address to have it evaluated. They certainly know experts who are suitabel for this.
+
+With kind regards from Black Forest
+Monika
+
+Like Like
+
+D.N. O'Donovan says:
+
+18/03/2024 at 03:43
+
+Koen,
+
+A few weeks ago you mentioned that you were preparing a paper ‘less speculative’ than others presented here, but in your comments to Monika you say “I was planning to write about this some more soon, but you actually seem to be much better placed to write about it than I am, so I will leave it to you.”
+
+I’ve been checking your site every few days for the upcoming article, but does this mean it is cancelled?
+
+Also – it is as well to remember that there are many people, including me, who are not active members of voynich.ninja and material linked there will remain unknown to them, and thus unable to read or properly acknowledged. The other point is that forum and mailing list threads soon sink into invisibility and can be lost altogether, as it seems a full decade of communications to the Voynich mailing list have now been – everything contributed during the time of keenest interest in the manuscript and arguably most its most fruitful years from 2005-2015.
+
+Like Like
+
+Reply
+
+Koen says:
+
+18/03/2024 at 09:23
+
+Still working on it! (It does not relate to marginalia). I should learn not to put expected dates on publications, since it always takes much longer than anticipated…
+
+Like Liked by 1 person
+
+Reply
+
+bachheim55 says:
+
+24/03/2024 at 18:39
+
+Hello Koen, currently I am about to revise my work on f 116v. In order to publish it I will probably create my own blog. This will enable me to gradually make more transcriptions of other folios, lables etc. available to the public.
+Now I wrote approx. 30 pages on f 116v with detailed explanation of every word and even every character.
+
+Like Like
+
+Reply
+
+Bess Agritianin says:
+
+12/05/2024 at 16:22
+
+Hello Koen,
+
+I have a translation of this page. Please provide me a way to publish it and it will answer all above questions.
+
+Like Like
+
+Reply
+
+Koen says:
+
+12/05/2024 at 19:38
+
+Hi Bess,
+
+If you don’t have your own blog or anything similar, I would recommend the voynich.ninja forum. If it’s about f116v, just make a new thread in the “marginalia” subforum: https://www.voynich.ninja/forum-45.html
+
+Like Like
+
+Reply
+
+Johannes Albrecht Heinke says:
+
+02/05/2026 at 22:49
+
+The Rezepy reads:
+
+Poxleber zum Schläfer/ Goat- or Oxliver to sleep
+
+michten Baldrian, (the 8 simbol seems to ba a comma) zwiebe, l in oele Partan (braten?), fix Mari und majoran und wein dazu machen /Mix Baldrian, Onions, and fry in oil, fix Mari (dont know) marjoram and add wine.
+
+(The scribe uses an ambersand that looks exactly like his x)
+
+fals vorhanden so nim gasmich” (If available ad milk)
+
+Like Like
+
+Reply
+
+Leave a Reply Cancel reply
+Name
+Email
+Website
+
+Δ
+
+Search for:
+
+Search
+
+About / Contact
+
+Follow Blog via Email
+
+Enter your email address to follow this blog and receive notifications of new posts by email.
+
+Email Address:
+
+Follow
+
+Recent Comments
+
+Maruyama Toru on About / Contact
+D.N. O'Donovan on A network of faulty lobsters:…
+Koen on A network of faulty lobsters:…
+D.N. O'Donovan on A network of faulty lobsters:…
+Alexii Konovalov on How do Voynich nymphs wal…
+mallorynichols on Rosettes and Revelations Pt.3:…
+Barbara Curtis on Rosettes and Revelations Pt.2:…
+Episode 46: The Voyn… on A map of Swallowtail Merl…
+Barbara Curtis on Rosettes and Revelations Pt.3:…
+What Token Counts Ca… on Type-Token Ratio
+D.N. O'Donovan on The actors of the Voynich pres…
+D.N. O'Donovan on The actors of the Voynich pres…
+labyrinthine on Can we sort plants in Herbal A…
+Johannes Albrecht He… on F116v: most likely readings ba…
+Jeni Pugh on To seek the Holy Grail
+
+Follow The Voynich Temple on WordPress.com
+
+Recent Posts
+
+New Voynich Talk videos
+
+Voynich Flowers: Too Blue?
+
+Voynich Day 2024 – videos uploaded
+
+Voynich Day 2024
+
+Some thoughts on Dioscorides
+
+RSS - Posts
+
+© 2026 The Voynich Temple
+
+Blog at WordPress.com.
+
+Comment
+
+Reblog
+
+Subscribe
+
+Subscribed
+
+The Voynich Temple
+
+Join 60 other subscribers
+
+Sign me up
+
+Have a WordPress.com account? Log in now.
+
+Privacy
+
+The Voynich Temple
+Copy shortlink View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+
+Loading Comments...
+
+Write a Comment...
+
+Email (Required)
+
+Name (Required)
+
+Website
+
+%d

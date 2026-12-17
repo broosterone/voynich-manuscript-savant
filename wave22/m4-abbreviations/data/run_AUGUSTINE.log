@@ -1,0 +1,68 @@
+known answers {"ZL": {"pairs": 33366, "lines": 4420, "units_A": 28, "units_B": 29, "I_obs": 0.204766, "I_perm_mean": 0.024774, "perm_sd": 0.001146, "Delta": 0.179993, "normalised": 0.073193, "H_A": 2.459159, "H_B": 3.366781, "p_perm": 0.001}, "LATIN_RAW": {"pairs": 18395, "lines": 2128, "units_A": 22, "units_B": 22, "I_obs": 0.053042, "I_perm_mean": 0.02116, "perm_sd": 0.001385, "Delta": 0.031882, "normalised": 0.009678, "H_A": 3.294317, "H_B": 4.091697, "p_perm": 0.001}, "TIMM": {"pairs": 32718, "lines": 4321, "units_A": 20, "units_B": 20, "I_obs": 0.018094, "I_perm_mean": 0.013933, "perm_sd": 0.000823, "Delta": 0.00416, "normalised": 0.001204, "H_A": 3.456062, "H_B": 3.872785, "p_perm": 0.001}, "pass_ZL": true, "pass_LATIN": true}
+== AUGUSTINE: 133529 words, 13834 lines
+saved results_AUGUSTINE.json
+  V0_raw: Delta=0.0276 norm=0.0080 I=0.0397 null=0.0121 HA=3.47 HB=4.07 VA=25 VB=25
+saved results_AUGUSTINE.json
+  V0_ALPHA-B: Delta=0.0276 norm=0.0080 I=0.0394 null=0.0118 HA=3.47 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V1_ALPHA-B: Delta=0.0214 norm=0.0063 I=0.0315 null=0.0101 HA=3.41 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V2_ALPHA-B: Delta=0.0241 norm=0.0068 I=0.0349 null=0.0108 HA=3.54 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V0_ALPHA-20: Delta=0.0231 norm=0.0067 I=0.0321 null=0.0090 HA=3.46 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V1_ALPHA-20: Delta=0.0170 norm=0.0050 I=0.0246 null=0.0076 HA=3.39 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V2_ALPHA-20: Delta=0.0196 norm=0.0055 I=0.0278 null=0.0082 HA=3.53 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V3_ALPHA-B: Delta=0.0292 norm=0.0081 I=0.0450 null=0.0158 HA=3.62 HB=4.29 VA=26 VB=26
+saved results_AUGUSTINE.json
+  V5_shuffle_ALPHA-B: Delta=-0.0043 norm=-0.0012 I=0.0052 null=0.0095 HA=3.41 HB=4.08 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed0_ALPHA-B: Delta=0.0077 norm=0.0020 I=0.0164 null=0.0087 HA=3.90 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed0_ALPHA-20: Delta=0.0061 norm=0.0016 I=0.0127 null=0.0067 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed1_ALPHA-B: Delta=0.0073 norm=0.0019 I=0.0161 null=0.0088 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed1_ALPHA-20: Delta=0.0058 norm=0.0015 I=0.0126 null=0.0068 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed2_ALPHA-B: Delta=0.0081 norm=0.0021 I=0.0169 null=0.0088 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed2_ALPHA-20: Delta=0.0064 norm=0.0017 I=0.0132 null=0.0068 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed3_ALPHA-B: Delta=0.0075 norm=0.0019 I=0.0162 null=0.0088 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed3_ALPHA-20: Delta=0.0060 norm=0.0015 I=0.0127 null=0.0067 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed4_ALPHA-B: Delta=0.0077 norm=0.0020 I=0.0165 null=0.0088 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed4_ALPHA-20: Delta=0.0061 norm=0.0016 I=0.0129 null=0.0068 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed5_ALPHA-B: Delta=0.0078 norm=0.0020 I=0.0166 null=0.0088 HA=3.90 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed5_ALPHA-20: Delta=0.0064 norm=0.0016 I=0.0131 null=0.0067 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed6_ALPHA-B: Delta=0.0070 norm=0.0018 I=0.0158 null=0.0088 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed6_ALPHA-20: Delta=0.0054 norm=0.0014 I=0.0121 null=0.0067 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed7_ALPHA-B: Delta=0.0071 norm=0.0018 I=0.0159 null=0.0088 HA=3.90 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed7_ALPHA-20: Delta=0.0055 norm=0.0014 I=0.0122 null=0.0067 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed8_ALPHA-B: Delta=0.0081 norm=0.0021 I=0.0168 null=0.0087 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed8_ALPHA-20: Delta=0.0066 norm=0.0017 I=0.0132 null=0.0067 HA=3.86 HB=3.97 VA=19 VB=19
+saved results_AUGUSTINE.json
+  V4_seed9_ALPHA-B: Delta=0.0075 norm=0.0019 I=0.0163 null=0.0089 HA=3.89 HB=4.07 VA=23 VB=23
+saved results_AUGUSTINE.json
+  V4_seed9_ALPHA-20: Delta=0.0059 norm=0.0015 I=0.0127 null=0.0068 HA=3.86 HB=3.97 VA=19 VB=19
+  boot V1-V0: {'n_boot': 499, 'mean_diff': -0.006204, 'ci99_lo': -0.007672, 'ci99_median': -0.006196, 'ci99_hi': -0.00497, 'p_boot_two_sided': 0.0}
+saved results_AUGUSTINE.json
+  boot V2-V0: {'n_boot': 499, 'mean_diff': -0.003457, 'ci99_lo': -0.004404, 'ci99_median': -0.003473, 'ci99_hi': -0.002457, 'p_boot_two_sided': 0.0}
+saved results_AUGUSTINE.json
+  boot V3-V1: {'n_boot': 499, 'mean_diff': 0.000213, 'ci99_lo': -0.001438, 'ci99_median': 0.000225, 'ci99_hi': 0.001873, 'p_boot_two_sided': 0.757515}
+saved results_AUGUSTINE.json
+done
+attempt 1 rc=0

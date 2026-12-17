@@ -1,0 +1,297 @@
+{
+  "pages_zl": 227,
+  "pages_it": 225,
+  "pages_shared": 225,
+  "pages_only_zl": [
+    "f116v",
+    "fRos"
+  ],
+  "pages_only_it": [],
+  "paired_lines": 5214,
+  "unpaired_lines_zl_side": 1,
+  "unpaired_lines_it_side": 10,
+  "text_line_pairs": 5214,
+  "identical_token_lines": 2479,
+  "disagreeing_token_lines": 2735,
+  "exact_agreement_rate": 0.475451,
+  "lines_with_differing_token_counts": 1282,
+  "count_diff_lines_that_are_pure_segmentation": 673,
+  "line_status_counts": {
+    "identical": 2053,
+    "markup_only": 241,
+    "substitution": 1192,
+    "token_count_diff": 1282,
+    "separator_variant": 426,
+    "missing_in_it": 10,
+    "qmark_only": 20,
+    "missing_in_zl": 1
+  },
+  "token_pair_labels": {
+    "alt_match": 215,
+    "substitution": 3799,
+    "zl_ligature": 213,
+    "zl_high_ascii": 99,
+    "qmark": 91,
+    "zl_apostrophe": 24
+  },
+  "token_ops": {
+    "equal": 32855,
+    "replace": 4441,
+    "insert_it": 622,
+    "insert_zl": 1165
+  },
+  "token_dice_disagreement": 0.139685,
+  "page_rate_median": 0.5454545454545454,
+  "page_rate_min": 0.0,
+  "page_rate_max": 1.0,
+  "control_observed_agreement": 0.475451,
+  "control_permuted_mean": 0.020522,
+  "control_permuted_sd": 0.001556,
+  "control_permuted_min": 0.017069,
+  "control_permuted_max": 0.02359,
+  "control_z": 292.416,
+  "lenient_agreement_rate": 0.525508,
+  "zl_comma_merged_agreement_rate": 0.398542,
+  "count_diff_direction": {
+    "zl_more": 841,
+    "it_more": 441
+  },
+  "top_substitution_token_pairs": [
+    {
+      "zl": "ar",
+      "it": "or",
+      "n": 22
+    },
+    {
+      "zl": "s",
+      "it": "saiin",
+      "n": 16
+    },
+    {
+      "zl": "o",
+      "it": "ol",
+      "n": 11
+    },
+    {
+      "zl": "qokaiin",
+      "it": "qokain",
+      "n": 9
+    },
+    {
+      "zl": "or",
+      "it": "ar",
+      "n": 9
+    },
+    {
+      "zl": "dar",
+      "it": "dor",
+      "n": 8
+    },
+    {
+      "zl": "s",
+      "it": "sar",
+      "n": 7
+    },
+    {
+      "zl": "qokar",
+      "it": "qokor",
+      "n": 7
+    },
+    {
+      "zl": "daiin",
+      "it": "doiin",
+      "n": 6
+    },
+    {
+      "zl": "or",
+      "it": "orain",
+      "n": 6
+    },
+    {
+      "zl": "okar",
+      "it": "okor",
+      "n": 6
+    },
+    {
+      "zl": "l",
+      "it": "lchedy",
+      "n": 6
+    },
+    {
+      "zl": "r",
+      "it": "raiin",
+      "n": 6
+    },
+    {
+      "zl": "al",
+      "it": "ol",
+      "n": 6
+    },
+    {
+      "zl": "l",
+      "it": "lkeedy",
+      "n": 6
+    }
+  ],
+  "top_char_confusions": [
+    {
+      "zl": "a",
+      "it": "o",
+      "n": 341
+    },
+    {
+      "zl": "o",
+      "it": "a",
+      "n": 149
+    },
+    {
+      "zl": "r",
+      "it": "s",
+      "n": 110
+    },
+    {
+      "zl": "s",
+      "it": "r",
+      "n": 99
+    },
+    {
+      "zl": "ee",
+      "it": "ch",
+      "n": 92
+    },
+    {
+      "zl": "i",
+      "it": "",
+      "n": 84
+    },
+    {
+      "zl": "k",
+      "it": "t",
+      "n": 69
+    },
+    {
+      "zl": "",
+      "it": "e",
+      "n": 61
+    },
+    {
+      "zl": "",
+      "it": "y",
+      "n": 60
+    },
+    {
+      "zl": "y",
+      "it": "o",
+      "n": 58
+    },
+    {
+      "zl": "",
+      "it": "aiin",
+      "n": 54
+    },
+    {
+      "zl": "",
+      "it": "l",
+      "n": 50
+    },
+    {
+      "zl": "t",
+      "it": "k",
+      "n": 49
+    },
+    {
+      "zl": "",
+      "it": "i",
+      "n": 47
+    },
+    {
+      "zl": "ch",
+      "it": "ee",
+      "n": 43
+    }
+  ],
+  "top_separator_confusions": [
+    {
+      "zl_sep": ",",
+      "it_sep": ".",
+      "n": 489
+    },
+    {
+      "zl_sep": "<->",
+      "it_sep": ".",
+      "n": 10
+    },
+    {
+      "zl_sep": ".",
+      "it_sep": "<->",
+      "n": 8
+    },
+    {
+      "zl_sep": "<~>",
+      "it_sep": "<->",
+      "n": 1
+    }
+  ],
+  "posthoc_large_pages_top10": [
+    {
+      "page": "f116r",
+      "text_pairs": 50,
+      "disagree_rate": 0.8,
+      "token_disagree_rate": 0.14468864468864473
+    },
+    {
+      "page": "f86v6",
+      "text_pairs": 45,
+      "disagree_rate": 0.7777777777777778,
+      "token_disagree_rate": 0.1351909184726522
+    },
+    {
+      "page": "f58v",
+      "text_pairs": 39,
+      "disagree_rate": 0.7435897435897436,
+      "token_disagree_rate": 0.15405405405405403
+    },
+    {
+      "page": "f85r1",
+      "text_pairs": 35,
+      "disagree_rate": 0.7142857142857143,
+      "token_disagree_rate": 0.138235294117647
+    },
+    {
+      "page": "f105r",
+      "text_pairs": 37,
+      "disagree_rate": 0.7027027027027027,
+      "token_disagree_rate": 0.12149532710280375
+    },
+    {
+      "page": "f106v",
+      "text_pairs": 47,
+      "disagree_rate": 0.7021276595744681,
+      "token_disagree_rate": 0.13325867861142215
+    },
+    {
+      "page": "f113v",
+      "text_pairs": 49,
+      "disagree_rate": 0.673469387755102,
+      "token_disagree_rate": 0.13617886178861793
+    },
+    {
+      "page": "f103v",
+      "text_pairs": 46,
+      "disagree_rate": 0.6521739130434783,
+      "token_disagree_rate": 0.10741971207087486
+    },
+    {
+      "page": "f113r",
+      "text_pairs": 51,
+      "disagree_rate": 0.6470588235294118,
+      "token_disagree_rate": 0.11556829035339067
+    },
+    {
+      "page": "f72v3",
+      "text_pairs": 33,
+      "disagree_rate": 0.6363636363636364,
+      "token_disagree_rate": 0.5666666666666667
+    }
+  ]
+}

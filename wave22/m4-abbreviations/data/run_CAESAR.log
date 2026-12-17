@@ -1,0 +1,68 @@
+known answers {"ZL": {"pairs": 33366, "lines": 4420, "units_A": 28, "units_B": 29, "I_obs": 0.204766, "I_perm_mean": 0.024774, "perm_sd": 0.001146, "Delta": 0.179993, "normalised": 0.073193, "H_A": 2.459159, "H_B": 3.366781, "p_perm": 0.001}, "LATIN_RAW": {"pairs": 18395, "lines": 2128, "units_A": 22, "units_B": 22, "I_obs": 0.053042, "I_perm_mean": 0.02116, "perm_sd": 0.001385, "Delta": 0.031882, "normalised": 0.009678, "H_A": 3.294317, "H_B": 4.091697, "p_perm": 0.001}, "TIMM": {"pairs": 32718, "lines": 4321, "units_A": 20, "units_B": 20, "I_obs": 0.018094, "I_perm_mean": 0.013933, "perm_sd": 0.000823, "Delta": 0.00416, "normalised": 0.001204, "H_A": 3.456062, "H_B": 3.872785, "p_perm": 0.001}, "pass_ZL": true, "pass_LATIN": true}
+== CAESAR: 20547 words, 2152 lines
+saved results_CAESAR.json
+  V0_raw: Delta=0.0319 norm=0.0097 I=0.0530 null=0.0212 HA=3.29 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V0_ALPHA-B: Delta=0.0319 norm=0.0097 I=0.0530 null=0.0212 HA=3.29 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V1_ALPHA-B: Delta=0.0220 norm=0.0067 I=0.0444 null=0.0224 HA=3.28 HB=4.11 VA=22 VB=22
+saved results_CAESAR.json
+  V2_ALPHA-B: Delta=0.0253 norm=0.0074 I=0.0480 null=0.0226 HA=3.41 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V0_ALPHA-20: Delta=0.0270 norm=0.0082 I=0.0442 null=0.0172 HA=3.29 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V1_ALPHA-20: Delta=0.0178 norm=0.0054 I=0.0351 null=0.0173 HA=3.28 HB=4.02 VA=19 VB=19
+saved results_CAESAR.json
+  V2_ALPHA-20: Delta=0.0209 norm=0.0062 I=0.0386 null=0.0177 HA=3.40 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V3_ALPHA-B: Delta=0.0408 norm=0.0113 I=0.0699 null=0.0291 HA=3.62 HB=4.34 VA=26 VB=25
+saved results_CAESAR.json
+  V5_shuffle_ALPHA-B: Delta=-0.0022 norm=-0.0007 I=0.0197 null=0.0218 HA=3.28 HB=4.10 VA=22 VB=22
+saved results_CAESAR.json
+  V4_seed0_ALPHA-B: Delta=0.0110 norm=0.0029 I=0.0336 null=0.0226 HA=3.85 HB=4.09 VA=23 VB=22
+saved results_CAESAR.json
+  V4_seed0_ALPHA-20: Delta=0.0084 norm=0.0022 I=0.0254 null=0.0171 HA=3.83 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed1_ALPHA-B: Delta=0.0112 norm=0.0029 I=0.0328 null=0.0215 HA=3.84 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V4_seed1_ALPHA-20: Delta=0.0079 norm=0.0021 I=0.0245 null=0.0166 HA=3.82 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed2_ALPHA-B: Delta=0.0110 norm=0.0029 I=0.0331 null=0.0221 HA=3.84 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V4_seed2_ALPHA-20: Delta=0.0089 norm=0.0023 I=0.0257 null=0.0168 HA=3.82 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed3_ALPHA-B: Delta=0.0114 norm=0.0030 I=0.0338 null=0.0223 HA=3.85 HB=4.09 VA=23 VB=22
+saved results_CAESAR.json
+  V4_seed3_ALPHA-20: Delta=0.0079 norm=0.0021 I=0.0246 null=0.0167 HA=3.83 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed4_ALPHA-B: Delta=0.0125 norm=0.0032 I=0.0351 null=0.0226 HA=3.86 HB=4.09 VA=23 VB=22
+saved results_CAESAR.json
+  V4_seed4_ALPHA-20: Delta=0.0093 norm=0.0024 I=0.0262 null=0.0169 HA=3.83 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed5_ALPHA-B: Delta=0.0136 norm=0.0035 I=0.0359 null=0.0223 HA=3.83 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V4_seed5_ALPHA-20: Delta=0.0107 norm=0.0028 I=0.0276 null=0.0169 HA=3.81 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed6_ALPHA-B: Delta=0.0117 norm=0.0030 I=0.0336 null=0.0220 HA=3.85 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V4_seed6_ALPHA-20: Delta=0.0088 norm=0.0023 I=0.0256 null=0.0168 HA=3.83 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed7_ALPHA-B: Delta=0.0103 norm=0.0027 I=0.0323 null=0.0220 HA=3.83 HB=4.09 VA=22 VB=22
+saved results_CAESAR.json
+  V4_seed7_ALPHA-20: Delta=0.0080 norm=0.0021 I=0.0248 null=0.0169 HA=3.81 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed8_ALPHA-B: Delta=0.0124 norm=0.0032 I=0.0347 null=0.0222 HA=3.84 HB=4.09 VA=23 VB=22
+saved results_CAESAR.json
+  V4_seed8_ALPHA-20: Delta=0.0098 norm=0.0026 I=0.0265 null=0.0167 HA=3.82 HB=4.00 VA=19 VB=19
+saved results_CAESAR.json
+  V4_seed9_ALPHA-B: Delta=0.0115 norm=0.0030 I=0.0340 null=0.0224 HA=3.83 HB=4.09 VA=23 VB=22
+saved results_CAESAR.json
+  V4_seed9_ALPHA-20: Delta=0.0092 norm=0.0024 I=0.0261 null=0.0168 HA=3.81 HB=4.00 VA=19 VB=19
+  boot V1-V0: {'n_boot': 499, 'mean_diff': -0.007839, 'ci99_lo': -0.012942, 'ci99_median': -0.007748, 'ci99_hi': -0.003574, 'p_boot_two_sided': 0.0}
+saved results_CAESAR.json
+  boot V2-V0: {'n_boot': 499, 'mean_diff': -0.004504, 'ci99_lo': -0.008653, 'ci99_median': -0.004483, 'ci99_hi': -0.000988, 'p_boot_two_sided': 0.004008}
+saved results_CAESAR.json
+  boot V3-V1: {'n_boot': 499, 'mean_diff': -0.005058, 'ci99_lo': -0.011173, 'ci99_median': -0.005049, 'ci99_hi': 0.000678, 'p_boot_two_sided': 0.024048}
+saved results_CAESAR.json
+done
+attempt 1 rc=0

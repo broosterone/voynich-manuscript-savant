@@ -1,0 +1,53 @@
+{
+ "cut": "trois",
+ "section": "B",
+ "seuil": 20,
+ "graines": [
+  1
+ ],
+ "balayages": 50,
+ "temoin": {
+  "test_bits": 5.31459,
+  "train_bits": 4.80989,
+  "symboles": 1155,
+  "gardes": 301,
+  "fenetres_test": 1946,
+  "lettres_train": 22426,
+  "graines": [
+   [
+    1,
+    4.80989,
+    5.31459
+   ],
+   [
+    5,
+    4.91023,
+    5.81894
+   ],
+   [
+    2,
+    4.91933,
+    5.85338
+   ],
+   [
+    6,
+    4.92376,
+    5.80103
+   ],
+   [
+    4,
+    4.92842,
+    5.79099
+   ],
+   [
+    3,
+    4.93295,
+    5.70378
+   ]
+  ],
+  "mots_exacts_parmi_lus": 0.6909,
+  "part_lue": 0.783,
+  "extrait": "hi ?u de ta ?u r?i u s n te r u r? tc s t? t u ?u re n i n m ti"
+ },
+ "secondes": 32.7
+}

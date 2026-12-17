@@ -1,0 +1,9 @@
+# secrets and session files
+dsm-cookies.txt
+*.key
+.env
+# scratch
+*.tmp
+tmp/
+# oversized raw data (kept on the NAS / compressed)
+**/data/raw/

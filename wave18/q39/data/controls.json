@@ -1,0 +1,55 @@
+{
+ "C1": {
+  "original": {
+   "total": 0.0401594844976896,
+   "length": 0.0286317433654314,
+   "within": 0.011527741132258195,
+   "equal": 0.0028188876294724208
+  },
+  "substituted": {
+   "total": 0.0401594844976896,
+   "length": 0.0286317433654314,
+   "within": 0.011527741132258195,
+   "equal": 0.0028188876294724208
+  },
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C2": {
+  "RK-raw": {
+   "observed_within": 0.007830634873000076,
+   "shuffle_mean": 0.007830634873000076,
+   "shuffle_p05": 0.007830634873000076,
+   "shuffle_min": 0.007830634873000076,
+   "fraction_below_observed": 0.0,
+   "pass": true
+  },
+  "ZL-char": {
+   "observed_within": 0.011527741132258195,
+   "shuffle_mean": 0.011527741132258195,
+   "shuffle_p05": 0.011527741132258195,
+   "shuffle_min": 0.011527741132258195,
+   "fraction_below_observed": 0.0,
+   "pass": true
+  }
+ },
+ "C3": {
+  "a_shuffled_hebrew": {
+   "total": -0.0,
+   "length": 1.1102230246251565e-16,
+   "within": -2.2204460492503128e-16,
+   "equal": -0.0
+  },
+  "b_hebrew_plus_novel_sign": {
+   "total": 0.12062465319551105,
+   "length": 0.0791467373498863,
+   "within": 0.04147791584562478,
+   "equal": 0.028876656868101803
+  },
+  "a_length_is_zero": true,
+  "a_within_positive": false,
+  "b_length_positive": true,
+  "b_within_smaller_than_a": false,
+  "pass": false
+ }
+}

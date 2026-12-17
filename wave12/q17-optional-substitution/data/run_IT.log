@@ -1,0 +1,125 @@
+{
+ "corpus": "IT",
+ "sites": 524,
+ "pages": 155,
+ "family_total": [
+  1315,
+  973,
+  794,
+  195
+ ],
+ "shares": [
+  0.4013,
+  0.2969,
+  0.2423,
+  0.0595
+ ],
+ "bucket": [
+  2160,
+  1117
+ ],
+ "real": {
+  "pairs": {
+   "kt-": 5.0,
+   "kp-": 13.462,
+   "kf-": 14.67,
+   "tp-": 1.219,
+   "tf-": 0.602,
+   "pf+": 0.264
+  },
+  "decision": "kf",
+  "gainer": "f",
+  "loser": "k",
+  "dLL": 14.67,
+  "beta": -324.08
+ },
+ "C1_placebo": {
+  "n": 523,
+  "true_max": 14.617,
+  "placebo_max": 0.388,
+  "true_pair": "kf",
+  "placebo_pair": null
+ },
+ "C2_permutation": {
+  "observed": 14.67,
+  "n_perm": 999,
+  "ge": 0,
+  "p": 0.001
+ },
+ "C4_hand3": {
+  "n": 270,
+  "decision": "kf",
+  "gainer": "f",
+  "dLL": 15.688
+ },
+ "C6_token_level": {
+  "n": 524,
+  "decision": "kf",
+  "gainer": "f",
+  "dLL": 16.652
+ },
+ "C5_margins": {
+  "2": "choose",
+  "3": "choose",
+  "4.6": "choose",
+  "5": "choose",
+  "8": "choose"
+ },
+ "S16_label_permuted": {
+  "reps": 200,
+  "wrong": 200,
+  "abstain": 0
+ },
+ "runtime_s": 566.7
+}
+S0_null correct 0 wrong 2 abstain 998 dLL_true_mean None
+S14_family_gain correct 0 wrong 0 abstain 1000 dLL_true_mean None
+S13_two_gainer correct 0 wrong 1000 abstain 0 dLL_true_mean None
+S_kgains_t correct 1000 wrong 0 abstain 0 dLL_true_mean 344.15
+S_kgains_p correct 1000 wrong 0 abstain 0 dLL_true_mean 322.46
+S_kgains_f correct 1000 wrong 0 abstain 0 dLL_true_mean 248.07
+S_tgains_k correct 1000 wrong 0 abstain 0 dLL_true_mean 416.05
+S_tgains_p correct 1000 wrong 0 abstain 0 dLL_true_mean 342.98
+S_tgains_f correct 1000 wrong 0 abstain 0 dLL_true_mean 264.47
+S_pgains_k correct 1000 wrong 0 abstain 0 dLL_true_mean 419.52
+S_pgains_t correct 1000 wrong 0 abstain 0 dLL_true_mean 368.85
+S_pgains_f correct 1000 wrong 0 abstain 0 dLL_true_mean 262.02
+S_fgains_k correct 1000 wrong 0 abstain 0 dLL_true_mean 289.59
+S_fgains_t correct 1000 wrong 0 abstain 0 dLL_true_mean 241.05
+S_fgains_p correct 1000 wrong 0 abstain 0 dLL_true_mean 216.65
+G2_kgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 67.28
+G2_kgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 59.09
+G2_kgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 34.96
+G2_tgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 72.25
+G2_tgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 54.88
+G2_tgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 31.25
+G2_pgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 66.9
+G2_pgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 56.17
+G2_pgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 29.82
+G2_fgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 37.72
+G2_fgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 31.27
+G2_fgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 27.81
+G3_kgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 143.83
+G3_kgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 129.25
+G3_kgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 83.31
+G3_tgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 163.59
+G3_tgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 122.73
+G3_tgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 79.07
+G3_pgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 154.77
+G3_pgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 129.32
+G3_pgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 72.83
+G3_fgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 90.59
+G3_fgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 74.61
+G3_fgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 66.18
+G5_kgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 245.32
+G5_kgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 224.32
+G5_kgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 154.8
+G5_tgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 289.63
+G5_tgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 225.67
+G5_tgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 157.27
+G5_pgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 282.49
+G5_pgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 240.35
+G5_pgains_f correct 300 wrong 0 abstain 0 dLL_true_mean 151.87
+G5_fgains_k correct 300 wrong 0 abstain 0 dLL_true_mean 176.15
+G5_fgains_t correct 300 wrong 0 abstain 0 dLL_true_mean 145.47
+G5_fgains_p correct 300 wrong 0 abstain 0 dLL_true_mean 127.99

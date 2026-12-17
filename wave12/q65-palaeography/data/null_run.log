@@ -1,0 +1,28 @@
+shuffle 0 identical 333
+shuffle 10 identical 385
+shuffle 20 identical 373
+shuffle 30 identical 377
+shuffle 40 identical 361
+shuffle 50 identical 356
+shuffle 60 identical 393
+shuffle 70 identical 353
+shuffle 80 identical 369
+shuffle 90 identical 381
+shuffle 100 identical 359
+shuffle 110 identical 346
+shuffle 120 identical 346
+shuffle 130 identical 358
+shuffle 140 identical 363
+shuffle 150 identical 380
+shuffle 160 identical 386
+shuffle 170 identical 346
+shuffle 180 identical 368
+shuffle 190 identical 350
+{
+  "n_shuffles": 200,
+  "observed_identical": 30679,
+  "null_mean": 365.045,
+  "null_max": 423,
+  "null_p99": 404,
+  "exceeds_p99": true
+}

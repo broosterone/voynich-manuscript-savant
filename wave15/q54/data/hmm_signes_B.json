@@ -1,0 +1,55 @@
+{
+ "cut": "signes",
+ "section": "B",
+ "alpha": 0.1,
+ "restarts": 2,
+ "iters": 10,
+ "n_blocs": 83,
+ "n_tr": 67,
+ "n_te": 16,
+ "temoin": {
+  "gain": 0.94246,
+  "ll1": -35518.62,
+  "ll0": -46018.57,
+  "n_te": 16073,
+  "n_types": 34,
+  "accuracy": 0.08666708144092578,
+  "restart": 0,
+  "iters": 9,
+  "theta_freq": 0.5882352941176471
+ },
+ "temoin_melange": {
+  "gain": 0.76191,
+  "ll1": -37530.19,
+  "ll0": -46018.57,
+  "n_te": 16073,
+  "n_types": 34,
+  "accuracy": null,
+  "restart": 0,
+  "iters": 9,
+  "theta_freq": 0.5882352941176471
+ },
+ "voynich_ZL": {
+  "gain": 0.95487,
+  "ll1": -34059.44,
+  "ll0": -44697.59,
+  "n_te": 16073,
+  "n_types": 34,
+  "accuracy": null,
+  "restart": 0,
+  "iters": 9,
+  "theta_freq": 0.5882352941176471
+ },
+ "voynich_melange": {
+  "gain": 0.88242,
+  "ll1": -34866.58,
+  "ll0": -44697.59,
+  "n_te": 16073,
+  "n_types": 34,
+  "accuracy": null,
+  "restart": 0,
+  "iters": 9,
+  "theta_freq": 0.5882352941176471
+ },
+ "secondes": 12.9
+}

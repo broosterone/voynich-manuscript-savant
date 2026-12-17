@@ -1,0 +1,113 @@
+{
+  "note": "EXPLORATORY, not pre-registered; token = one ciphertext symbol (unigram glyph or prefix+suffix concatenation)",
+  "token_inventory": 18947,
+  "readings_per_token_histogram": {
+    "1": 6547,
+    "2": 4541,
+    "3": 466
+  },
+  "ambiguous_token_count": 5007,
+  "ambiguous_token_examples": [
+    [
+      "otchy",
+      [
+        "g",
+        "rt"
+      ]
+    ],
+    [
+      "or",
+      [
+        "a",
+        "dc"
+      ]
+    ],
+    [
+      "cheey",
+      [
+        "d",
+        "eu"
+      ]
+    ],
+    [
+      "qotedy",
+      [
+        "i",
+        "ie"
+      ]
+    ],
+    [
+      "raiin",
+      [
+        "i",
+        "oa"
+      ]
+    ],
+    [
+      "cheol",
+      [
+        "a",
+        "ea"
+      ]
+    ],
+    [
+      "dar",
+      [
+        "e",
+        "ms",
+        "vc"
+      ]
+    ],
+    [
+      "qokeedy",
+      [
+        "r",
+        "tr"
+      ]
+    ],
+    [
+      "oteey",
+      [
+        "s",
+        "uu"
+      ]
+    ],
+    [
+      "qol",
+      [
+        "a",
+        "eb",
+        "me"
+      ]
+    ]
+  ],
+  "model_level": {
+    "note": "direct analysis, no product search: a token with readings of different lengths (or two readings) is itself a witness",
+    "L_star": 2,
+    "witness_example": [
+      "ol",
+      [
+        "a",
+        "db"
+      ]
+    ]
+  },
+  "windows": {
+    "w4": {
+      "tokens_per_window": 4,
+      "windows": 100,
+      "unique_fraction": 0.12,
+      "truth_present_fraction": 1.0,
+      "median_decodings": 4,
+      "max_decodings": 24
+    },
+    "w6": {
+      "tokens_per_window": 6,
+      "windows": 100,
+      "unique_fraction": 0.03,
+      "truth_present_fraction": 1.0,
+      "median_decodings": 8,
+      "max_decodings": 96
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 17,
+  "id": "Q21",
+  "question": "Do the eight repeated weights instantiate on the zodiac notices?",
+  "metric": "nested motif presence on 12 zodiac pages",
+  "value": "none in 3 transcriptions (shuffled texts: up to 133/499 on a page); max group occurrences 7 < 8",
+  "control": "shuffles; replication of study 142 strict search (0 hits IT, 0 ZL)",
+  "gain": "",
+  "source": "wave17/q21-retry/REPORT.md"
+ },
+ {
+  "wave": 17,
+  "id": "Q25",
+  "question": "Is there a vocabulary associated with the depicted figures?",
+  "metric": "best p among 3 pre-registered statistics (719 ZL labels)",
+  "value": "p ≥ 0.1099 everywhere (threshold 0.0167)",
+  "control": "positive controls work; power: 10%-shared word seen 41% of the time, 20% always",
+  "gain": "not identifiable (90% hapax labels)",
+  "source": "wave17/q25/REPORT.md"
+ },
+ {
+  "wave": 17,
+  "id": "Q26",
+  "question": "Can a concept be attributed to a generator row by verified recurrence?",
+  "metric": "row-sharing rate between independent draws",
+  "value": "1.23% (1.04% exact row) ≈ 96 effective rows; 2 of 19 published couples in-model, 0 recovered; 1 intersection observed vs 1.0 expected",
+  "control": "C1 calibration 100,000 draw pairs; C2 positive control 1,000 same-row pairs; published scalars exact",
+  "gain": "2-3 certified couples would reach p ≈ 1e-4",
+  "source": "wave17/q26/REPORT.md"
+ },
+ {
+  "wave": 17,
+  "id": "Q30",
+  "question": "Does the directed-assembly test evaluate more complex programs?",
+  "metric": "generators recognised",
+  "value": "0 of 3 (Timm caricature, Schwartz, line-filling), though splice injection is found 20/20",
+  "control": "positive control SPLICE-10 20/20 (Z 5.60+); exact injection recognised from 2% targets; loses sensitivity at 50% errors",
+  "gain": "",
+  "source": "wave17/q30/REPORT.md"
+ },
+ {
+  "wave": 17,
+  "id": "Q31",
+  "question": "Why do ee and dy co-occur less than expected?",
+  "metric": "odds ratio (page and start fixed)",
+  "value": "OR 0.45 (IT), 0.43 (ZL), 0.48 (common forms)",
+  "control": "hands 2/3: 0.47/0.45, no heterogeneity (p=0.84); far from line ends 0.40/0.38; power 96-99% at theta 0.45",
+  "gain": "upstream result reproduced exactly",
+  "source": "wave17/q31/REPORT.md"
+ },
+ {
+  "wave": 17,
+  "id": "Q33",
+  "question": "Is line end a real register that predicts ambiguous-sign readings?",
+  "metric": "Cramér V outside paragraph-final lines; am OR",
+  "value": "V = 0.244; OR(am) = 29.7",
+  "control": "penultimate word as internal control; word shuffle; IT replication",
+  "gain": "ZL/IT ambiguity at line end D = −0.024 vs threshold −0.05",
+  "source": "wave17/q33/REPORT.md"
+ }
+]

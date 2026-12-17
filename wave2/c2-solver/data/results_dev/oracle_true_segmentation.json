@@ -1,0 +1,24 @@
+{
+  "note": "Development-only oracle diagnostic: true Naibbe glyph segmentation + the solver's EM mapping (4 restarts x 12 rounds). Transcribed from the diagnose.py run.",
+  "command": "python3 src/diagnose.py",
+  "best_token_accuracy": 0.0523,
+  "best_lm_score": -45591.83,
+  "restarts": [
+    {
+      "lm_score": -51189,
+      "token_accuracy": 0.033
+    },
+    {
+      "lm_score": -46125,
+      "token_accuracy": 0.038
+    },
+    {
+      "lm_score": -45592,
+      "token_accuracy": 0.052
+    },
+    {
+      "lm_score": -45764,
+      "token_accuracy": 0.022
+    }
+  ]
+}

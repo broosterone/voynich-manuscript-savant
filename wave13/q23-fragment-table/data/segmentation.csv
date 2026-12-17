@@ -1,0 +1,5 @@
+unique_decipherable,table,L_calls,lines,frac_lines_ambiguous,median_parses,max_parses,median_distinct_callseqs_small
+True,codex_table,10,300,0.0,1,1,1
+True,prefix_free,10,300,0.0,1,1,1
+True,codex_table,14,300,0.0,1,1,
+True,prefix_free,14,300,0.0,1,1,

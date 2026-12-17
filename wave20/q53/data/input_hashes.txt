@@ -1,0 +1,11 @@
+# Inputs of wave20/q53, hashed 2026-12-17 (sha256)
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc  tmp/voynich-2026-12-16/ZL3b-n.txt
+7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5  tmp/voynich-2026-12-16/IT2a-n.txt
+ef0e5f1d9c99dfdb517b2f99a53a09a6528c7a48e9a2345f5ddd572de00df961  data/codex/PUISSANCE.json
+3dfe6a1d87aa7118eeae02afeb2147ac26c8b8ba6d2306dda0b692038a844e9e  data/codex/SOURCES_ITALIEN.json
+3c72ebfd474c906544ccb3e8089b51c97263978ea9ac2f62e55dee7d034f25e4  data/codex/TEMOIN_APPARIE_ITALIEN2.json
+fbf4a82643b24e848efe23785beb6508dae6048c091ad9abdb051e3ba91e01ed  data/codex/TEMOIN_APPARIE.json
+37813d9f4e325abc77b84bedb73ee6ba20bd321ca7903db8a012fd0ae4493181  data/codex/codex_message_or_generator_RAPPORT.md
+30f5064afbd9bd51b0c8ef76d266b60ac979d963e705d00ad7715a27fcc83563  data/codex/PISTES.md
+fba212d37c7b37e293a2a959dd0b7aebbc3825caa92a03dd70bb95bdeba25554  wave2/e1-bounds/data/latin_pg218.txt
+4cdd962f1910a49091b945eff4233798b8c13f74b011cee75a8cccc7467d3612  wave3/c4-battery/data/pg45334_raw.txt

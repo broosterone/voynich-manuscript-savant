@@ -1,0 +1,42 @@
+[
+ {
+  "wave": 2,
+  "id": "B6",
+  "question": "Are there position classes in lines (suffix × position)?",
+  "metric": "Cramér V suffix×position (N=33,243)",
+  "value": "0.1127 (NMI 0.0117)",
+  "control": "pre-registered floor 0.10; best generator control 0.0224",
+  "gain": "5.0× highest control",
+  "source": "wave2/b6-line-grammar/REPORT.md"
+ },
+ {
+  "wave": 2,
+  "id": "C2",
+  "question": "Does the solver crack the Naibbe Latin control before touching the Voynich?",
+  "metric": "held-out token accuracy",
+  "value": "0.035 (char 0.228) vs required 0.60 (0.80)",
+  "control": "random mapping 0.014 / 0.123; marginal-frequency 0.021",
+  "gain": "NOT VALIDATED (gate for C3 closed)",
+  "source": "wave2/c2-solver/REPORT.md"
+ },
+ {
+  "wave": 2,
+  "id": "E1",
+  "question": "What is statistically detectable at 38k words, and how anomalous is within-line dependency?",
+  "metric": "S_dep (bits) ZL vs controls",
+  "value": "0.180",
+  "control": "Latin 0.032; Naibbe 0.0043; Timm 0.0055; MDE 0.005 at 85-89% power",
+  "gain": "5.7× Latin; 42× Naibbe; 33× Timm",
+  "source": "wave2/e1-bounds/REPORT.md"
+ },
+ {
+  "wave": 2,
+  "id": "E3",
+  "question": "Do three published repo findings replicate?",
+  "metric": "line-final -dy odds ratio (ZL)",
+  "value": "OR 0.838 (depleted, opposite of the claim); Currier A 2.186 vs B 0.695",
+  "control": "within-line permutation null median OR 0.939 (q99.9 1.068); fixed-suffix control -am OR 23.5",
+  "gain": "",
+  "source": "wave2/e3-replication/REPORT.md"
+ }
+]

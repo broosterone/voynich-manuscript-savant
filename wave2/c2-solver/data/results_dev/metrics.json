@@ -1,0 +1,17 @@
+{
+  "lm_score": -44889.80096222627,
+  "restart": 2,
+  "restart_scores": [
+    -44889.80096222627,
+    -45113.75199250469,
+    -50377.82265220896
+  ],
+  "atoms": 315,
+  "char_accuracy": 0.24479366296154337,
+  "substitutions": 10836,
+  "insertions": 986,
+  "deletions": 1043,
+  "truth_letters": 15654,
+  "matched": 3832,
+  "token_accuracy": 0.06302357295928307
+}

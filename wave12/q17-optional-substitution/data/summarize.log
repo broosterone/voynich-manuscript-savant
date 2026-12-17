@@ -1,0 +1,42 @@
+## ZL
+sites 494 on 148 pages; family total [1263, 916, 793, 188]; shares [0.3997, 0.2899, 0.2509, 0.0595]; covered/clear chars 2050/1110
+
+| pair (+ = first gains) | dLL |
+|---|---:|
+| kf- | 14.705 |
+| kp- | 13.057 |
+| kt- | 5.695 |
+| pf+ | 1.436 |
+| tp- | 0.73 |
+| tf- | -0.501 |
+decision: kf gainer f loser k dLL 14.705
+
+- C1_placebo: {'n': 493, 'placebo_max': 4.03, 'placebo_pair': None, 'true_max': 14.65, 'true_pair': 'kf'}
+- C2_permutation: {'ge': 0, 'n_perm': 999, 'observed': 14.705, 'p': 0.001}
+- C4_hand3: {'dLL': 13.342, 'decision': 'kf', 'gainer': 'f', 'n': 263}
+- C6_token_level: {'dLL': 17.282, 'decision': 'kf', 'gainer': 'f', 'n': 494}
+- C5_margins: {'2': 'choose', '3': 'choose', '4.6': 'choose', '5': 'choose', '8': 'choose'}
+- S16_label_permuted: {'abstain': 0, 'reps': 200, 'wrong': 200}
+
+| scenario | correct | wrong | abstain | mean dLL of true pair | chosen |
+|---|---:|---:|---:|---:|---|
+| S0_null | 0 | 0 | 1000 | None | abstain:1000 |
+| S13_two_gainer | 0 | 1000 | 0 | None | p>k:990, p>t:10 |
+| S14_family_gain | 0 | 0 | 1000 | None | abstain:1000 |
+| S_fgains_k | 1000 | 0 | 0 | 276.4427617329291 | f>k:1000 |
+| S_fgains_p | 1000 | 0 | 0 | 212.9051152433849 | f>p:1000 |
+| S_fgains_t | 1000 | 0 | 0 | 228.7975467614804 | f>t:1000 |
+| S_kgains_f | 1000 | 0 | 0 | 241.40992438510136 | k>f:1000 |
+| S_kgains_p | 1000 | 0 | 0 | 315.15806854782915 | k>p:1000 |
+| S_kgains_t | 1000 | 0 | 0 | 330.88733415283724 | k>t:1000 |
+| S_pgains_f | 1000 | 0 | 0 | 253.80694538737734 | p>f:1000 |
+| S_pgains_k | 1000 | 0 | 0 | 405.85750900807534 | p>k:1000 |
+| S_pgains_t | 1000 | 0 | 0 | 354.4805928898398 | p>t:1000 |
+| S_tgains_f | 1000 | 0 | 0 | 255.80417993479358 | t>f:1000 |
+| S_tgains_k | 1000 | 0 | 0 | 404.20735848501903 | t>k:1000 |
+| S_tgains_p | 1000 | 0 | 0 | 336.7379205204686 | t>p:1000 |
+
+Grid (descriptive, 300 reps): odds -> correct/300 for each directed pair
+
+...
+wrote data/summary.md

@@ -1,0 +1,90 @@
+{
+  "sources": 3,
+  "readings_total": 25,
+  "by_line": {
+    "L0": {
+      "readings": 3,
+      "distinct_normalised": 3,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "by_source": {
+        "S1": 1,
+        "S2": 2
+      }
+    },
+    "L1": {
+      "readings": 9,
+      "distinct_normalised": 9,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "by_source": {
+        "S1": 3,
+        "S2": 6
+      }
+    },
+    "L2": {
+      "readings": 5,
+      "distinct_normalised": 5,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "by_source": {
+        "S1": 1,
+        "S2": 4
+      }
+    },
+    "L3": {
+      "readings": 8,
+      "distinct_normalised": 8,
+      "sources": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "by_source": {
+        "S0": 1,
+        "S1": 3,
+        "S2": 4
+      }
+    }
+  },
+  "anchors_total": 58,
+  "anchors_with_2plus_support": 22,
+  "anchors_with_1_support": 36,
+  "anchors_with_0_support": 0,
+  "anchor_claim_failures": [],
+  "controls": {
+    "positive_oror_in_S1_08": true,
+    "positive_sheey_in_S1_08": true,
+    "negative_zwickelbromm_hits": 0
+  },
+  "strongest": [
+    "L3-w7:o=5",
+    "L3-w3:so=4",
+    "L3-w4:nim=4",
+    "L1-w4a:te=3",
+    "L1-w5c:tar=3",
+    "L3-w6:mich=3",
+    "L0-w1b:p**labo*=2",
+    "L0-w3b:pati*er=2",
+    "L1-w1a:michiton=2",
+    "L1-w1b:nuchiton=2",
+    "L1-w2a:oladabas=2",
+    "L1-w2b:ola6*ba8=2",
+    "L1-w3a:multos=2",
+    "L1-w3d:m*Lc*8=2",
+    "L1-w5a:tccr=2",
+    "L1-w6a:portas=2",
+    "L1-w6b:porta8=2",
+    "L2-w1b:six=2",
+    "L2-w2b:morix=2",
+    "L3-w1b:val8e=2",
+    "L3-w2b:vbrey=2",
+    "L3-w5a:gas=2"
+  ]
+}

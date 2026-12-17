@@ -1,0 +1,54 @@
+{
+ "IT": {
+  "herbal": {
+   "top10_tested": 9,
+   "same_sign": 9
+  },
+  "astronomical": {
+   "top10_tested": 10,
+   "same_sign": 10
+  },
+  "cosmological": {
+   "top10_tested": 7,
+   "same_sign": 7
+  },
+  "biological": {
+   "top10_tested": 10,
+   "same_sign": 10
+  },
+  "pharmaceutical": {
+   "top10_tested": 10,
+   "same_sign": 10
+  },
+  "recipes": {
+   "top10_tested": 7,
+   "same_sign": 7
+  }
+ },
+ "GCmapped": {
+  "herbal": {
+   "top10_tested": 9,
+   "same_sign": 9
+  },
+  "astronomical": {
+   "top10_tested": 10,
+   "same_sign": 10
+  },
+  "cosmological": {
+   "top10_tested": 7,
+   "same_sign": 7
+  },
+  "biological": {
+   "top10_tested": 9,
+   "same_sign": 9
+  },
+  "pharmaceutical": {
+   "top10_tested": 10,
+   "same_sign": 10
+  },
+  "recipes": {
+   "top10_tested": 7,
+   "same_sign": 7
+  }
+ }
+}

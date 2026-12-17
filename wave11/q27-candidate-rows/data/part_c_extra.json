@@ -1,0 +1,9 @@
+{
+  "cases": 52,
+  "separators": 53,
+  "MAP": 20,
+  "ATTEST": 19,
+  "SPLIT": 20,
+  "ANY": 51,
+  "random_row_expected": 32.0
+}

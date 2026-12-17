@@ -1,0 +1,6 @@
+trust	meaning	words	letters
+owner-traced	I traced or fixed it by hand, or approved a volunteer's tracing from the site	333	1808
+owner-answered	I settled its reading by hand, answering a question about a hard word	127	752
+auto-placed	AI placed it from the page's ink, letter by letter. No person has checked it	14049	77528
+auto-checked	The text reader drafted it and AI looked it over. No person has checked it	9098	48658
+auto	The text reader drafted it. No one has checked it	5629	24871

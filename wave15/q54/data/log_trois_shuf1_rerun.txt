@@ -1,0 +1,3 @@
+temoin {"test_bits": 5.31459, "train_bits": 4.80989, "symboles": 1155, "gardes": 301, "fenetres_test": 1946, "lettres_train": 22426, "mots_exacts_parmi_lus": 0.6909, "part_lue": 0.783, "extrait": "hi ?u de ta ?u r?i u s n te r u r? tc s t? t u ?u re n i n m ti"}
+voynich {"test_bits": 5.86383, "train_bits": 5.05225, "symboles": 1279, "gardes": 291, "fenetres_test": 2038, "lettres_train": 23154, "extrait": "t a ?o so a di so c u i ?o s r? c ni i do s li a i i t n ?o"}
+saved /home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave15/q54/src/../data/solver_trois_1000_shuf1.json

@@ -1,0 +1,32 @@
+{
+ "paired_lines": 5214,
+ "zl_boundaries": 33247,
+ "it_boundaries": 32704,
+ "counts": {
+  "confirmed": 31060,
+  "unmappable_zl": 1103,
+  "it_only": 1644,
+  "contested": 1084
+ },
+ "confirmed_rate_of_zl": 0.9342196288386923,
+ "contested_rate_of_zl": 0.032604445513880954,
+ "it_only_rate_of_it": 0.05026908023483366,
+ "strength_crosstab": {
+  "confident|confident": 28210,
+  "confident|intrusive": 95,
+  "intrusive|confident": 47,
+  "intrusive|intrusive": 659,
+  "uncertain|confident": 2036,
+  "uncertain|intrusive": 13
+ },
+ "page_contested_rate": {
+  "n_pages": 225,
+  "min": 0.0,
+  "median": 0.03333333333333333,
+  "mean": 0.035772573074160464,
+  "max": 0.12121212121212122
+ },
+ "lines_identical_chars": 3182,
+ "lines_identical_chars_different_bounds": 703,
+ "strength_mismatch_of_confirmed": 2191
+}

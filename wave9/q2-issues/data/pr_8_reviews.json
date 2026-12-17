@@ -1,0 +1,44 @@
+[
+  {
+    "id": 6342285519,
+    "node_id": "PRR_kwDOVcidac8AAAABegeYzw",
+    "user": {
+      "login": "copilot-pull-request-reviewer[bot]",
+      "id": 175728472,
+      "node_id": "BOT_kgDOCnlnWA",
+      "avatar_url": "https://avatars.githubusercontent.com/in/946600?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D",
+      "html_url": "https://github.com/apps/copilot-pull-request-reviewer",
+      "followers_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/copilot-pull-request-reviewer%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "<!-- ccr-overview-v2 -->\n\n### 🟡 Changes recommended\n\nThe documentation misstates character coverage as word coverage, overstates the corpus comparison, omits the rank-20 calculation limit, and misattributes parameter counts to G9.\n\n<details open>\n<summary><strong>4 open issues</strong></summary>\n\n- <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.svg\"><img src=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.png\" alt=\"Low severity\" width=\"62\" height=\"18\" align=\"texttop\"></picture> [Présente une couverture en caractères comme une proportion de mots](https://github.com/alxbouchard/voynich-research/pull/8#discussion_r4922507002) · New\n- <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.svg\"><img src=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.png\" alt=\"Low severity\" width=\"62\" height=\"18\" align=\"texttop\"></picture> [Généralise indûment le résultat à 40 corpus et à chacun d’eux](https://github.com/alxbouchard/voynich-research/pull/8#discussion_r4922507049) · New\n- <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.svg\"><img src=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.png\" alt=\"Low severity\" width=\"62\" height=\"18\" align=\"texttop\"></picture> [Attribue à G9 la fourchette de paramètres des automates Voynich](https://github.com/alxbouchard/voynich-research/pull/8#discussion_r4922507071) · New\n- <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.svg\"><img src=\"https://github.githubassets.com/static/images/icons/copilot-code-review/low-v2-light.png\" alt=\"Low severity\" width=\"62\" height=\"18\" align=\"texttop\"></picture> [Présente le plafond de 20 composantes comme un rang définitif](https://github.com/alxbouchard/voynich-research/pull/8#discussion_r4922507097) · New\n</details>\n\n<details>\n<summary><strong>What changed in this PR</strong></summary>\n\nCette PR enrichit la veille Voynich avec un banc expérimental externe sur les transcriptions ZL et IT, sans revendiquer de déchiffrement.\n\n**Changes:**\n- Résume les expériences sur les faux positifs, les transducteurs et la comparaison entre chiffres et générateurs.\n- Ajoute le dépôt source et signale l’assistance IA.\n\n| File | Description |\r\n| ---- | ----------- |\r\n| docs/​VEILLE_2026-12.md | Ajoute une entrée bibliographique détaillée et le lien vers `JF10R/voynich`. |\n</details>\n\n<sub>Review effort: Balanced</sub>",
+    "state": "COMMENTED",
+    "html_url": "https://github.com/alxbouchard/voynich-research/pull/8#pullrequestreview-6342285519",
+    "pull_request_url": "https://api.github.com/repos/alxbouchard/voynich-research/pulls/8",
+    "author_association": "NONE",
+    "is_copilot_code_review": true,
+    "copilot_code_review_effort": "balanced",
+    "_links": {
+      "html": {
+        "href": "https://github.com/alxbouchard/voynich-research/pull/8#pullrequestreview-6342285519"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/alxbouchard/voynich-research/pulls/8"
+      }
+    },
+    "submitted_at": "2026-12-15T00:40:19Z",
+    "commit_id": "d5253f24464a64d81e3819b465e184ee017addee"
+  }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "wave": 11,
+  "id": "P-17SIG",
+  "question": "Does the 17-signature bench of PR #8 discriminate the Voynich text?",
+  "metric": "signatures robustly discriminative",
+  "value": "1 of 17 (intra-line seam MI): ZL 0.189; IT 0.148",
+  "control": "4 controls: seam MI 0.006-0.064; Timm dominates repetition signatures (154.5)",
+  "gain": "ZL passes 9/17, IT 12/17",
+  "source": "wave11/p-17-signature/REPORT.md"
+ },
+ {
+  "wave": 11,
+  "id": "Q10",
+  "question": "What survives the choice of cuts and units in block regularity?",
+  "metric": "unit definitions keeping T=4 and E=1",
+  "value": "5 of 13 (38%); 8 break",
+  "control": "base config reproduces blocks.csv exactly (1,785 atoms); IT2a same ten totals",
+  "gain": "",
+  "source": "wave11/q10-block-regularity/REPORT.md"
+ },
+ {
+  "wave": 11,
+  "id": "Q11",
+  "question": "Do the f75v/f76r inscriptions link to the text?",
+  "metric": "pre-registered linkage tests passed",
+  "value": "0 (A1 K=1/9 p=0.699; B1 mean match 3.300 vs null 4.224)",
+  "control": "foreign-label null; acrostic permutations",
+  "gain": "NEGATIVE (bounded)",
+  "source": "wave11/q11-inscriptions/REPORT.md"
+ },
+ {
+  "wave": 11,
+  "id": "Q27",
+  "question": "Which candidate row of the lossy generator table produced a form?",
+  "metric": "MAP row accuracy on ambiguous occurrences vs random-row control",
+  "value": "MAP 90.9% (simulated); ZL separators: MAP 20/53 vs random 32/53 (p=0.0003); any candidate row 51/53",
+  "control": "known-truth simulation (MAP, split-first, attestation, random, oracle)",
+  "gain": "31.1% of occurrences ambiguous",
+  "source": "wave11/q27-candidate-rows/REPORT.md"
+ },
+ {
+  "wave": 11,
+  "id": "TH80",
+  "question": "Can study 161's 80% pen detector bar be beaten, and is it calibrated?",
+  "metric": "best detector hit rate",
+  "value": "76.39% (derivative) vs 75.77% reproduced; 80% needs 6,161 hits, 278 missing",
+  "control": "5 pre-registered detectors; power at 5% false alarms 5-9%; realistic noise recovery 40.3%",
+  "gain": "80% judged neither achievable nor calibrated",
+  "source": "wave11/th80-pen-threshold/REPORT.md"
+ }
+]

@@ -1,0 +1,181 @@
+{
+  "project": "Voynich assault - wave 5 - A5 archive packets",
+  "prepared": "2026-12-16",
+  "packet": "A - Archivio Storico della Pontificia Universita Gregoriana (APUG), Rome",
+  "source": "wave3/a2-kircher/FINDING_AID.md",
+  "items": [
+    {
+      "id": "A1",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 353r-354v",
+      "finding_aid_form": "APUG, ms. 557, f. 353r-354v",
+      "faces": [
+        "353r",
+        "353v",
+        "354r",
+        "354v"
+      ],
+      "face_count": 4,
+      "date": "1639-04-27",
+      "sender_recipient": "Georg Baresch -> Athanasius Kircher",
+      "grade": "D",
+      "source_section": "FINDING_AID.md s.2 item 1; s.5 priority 1",
+      "note": "Only known Baresch letter in the carteggio; 353r/353v Latin text, 353v date and signature, 354v address and red seal; 354r never imaged."
+    },
+    {
+      "id": "A2",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 127r-v",
+      "finding_aid_form": "557, f. 127r-v",
+      "faces": [
+        "127r",
+        "127v"
+      ],
+      "face_count": 2,
+      "date": "1640-09-12",
+      "sender_recipient": "Marci -> Athanasius Kircher",
+      "grade": "D",
+      "source_section": "FINDING_AID.md s.2 item 2; s.5 priority 2",
+      "note": "Mentions Baresch and a probable enclosure; ask whether the enclosure is still with it."
+    },
+    {
+      "id": "A3",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 64r-v",
+      "finding_aid_form": "557, f. 64r-v",
+      "faces": [
+        "64r",
+        "64v"
+      ],
+      "face_count": 2,
+      "date": "1641-01-12",
+      "sender_recipient": "Marci -> Athanasius Kircher",
+      "grade": "D",
+      "source_section": "FINDING_AID.md s.2 item 3",
+      "note": "Brief mention of Baresch and Santinus."
+    },
+    {
+      "id": "A4",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 92r",
+      "finding_aid_form": "557, f. 92r",
+      "faces": [
+        "92r"
+      ],
+      "face_count": 1,
+      "date": "1641-03-02",
+      "sender_recipient": "Marci -> Athanasius Kircher",
+      "grade": "A",
+      "source_section": "FINDING_AID.md s.2 item 4",
+      "note": "Copy of an intercepted letter attributed to Baner."
+    },
+    {
+      "id": "A5",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 71r",
+      "finding_aid_form": "557, f. 71r",
+      "faces": [
+        "71r"
+      ],
+      "face_count": 1,
+      "date": "1642-03-25",
+      "sender_recipient": "Marci -> Athanasius Kircher",
+      "grade": "A",
+      "source_section": "FINDING_AID.md s.2 item 5",
+      "note": "Formula about an enclosed schedule; very faint image."
+    },
+    {
+      "id": "A6",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 128r",
+      "finding_aid_form": "557, f. 128r",
+      "faces": [
+        "128r"
+      ],
+      "face_count": 1,
+      "date": "1646-12-29",
+      "sender_recipient": "Marci -> Athanasius Kircher",
+      "grade": "A",
+      "source_section": "FINDING_AID.md s.2 item 6",
+      "note": "Neighbour of 127r; no known Voynich mention."
+    },
+    {
+      "id": "A7",
+      "priority": "core",
+      "display": "APUG, ms. 557, f. 126r",
+      "finding_aid_form": "557, f. 126r",
+      "faces": [
+        "126r"
+      ],
+      "face_count": 1,
+      "date": "1653-03-08",
+      "sender_recipient": "Marci -> Athanasius Kircher",
+      "grade": "A",
+      "source_section": "FINDING_AID.md s.2 item 7",
+      "note": "Neighbour of 127r."
+    },
+    {
+      "id": "O1",
+      "priority": "optional",
+      "display": "APUG, ms. 562, f. 138r-v",
+      "finding_aid_form": "562, f. 138r-v",
+      "faces": [
+        "138r",
+        "138v"
+      ],
+      "face_count": 2,
+      "date": "1666-01-04",
+      "sender_recipient": "G. A. Kinner -> Athanasius Kircher",
+      "grade": "D",
+      "source_section": "FINDING_AID.md s.2 item 8; s.5 priority 2",
+      "note": "Asks about the mysterious book already sent for interpretation."
+    },
+    {
+      "id": "O2",
+      "priority": "optional",
+      "display": "APUG, ms. 562, f. 151r-v",
+      "finding_aid_form": "562, f. 151r-v",
+      "faces": [
+        "151r",
+        "151v"
+      ],
+      "face_count": 2,
+      "date": "1667-01-05",
+      "sender_recipient": "Kinner -> Athanasius Kircher",
+      "grade": "D",
+      "source_section": "FINDING_AID.md s.2 item 9; s.5 priority 2",
+      "note": "Asks again; mentions the Provincial and the previous year."
+    },
+    {
+      "id": "O3",
+      "priority": "optional",
+      "display": "APUG, ms. 557, index leaves f. 7v-8v",
+      "finding_aid_form": "557, index leaves f. 7v-8v",
+      "faces": [
+        "7v",
+        "8v"
+      ],
+      "face_count": 2,
+      "date": "undated",
+      "sender_recipient": "archive index",
+      "grade": "A",
+      "source_section": "FINDING_AID.md s.5 priority 3",
+      "note": "Old index; entries for the Bohemian letters."
+    },
+    {
+      "id": "O4",
+      "priority": "optional",
+      "display": "APUG, ms. 568, f. 288r",
+      "finding_aid_form": "568, f. 288r",
+      "faces": [
+        "288r"
+      ],
+      "face_count": 1,
+      "date": "undated",
+      "sender_recipient": "Literae incognitae item",
+      "grade": "S",
+      "source_section": "FINDING_AID.md s.2 item 13; s.5 priority 3",
+      "note": "No established Prague provenance or match to Voynich."
+    }
+  ]
+}

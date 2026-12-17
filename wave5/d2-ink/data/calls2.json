@@ -1,0 +1,186 @@
+{
+ "A1": [],
+ "A2": [
+  {
+   "section": "herbal",
+   "metric": "wash_db",
+   "n": 13,
+   "median": 2.76,
+   "global": 2.55,
+   "z": 0.13,
+   "call": false
+  },
+  {
+   "section": "astronomical",
+   "metric": "wash_db",
+   "n": 5,
+   "median": 1.42,
+   "global": 2.55,
+   "z": -0.68,
+   "call": false
+  },
+  {
+   "section": "balneological",
+   "metric": "wash_db",
+   "n": 6,
+   "median": 1.29,
+   "global": 2.55,
+   "z": -0.76,
+   "call": false
+  },
+  {
+   "section": "pharmaceutical",
+   "metric": "wash_db",
+   "n": 6,
+   "median": 3.13,
+   "global": 2.55,
+   "z": 0.35,
+   "call": false
+  },
+  {
+   "section": "recipes",
+   "metric": "wash_db",
+   "n": 6,
+   "median": 2.08,
+   "global": 2.55,
+   "z": -0.28,
+   "call": false
+  },
+  {
+   "section": "herbal",
+   "metric": "wash_da",
+   "n": 13,
+   "median": 1.02,
+   "global": 1.57,
+   "z": -0.5,
+   "call": false
+  },
+  {
+   "section": "astronomical",
+   "metric": "wash_da",
+   "n": 5,
+   "median": -0.13,
+   "global": 1.57,
+   "z": -1.56,
+   "call": false
+  },
+  {
+   "section": "balneological",
+   "metric": "wash_da",
+   "n": 6,
+   "median": 1.49,
+   "global": 1.57,
+   "z": -0.07,
+   "call": false
+  },
+  {
+   "section": "pharmaceutical",
+   "metric": "wash_da",
+   "n": 6,
+   "median": 2.18,
+   "global": 1.57,
+   "z": 0.56,
+   "call": false
+  },
+  {
+   "section": "recipes",
+   "metric": "wash_da",
+   "n": 6,
+   "median": 2.06,
+   "global": 1.57,
+   "z": 0.45,
+   "call": false
+  }
+ ],
+ "A3": [],
+ "A3_synthetic": false,
+ "A4": [],
+ "noise": {
+  "wash_b": 0.6024631009900023,
+  "deep_frac": 0.005502103031429062,
+  "stroke_radius25": 0.0,
+  "cov25": 0.002020700187309238,
+  "bg_tile_sd": 0.1571789262830383
+ },
+ "controls": {
+  "006_3r_height1600.jpg": {
+   "abs_diff": {
+    "wash_b": 0.03778832255536457,
+    "deep_frac": 0.0005641291464163478,
+    "stroke_radius25": 0.0,
+    "cov25": 0.0007103696974336271,
+    "bg_tile_sd": 0.1571789262830383
+   }
+  },
+  "033_17v_width1200.jpg": {
+   "abs_diff": {
+    "wash_b": 0.0028836916694423564,
+    "deep_frac": 0.0012468338974015447,
+    "stroke_radius25": 0.0,
+    "cov25": 0.0005477660097916309,
+    "bg_tile_sd": 0.3550928712271628
+   }
+  },
+  "088_45r_height1600.jpg": {
+   "abs_diff": {
+    "wash_b": 0.27872101294525464,
+    "deep_frac": 0.00013819093966183083,
+    "stroke_radius25": 0.0,
+    "cov25": 0.0014309729064039267,
+    "bg_tile_sd": 0.013703148852098224
+   }
+  },
+  "184_104r_height1600.jpg": {
+   "abs_diff": {
+    "wash_b": 0.6024631009900023,
+    "deep_frac": 0.005502103031429062,
+    "stroke_radius25": 0.0,
+    "cov25": 0.002020700187309238,
+    "bg_tile_sd": 0.066224545276377
+   }
+  }
+ },
+ "C3_paper_dbic_gt10": [
+  "3r",
+  "7v",
+  "13r",
+  "17v",
+  "22r",
+  "26v",
+  "31v",
+  "36r",
+  "40v",
+  "45r",
+  "49v",
+  "54r",
+  "58v",
+  "67r",
+  "67v",
+  "68r",
+  "68v",
+  "69r",
+  "71r",
+  "73r",
+  "73v",
+  "75v",
+  "77v",
+  "79r",
+  "80v",
+  "82v",
+  "84r",
+  "85v and 86r",
+  "87v",
+  "90r",
+  "93v",
+  "95v",
+  "96v",
+  "99v",
+  "104r",
+  "106r",
+  "108r",
+  "112r",
+  "114r",
+  "116r"
+ ],
+ "C4_corr": -0.24484290264050537
+}

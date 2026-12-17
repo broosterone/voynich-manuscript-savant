@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "workstream": "Q49",
+    "date": "2026-12-17",
+    "note": "Condition statuses are coded judgments with quoted evidence; the gate verdict is computed from them by src/q49.py."
+  },
+  "cases": [
+    {
+      "id": "L1",
+      "title": "Dessins et inscriptions",
+      "role": "lead",
+      "quote": "Les deux cas de okchdy partagent une ouverture avec vingt autres fenêtres. Aucune troisième occurrence admissible du même groupe dans cet ensemble.",
+      "R1": {
+        "status": "NOT_MET",
+        "evidence": "Needs a third admissible occurrence of okchdy: new data. None exists in the 60 windows (VOISINAGE.md). This is not a new statistic on old pages but a datum the corpus does not contain."
+      },
+      "R2": {
+        "status": "NOT_MET",
+        "evidence": "A cross-bifolio predictive test was designed, but only motif B was evaluable (4 bifolios, 19 pairs); 35 of 192 reassignments score at least as high (p ~ 0.18), and 3 of 4 motifs had too few supports to test (VOISINAGE.md)."
+      },
+      "R3": {
+        "status": "MET",
+        "evidence": "Positive control: on 16 balanced artificial cases the ranking control recovers the installed perfect ranking; 2 of 256 reassignments equal it. Negative control with identical legends scores 0.5 (voisinage/mesures/control.json, quoted in VOISINAGE.md)."
+      }
+    },
+    {
+      "id": "L2",
+      "title": "Espaces",
+      "role": "lead",
+      "quote": "Le test de jonction manque de sensibilité. L'inventaire des tiges multiples distingue les séries complètes des rapprochements qui nécessitent un arrêt choisi après coup.",
+      "R1": {
+        "status": "NOT_MET",
+        "evidence": "Both are reanalyses of the same pages; nothing external or held out is cited (BILAN_FINAL.md: same pages reused, post-hoc choices multiply coincidences)."
+      },
+      "R2": {
+        "status": "NOT_MET",
+        "evidence": "MULTIPLES.md: 'Toutes ces recherches ont été choisies après observation. Aucune n'établit une frontière de mot.' The junction test is a dense-signal detector only (wave14 Q51)."
+      },
+      "R3": {
+        "status": "NOT_MET",
+        "evidence": "LIMITE_JONCTION.md: with 1 interruption in 10 replaced by a true cut, only 16 of 500 series are recognised; with 1 in 2, 441 of 500. Sparse-effect positive control fails (see the exact bounds in the report)."
+      }
+    },
+    {
+      "id": "L3",
+      "title": "Lecture (f106r.45 and keys)",
+      "role": "lead",
+      "quote": "Une comparaison avec l'OCR et deux avis IA laisse les initiales de f106r.45 en suspens. La fiche sans corrigé permet une évaluation humaine extérieure. Une nouvelle clé devrait préciser ses exceptions et prédire un passage sans ajuster ses règles.",
+      "R1": {
+        "status": "NOT_MET",
+        "evidence": "The scan and the two readers cannot decide f106r.45 (abstention on the fixed criterion). LECTURES_RAPPORT.md names what is needed: specialist reading with criteria noted first, or another photograph separating the stroke end from neighbouring ink."
+      },
+      "R2": {
+        "status": "NOT_MET",
+        "evidence": "No key exists yet; 'a new key should state its exceptions and predict a passage without adjusting its rules' is a requirement, not a stated prediction."
+      },
+      "R3": {
+        "status": "MET",
+        "evidence": "Two masked AI readers each reached 20 agreements and 2 abstentions on 22 witnesses on the pre-fixed overhang criterion; AI-MUSE keeps 190/192 'a' and 1010/1012 'o' on the comparable subset (LECTURES_RAPPORT.md)."
+      }
+    },
+    {
+      "id": "P1",
+      "title": "Positive control: the post-S101 reopen",
+      "role": "positive_control",
+      "quote": "Reprise après l'étude 101. Des témoins historiques ont permis de tester des prédictions supplémentaires sur les dessins et les doubles chiffrés.",
+      "R1": {
+        "status": "MET",
+        "evidence": "Historical witnesses are external information not contained in the manuscript text (PISTES.md)."
+      },
+      "R2": {
+        "status": "MET",
+        "evidence": "Predictions on drawings and encoded doubles were stated; the Lapidario study refuted a precise literal correspondence that a competing reading required (BILAN_FINAL.md)."
+      },
+      "R3": {
+        "status": "MET",
+        "evidence": "Documented controls in the reopened program: 7 introduced repetitions detected in a constructed Lapidario example; ranking positive control in VOISINAGE.md. Retrospective: controls from the later studies, not from the reopen decision itself."
+      }
+    },
+    {
+      "id": "N1",
+      "title": "Negative control: ring order after studies 158-160",
+      "role": "negative_control",
+      "quote": "La préférence d'ordre sur les anneaux se retrouve aussi dans des suites fabriquées sans message. ... Un échange sur f70v1.12 conserve même les quatre distances aux voisins. La préférence locale de 75 % ne tient pas.",
+      "R1": {
+        "status": "NOT_MET",
+        "evidence": "No new fact: the claim was re-examined on the same ring pages with other windows."
+      },
+      "R2": {
+        "status": "NOT_MET",
+        "evidence": "A swap that preserves the four neighbour distances shows that the competing explanations predict the same score (PISTES.md)."
+      },
+      "R3": {
+        "status": "NOT_MET",
+        "evidence": "The 75 % local preference also appears in fabricated message-free sequences: the method does not separate the signal from a decoy (PISTES.md)."
+      }
+    }
+  ]
+}

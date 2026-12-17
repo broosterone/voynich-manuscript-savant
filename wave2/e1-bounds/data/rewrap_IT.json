@@ -1,0 +1,57 @@
+{
+  "name": "IT",
+  "input": "../../wave1/b1-corpus/data/tokens_it.jsonl",
+  "config": {
+    "name": "IT",
+    "input": "../../wave1/b1-corpus/data/tokens_it.jsonl",
+    "format": "jsonl",
+    "out": "data/rewrap_IT.json",
+    "seed": 20261216,
+    "n_perm": 999,
+    "n_boot": 200,
+    "n_perm_boot": 5,
+    "truncate": 0,
+    "rewrap_lengths": "data/zl_line_lengths.txt",
+    "rewrap_seed": 20261216
+  },
+  "full": {
+    "n_words": 37759,
+    "n_lines": 5259,
+    "stats": {
+      "edge": {
+        "kind": "edge",
+        "n": 33918,
+        "n_perm": 999,
+        "obs_mi": 0.262680910868504,
+        "null_mean": 0.028020996693173112,
+        "null_sd": 0.0009553782321697034,
+        "delta": 0.23465991417533086,
+        "p": 0.001,
+        "normalised": 0.09800214042555684,
+        "bootstrap": {
+          "boot_mean": 0.25242909047316753,
+          "ci99_lo": 0.24085944530141667,
+          "ci99_median": 0.2526170525223437,
+          "ci99_hi": 0.2625644951606963
+        }
+      },
+      "dep": {
+        "kind": "dep",
+        "n": 32500,
+        "n_perm": 999,
+        "obs_mi": 0.1634069109931714,
+        "null_mean": 0.021203366703034285,
+        "null_sd": 0.0010514216401133912,
+        "delta": 0.1422035442901371,
+        "p": 0.001,
+        "normalised": 0.05709508244414431,
+        "bootstrap": {
+          "boot_mean": 0.14799112834568567,
+          "ci99_lo": 0.13790226842893386,
+          "ci99_median": 0.14810783961948729,
+          "ci99_hi": 0.15844668319732363
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,649 @@
+{
+ "voynich": {
+  "h2": {
+   "value": 2.206833906847792,
+   "rank": 0.0,
+   "percentile": 0.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 2.8298387179805564,
+   "max": 3.2861617722157037,
+   "median": 3.0099406337168864,
+   "primary": true
+  },
+  "H_word_mm": {
+   "value": 10.360596424122882,
+   "rank": 0.6363636363636364,
+   "percentile": 63.63636363636363,
+   "two_sided_tail_pct": 36.36363636363637,
+   "label": "inside",
+   "n": 11,
+   "min": 9.032883823160297,
+   "max": 11.17178237917233,
+   "median": 9.987355737469917,
+   "primary": true
+  },
+  "mi_within_Delta": {
+   "value": 0.18381739420160462,
+   "rank": 1.0,
+   "percentile": 100.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 0.017683556068195487,
+   "max": 0.14129611379675364,
+   "median": 0.04793282302495528,
+   "primary": true
+  },
+  "edge_Delta": {
+   "value": 0.2491243332736237,
+   "rank": 0.0,
+   "percentile": 0.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 0.5132371711760149,
+   "max": 1.2627814903731382,
+   "median": 0.658745711947964,
+   "primary": true
+  },
+  "hapax_rate": {
+   "value": 0.68014810595272,
+   "rank": 0.9090909090909091,
+   "percentile": 90.9090909090909,
+   "two_sided_tail_pct": 9.090909090909093,
+   "label": "tail",
+   "n": 11,
+   "min": 0.4751189169410904,
+   "max": 0.6803036693378322,
+   "median": 0.5792043830395427,
+   "primary": true
+  },
+  "pos_bigram_NMI": {
+   "value": 0.03959373100707683,
+   "rank": 1.0,
+   "percentile": 100.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 0.003136817184725004,
+   "max": 0.0065722890780566205,
+   "median": 0.005324341246571894,
+   "primary": true
+  },
+  "pos_eva_NMI": {
+   "value": 0.014691763993116357,
+   "rank": 1.0,
+   "percentile": 100.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 0.0006042080414639712,
+   "max": 0.0013045083919941774,
+   "median": 0.001068347876448042,
+   "primary": false
+  }
+ },
+ "voynich_source_lines": {
+  "h2": {
+   "value": 2.206833906847792,
+   "rank": 0.0,
+   "percentile": 0.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 2.8298387179805564,
+   "max": 3.2861617722157037,
+   "median": 3.0099406337168864
+  },
+  "H_word_mm": {
+   "value": 10.360596424122882,
+   "rank": 0.6363636363636364,
+   "percentile": 63.63636363636363,
+   "two_sided_tail_pct": 36.36363636363637,
+   "label": "inside",
+   "n": 11,
+   "min": 9.032883823160297,
+   "max": 11.17178237917233,
+   "median": 9.987355737469917
+  },
+  "mi_within_Delta": {
+   "value": 0.18381739420160462,
+   "rank": 1.0,
+   "percentile": 100.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 0.02536545162595803,
+   "max": 0.158718063475846,
+   "median": 0.05227834282442361
+  },
+  "edge_Delta": {
+   "value": 0.2491243332736237,
+   "rank": 0.0,
+   "percentile": 0.0,
+   "two_sided_tail_pct": 0.0,
+   "label": "outside",
+   "n": 11,
+   "min": 0.5132773868232002,
+   "max": 1.262539904597739,
+   "median": 0.6590649260760417
+  },
+  "hapax_rate": {
+   "value": 0.68014810595272,
+   "rank": 0.9090909090909091,
+   "percentile": 90.9090909090909,
+   "two_sided_tail_pct": 9.090909090909093,
+   "label": "tail",
+   "n": 11,
+   "min": 0.4751189169410904,
+   "max": 0.6803036693378322,
+   "median": 0.5792043830395427
+  },
+  "pos_bigram_NMI": {
+   "value": 0.03959373100707683,
+   "rank": 0.7272727272727273,
+   "percentile": 72.72727272727273,
+   "two_sided_tail_pct": 27.27272727272727,
+   "label": "inside",
+   "n": 11,
+   "min": 0.006317039055996569,
+   "max": 0.06246199921973179,
+   "median": 0.010508528762472184
+  },
+  "pos_eva_NMI": {
+   "value": 0.014691763993116357,
+   "rank": 0.9090909090909091,
+   "percentile": 90.9090909090909,
+   "two_sided_tail_pct": 9.090909090909093,
+   "label": "tail",
+   "n": 11,
+   "min": 0.0008631703141941115,
+   "max": 0.02530940623316744,
+   "median": 0.0018186089840018993
+  }
+ },
+ "by_language": {
+  "h2": {
+   "Latin": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 3.1488033303958707,
+    "max": 3.2861617722157037,
+    "median": 3.155591519762403
+   },
+   "Italian": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 2.9820591192069195,
+    "max": 3.0099406337168864,
+    "median": 2.9869197020034353
+   },
+   "German": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 2.8298387179805564,
+    "max": 2.920292655246958,
+    "median": 2.8658640894836305
+   },
+   "Czech": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 2,
+    "min": 3.2249267487272446,
+    "max": 3.2256316457121104,
+    "median": 3.2252791972196775
+   }
+  },
+  "H_word_mm": {
+   "Latin": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 10.87459297701982,
+    "max": 11.17178237917233,
+    "median": 10.996071047940035
+   },
+   "Italian": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 9.7982468254589,
+    "max": 9.864092801947232,
+    "median": 9.850349156310688
+   },
+   "German": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 9.032883823160297,
+    "max": 10.204009988990927,
+    "median": 9.363214902330892
+   },
+   "Czech": {
+    "rank": 0.5,
+    "percentile": 50.0,
+    "two_sided_tail_pct": 50.0,
+    "label": "tail",
+    "n": 2,
+    "min": 9.987355737469917,
+    "max": 10.784604848481942,
+    "median": 10.38598029297593
+   }
+  },
+  "mi_within_Delta": {
+   "Latin": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.023775159469091454,
+    "max": 0.04793282302495528,
+    "median": 0.03141587300538675
+   },
+   "Italian": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.05306681974863363,
+    "max": 0.14129611379675364,
+    "median": 0.10980703379667447
+   },
+   "German": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.023869754670290674,
+    "max": 0.07287109547471388,
+    "median": 0.06578716052909672
+   },
+   "Czech": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 2,
+    "min": 0.017683556068195487,
+    "max": 0.04559536018470967,
+    "median": 0.03163945812645258
+   }
+  },
+  "edge_Delta": {
+   "Latin": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.567280139965996,
+    "max": 0.745861804693622,
+    "median": 0.631985374276637
+   },
+   "Italian": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.5132371711760149,
+    "max": 0.5348439825702569,
+    "median": 0.5227350399651094
+   },
+   "German": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.8891067379616966,
+    "max": 1.2627814903731382,
+    "median": 1.1550003539645755
+   },
+   "Czech": {
+    "rank": 0.0,
+    "percentile": 0.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 2,
+    "min": 0.658745711947964,
+    "max": 0.9074967140444067,
+    "median": 0.7831212129961853
+   }
+  },
+  "hapax_rate": {
+   "Latin": {
+    "rank": 0.6666666666666666,
+    "percentile": 66.66666666666666,
+    "two_sided_tail_pct": 33.333333333333336,
+    "label": "tail",
+    "n": 3,
+    "min": 0.5792043830395427,
+    "max": 0.6803036693378322,
+    "median": 0.5909306180440446
+   },
+   "Italian": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.4751189169410904,
+    "max": 0.6170376055257099,
+    "median": 0.5755890052356021
+   },
+   "German": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.521381202835582,
+    "max": 0.625775521714608,
+    "median": 0.532563025210084
+   },
+   "Czech": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 2,
+    "min": 0.5430175692809274,
+    "max": 0.6674149736221798,
+    "median": 0.6052162714515537
+   }
+  },
+  "pos_bigram_NMI": {
+   "Latin": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.003934941779304151,
+    "max": 0.0061250992120780645,
+    "median": 0.0043118150859524805
+   },
+   "Italian": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.003136817184725004,
+    "max": 0.0039498965353057915,
+    "median": 0.003608069304299457
+   },
+   "German": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.005324341246571894,
+    "max": 0.00600738086778252,
+    "median": 0.00552021675005055
+   },
+   "Czech": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 2,
+    "min": 0.005864416877576643,
+    "max": 0.0065722890780566205,
+    "median": 0.006218352977816631
+   }
+  },
+  "pos_eva_NMI": {
+   "Latin": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.0010752470145219757,
+    "max": 0.0013045083919941774,
+    "median": 0.0013001958056066602
+   },
+   "Italian": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.0006752917014330749,
+    "max": 0.0011227615587493843,
+    "median": 0.0009533236016923954
+   },
+   "German": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 3,
+    "min": 0.0006042080414639712,
+    "max": 0.0007444915787927298,
+    "median": 0.0006394496129032516
+   },
+   "Czech": {
+    "rank": 1.0,
+    "percentile": 100.0,
+    "two_sided_tail_pct": 0.0,
+    "label": "outside",
+    "n": 2,
+    "min": 0.001068347876448042,
+    "max": 0.0011807898365676975,
+    "median": 0.0011245688565078697
+   }
+  }
+ },
+ "historical_values": {
+  "h2": {
+   "latin_augustine": 3.155591519762403,
+   "latin_caesar": 3.1488033303958707,
+   "latin_sallust": 3.2861617722157037,
+   "italian_dante": 2.9869197020034353,
+   "italian_ariosto": 3.0099406337168864,
+   "italian_boccaccio": 2.9820591192069195,
+   "german_tucher": 2.8298387179805564,
+   "german_simplicissimus": 2.920292655246958,
+   "german_schelmuffsky": 2.8658640894836305,
+   "czech_bible": 3.2249267487272446,
+   "czech_labyrint": 3.2256316457121104
+  },
+  "H_word_mm": {
+   "latin_augustine": 10.87459297701982,
+   "latin_caesar": 11.17178237917233,
+   "latin_sallust": 10.996071047940035,
+   "italian_dante": 9.7982468254589,
+   "italian_ariosto": 9.850349156310688,
+   "italian_boccaccio": 9.864092801947232,
+   "german_tucher": 9.032883823160297,
+   "german_simplicissimus": 10.204009988990927,
+   "german_schelmuffsky": 9.363214902330892,
+   "czech_bible": 9.987355737469917,
+   "czech_labyrint": 10.784604848481942
+  },
+  "mi_within_Delta": {
+   "latin_augustine": 0.023775159469091454,
+   "latin_caesar": 0.03141587300538675,
+   "latin_sallust": 0.04793282302495528,
+   "italian_dante": 0.14129611379675364,
+   "italian_ariosto": 0.10980703379667447,
+   "italian_boccaccio": 0.05306681974863363,
+   "german_tucher": 0.07287109547471388,
+   "german_simplicissimus": 0.023869754670290674,
+   "german_schelmuffsky": 0.06578716052909672,
+   "czech_bible": 0.04559536018470967,
+   "czech_labyrint": 0.017683556068195487
+  },
+  "edge_Delta": {
+   "latin_augustine": 0.631985374276637,
+   "latin_caesar": 0.567280139965996,
+   "latin_sallust": 0.745861804693622,
+   "italian_dante": 0.5348439825702569,
+   "italian_ariosto": 0.5227350399651094,
+   "italian_boccaccio": 0.5132371711760149,
+   "german_tucher": 1.2627814903731382,
+   "german_simplicissimus": 0.8891067379616966,
+   "german_schelmuffsky": 1.1550003539645755,
+   "czech_bible": 0.9074967140444067,
+   "czech_labyrint": 0.658745711947964
+  },
+  "hapax_rate": {
+   "latin_augustine": 0.6803036693378322,
+   "latin_caesar": 0.5909306180440446,
+   "latin_sallust": 0.5792043830395427,
+   "italian_dante": 0.6170376055257099,
+   "italian_ariosto": 0.5755890052356021,
+   "italian_boccaccio": 0.4751189169410904,
+   "german_tucher": 0.532563025210084,
+   "german_simplicissimus": 0.625775521714608,
+   "german_schelmuffsky": 0.521381202835582,
+   "czech_bible": 0.5430175692809274,
+   "czech_labyrint": 0.6674149736221798
+  },
+  "pos_bigram_NMI": {
+   "latin_augustine": 0.003934941779304151,
+   "latin_caesar": 0.0043118150859524805,
+   "latin_sallust": 0.0061250992120780645,
+   "italian_dante": 0.003608069304299457,
+   "italian_ariosto": 0.003136817184725004,
+   "italian_boccaccio": 0.0039498965353057915,
+   "german_tucher": 0.00600738086778252,
+   "german_simplicissimus": 0.00552021675005055,
+   "german_schelmuffsky": 0.005324341246571894,
+   "czech_bible": 0.005864416877576643,
+   "czech_labyrint": 0.0065722890780566205
+  },
+  "pos_eva_NMI": {
+   "latin_augustine": 0.0010752470145219757,
+   "latin_caesar": 0.0013045083919941774,
+   "latin_sallust": 0.0013001958056066602,
+   "italian_dante": 0.0006752917014330749,
+   "italian_ariosto": 0.0009533236016923954,
+   "italian_boccaccio": 0.0011227615587493843,
+   "german_tucher": 0.0006394496129032516,
+   "german_simplicissimus": 0.0006042080414639712,
+   "german_schelmuffsky": 0.0007444915787927298,
+   "czech_bible": 0.001068347876448042,
+   "czech_labyrint": 0.0011807898365676975
+  }
+ },
+ "historical_values_source_lines": {
+  "h2": {
+   "latin_augustine": 3.155591519762403,
+   "latin_caesar": 3.1488033303958707,
+   "latin_sallust": 3.2861617722157037,
+   "italian_dante": 2.9869197020034353,
+   "italian_ariosto": 3.0099406337168864,
+   "italian_boccaccio": 2.9820591192069195,
+   "german_tucher": 2.8298387179805564,
+   "german_simplicissimus": 2.920292655246958,
+   "german_schelmuffsky": 2.8658640894836305,
+   "czech_bible": 3.2249267487272446,
+   "czech_labyrint": 3.2256316457121104
+  },
+  "H_word_mm": {
+   "latin_augustine": 10.87459297701982,
+   "latin_caesar": 11.17178237917233,
+   "latin_sallust": 10.996071047940035,
+   "italian_dante": 9.7982468254589,
+   "italian_ariosto": 9.850349156310688,
+   "italian_boccaccio": 9.864092801947232,
+   "german_tucher": 9.032883823160297,
+   "german_simplicissimus": 10.204009988990927,
+   "german_schelmuffsky": 9.363214902330892,
+   "czech_bible": 9.987355737469917,
+   "czech_labyrint": 10.784604848481942
+  },
+  "mi_within_Delta": {
+   "latin_augustine": 0.02536545162595803,
+   "latin_caesar": 0.03245989899087427,
+   "latin_sallust": 0.05227834282442361,
+   "italian_dante": 0.158718063475846,
+   "italian_ariosto": 0.12588228411751384,
+   "italian_boccaccio": 0.05739484183084145,
+   "german_tucher": 0.07902141681364688,
+   "german_simplicissimus": 0.026537298298664667,
+   "german_schelmuffsky": 0.07279654556914435,
+   "czech_bible": 0.05202965199551052,
+   "czech_labyrint": 0.025805200095250135
+  },
+  "edge_Delta": {
+   "latin_augustine": 0.6320864102868141,
+   "latin_caesar": 0.5671739344991876,
+   "latin_sallust": 0.7458069829466873,
+   "italian_dante": 0.5349174856940995,
+   "italian_ariosto": 0.5227143770294586,
+   "italian_boccaccio": 0.5132773868232002,
+   "german_tucher": 1.262539904597739,
+   "german_simplicissimus": 0.8891207203653678,
+   "german_schelmuffsky": 1.1548704900426705,
+   "czech_bible": 0.907360760009239,
+   "czech_labyrint": 0.6590649260760417
+  },
+  "hapax_rate": {
+   "latin_augustine": 0.6803036693378322,
+   "latin_caesar": 0.5909306180440446,
+   "latin_sallust": 0.5792043830395427,
+   "italian_dante": 0.6170376055257099,
+   "italian_ariosto": 0.5755890052356021,
+   "italian_boccaccio": 0.4751189169410904,
+   "german_tucher": 0.532563025210084,
+   "german_simplicissimus": 0.625775521714608,
+   "german_schelmuffsky": 0.521381202835582,
+   "czech_bible": 0.5430175692809274,
+   "czech_labyrint": 0.6674149736221798
+  },
+  "pos_bigram_NMI": {
+   "latin_augustine": 0.009054976391165127,
+   "latin_caesar": 0.006317039055996569,
+   "latin_sallust": 0.010508528762472184,
+   "italian_dante": 0.05673190804092094,
+   "italian_ariosto": 0.05561139968961832,
+   "italian_boccaccio": 0.008125869313431002,
+   "german_tucher": 0.028979357175574125,
+   "german_simplicissimus": 0.0075262997101250475,
+   "german_schelmuffsky": 0.007135661473157269,
+   "czech_bible": 0.06246199921973179,
+   "czech_labyrint": 0.023080275985576198
+  },
+  "pos_eva_NMI": {
+   "latin_augustine": 0.0010101277584374402,
+   "latin_caesar": 0.0015370955516346978,
+   "latin_sallust": 0.001580815726915978,
+   "italian_dante": 0.011104048042237444,
+   "italian_ariosto": 0.01335286055209386,
+   "italian_boccaccio": 0.0008631703141941115,
+   "german_tucher": 0.0032144672497733326,
+   "german_simplicissimus": 0.0011457808624011484,
+   "german_schelmuffsky": 0.0018186089840018993,
+   "czech_bible": 0.02530940623316744,
+   "czech_labyrint": 0.0039411559531626825
+  }
+ }
+}

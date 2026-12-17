@@ -1,0 +1,15 @@
+{
+  "seed": 20261216,
+  "use_78_card_deck": true,
+  "respacing": 17,
+  "lines": 2152,
+  "tokens": 81395,
+  "ambiguity_retries": 3583,
+  "max_retry_hit": 0,
+  "deck_reshuffles": 4,
+  "unigrams": 39436,
+  "bigrams": 41959,
+  "ambiguous_or_bad_tokens": 0,
+  "failed_lines": 0,
+  "failures": []
+}

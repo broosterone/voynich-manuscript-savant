@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 6,
+  "id": "B10",
+  "question": "Are Voynich lines metrical?",
+  "metric": "CV of syllables per line",
+  "value": "ZL 0.410; IT 0.408",
+  "control": "hexameter 0.080; fixed-width prose 0.088; ragged prose 0.384",
+  "gain": "~5× more variable than hexameter; no excess regularity",
+  "source": "wave6/b10-meter/REPORT.md"
+ },
+ {
+  "wave": 6,
+  "id": "D6",
+  "question": "Do the D2 ink verdicts survive full resolution?",
+  "metric": "median |z| of scale-invariant metrics (12 pages)",
+  "value": "≤ 0.14; no D2 verdict changes",
+  "control": "byte-identical refetch; codec noise floor; 2 synthetic retouches at full res (neither flagged)",
+  "gain": "",
+  "source": "wave6/d6-fullres/REPORT.md"
+ },
+ {
+  "wave": 6,
+  "id": "F0",
+  "question": "Which hypothesis families survive five waves of measurement?",
+  "metric": "families with an established or refuted status",
+  "value": "0 of 6 established, 0 of 6 refuted (natural language/verbose cipher/hoax strained; constructed/shorthand/glossolalia untested)",
+  "control": "synthesis of 28 reports; controls per source wave",
+  "gain": "h2 2.22 vs languages 3.08-3.14; S_dep 0.180 vs Latin 0.032; position NMI best family 0.0019 vs 0.0226",
+  "source": "wave6/f0-matrix/REPORT.md"
+ },
+ {
+  "wave": 6,
+  "id": "X1",
+  "question": "Is a quill refill always visible from the ink-volume profile?",
+  "metric": "pre-registered identifiability predictions passed",
+  "value": "12/12 pass; refill NOT identifiable in general",
+  "control": "identical histories give zero difference; volume balance 2e-15 C",
+  "gain": "indistinguishable to 1e-13 q0 vs pre-registered 1e-9 q0",
+  "source": "wave6/x1-refill-visibility/REPORT.md"
+ },
+ {
+  "wave": 6,
+  "id": "X2",
+  "question": "Does the ink bound M ≤ (n+1)C replicate independently?",
+  "metric": "(M,C) pairs checked against exhaustive DP",
+  "value": "7,500 pairs, 0 divergences; published counts 1,455 couples / 465 windows reproduced exactly",
+  "control": "exact rational arithmetic; 2,460 single-apport enumeration cases",
+  "gain": "",
+  "source": "wave6/x2-ink-bound/REPORT.md"
+ },
+ {
+  "wave": 6,
+  "id": "X3",
+  "question": "Can a pause without added ink be distinguished from a refill?",
+  "metric": "balanced error rate at the hardest dip (z=0)",
+  "value": "BER 0.0598 at sigma=0.082; 0.0018 at sigma=0.05",
+  "control": "full-refill positive control called 100%; ablation windows",
+  "gain": "identifiable at sigma ≤ 0.05; partially identifiable at 0.082",
+  "source": "wave6/x3-pause/REPORT.md"
+ }
+]

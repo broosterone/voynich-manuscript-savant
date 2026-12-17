@@ -1,0 +1,62 @@
+[
+ {
+  "wave": 19,
+  "id": "Q42",
+  "question": "Is the 2016 Hebrew entry exact, and does an anagram-free reading predict?",
+  "metric": "exact Hebrew words among 45 groups of f1r.2-28",
+  "value": "7/45 (same as random permutation, p=0.50); bag hits 26/45 (p=0.287)",
+  "control": "500 WLC words over 14 key letters encrypted (positive control); permutation null",
+  "gain": "2016 entry identified: Hauer & Kondrak TACL 4 p.84 §5.4, reversed order, tav vs ḥet (log10 P +3.62)",
+  "source": "wave19/q42/REPORT.md"
+ },
+ {
+  "wave": 19,
+  "id": "Q43",
+  "question": "Can a lengths-only lead become a reading?",
+  "metric": "10-line length coincidence p",
+  "value": "p = 0.11-1.0 (0.1-0.3 expected by chance); ≥10 repeated forms read two ways in ZL and IT under every convention; disappears at 12 lines (0/128)",
+  "control": "substitution witness 100/100 succeeds; negative control",
+  "gain": "",
+  "source": "wave19/q43/REPORT.md"
+ },
+ {
+  "wave": 19,
+  "id": "Q44",
+  "question": "Are the red centres of f103r an intercalary cycle or regular spacing?",
+  "metric": "matches with Metonic phase (year 1 at top)",
+  "value": "3/7, p=0.474; RMS rank 9/19, p=0.474",
+  "control": "positive control (observed := Metonic) 7/7, p=1/19; 10,000 y-permutations",
+  "gain": "19 of 50,388 7-subsets are maximally even (3.8e-4), and both rivals generate that family",
+  "source": "wave19/q44/REPORT.md"
+ },
+ {
+  "wave": 19,
+  "id": "Q45",
+  "question": "Is an independent reading obtainable from the known route record?",
+  "metric": "I*-capable routes available",
+  "value": "0 of 10 (22 routes: VAL 0, STP 2, BND 2, NAR 9, NEG 4, MIS 5)",
+  "control": "pre-registered I* definition; hidden-key readers 24/40 Latin, 27/40 Italian (bar 32/40)",
+  "gain": "NEGATIVE_BLOCKED",
+  "source": "wave19/q45/REPORT.md"
+ },
+ {
+  "wave": 19,
+  "id": "Q46",
+  "question": "What restart conditions remain after the S101 stop?",
+  "metric": "conditions met of 3",
+  "value": "0 of 3 (each needs external information)",
+  "control": "5 fake witnesses calibrated (0-5% false rejections, upper bound ≤ 11.3%); positive substitution control 95%; Naibbe true cipher never detected 0/100 despite 77% raw match",
+  "gain": "abstention clause operational; recovery clause negative",
+  "source": "wave19/q46/REPORT.md"
+ },
+ {
+  "wave": 19,
+  "id": "Q47",
+  "question": "Are the S89 restart conditions met?",
+  "metric": "conditions met (C1 independent attested correspondence, C2 material observation, C3 ...)",
+  "value": "C1: 0 witnesses; C2: NOT MET (two 19-unit tables differ on 4/43 concordant groups)",
+  "control": "perfect-reader control; pre-registered scoring a/b/c",
+  "gain": "",
+  "source": "wave19/q47/REPORT.md"
+ }
+]

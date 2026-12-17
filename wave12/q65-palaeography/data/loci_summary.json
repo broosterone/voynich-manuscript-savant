@@ -1,0 +1,271 @@
+{
+  "candidates": {
+    "aligned_tokens": 34129,
+    "different": 3450,
+    "amb_identical": 2514,
+    "candidates": 5964,
+    "candidate_share": 0.17474874739957222,
+    "top_pages": [
+      [
+        "f75r",
+        93
+      ],
+      [
+        "f111r",
+        90
+      ],
+      [
+        "f111v",
+        79
+      ],
+      [
+        "f76r",
+        78
+      ],
+      [
+        "f86v6",
+        78
+      ],
+      [
+        "f113v",
+        77
+      ],
+      [
+        "f108v",
+        76
+      ],
+      [
+        "f103r",
+        75
+      ],
+      [
+        "f107r",
+        74
+      ],
+      [
+        "f106v",
+        73
+      ],
+      [
+        "f113r",
+        73
+      ],
+      [
+        "f112r",
+        71
+      ],
+      [
+        "f116r",
+        71
+      ],
+      [
+        "f103v",
+        70
+      ],
+      [
+        "f114r",
+        68
+      ]
+    ]
+  },
+  "zl_it": {
+    "lines_matched": 4572,
+    "lines_zl": 4598,
+    "lines_it": 5215,
+    "dup_keys_zl": 0,
+    "dup_keys_it": 0,
+    "tokens": {
+      "aligned": 34129,
+      "identical": 30679,
+      "different": 3450,
+      "gap": 1736
+    },
+    "agreement_rate": 0.898912947932843
+  },
+  "events": {
+    "ZL": {
+      "alt": 671,
+      "unc": 357,
+      "unknown": 94,
+      "uncertain-space": 2473,
+      "gap": 750
+    },
+    "IT": {
+      "alt": 0,
+      "unc": 0,
+      "unknown": 148,
+      "uncertain-space": 0,
+      "gap": 785
+    }
+  },
+  "H1": {
+    "min_glyphs_80pct": 6,
+    "glyph_order": [
+      "o",
+      "a",
+      "e",
+      "r",
+      "s",
+      "ch",
+      "y",
+      "k",
+      "t",
+      "sh",
+      "h",
+      "m",
+      "n",
+      "l",
+      "g",
+      "d",
+      "i",
+      "ckh",
+      "c",
+      "cth",
+      "p",
+      "f",
+      "cph",
+      "b",
+      "q",
+      "j",
+      "cfh",
+      "u",
+      "x",
+      "z"
+    ],
+    "involvement": {
+      "o": 667,
+      "a": 613,
+      "ch": 238,
+      "sh": 102,
+      "e": 363,
+      "u": 7,
+      "n": 71,
+      "f": 27,
+      "i": 60,
+      "d": 64,
+      "s": 304,
+      "r": 311,
+      "k": 125,
+      "c": 36,
+      "h": 83,
+      "ckh": 43,
+      "y": 197,
+      "l": 69,
+      "m": 73,
+      "t": 114,
+      "g": 65,
+      "q": 14,
+      "cfh": 7,
+      "z": 1,
+      "cth": 36,
+      "p": 30,
+      "cph": 16,
+      "j": 9,
+      "x": 2,
+      "b": 15
+    },
+    "total_substitution_events": 1881,
+    "supported": true
+  },
+  "split_half": {
+    "spearman_rho": 0.9711389420253702,
+    "p": 5.711451013887818e-19,
+    "n_glyphs": 30,
+    "stable": true
+  },
+  "H2_register": {
+    "rate_A": 0.10991418659850283,
+    "rate_B": 0.09112979364294385,
+    "diff": 0.018784392955558976,
+    "p_perm": 0.0001,
+    "pages_A": 114,
+    "pages_B": 81,
+    "tokens_A": 10954,
+    "tokens_B": 22243,
+    "supported": false
+  },
+  "H4": {
+    "swap_odd_train": {
+      "n_candidates": 2840,
+      "n_prefix_95": 2490,
+      "ratio": 0.8767605633802817,
+      "events": 918
+    },
+    "swap_even_train": {
+      "n_candidates": 3124,
+      "n_prefix_95": 2739,
+      "ratio": 0.8767605633802817,
+      "events": 963
+    },
+    "supported": false
+  },
+  "injection": {
+    "tested": 200,
+    "recovered": 200,
+    "rate": 1.0,
+    "valid": true
+  },
+  "n_substitution_events": 1881,
+  "top_glyph_involvement": [
+    [
+      "o",
+      667
+    ],
+    [
+      "a",
+      613
+    ],
+    [
+      "e",
+      363
+    ],
+    [
+      "r",
+      311
+    ],
+    [
+      "s",
+      304
+    ],
+    [
+      "ch",
+      238
+    ],
+    [
+      "y",
+      197
+    ],
+    [
+      "k",
+      125
+    ],
+    [
+      "t",
+      114
+    ],
+    [
+      "sh",
+      102
+    ],
+    [
+      "h",
+      83
+    ],
+    [
+      "m",
+      73
+    ],
+    [
+      "n",
+      71
+    ],
+    [
+      "l",
+      69
+    ],
+    [
+      "g",
+      65
+    ]
+  ]
+}
