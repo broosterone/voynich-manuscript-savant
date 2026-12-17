@@ -1,0 +1,10 @@
+{"round": 0, "score": -55501.0, "token_acc": 0.13812585232807326, "char_acc": 0.38661045100293856}
+{"round": 1, "score": -51777.7, "token_acc": 0.16773816481589712, "char_acc": 0.40641369617989015}
+Traceback (most recent call last):
+  File "/home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave23/c2b-hmm/src/iterate.py", line 124, in <module>
+    main()
+    ~~~~^^
+  File "/home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave23/c2b-hmm/src/iterate.py", line 121, in main
+    open(DATA + f"/results/iterate_{args.tag}.json", "w"))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave23/c2b-hmm/data/results/iterate_dev.json'

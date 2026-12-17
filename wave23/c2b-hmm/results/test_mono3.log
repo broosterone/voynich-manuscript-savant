@@ -1,0 +1,13 @@
+init score -70415.8 acc 0.3675
+sweep 0 exact -68184.1 acc 0.2444 improved True
+sweep 1 exact -66433.8 acc 0.1458 improved True
+sweep 2 exact -66433.8 acc 0.1458 improved False
+sweep 3 exact -66433.8 acc 0.1458 improved False
+sweep 4 exact -65968.1 acc 0.3448 improved True
+sweep 5 exact -65968.1 acc 0.3448 improved False
+sweep 6 exact -65814.1 acc 0.3448 improved True
+sweep 7 exact -65481.2 acc 0.3448 improved True
+sweep 8 exact -65481.2 acc 0.3448 improved False
+sweep 9 exact -65481.2 acc 0.3448 improved False
+sweep 10 exact -65481.2 acc 0.3448 improved False
+sweep 11 exact -65481.2 acc 0.3448 improved False

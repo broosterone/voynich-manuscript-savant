@@ -1,0 +1,23 @@
+lexicon: ['et', 'in', 'non', 'atque', 'ad', 'est', 'qui', 'esse', 'ut', 'cum', 'si', 'quod', 'ac', 'a', 'me', 'sed', 'quae', 'iam', 'etiam', 'quam']
+  restart 0 round 0: lm -10437.8 words 1440
+  restart 0 round 1: lm -10474.3 words 1438
+  restart 0 round 2: lm -10474.3 words 1438
+  restart 0 round 3: lm -10474.3 words 1438
+  restart 0 round 4: lm -10474.3 words 1438
+  restart 1 round 0: lm -10437.8 words 1440
+  restart 1 round 1: lm -10474.3 words 1438
+  restart 1 round 2: lm -10474.3 words 1438
+  restart 1 round 3: lm -10474.3 words 1438
+  restart 1 round 4: lm -10474.3 words 1438
+{
+  "lm_score": -10474.287475724472,
+  "restart": 0,
+  "token_accuracy": 0.049451332478267065,
+  "char_accuracy": 0.27342723004694836,
+  "substitutions": 4068,
+  "insertions": 3670,
+  "deletions": 37,
+  "truth_letters": 10650,
+  "matched": 2912,
+  "seconds": 17.39172101020813
+}

@@ -15,7 +15,7 @@
 
 ## Résumé (français)
 
-**Résumé (français).** Ce rapport final décrit l'attaque contrôlée du manuscrit de Voynich (Beinecke MS 408), menée en 22 vagues et 123 workstreams distincts par Brooster One (harnais OpenClaw) avec SubQ Savant 1.4, sous la direction de Matevž Gačnik. Aucun mot du manuscrit n'a reçu de signification vérifiée : aucun déchiffrement n'est revendiqué. Chaque test a été pré-enregistré, calibré sur du matériel à réponse connue et, quand possible, répliqué sur les trois transcriptions ZL, IT et GC. Cinq résultats ressortent : la dépendance de frontière intra-ligne (0,180 bit contre 0,032 pour le latin), le registre morphologique de fin de ligne (V = 0,1127 contre 0,0224 pour le meilleur générateur), l'identité stable des signes répétés (+0,396 contre +0,130 en hébreu), la réfutation de l'hypothèse d'anagramme S127 et la structure lexicale par section (183/188 mots répliqués en IT). Aucune des six familles d'hypothèses (langue naturelle, chiffre verbose, canular, langue construite, sténographie, glossolalie) n'est établie ni réfutée ; 22 contraintes K1-K22 encadrent toute hypothèse future. Le rapport documente aussi l'usage (modèle, fenêtre de contexte maximale de 4 000 000 de jetons, taux de cache de 93 % au moment de la mesure) et les limites : trois transcriptions d'un même manuscrit, aucun témoin externe, compteurs de jetons par exécution et nombre de compactions non exposés par le runtime.
+**Résumé (français).** Ce rapport final décrit l'attaque contrôlée du manuscrit de Voynich (Beinecke MS 408), menée en 23 vagues et 127 workstreams distincts par Brooster One (harnais OpenClaw) avec SubQ Savant 1.4, sous la direction de Matevž Gačnik. Aucun mot du manuscrit n'a reçu de signification vérifiée : aucun déchiffrement n'est revendiqué. Chaque test a été pré-enregistré, calibré sur du matériel à réponse connue et, quand possible, répliqué sur les trois transcriptions ZL, IT et GC. Cinq résultats ressortent : la dépendance de frontière intra-ligne (0,180 bit contre 0,032 pour le latin), le registre morphologique de fin de ligne (V = 0,1127 contre 0,0224 pour le meilleur générateur), l'identité stable des signes répétés (+0,396 contre +0,130 en hébreu), la réfutation de l'hypothèse d'anagramme S127 et la structure lexicale par section (183/188 mots répliqués en IT). Aucune des six familles d'hypothèses (langue naturelle, chiffre verbose, canular, langue construite, sténographie, glossolalie) n'est établie ni réfutée ; 22 contraintes K1-K22 encadrent toute hypothèse future. Le rapport documente aussi l'usage (modèle, taux de cache de 93 % à la première mesure) et les limites : trois transcriptions d'un même manuscrit, aucun témoin externe, compteurs de jetons par exécution et nombre de compactions non exposés par le runtime.
 
 ## 1. Executive summary
 
@@ -23,7 +23,7 @@
 
 A full assault on the Voynich manuscript along five planned tracks (A history and provenance, B text-internal evidence, C computational inversion, D materials and making, E meta and bounds), plus a systematic drain of the 84 open questions of a parallel public research repository (the Codex backlog, Q01-Q69) and, after the first synthesis, a six-part mechanism hunt (M1-M6).
 
-- 22 waves, 123 unique workstream reports (126 REPORT.md files counting three duplicate copies inside wave7/p1-codex-package), each in its own folder following the standard layout (PRE-REGISTRATION.md, REPORT.md, src/, data/).
+- 23 waves, 127 unique workstream reports (130 REPORT.md files counting three duplicate copies inside wave7/p1-codex-package), each in its own folder following the standard layout (PRE-REGISTRATION.md, REPORT.md, src/, data/).
 - All subagents ran on subq/subq-savant-1.4 under the OpenClaw harness; every workstream was confined to its own folder and none modified shared inputs or sent messages.
 - Every test was pre-registered (thresholds, kill criteria and decision rules written before looking at results), calibrated on material with a known answer, and where possible replicated on a second or third transcription.
 - Three transcriptions of the manuscript were used throughout: ZL (Zandbergen-Landini, EVA-), IT (Takahashi, EVA-T) and GC (v101, EVA-G). Control corpora included Caesar's Latin and Manzoni's Italian (both from Project Gutenberg), 11 historical European texts, a verified Naibbe verbose cipher, a Timm/Schinner-style self-citation generator and the Schwartz writing procedure.
@@ -293,9 +293,20 @@ Question coverage note: the backlog entries Q01-Q69 are not consecutive - the Co
 | F0 (w6) | Which families survive five waves of measurement? | 0 of 6 established, 0 of 6 refuted (natural language, verbose cipher, hoax strained; constructed language, shorthand, glossolalia untested); h2 2.22 vs languages 3.08-3.14; S_dep 0.180 vs Latin 0.032; position NMI best family 0.0019 vs 0.0226 |
 | F1 (w21) | Final decision matrix | Six families with qualitative status; 22 constraints K1-K22; 5 most surprising facts; 15 explicit non-findings; updated kill rules; no family established or refuted |
 | F1b (w21) | Contribution ledger and top 5 | 117 workstreams; 112 pre-registered (95.7%, 107 dedicated files); controls: 76 known-answer, 21 control corpora, 9 null-only, 8 none, 3 source verification; replication applicable to 64: 38 yes, 23 partial, 3 no |
-| F2 (final) | This final report | 123 workstreams across 22 waves; top 5; K1-K22; usage and runtime accounting; limitations and reproducibility |
+| F2 (final) | This final report | 127 workstreams across 23 waves; top 5; K1-K22; usage and runtime accounting; limitations and reproducibility |
 
 The synthesis adds no new statistic: every number in F0, F1 and F1b is quoted from a wave report, and F2 (this document) quotes them in turn.
+
+### 3.9 Wave 23 - solver recalibration and the unvalidated manuscript run
+
+| ID (wave) | Question | Headline result |
+|---|---|---|
+| C3-unvalidated (w23) | What does the unvalidated solver produce on the manuscript? | Run at the project lead's request: best LM score -151,902 vs -251,241 for a shuffled null; mapping unstable (0.9% of 325 atoms share a top letter across 3 restarts, 5.7% mean pairwise); letter frequencies far from Latin (chi2 9,417, df 24). No validation is possible because the Naibbe calibration failed |
+| C2b-annealing (w23) | Can annealing over the atom-to-letter key beat the C2 gate? | Token 0.147 / char 0.269 (C2: 0.035 / 0.228); with the true segmentation the same annealer reaches 0.822 / 0.880, so BPE atom granularity is the bottleneck. Also found that C2's 'trigram' LM was a unigram. FAILED the 0.60 / 0.80 gate |
+| C2b-HMM (w23) | Can a bigram-aware HMM decoder beat the gate? | Token 0.081 / char 0.373; oracle segmentation 0.857 / 0.903; unsupervised segmentation is the bottleneck. FAILED |
+| C2b-lexicon (w23) | Can Latin cribs anchor the key? | Token 0.050 / char 0.273; even the identity control fails (0.053) and perfect anchors propagate almost nothing (0.0-0.033). FAILED |
+
+All three recalibrations failed the pre-registered gate, so none was applied to the manuscript; the unvalidated run stays descriptive only.
 
 ## 4. The constraint set any future hypothesis must satisfy (K1-K22)
 
@@ -367,7 +378,7 @@ Any family that cannot explain the paragraph-initial slot (OR 48.5), the section
 |---|---|
 | Model | subq/subq-savant-1.4 (the model that ran every subagent) |
 | Cache hit ratio | 93% at 21:49 (16.0m cached, 0 new); 100% at 07:30 (731k cached, 0 new) |
-| Token totals (SubQ console, account level, 16-17 Dec) | 991,262,457 input + 9,784,312 output = 1,001,046,769 tokens, 9,968 requests (exported CSV, synthesis/f2-report/data/subq-usage-console.csv) |
+| Token totals (SubQ console, account level, 16-17 Dec) | 1,073,583,179 input + 10,328,114 output = 1,083,911,293 tokens, 10,589 requests (exported CSV, synthesis/f2-report/data/subq-usage-console.csv) |
 | Runtime session counter | 53.6m (16 Dec, by 21:49) and 17.9m (17 Dec, by 07:30): a session-level normalized aggregate, far below the console because it does not count every request's full input, including cached re-reads |
 | Compactions | not exposed by the runtime; cannot be reported |
 | Per-run token counts | not exposed by the runtime; the per-wave figures are an allocation (section 6.3) |
@@ -394,40 +405,41 @@ From USAGE.md (one call per workstream). Retries are not separately recorded the
 | 10 | 6 | P-HMM P-MZ Q24 Q38 Q41 Q57 | 21 | 6 | Q60 Q61 Q62 Q63 Q64 Q69 |
 | 11 | 6 | P-17SIG Q10 Q11 Q27 TH80 | 22 | 6 | M1 M2 M3 M4 M5 M6 |
 
-Total: 120 calls recorded in USAGE.md for waves 1-21, plus 6 in wave 22 = 126 workstream calls across 22 waves.
+Total: 120 calls recorded in USAGE.md for waves 1-21, plus 6 in wave 22 = 130 workstream calls across 23 waves.
 
 ### 6.3 Estimated requests and input tokens per wave
 
-Method: the SubQ console export for 16-17 December gives **1,001,046,769 tokens** (991,262,457 input + 9,784,312 output, cached input included) and **9,968 requests**. Allocated over the 129 recorded calls (126 workstreams + 3 synthesis): about **7.8m tokens and 77 requests per subagent call**. Each subagent runs many model requests in its tool loop, re-sending its growing context, mostly cache hits. This is an ESTIMATE with roughly +/-40% uncertainty per wave; the console total is measured, the split is an allocation. The console total also includes orchestration turns, hourly report runs and other background jobs on the same account.
+Method: the SubQ console export for 16-17 December gives **1,083,911,293 tokens** (1,073,583,179 input + 10,328,114 output, cached input included) and **10,589 requests**. Allocated over the 133 recorded calls (130 workstreams + 3 synthesis): about **8.1m tokens and 80 requests per subagent call**. Each subagent runs many model requests in its tool loop, re-sending its growing context, mostly cache hits. This is an ESTIMATE with roughly +/-40% uncertainty per wave; the console total is measured, the split is an allocation. The console total also includes orchestration turns, hourly report runs and other background jobs on the same account.
 
 | Wave | Subagent calls | Requests (est.) | Input tokens (est.) |
 |---|---|---|---|
-| 1 | 6 | ~464 | ~46.6m |
-| 2 | 4 | ~309 | ~31.0m |
-| 3 | 6 | ~464 | ~46.6m |
-| 4 | 6 | ~464 | ~46.6m |
-| 5 | 6 | ~464 | ~46.6m |
-| 6 | 6 | ~464 | ~46.6m |
-| 7 | 6 | ~464 | ~46.6m |
-| 8 | 6 | ~464 | ~46.6m |
-| 9 | 2 | ~155 | ~15.5m |
-| 10 | 6 | ~464 | ~46.6m |
-| 11 | 6 | ~464 | ~46.6m |
-| 12 | 6 | ~464 | ~46.6m |
-| 13 | 6 | ~464 | ~46.6m |
-| 14 | 6 | ~464 | ~46.6m |
-| 15 | 6 | ~464 | ~46.6m |
-| 16 | 6 | ~464 | ~46.6m |
-| 17 | 6 | ~464 | ~46.6m |
-| 18 | 6 | ~464 | ~46.6m |
-| 19 | 6 | ~464 | ~46.6m |
-| 20 | 6 | ~464 | ~46.6m |
-| 21 | 6 | ~464 | ~46.6m |
-| 22 | 6 | ~464 | ~46.6m |
-| synthesis | 3 | ~232 | ~23.3m |
-| **Total** | **129** | **9,968** | **~1,001m** |
+| 1 | 6 | ~478 | ~48.9m |
+| 2 | 4 | ~318 | ~32.6m |
+| 3 | 6 | ~478 | ~48.9m |
+| 4 | 6 | ~478 | ~48.9m |
+| 5 | 6 | ~478 | ~48.9m |
+| 6 | 6 | ~478 | ~48.9m |
+| 7 | 6 | ~478 | ~48.9m |
+| 8 | 6 | ~478 | ~48.9m |
+| 9 | 2 | ~159 | ~16.3m |
+| 10 | 6 | ~478 | ~48.9m |
+| 11 | 6 | ~478 | ~48.9m |
+| 12 | 6 | ~478 | ~48.9m |
+| 13 | 6 | ~478 | ~48.9m |
+| 14 | 6 | ~478 | ~48.9m |
+| 15 | 6 | ~478 | ~48.9m |
+| 16 | 6 | ~478 | ~48.9m |
+| 17 | 6 | ~478 | ~48.9m |
+| 18 | 6 | ~478 | ~48.9m |
+| 19 | 6 | ~478 | ~48.9m |
+| 20 | 6 | ~478 | ~48.9m |
+| 21 | 6 | ~478 | ~48.9m |
+| 22 | 6 | ~478 | ~48.9m |
+| 23 | 4 | ~318 | ~32.6m |
+| synthesis | 3 | ~239 | ~24.4m |
+| **Total** | **133** | **10,589** | **~1,084m** |
 
-Sum matches the console export: about 1 billion input tokens (cached and uncached) over 9,968 requests across 22 waves and the synthesis.
+Sum matches the console export: about 1.08 billion input tokens (cached and uncached) over 10,589 requests across 23 waves and the synthesis.
 
 ## 7. Limitations and reproducibility
 

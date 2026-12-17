@@ -1,0 +1,17 @@
+{
+  "control": "oracle",
+  "atoms": 465,
+  "tokens": 10266,
+  "merges": 450,
+  "lm_score_5gram": -41554.854580190055,
+  "objective_value": -84700.33764565855,
+  "restart_scores": [
+    -41554.854580190055
+  ],
+  "restart_objective": [
+    -84700.33764565855
+  ],
+  "seconds": 0.04758930206298828,
+  "char_accuracy": 0.7611473105915421,
+  "token_accuracy": 0.6742645626339373
+}

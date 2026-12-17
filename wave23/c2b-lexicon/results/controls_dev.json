@@ -1,0 +1,10 @@
+{
+  "random": {
+    "token_accuracy": 0.0010714981492304695,
+    "char_accuracy": 0.18947233933818833
+  },
+  "marginal": {
+    "token_accuracy": 0.053185271770894216,
+    "char_accuracy": 0.23201737575060688
+  }
+}

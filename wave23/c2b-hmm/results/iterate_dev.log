@@ -1,0 +1,9 @@
+{"round": 0, "score": -55501.0, "token_acc": 0.13812585232807326, "char_acc": 0.38661045100293856}
+Traceback (most recent call last):
+  File "/home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave23/c2b-hmm/src/iterate.py", line 123, in <module>
+    main()
+    ~~~~^^
+  File "/home/one/.openclaw/workspace/projects/voynich-assault-2026-12-16/wave23/c2b-hmm/src/iterate.py", line 110, in main
+    ctx = "".join("".join(new_line)[-2:])
+                  ~~~~~~~^^^^^^^^^^
+TypeError: sequence item 0: expected str instance, tuple found

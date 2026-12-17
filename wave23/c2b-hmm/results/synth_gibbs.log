@@ -1,0 +1,10 @@
+init (0.05628709198813056, 0.36048484848484846) -96231.9
+gibbs sweep 0 T 5.0 cur -80403.5 best -80403.5
+gibbs sweep 10 T 4.04 cur -75958.5 best -75933.9
+gibbs sweep 20 T 3.27 cur -75882.8 best -75816.5
+gibbs sweep 30 T 2.65 cur -75779.4 best -75705.2
+gibbs sweep 40 T 2.14 cur -75634.7 best -75634.7
+gibbs sweep 50 T 1.73 cur -75600.6 best -75600.6
+gibbs sweep 60 T 1.4 cur -75554.0 best -75538.2
+gibbs sweep 70 T 1.13 cur -75507.5 best -75492.4
+gibbs sweep 80 T 0.92 cur -75456.9 best -75454.8

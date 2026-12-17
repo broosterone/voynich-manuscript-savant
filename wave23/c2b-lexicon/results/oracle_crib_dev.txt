@@ -1,0 +1,9 @@
+{"K": 20, "lexicon": ["et", "in", "non", "atque", "ad", "est", "qui", "esse", "ut", "cum", "si", "quod", "ac", "a", "me", "sed", "quae", "iam", "etiam", "quam"], "anchored_tokens": 3525, "anchored_types": 1367, "conflicting_types": 0, "total_tokens": 10266, "span_letters": 4143}
+{
+  "token_accuracy_all": 0.6638418079096046,
+  "token_accuracy_unanchored": 0.0,
+  "char_accuracy": 0.6524211064264724,
+  "lm_score": -33627.36926150431,
+  "anchored_positions": 6815,
+  "unanchored": 3451
+}

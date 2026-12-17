@@ -1,0 +1,12 @@
+TRUE key score -76254.1 acc 1.0
+freq init score -70415.8 acc 0.3675
+sweep block 0 score -67066.1 acc 0.2418
+sweep block 1 score -66844.2 acc 0.3107
+sweep block 2 score -66778.0 acc 0.3204
+sweep block 3 score -66532.0 acc 0.3204
+sweep block 4 score -66461.3 acc 0.3107
+sweep block 5 score -66461.3 acc 0.3107
+sweep block 6 score -66461.3 acc 0.3107
+sweep block 7 score -66189.9 acc 0.3068
+sweep block 8 score -66189.9 acc 0.3068
+sweep block 9 score -66189.9 acc 0.3068

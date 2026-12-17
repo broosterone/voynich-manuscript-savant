@@ -1,0 +1,17 @@
+{
+  "control": "freq",
+  "atoms": 463,
+  "tokens": 7017,
+  "merges": 450,
+  "lm_score_5gram": -31271.856122787234,
+  "objective_value": -66480.05882667619,
+  "restart_scores": [
+    -31271.856122787234
+  ],
+  "restart_objective": [
+    -66480.05882667619
+  ],
+  "seconds": 0.033484697341918945,
+  "char_accuracy": 0.2343661971830986,
+  "token_accuracy": 0.08009120706854782
+}

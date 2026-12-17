@@ -1,0 +1,9 @@
+pair objective -33549.7
+init accuracy (0.053783382789317505, 0.354969696969697)
+init score -100549.8 prior -46029.0
+hop 0 score -62743.2 token 0.052 char 0.3359
+hop 1 score -58293.4 token 0.0474 char 0.3213
+hop 2 score -57056.6 token 0.05 char 0.3164
+hop 3 score -56467.4 token 0.0529 char 0.3171
+hop 4 score -56346.6 token 0.05 char 0.3144
+hop 5 score -56227.8 token 0.0487 char 0.3138

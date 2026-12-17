@@ -1,0 +1,25 @@
+Final configuration for the pre-registered held-out eval decode.
+Chosen on the dev split only (see REPORT.md, dev log).
+
+condition: K=20 (primary), lam=0.5, restarts=2, rounds=5, alpha=0.5,
+length_prior=0.5, seed=20261216
+command: python3 src/run_dev.py --cipher data/eval_cipher.txt --truth data/eval_truth.txt \
+  --truth-tokens data/eval_truth_tokens.json --K 20 --restarts 2 --rounds 5 --lam 0.5
+0f09e5593b33a592ddacfcc9438af081c341d7c62c9c1e492b13e4b94b0a600b  PRE-REGISTRATION.md
+faeddc0b4f760da4e618f0a39f3f6371a5f47eb5fbc6e3927c553dcfbb155d6e  RUN_CONFIG.txt
+68ad1d13330e71ad414f8d870ab02a866dabe65cd98ae46f6b20ae46480406ae  src/c2_solver.py
+dfc8c386fc7a4bcc48603afb0e9f794183272cd3df55c2403e233eff8977de5b  src/common.py
+910cd8bd35b1cc274fe3fe6f073212b24b4810f9aa0ef831c9f728c7b5fe48c7  src/controls.py
+99db683268d0171cf36c0171722463a5557449f5450e0680760b69a60959563e  src/lexsolver.py
+f3f0df222c1dd713a5c38407003c9c3ae840cc84e5bc22e77b1a1a118fd9b6d7  src/oracle_atoms.py
+83387b37d2a0609f166210834a98935afe4dfc43005b72ea3e59ebb9d67d0db4  src/oracle_crib.py
+f735e1e63dd38b4fa7edd104a42cfbe180c13e6cfdfd69947f4794b1914cb6b7  src/run_dev.py
+d0b4fdca2f6ae918489e3c32c220d5ddbedb4b108e4a8d6e3f17141fe7e15675  data/dev_cipher.txt
+cceb9f568560cc511604deb94f493ed5bd5e282cff4be01552ff1d2490eaa2d4  data/dev_truth.txt
+7934ad3281ce27a35f062a2d2d1b39b3b6eb23a10a22fc78a8eeb32806479f02  data/eval_cipher.txt
+3b3d6cdfe8571460fb47afd38e27f70979821965b2a9370b03701173eab1e07f  data/eval_truth.txt
+96df53e7950cf1a1abae4f833fcad132f7a25726983578fea9a8d7d1413c6af5  data/HASHES.txt
+8a1d53ba618e5b72706d3d7f86ff04abd5f395570aaf3110a3db5c44fe5ac1a3  data/identity_cipher.txt
+d03309eef92ae5f0a3e5cf6e5dda2490ff1cc8cf9f59ed9a56996a1cd2131335  data/latin_lm.txt
+e7b15a792e9b7d78d80e58dcd35d4e29dd8f369ac7673666b4392b578a581b32  data/dev_truth_tokens.json
+1a7ec44fbe828bc25f7145d6f3545a0fad50bfd507794e67854700a6b446e31b  data/eval_truth_tokens.json

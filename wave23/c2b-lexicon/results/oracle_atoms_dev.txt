@@ -1,0 +1,8 @@
+{"anchored_tokens": 3406, "anchored_atoms": 241, "total_atoms": 315, "lexicon": ["et", "in", "non", "atque", "ad", "est", "qui", "esse", "ut", "cum", "si", "quod", "ac", "a", "me", "sed", "quae", "iam", "etiam", "quam"]}
+{
+  "token_accuracy": 0.5133450224040522,
+  "char_accuracy": 0.6284655679059665,
+  "lm_score": -44281.698393003775,
+  "unanchored_token_acc": 0.03341288782816229,
+  "unanchored_tokens": 838
+}
